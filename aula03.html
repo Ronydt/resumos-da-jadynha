@@ -1,0 +1,905 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aula 03 · Músculo · divando com Jadynha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tw.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen bg-neutral-100 font-sans text-neutral-900 antialiased">
+  <div class="mx-auto max-w-6xl bg-white sm:my-8 sm:rounded-2xl sm:border sm:border-neutral-200">
+
+    <!-- Top bar -->
+    <header class="anim-fade flex items-center justify-between border-b border-neutral-200 px-5 py-4 sm:px-8">
+      <div class="flex items-center gap-3">
+        <a href="index.html" aria-label="Voltar para as aulas" class="-ml-2 flex h-9 w-9 items-center justify-center rounded-full text-neutral-700 transition hover:bg-neutral-100 active:bg-neutral-200 lg:hidden">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5"><path d="M15 18l-6-6 6-6"/></svg>
+        </a>
+        <a href="index.html" class="text-xl font-bold tracking-tight">divando com Jadynha</a>
+      </div>
+    </header>
+
+    <main class="px-5 pb-16 pt-6 sm:px-8">
+      <!-- Breadcrumb -->
+      <nav class="anim-up mb-6 text-xs text-neutral-500" style="--d:60ms" aria-label="breadcrumb">
+        <a href="index.html" class="hover:text-neutral-900">Início</a>
+        <span class="mx-1.5 text-neutral-300">/</span>
+        <a href="index.html#aulas" class="hover:text-neutral-900">Aulas</a>
+        <span class="mx-1.5 text-neutral-300">/</span>
+        <span class="text-neutral-400">Aula 03</span>
+      </nav>
+
+      <!-- Mobile: vídeo → resumo → questões · Desktop: vídeo | questões, resumo embaixo -->
+      <div class="flex flex-col gap-10 lg:grid lg:grid-cols-5">
+
+        <!-- ================= ESQUERDA: vídeo ================= -->
+        <section class="anim-up order-1 min-w-0 lg:order-none lg:col-span-3" style="--d:140ms">
+          <div class="rounded-2xl bg-neutral-100 p-4 sm:p-6">
+            <div class="skel skel-dark mx-auto aspect-[9/16] w-full max-w-[45vh] overflow-hidden rounded-2xl">
+              <video id="player" class="h-full w-full object-contain" controls preload="none" playsinline
+                poster="img/poster-aula03.jpg" src="videos/aula03.mp4"></video>
+            </div>
+          </div>
+
+          <!-- Capítulos (barra estilo YouTube) -->
+          <div class="mt-5">
+            <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-neutral-400">Capítulos</div>
+            <div class="flex h-1.5 gap-1" id="chapter-bar">
+              <!-- CHAPTER_SEG:START -->
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 62.7" data-start="0" title="Tipos de tecido muscular" aria-label="Ir para Tipos de tecido muscular"></button>
+              <!-- CHAPTER_SEG:END -->
+              <!-- CHAPTER_SEG:START -->
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 73.8" data-start="62.7" title="Junção neuromuscular" aria-label="Ir para Junção neuromuscular"></button>
+              <!-- CHAPTER_SEG:END -->
+              <!-- CHAPTER_SEG:START -->
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 96.2" data-start="136.5" title="Contração muscular: sarcômero" aria-label="Ir para Contração muscular: sarcômero"></button>
+              <!-- CHAPTER_SEG:END -->
+            </div>
+
+            <ul class="mt-3 divide-y divide-neutral-100 text-sm" id="chapter-list">
+              <!-- CHAPTER:START -->
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="chapter-title text-neutral-700">Tipos de tecido muscular</span>
+              </button></li>
+              <!-- CHAPTER:END -->
+              <!-- CHAPTER:START -->
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="62.7">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">01:03</span>
+                <span class="chapter-title text-neutral-700">Junção neuromuscular</span>
+              </button></li>
+              <!-- CHAPTER:END -->
+              <!-- CHAPTER:START -->
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="136.5">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">02:16</span>
+                <span class="chapter-title text-neutral-700">Contração muscular: sarcômero</span>
+              </button></li>
+              <!-- CHAPTER:END -->
+            </ul>
+          </div>
+
+          <div class="reveal mt-8 border-t border-neutral-200 pt-8">
+            <p class="text-xs text-neutral-400">Aula 03 · 3 tópicos · 4 min</p>
+            <h1 class="mt-1 text-3xl font-normal leading-tight tracking-tight sm:text-4xl">Músculo</h1>
+            <p class="mt-4 max-w-prose text-sm leading-relaxed text-neutral-600">Os três tipos de músculo, a comunicação entre nervo e músculo na junção neuromuscular e o mecanismo molecular da contração no sarcômero.</p>
+          </div>
+        </section>
+
+        <!-- ================= DIREITA: questões ================= -->
+        <aside class="anim-up order-3 min-w-0 lg:order-none lg:col-span-2" style="--d:240ms">
+          <div id="painel-questoes" class="lg:sticky lg:top-6 lg:max-h-[calc(100vh-3rem)] lg:overflow-y-auto lg:pr-1 lg:pb-2">
+            <div class="mb-4 flex items-baseline justify-between">
+              <h2 class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questões</h2>
+              <span class="text-[11px] text-neutral-400">15 questões</span>
+            </div>
+
+            <div class="space-y-8">
+              <!-- QGROUP:START -->
+              <div class="space-y-4">
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-500">Tópico 01 · <span class="normal-case tracking-normal">Tipos de tecido muscular</span></div>
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q1">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 1</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Durante uma caminhada, o corpo utiliza músculos para movimentar as pernas, o coração para bombear sangue e os vasos sanguíneos para ajustar o fluxo. Sobre os tipos de tecido muscular, assinale a alternativa correta.</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O músculo liso fica apenas no coração e realiza contrações voluntárias para bombear sangue.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O músculo estriado cardíaco tem contração voluntária e é responsável por movimentar braços e pernas.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O músculo estriado esquelético tem contração voluntária, fibras alongadas e multinucleadas e atua na movimentação do esqueleto.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O músculo liso apresenta estriações transversais e tem contração voluntária ligada aos ossos.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O músculo estriado esquelético tem contração involuntária e forma a parede do estômago e dos vasos sanguíneos.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> esquelético: estriado, voluntário, multinucleado, move os ossos. Cardíaco: estriado e involuntário. Liso: sem estrias, involuntário, em vísceras e vasos.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q2">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 2</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Qual tipo de músculo possui discos intercalados com junções comunicantes?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Liso</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Cardíaco</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Esquelético</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Todos os três tipos</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> os discos intercalados com junções gap são exclusivos do músculo cardíaco e permitem que o impulso passe rápido entre as células.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q3">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 3</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Em um dia frio, os vasos da pele sofrem vasoconstrição. Qual tecido muscular da parede dos vasos realiza essa contração?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Estriado esquelético, de controle voluntário</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Estriado cardíaco</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Liso, de controle involuntário</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Nenhum: os vasos não possuem músculo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> a parede dos vasos tem músculo liso, involuntário, que controla o calibre vascular.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q4">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 4</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Na nomenclatura do músculo esquelético, o sarcolema corresponde à:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Membrana plasmática da fibra muscular</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Citoplasma da fibra muscular</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Unidade contrátil entre duas linhas Z</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Camada de tecido conjuntivo que envolve o músculo inteiro</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> sarcolema = membrana; sarcoplasma = citoplasma; sarcômero = unidade contrátil; epimísio = envoltório do músculo.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q5">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 5</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Sobre o músculo cardíaco, assinale a alternativa correta.</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>É voluntário e não possui estrias</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Suas células são isoladas, sem comunicação elétrica entre si</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Está presente na parede do estômago e do intestino</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>É estriado, involuntário e tem contração rítmica e automática</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o cardíaco é estriado como o esquelético, mas involuntário; as junções gap dos discos intercalados coordenam a contração.</p>
+                </div>
+                <!-- QUESTION:END -->
+              </div>
+              <!-- QGROUP:END -->
+              <!-- QGROUP:START -->
+              <div class="space-y-4">
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-500">Tópico 02 · <span class="normal-case tracking-normal">Junção neuromuscular</span></div>
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q6">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 6</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Um paciente apresenta fraqueza muscular por alteração na passagem do sinal entre o nervo motor e o músculo esquelético. Sobre a transmissão na junção neuromuscular, assinale a alternativa correta.</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A acetilcolina é liberada na fenda sináptica e liga-se a receptores na fibra muscular, iniciando a despolarização para a contração.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O GABA é liberado pelo neurônio motor para bloquear a entrada de sódio e causar a contração muscular.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A noradrenalina é o principal neurotransmissor responsável pela contração na junção neuromuscular esquelética.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A acetilcolina entra no núcleo da fibra muscular e liga-se ao DNA para produzir proteínas contráteis.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A dopamina é liberada na placa motora e impede a contração ao fechar todos os canais da membrana.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> ACh → receptor nicotínico da placa motora → entrada de Na⁺ → despolarização → potencial de ação muscular → contração.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q7">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 7</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Durante uma cirurgia, o paciente recebe um medicamento que bloqueia os receptores nicotínicos de acetilcolina da junção neuromuscular (ex.: rocurônio). Qual efeito é esperado?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Aumento da transmissão neuromuscular e contração muscular intensa</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Aumento da liberação de Ca²⁺ pelo retículo sarcoplasmático</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Redução da despolarização da fibra muscular e, consequentemente, da contração</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Interação entre actina e miosina independente de Ca²⁺</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> sem receptor ativado, o Na⁺ não entra, a fibra não despolariza e não contrai: é assim que os bloqueadores neuromusculares relaxam a musculatura na anestesia.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q8">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 8</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Qual enzima encerra o sinal na junção neuromuscular?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Amilase</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Renina</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>ATP sintase</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Acetilcolinesterase</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> a acetilcolinesterase quebra a ACh na fenda, encerrando a estimulação da placa motora.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q9">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 9</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">O potencial de ação chega ao terminal do neurônio motor e desencadeia eventos que ativam a fibra muscular. Assinale a alternativa que apresenta corretamente um desses eventos.</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A chegada do potencial de ação provoca a saída de Ca²⁺ do terminal nervoso, impedindo a liberação de neurotransmissores.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A entrada de Ca²⁺ no terminal do neurônio motor favorece a liberação de acetilcolina na fenda sináptica.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A acetilcolina atravessa diretamente a membrana da fibra muscular e atua no núcleo celular.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A acetilcolina promove diretamente a ligação entre actina e miosina, sem necessidade de alterações elétricas.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> como em toda sinapse química, o Ca²⁺ que entra no terminal dispara a exocitose das vesículas de ACh.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q10">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 10</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Na miastenia grave, a fraqueza muscular ocorre porque:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Autoanticorpos atacam os receptores de acetilcolina da placa motora, reduzindo a transmissão neuromuscular</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O neurônio motor produz acetilcolina em excesso</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A fibra muscular perde todas as mitocôndrias</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A acetilcolinesterase deixa de existir na fenda</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> é uma doença autoimune: com menos receptores funcionais, a ACh não consegue despolarizar bem a fibra. O diagnóstico inclui a pesquisa desses autoanticorpos.</p>
+                </div>
+                <!-- QUESTION:END -->
+              </div>
+              <!-- QGROUP:END -->
+              <!-- QGROUP:START -->
+              <div class="space-y-4">
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-500">Tópico 03 · <span class="normal-case tracking-normal">Contração muscular: sarcômero</span></div>
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q11">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 11</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Em uma aula de fisiologia muscular, os estudantes observam a organização do sarcômero, unidade básica da contração na fibra muscular esquelética. Quais são os principais filamentos responsáveis pela contração muscular?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q11" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Os filamentos de actina e miosina, cuja interação permite o deslizamento dos filamentos e a contração do sarcômero.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q11" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Os filamentos de colágeno e elastina, que formam as pontes contráteis dentro do sarcômero.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q11" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Os filamentos de hemoglobina e mioglobina, que realizam o deslizamento durante a contração.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q11" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Os filamentos de cálcio e sódio, que formam as fibras contráteis do músculo esquelético.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q11" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Os filamentos de queratina e tubulina, que encurtam diretamente as fibras musculares.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> teoria dos filamentos deslizantes: a miosina (grosso) puxa a actina (fino) e o sarcômero encurta.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q12">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 12</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Durante a contração do músculo esquelético, o aumento da concentração de Ca²⁺ no sarcoplasma é essencial para permitir a interação entre actina e miosina. Isso ocorre porque o Ca²⁺:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q12" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Liga-se à miosina e fornece diretamente a energia para seu movimento.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q12" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Liga-se à troponina, promovendo alterações que permitem a exposição dos sítios de interação da actina.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q12" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Substitui o ATP durante o ciclo das pontes cruzadas.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q12" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Degrada a tropomiosina, eliminando permanentemente o bloqueio da actina.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> Ca²⁺ + troponina → a tropomiosina se desloca → os sítios da actina ficam livres para a miosina. A energia vem do ATP.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q13">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 13</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Após o término do estímulo nervoso, a fibra muscular precisa voltar ao relaxamento. Qual evento é fundamental nesse processo?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q13" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Aumento contínuo da concentração de Ca²⁺ no citoplasma.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q13" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Liberação adicional de acetilcolina na junção neuromuscular.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q13" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Remoção do Ca²⁺ do sarcoplasma, com seu retorno ao retículo sarcoplasmático.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q13" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Aumento da exposição dos sítios de ligação da actina.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> sem Ca²⁺ livre, a tropomiosina volta a cobrir a actina e a miosina não consegue se ligar: o músculo relaxa.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q14">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 14</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Qual é a unidade funcional da contração da miofibrila?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q14" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A fibra muscular inteira</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q14" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O fascículo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q14" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O epimísio</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q14" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O sarcômero, delimitado entre duas linhas Z</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o sarcômero é o trecho da miofibrila entre duas linhas Z; seu encurtamento é a contração.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q15">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 15</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Do ponto de vista da biofísica, na contração muscular a energia química do ATP é convertida principalmente em:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q15" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Energia luminosa</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q15" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Energia mecânica (força e movimento)</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q15" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Energia nuclear</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q15" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Energia térmica apenas, sem movimento</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> a contração é uma sequência de transformações: energia eletroquímica (gradientes) → sinal químico (ACh) → elétrico → e, por fim, o ATP vira energia mecânica.</p>
+                </div>
+                <!-- QUESTION:END -->
+              </div>
+              <!-- QGROUP:END -->
+            </div>
+          </div>
+        </aside>
+
+        <!-- ================= RESUMO (largura total) ================= -->
+        <section class="reveal order-2 min-w-0 border-t border-neutral-200 pt-10 lg:order-none lg:col-span-5 lg:mt-4">
+          <div class="mb-1 text-[11px] font-medium uppercase tracking-wider text-neutral-400">Resumo</div>
+          <h2 class="mb-6 text-2xl font-normal tracking-tight">Resumo da aula</h2>
+
+          <div class="space-y-2 rounded-2xl bg-neutral-100 p-2 sm:p-3">
+            <!-- TOPIC:START -->
+          <article class="reveal rounded-xl bg-white">
+            <header class="px-4 py-4 sm:px-5">
+              <div>
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Tópico 01</div>
+                <h3 class="mt-0.5 text-base font-medium">Tipos de tecido muscular</h3>
+              </div>
+            </header>
+            <div class="space-y-6 border-t border-neutral-100 px-4 pb-6 pt-5 sm:px-5">
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/t07-1.svg" alt="Esquelético" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Esquelético.</strong> O <strong class="font-semibold text-neutral-900">esquelético</strong> é <strong class="font-semibold text-neutral-900">estriado</strong> e <strong class="font-semibold text-neutral-900">voluntário</strong>, preso aos ossos por tendões. Tem fibras longas, cilíndricas e <strong class="font-semibold text-neutral-900">multinucleadas</strong> (núcleos na periferia) e contração <strong class="font-semibold text-neutral-900">rápida</strong>: movimento, postura e força. Nomes próprios: célula = <strong class="font-semibold text-neutral-900">fibra</strong>, citoplasma = <strong class="font-semibold text-neutral-900">sarcoplasma</strong>, membrana = <strong class="font-semibold text-neutral-900">sarcolema</strong>.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/t07-2.svg" alt="Cardíaco" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Cardíaco.</strong> O <strong class="font-semibold text-neutral-900">cardíaco</strong> é <strong class="font-semibold text-neutral-900">estriado</strong> e <strong class="font-semibold text-neutral-900">involuntário</strong> e só existe no coração. Suas células (1–2 núcleos centrais) são unidas por <strong class="font-semibold text-neutral-900">discos intercalados</strong> com <strong class="font-semibold text-neutral-900">junções gap</strong>: o impulso passa de célula em célula e o coração contrai como uma unidade, de forma <strong class="font-semibold text-neutral-900">rítmica e automática</strong>.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/t07-3.svg" alt="Liso" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Liso.</strong> O <strong class="font-semibold text-neutral-900">liso</strong> <strong class="font-semibold text-neutral-900">não tem estrias</strong> e é <strong class="font-semibold text-neutral-900">involuntário</strong>. Fica na parede das <strong class="font-semibold text-neutral-900">vísceras</strong> (estômago, intestino, bexiga) e dos <strong class="font-semibold text-neutral-900">vasos sanguíneos</strong>. Contração <strong class="font-semibold text-neutral-900">lenta e sustentada</strong>: move o conteúdo interno e controla o calibre dos vasos.</p>
+              </div>
+              <!-- BLOCK:END -->
+
+              <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4">
+                <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-amber-700">Macetes</div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>“<strong class="font-semibold">Esquelético Escolhe</strong>”: é o único voluntário.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Disco intercalado = <strong class="font-semibold">coração</strong> (exclusivo).</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Liso = “liso” de estrias; está nas vísceras e nos vasos.</span></li>
+                  <!-- TIP:END -->
+                </ul>
+              </div>
+            </div>
+          </article>
+          <!-- TOPIC:END -->
+          <!-- TOPIC:START -->
+          <article class="reveal rounded-xl bg-white">
+            <header class="px-4 py-4 sm:px-5">
+              <div>
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Tópico 02</div>
+                <h3 class="mt-0.5 text-base font-medium">Junção neuromuscular</h3>
+              </div>
+            </header>
+            <div class="space-y-6 border-t border-neutral-100 px-4 pb-6 pt-5 sm:px-5">
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/t08-1.svg" alt="Passo a passo" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Passo a passo.</strong> A junção neuromuscular liga o neurônio motor à fibra esquelética: <strong class="font-semibold text-neutral-900">terminal pré-sináptico → fenda → placa motora</strong>. O potencial de ação chega ao terminal → <strong class="font-semibold text-neutral-900">Ca²⁺ entra</strong> → vesículas liberam <strong class="font-semibold text-neutral-900">acetilcolina (ACh)</strong> → a ACh se liga aos <strong class="font-semibold text-neutral-900">receptores nicotínicos</strong> (canais de cátion) da placa motora → <strong class="font-semibold text-neutral-900">Na⁺ entra</strong> → a despolarização local abre canais de Na⁺ voltagem-dependentes e dispara o <strong class="font-semibold text-neutral-900">potencial de ação muscular</strong>.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/t08-2.svg" alt="Fim do sinal" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Fim do sinal.</strong> A <strong class="font-semibold text-neutral-900">acetilcolinesterase</strong>, presente na fenda, degrada a ACh rapidamente. O sinal termina, a placa motora repolariza e o músculo pode relaxar até chegar um novo impulso.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/t08-3.svg" alt="Clínica" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Clínica.</strong> A <strong class="font-semibold text-neutral-900">toxina botulínica</strong> impede a liberação de ACh (paralisia flácida). <strong class="font-semibold text-neutral-900">Bloqueadores neuromusculares</strong> usados na anestesia (rocurônio, vecurônio, atracúrio, cisatracúrio) bloqueiam os receptores nicotínicos. Na <strong class="font-semibold text-neutral-900">miastenia grave</strong>, <strong class="font-semibold text-neutral-900">autoanticorpos</strong> atacam os receptores de ACh e causam fraqueza — o biomédico investiga esses autoanticorpos no laboratório.</p>
+              </div>
+              <!-- BLOCK:END -->
+
+              <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4">
+                <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-amber-700">Macetes</div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="font-semibold">ACh = Ação</strong> do músculo esquelético (receptor <strong class="font-semibold">nicotínico</strong>).</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Terminal = lado do neurônio. Placa motora = lado do músculo.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Biofísica: elétrico → químico (ACh) → elétrico → mecânico (ATP).</span></li>
+                  <!-- TIP:END -->
+                </ul>
+              </div>
+            </div>
+          </article>
+          <!-- TOPIC:END -->
+          <!-- TOPIC:START -->
+          <article class="reveal rounded-xl bg-white">
+            <header class="px-4 py-4 sm:px-5">
+              <div>
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Tópico 03</div>
+                <h3 class="mt-0.5 text-base font-medium">Contração muscular: sarcômero</h3>
+              </div>
+            </header>
+            <div class="space-y-6 border-t border-neutral-100 px-4 pb-6 pt-5 sm:px-5">
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/t09-1.svg" alt="Organização" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Organização.</strong> Do maior para o menor: <strong class="font-semibold text-neutral-900">músculo</strong> (envolto pelo epimísio) → <strong class="font-semibold text-neutral-900">fascículo</strong> (perimísio) → <strong class="font-semibold text-neutral-900">fibra</strong> (endomísio + sarcolema) → <strong class="font-semibold text-neutral-900">miofibrila</strong> → <strong class="font-semibold text-neutral-900">miofilamentos</strong>. O <strong class="font-semibold text-neutral-900">sarcômero</strong>, entre duas <strong class="font-semibold text-neutral-900">linhas Z</strong>, é a unidade funcional da contração. No sarcoplasma ficam o <strong class="font-semibold text-neutral-900">retículo sarcoplasmático</strong> (estoque de Ca²⁺) e muitas <strong class="font-semibold text-neutral-900">mitocôndrias</strong> (ATP).</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/t09-2.svg" alt="Filamentos" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Filamentos.</strong> <strong class="font-semibold text-neutral-900">Actina</strong> é o filamento fino, preso às linhas Z e associado à <strong class="font-semibold text-neutral-900">troponina</strong> e à <strong class="font-semibold text-neutral-900">tropomiosina</strong>. <strong class="font-semibold text-neutral-900">Miosina</strong> é o filamento grosso, central, com cabeças que formam as pontes cruzadas. A <strong class="font-semibold text-neutral-900">titina</strong> funciona como uma mola.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/t09-3.svg" alt="Contração" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Contração.</strong> O potencial de ação percorre a fibra e faz o <strong class="font-semibold text-neutral-900">retículo sarcoplasmático liberar Ca²⁺</strong> → o Ca²⁺ liga-se à <strong class="font-semibold text-neutral-900">troponina</strong> → a <strong class="font-semibold text-neutral-900">tropomiosina</strong> sai de cima dos sítios da actina → as cabeças de miosina se ligam e puxam (<strong class="font-semibold text-neutral-900">pontes cruzadas</strong>, com <strong class="font-semibold text-neutral-900">ATP</strong>) → os filamentos <strong class="font-semibold text-neutral-900">deslizam</strong> e o sarcômero encurta.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/t09-4.svg" alt="Relaxamento" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Relaxamento.</strong> Quando o estímulo acaba, a <strong class="font-semibold text-neutral-900">bomba de Ca²⁺</strong> (que gasta ATP) devolve o cálcio ao retículo sarcoplasmático, a tropomiosina volta a cobrir a actina e o músculo relaxa. O ATP também é necessário para <strong class="font-semibold text-neutral-900">soltar</strong> a miosina da actina.</p>
+              </div>
+              <!-- BLOCK:END -->
+
+              <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4">
+                <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-amber-700">Macetes</div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Os filamentos <strong class="font-semibold">não encolhem</strong>: deslizam.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Ca²⁺ liga-se à <strong class="font-semibold">troponina</strong> (não à miosina).</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Sem ATP a miosina não solta: <strong class="font-semibold">rigor mortis</strong>.</span></li>
+                  <!-- TIP:END -->
+                </ul>
+              </div>
+            </div>
+          </article>
+          <!-- TOPIC:END -->
+          </div>
+        </section>
+      </div>
+
+    </main>
+  </div>
+
+  <script>
+    // Capítulos: clicar = seek; durante a reprodução, destaca o capítulo atual
+    (function () {
+      var v = document.getElementById('player');
+      if (!v) return; // vídeo ainda em produção
+      var segs = document.querySelectorAll('.chapter-seg');
+      var items = document.querySelectorAll('.chapter-item');
+      var starts = Array.prototype.map.call(segs, function (s) { return +s.dataset.start; });
+      function mark() {
+        var i = 0, t = v.currentTime;
+        starts.forEach(function (s, k) { if (t >= s) i = k; });
+        segs.forEach(function (s, k) { s.classList.toggle('is-active', k === i); });
+        items.forEach(function (s, k) { s.classList.toggle('is-active', k === i); });
+      }
+      document.querySelectorAll('[data-start]').forEach(function (el) {
+        el.addEventListener('click', function () { v.currentTime = +el.dataset.start; var p = v.play(); if (p) p.catch(function () {}); mark(); });
+      });
+      v.addEventListener('timeupdate', mark);
+      mark();
+    })();
+  </script>
+  <script>
+    // Desktop: a coluna de questões cabe sempre na parte visível da tela (sem cortar alternativas)
+    (function () {
+      var p = document.getElementById('painel-questoes'), mq = window.matchMedia('(min-width: 1024px)'), raf = 0;
+      function fit() {
+        raf = 0;
+        if (!mq.matches) { p.style.maxHeight = ''; return; }
+        var top = Math.max(p.getBoundingClientRect().top, 24);
+        p.style.maxHeight = Math.max(window.innerHeight - top - 24, 240) + 'px';
+      }
+      function req() { if (!raf) raf = requestAnimationFrame(fit); }
+      window.addEventListener('scroll', req, { passive: true });
+      window.addEventListener('resize', req);
+      fit();
+    })();
+  </script>
+</body>
+</html>

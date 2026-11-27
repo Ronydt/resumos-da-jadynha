@@ -1,0 +1,901 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aula 04 · Coração · divando com Jadynha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tw.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen bg-neutral-100 font-sans text-neutral-900 antialiased">
+  <div class="mx-auto max-w-6xl bg-white sm:my-8 sm:rounded-2xl sm:border sm:border-neutral-200">
+
+    <!-- Top bar -->
+    <header class="anim-fade flex items-center justify-between border-b border-neutral-200 px-5 py-4 sm:px-8">
+      <div class="flex items-center gap-3">
+        <a href="index.html" aria-label="Voltar para as aulas" class="-ml-2 flex h-9 w-9 items-center justify-center rounded-full text-neutral-700 transition hover:bg-neutral-100 active:bg-neutral-200 lg:hidden">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5"><path d="M15 18l-6-6 6-6"/></svg>
+        </a>
+        <a href="index.html" class="text-xl font-bold tracking-tight">divando com Jadynha</a>
+      </div>
+    </header>
+
+    <main class="px-5 pb-16 pt-6 sm:px-8">
+      <!-- Breadcrumb -->
+      <nav class="anim-up mb-6 text-xs text-neutral-500" style="--d:60ms" aria-label="breadcrumb">
+        <a href="index.html" class="hover:text-neutral-900">Início</a>
+        <span class="mx-1.5 text-neutral-300">/</span>
+        <a href="index.html#aulas" class="hover:text-neutral-900">Aulas</a>
+        <span class="mx-1.5 text-neutral-300">/</span>
+        <span class="text-neutral-400">Aula 04</span>
+      </nav>
+
+      <!-- Mobile: vídeo → resumo → questões · Desktop: vídeo | questões, resumo embaixo -->
+      <div class="flex flex-col gap-10 lg:grid lg:grid-cols-5">
+
+        <!-- ================= ESQUERDA: vídeo ================= -->
+        <section class="anim-up order-1 min-w-0 lg:order-none lg:col-span-3" style="--d:140ms">
+          <div class="rounded-2xl bg-neutral-100 p-4 sm:p-6">
+            <div class="skel skel-dark mx-auto aspect-[9/16] w-full max-w-[45vh] overflow-hidden rounded-2xl">
+              <video id="player" class="h-full w-full object-contain" controls preload="none" playsinline
+                poster="img/poster-aula04.jpg" src="videos/aula04.mp4"></video>
+            </div>
+          </div>
+
+          <!-- Capítulos (barra estilo YouTube) -->
+          <div class="mt-5">
+            <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-neutral-400">Capítulos</div>
+            <div class="flex h-1.5 gap-1" id="chapter-bar">
+              <!-- CHAPTER_SEG:START -->
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 68" data-start="0" title="Coração e caminho do sangue" aria-label="Ir para Coração e caminho do sangue"></button>
+              <!-- CHAPTER_SEG:END -->
+              <!-- CHAPTER_SEG:START -->
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 80" data-start="68" title="Elétrica do coração e ECG" aria-label="Ir para Elétrica do coração e ECG"></button>
+              <!-- CHAPTER_SEG:END -->
+              <!-- CHAPTER_SEG:START -->
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 57.9" data-start="147.9" title="Ciclo cardíaco: sístole e diástole" aria-label="Ir para Ciclo cardíaco: sístole e diástole"></button>
+              <!-- CHAPTER_SEG:END -->
+            </div>
+
+            <ul class="mt-3 divide-y divide-neutral-100 text-sm" id="chapter-list">
+              <!-- CHAPTER:START -->
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="chapter-title text-neutral-700">Coração e caminho do sangue</span>
+              </button></li>
+              <!-- CHAPTER:END -->
+              <!-- CHAPTER:START -->
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="68">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">01:08</span>
+                <span class="chapter-title text-neutral-700">Elétrica do coração e ECG</span>
+              </button></li>
+              <!-- CHAPTER:END -->
+              <!-- CHAPTER:START -->
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="147.9">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">02:28</span>
+                <span class="chapter-title text-neutral-700">Ciclo cardíaco: sístole e diástole</span>
+              </button></li>
+              <!-- CHAPTER:END -->
+            </ul>
+          </div>
+
+          <div class="reveal mt-8 border-t border-neutral-200 pt-8">
+            <p class="text-xs text-neutral-400">Aula 04 · 3 tópicos · 4 min</p>
+            <h1 class="mt-1 text-3xl font-normal leading-tight tracking-tight sm:text-4xl">Coração</h1>
+            <p class="mt-4 max-w-prose text-sm leading-relaxed text-neutral-600">O caminho do sangue pelo coração, o sistema elétrico que gera cada batimento, o eletrocardiograma e as fases de contração e relaxamento.</p>
+          </div>
+        </section>
+
+        <!-- ================= DIREITA: questões ================= -->
+        <aside class="anim-up order-3 min-w-0 lg:order-none lg:col-span-2" style="--d:240ms">
+          <div id="painel-questoes" class="lg:sticky lg:top-6 lg:max-h-[calc(100vh-3rem)] lg:overflow-y-auto lg:pr-1 lg:pb-2">
+            <div class="mb-4 flex items-baseline justify-between">
+              <h2 class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questões</h2>
+              <span class="text-[11px] text-neutral-400">15 questões</span>
+            </div>
+
+            <div class="space-y-8">
+              <!-- QGROUP:START -->
+              <div class="space-y-4">
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-500">Tópico 01 · <span class="normal-case tracking-normal">Coração e caminho do sangue</span></div>
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q1">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 1</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">O coração funciona como uma bomba que impulsiona o sangue para a circulação pulmonar e sistêmica. Considerando o percurso normal do sangue pelo coração, assinale a alternativa correta.</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O sangue chega ao átrio esquerdo pelas veias cavas e é direcionado ao ventrículo esquerdo.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O sangue chega ao átrio direito pelas veias cavas, passa ao ventrículo direito e é direcionado aos pulmões.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O sangue chega ao ventrículo direito pelas veias pulmonares e é bombeado diretamente para a aorta.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O sangue chega ao átrio direito pelas artérias pulmonares e segue para o ventrículo esquerdo.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O sangue chega ao átrio esquerdo pelas artérias pulmonares e é bombeado para os pulmões pelo ventrículo esquerdo.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> veias cavas → AD → VD → artéria pulmonar → pulmões. Depois: veias pulmonares → AE → VE → aorta.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q2">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 2</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Por qual vaso o sangue rico em O₂ sai do coração em direção ao corpo?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Aorta</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Artéria pulmonar</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Veia cava superior</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Veia pulmonar</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> ventrículo esquerdo → aorta → tecidos. A artéria pulmonar sai do VD levando sangue pobre em O₂.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q3">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 3</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">A artéria pulmonar transporta:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Sangue rico em O₂ para o corpo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Sangue rico em O₂ para o átrio esquerdo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Linfa de volta para o coração</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Sangue pobre em O₂ do ventrículo direito para os pulmões</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> artéria = sai do coração. A pulmonar leva sangue venoso (pobre em O₂) do VD aos pulmões para ser oxigenado.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q4">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 4</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">O sangue que volta oxigenado dos pulmões chega em qual cavidade do coração?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Átrio direito</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Ventrículo direito</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Átrio esquerdo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Ventrículo esquerdo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> veias pulmonares → átrio esquerdo → ventrículo esquerdo → aorta.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q5">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 5</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Qual é a principal função das valvas cardíacas?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Gerar o impulso elétrico do coração</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Garantir que o sangue flua em um só sentido, impedindo o refluxo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Produzir hemácias</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Realizar a troca gasosa</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> abertas deixam o sangue passar; fechadas impedem que ele volte. Por isso o fluxo é unidirecional.</p>
+                </div>
+                <!-- QUESTION:END -->
+              </div>
+              <!-- QGROUP:END -->
+              <!-- QGROUP:START -->
+              <div class="space-y-4">
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-500">Tópico 02 · <span class="normal-case tracking-normal">Elétrica do coração e ECG</span></div>
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q6">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 6</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">O coração possui células especializadas que geram e conduzem impulsos elétricos para coordenar os batimentos cardíacos. Qual estrutura é o marcapasso natural do coração em condições normais?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O nó sinoatrial (SA), que gera impulsos elétricos espontaneamente e inicia o ritmo cardíaco normal.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O músculo do ventrículo esquerdo, que inicia espontaneamente todos os batimentos normais.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O nó atrioventricular (AV), que inicia todos os batimentos antes da contração dos átrios.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>As fibras de Purkinje, que ficam nos átrios e iniciam o impulso elétrico cardíaco.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O feixe de His, que gera os impulsos iniciais e bloqueia a passagem para os ventrículos.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o nó SA, no átrio direito, tem células autoexcitáveis e dispara mais rápido que as demais, por isso comanda o ritmo. As fibras de Purkinje ficam nos ventrículos.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q7">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 7</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">O eletrocardiograma registra a atividade elétrica do coração. Em um ECG normal, assinale a alternativa correta.</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A onda P representa a despolarização ventricular.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O complexo QRS representa a despolarização ventricular.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A onda T representa a despolarização atrial.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A onda P representa a contração mecânica dos ventrículos.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O complexo QRS representa diretamente a força de contração do coração.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> P = despolarização atrial; QRS = despolarização ventricular; T = repolarização ventricular. O ECG mostra eventos elétricos, não a força.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q8">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 8</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Qual é a função do atraso na condução do impulso pelo nó atrioventricular (AV)?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Impedir que o coração bata</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Gerar o ritmo principal do coração</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Dar tempo para os átrios esvaziarem nos ventrículos antes da contração ventricular</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Repolarizar os átrios</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o atraso no nó AV permite que os ventrículos se encham completamente antes de contrair.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q9">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 9</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">No músculo cardíaco, o Ca²⁺ liga a atividade elétrica à contração mecânica. Assinale a alternativa que descreve corretamente esse mecanismo.</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O Ca²⁺ impede a interação entre actina e miosina, promovendo o relaxamento cardíaco.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O Ca²⁺ é utilizado apenas para gerar o potencial de ação, não participando diretamente da contração.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O Ca²⁺ atua destruindo a tropomiosina, permitindo que a miosina seja produzida durante a contração.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O Ca²⁺ entra na célula cardíaca durante o potencial de ação e contribui para estimular a liberação de mais Ca²⁺ pelo retículo sarcoplasmático.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O Ca²⁺ substitui o ATP no ciclo das pontes cruzadas e fornece diretamente toda a energia necessária para a contração.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> no coração, o Ca²⁺ que entra pelos canais tipo L (platô) dispara a liberação de mais Ca²⁺ do retículo; esse Ca²⁺ liga-se à troponina e permite a contração.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q10">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 10</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Um paciente em fibrilação ventricular recebe um choque do desfibrilador. O objetivo do choque é:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Aumentar a liberação de acetilcolina nos ventrículos</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Bloquear permanentemente o nó sinoatrial</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Fazer os átrios contraírem mais forte que os ventrículos</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Despolarizar todas as células ao mesmo tempo, para que o ritmo coordenado seja retomado</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o choque dispara um potencial de ação em todas as células simultaneamente, “zerando” a desorganização; o nó SA pode então voltar a comandar.</p>
+                </div>
+                <!-- QUESTION:END -->
+              </div>
+              <!-- QGROUP:END -->
+              <!-- QGROUP:START -->
+              <div class="space-y-4">
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-500">Tópico 03 · <span class="normal-case tracking-normal">Ciclo cardíaco: sístole e diástole</span></div>
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q11">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 11</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">O ciclo cardíaco envolve fases alternadas de contração e relaxamento para encher as cavidades e bombear o sangue. Sobre a sístole e a diástole, assinale a alternativa correta.</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q11" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A sístole corresponde ao relaxamento dos ventrículos, e a diástole corresponde à contração e ejeção do sangue.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q11" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A sístole é o período em que todo o coração fica relaxado para receber sangue.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q11" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A sístole e a diástole ocorrem apenas nos átrios, sem envolver os ventrículos.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q11" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A diástole é a fase de contração que abre as valvas semilunares para ejetar sangue na aorta.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q11" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A sístole corresponde à contração e ejeção de sangue, enquanto a diástole corresponde ao relaxamento e enchimento das cavidades.</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> sístole = contrai e ejeta. Diástole = relaxa e enche.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q12">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 12</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Durante a ejeção ventricular, as valvas semilunares estão:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q12" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Abertas, enquanto as valvas atrioventriculares estão fechadas</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q12" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Fechadas, junto com as valvas atrioventriculares</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q12" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Abertas, junto com as valvas atrioventriculares</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q12" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Ausentes no coração adulto</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> na sístole a pressão do ventrículo fecha as AV e abre as semilunares (aórtica e pulmonar), e o sangue sai para as artérias.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q13">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 13</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Durante o ciclo cardíaco, os ventrículos se enchem de sangue principalmente:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q13" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Na sístole ventricular</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q13" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Durante o complexo QRS</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q13" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Na diástole ventricular, com as valvas AV abertas</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q13" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Apenas quando as valvas semilunares estão abertas</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> diástole = relaxamento e enchimento. As valvas AV abertas deixam o sangue passar dos átrios para os ventrículos.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q14">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 14</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Ao auscultar o coração, o primeiro som (“tum”, B1) corresponde ao:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q14" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Fechamento das valvas semilunares</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q14" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Abertura das valvas atrioventriculares</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q14" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Fluxo de sangue nos capilares</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q14" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Fechamento das valvas atrioventriculares, no início da sístole</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> B1 (“tum”) = fecham mitral e tricúspide quando o ventrículo começa a contrair. B2 (“tá”) = fecham as semilunares.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q15">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 15</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Pensando no fluxo de sangue durante o ciclo cardíaco, assinale a alternativa correta.</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q15" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O sangue flui da menor para a maior pressão</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q15" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A contração diminui a pressão dentro da cavidade</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q15" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A contração aumenta a pressão na cavidade e o sangue flui da área de maior para a de menor pressão</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q15" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Durante a diástole, o coração fica sem atividade elétrica ou mecânica</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> a contração eleva a pressão e empurra o sangue para onde a pressão é menor; o relaxamento baixa a pressão e permite o enchimento.</p>
+                </div>
+                <!-- QUESTION:END -->
+              </div>
+              <!-- QGROUP:END -->
+            </div>
+          </div>
+        </aside>
+
+        <!-- ================= RESUMO (largura total) ================= -->
+        <section class="reveal order-2 min-w-0 border-t border-neutral-200 pt-10 lg:order-none lg:col-span-5 lg:mt-4">
+          <div class="mb-1 text-[11px] font-medium uppercase tracking-wider text-neutral-400">Resumo</div>
+          <h2 class="mb-6 text-2xl font-normal tracking-tight">Resumo da aula</h2>
+
+          <div class="space-y-2 rounded-2xl bg-neutral-100 p-2 sm:p-3">
+            <!-- TOPIC:START -->
+          <article class="reveal rounded-xl bg-white">
+            <header class="px-4 py-4 sm:px-5">
+              <div>
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Tópico 01</div>
+                <h3 class="mt-0.5 text-base font-medium">Coração e caminho do sangue</h3>
+              </div>
+            </header>
+            <div class="space-y-6 border-t border-neutral-100 px-4 pb-6 pt-5 sm:px-5">
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/t10-1.svg" alt="Anatomia" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Anatomia.</strong> O coração é uma <strong class="font-semibold text-neutral-900">bomba muscular dupla</strong> com <strong class="font-semibold text-neutral-900">4 cavidades</strong>: átrio direito (AD), ventrículo direito (VD), átrio esquerdo (AE) e ventrículo esquerdo (VE). As <strong class="font-semibold text-neutral-900">valvas</strong> garantem o <strong class="font-semibold text-neutral-900">fluxo unidirecional</strong>: abertas deixam o sangue passar; fechadas impedem o retorno. O lado direito bombeia sangue pobre em O₂; o esquerdo, sangue rico em O₂.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/t10-2.svg" alt="Pequena circulação" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Pequena circulação.</strong> <strong class="font-semibold text-neutral-900">Circulação pulmonar (pequena)</strong>: veias cavas → <strong class="font-semibold text-neutral-900">AD</strong> → <strong class="font-semibold text-neutral-900">VD</strong> → <strong class="font-semibold text-neutral-900">artéria pulmonar</strong> (sangue pobre em O₂) → pulmões, onde ocorre a troca gasosa → o sangue volta oxigenado pelas veias pulmonares.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/t10-3.svg" alt="Grande circulação" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Grande circulação.</strong> <strong class="font-semibold text-neutral-900">Circulação sistêmica (grande)</strong>: <strong class="font-semibold text-neutral-900">veias pulmonares</strong> (sangue rico em O₂) → <strong class="font-semibold text-neutral-900">AE</strong> → <strong class="font-semibold text-neutral-900">VE</strong> → <strong class="font-semibold text-neutral-900">aorta</strong> → tecidos do corpo → o sangue volta pelas veias cavas ao AD.</p>
+              </div>
+              <!-- BLOCK:END -->
+
+              <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4">
+                <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-amber-700">Macetes</div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>“<strong class="font-semibold">Direito = Desoxigenado</strong>”.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="font-semibold">Artéria</strong> = afasta do coração (mesmo levando sangue pobre em O₂, como a pulmonar).</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Veias pulmonares trazem sangue <strong class="font-semibold">rico em O₂</strong> para o átrio esquerdo.</span></li>
+                  <!-- TIP:END -->
+                </ul>
+              </div>
+            </div>
+          </article>
+          <!-- TOPIC:END -->
+          <!-- TOPIC:START -->
+          <article class="reveal rounded-xl bg-white">
+            <header class="px-4 py-4 sm:px-5">
+              <div>
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Tópico 02</div>
+                <h3 class="mt-0.5 text-base font-medium">Elétrica do coração e ECG</h3>
+              </div>
+            </header>
+            <div class="space-y-6 border-t border-neutral-100 px-4 pb-6 pt-5 sm:px-5">
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/t11-1.svg" alt="Sistema de condução" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Sistema de condução.</strong> O <strong class="font-semibold text-neutral-900">nó sinoatrial (SA)</strong>, no átrio direito, tem células <strong class="font-semibold text-neutral-900">autoexcitáveis</strong> que disparam sozinhas: é o <strong class="font-semibold text-neutral-900">marca-passo</strong> e define a frequência cardíaca. O impulso se espalha pelos átrios → <strong class="font-semibold text-neutral-900">nó AV</strong> (atraso, para os ventrículos encherem) → <strong class="font-semibold text-neutral-900">feixe de His</strong> → <strong class="font-semibold text-neutral-900">fibras de Purkinje</strong> → ventrículos. O potencial de ação cardíaco tem um <strong class="font-semibold text-neutral-900">platô</strong> (canais lentos de Ca²⁺ tipo L); o Ca²⁺ que entra estimula o retículo a liberar mais Ca²⁺ e o músculo contrai.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/t11-2.svg" alt="ECG" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">ECG.</strong> O <strong class="font-semibold text-neutral-900">ECG</strong> registra, por eletrodos na pele, a atividade elétrica do coração. <strong class="font-semibold text-neutral-900">Onda P</strong>: despolarização atrial. <strong class="font-semibold text-neutral-900">Complexo QRS</strong>: despolarização ventricular. <strong class="font-semibold text-neutral-900">Onda T</strong>: repolarização ventricular. Distúrbios de eletrólitos aparecem no ECG: a hipocalcemia pode prolongar o intervalo QT, a hipercalcemia encurta, e alterações de K⁺ aumentam o risco de arritmias.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/t11-3.svg" alt="Clínica" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Clínica.</strong> Na <strong class="font-semibold text-neutral-900">fibrilação</strong>, as células do miocárdio perdem a coordenação. A <strong class="font-semibold text-neutral-900">atrial</strong> é comum, muitas vezes sem sintomas, mas aumenta o risco de AVE. A <strong class="font-semibold text-neutral-900">ventricular</strong> ameaça a vida: o coração não bombeia e falta O₂ no encéfalo. A <strong class="font-semibold text-neutral-900">desfibrilação</strong> despolariza todas as células ao mesmo tempo para que o ritmo coordenado seja retomado.</p>
+              </div>
+              <!-- BLOCK:END -->
+
+              <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4">
+                <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-amber-700">Macetes</div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Ordem: <strong class="font-semibold">SA → AV → His → Purkinje</strong>.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>ECG: <strong class="font-semibold">P</strong> = átrios; <strong class="font-semibold">QRS</strong> = ventrículos despolarizam; <strong class="font-semibold">T</strong> = ventrículos repolarizam.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Esquelético: potencial rápido, sem platô. Cardíaco: platô de Ca²⁺.</span></li>
+                  <!-- TIP:END -->
+                </ul>
+              </div>
+            </div>
+          </article>
+          <!-- TOPIC:END -->
+          <!-- TOPIC:START -->
+          <article class="reveal rounded-xl bg-white">
+            <header class="px-4 py-4 sm:px-5">
+              <div>
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Tópico 03</div>
+                <h3 class="mt-0.5 text-base font-medium">Ciclo cardíaco: sístole e diástole</h3>
+              </div>
+            </header>
+            <div class="space-y-6 border-t border-neutral-100 px-4 pb-6 pt-5 sm:px-5">
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/t12-1.svg" alt="Diástole" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Diástole.</strong> A <strong class="font-semibold text-neutral-900">diástole</strong> é o período de <strong class="font-semibold text-neutral-900">relaxamento</strong>. A pressão nos ventrículos cai, as <strong class="font-semibold text-neutral-900">valvas AV</strong> (tricúspide e mitral) <strong class="font-semibold text-neutral-900">abrem</strong> e as cavidades <strong class="font-semibold text-neutral-900">se enchem</strong> de sangue, enquanto as semilunares ficam fechadas. A contração dos átrios, no fim da diástole, completa o enchimento.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/t12-2.svg" alt="Sístole" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Sístole.</strong> A <strong class="font-semibold text-neutral-900">sístole</strong> é o período de <strong class="font-semibold text-neutral-900">contração</strong>. A pressão ventricular sobe, as <strong class="font-semibold text-neutral-900">valvas AV fecham</strong> (1ª bulha, “tum”), as <strong class="font-semibold text-neutral-900">semilunares</strong> (aórtica e pulmonar) <strong class="font-semibold text-neutral-900">abrem</strong> e o sangue é <strong class="font-semibold text-neutral-900">ejetado</strong> para a aorta e a artéria pulmonar. Quando o ventrículo relaxa, as semilunares fecham (2ª bulha, “tá”). O sangue sempre vai da <strong class="font-semibold text-neutral-900">maior para a menor pressão</strong>.</p>
+              </div>
+              <!-- BLOCK:END -->
+
+              <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4">
+                <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-amber-700">Macetes</div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="font-semibold">Sístole = Sai</strong> (ejeta). <strong class="font-semibold">Diástole = Dentro</strong> (enche).</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>“Tum” = fecham as AV (início da sístole). “Tá” = fecham as semilunares (início da diástole).</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Contração ↑ pressão; relaxamento ↓ pressão.</span></li>
+                  <!-- TIP:END -->
+                </ul>
+              </div>
+            </div>
+          </article>
+          <!-- TOPIC:END -->
+          </div>
+        </section>
+      </div>
+
+    </main>
+  </div>
+
+  <script>
+    // Capítulos: clicar = seek; durante a reprodução, destaca o capítulo atual
+    (function () {
+      var v = document.getElementById('player');
+      if (!v) return; // vídeo ainda em produção
+      var segs = document.querySelectorAll('.chapter-seg');
+      var items = document.querySelectorAll('.chapter-item');
+      var starts = Array.prototype.map.call(segs, function (s) { return +s.dataset.start; });
+      function mark() {
+        var i = 0, t = v.currentTime;
+        starts.forEach(function (s, k) { if (t >= s) i = k; });
+        segs.forEach(function (s, k) { s.classList.toggle('is-active', k === i); });
+        items.forEach(function (s, k) { s.classList.toggle('is-active', k === i); });
+      }
+      document.querySelectorAll('[data-start]').forEach(function (el) {
+        el.addEventListener('click', function () { v.currentTime = +el.dataset.start; var p = v.play(); if (p) p.catch(function () {}); mark(); });
+      });
+      v.addEventListener('timeupdate', mark);
+      mark();
+    })();
+  </script>
+  <script>
+    // Desktop: a coluna de questões cabe sempre na parte visível da tela (sem cortar alternativas)
+    (function () {
+      var p = document.getElementById('painel-questoes'), mq = window.matchMedia('(min-width: 1024px)'), raf = 0;
+      function fit() {
+        raf = 0;
+        if (!mq.matches) { p.style.maxHeight = ''; return; }
+        var top = Math.max(p.getBoundingClientRect().top, 24);
+        p.style.maxHeight = Math.max(window.innerHeight - top - 24, 240) + 'px';
+      }
+      function req() { if (!raf) raf = requestAnimationFrame(fit); }
+      window.addEventListener('scroll', req, { passive: true });
+      window.addEventListener('resize', req);
+      fit();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,2028 @@
+{
+ "note": "Conteúdo do site (pt-BR). Ordem e imagens seguem data/manifesto.json. Em 'texto' e 'tips', **negrito** vira <strong>. Questões: 'a' = índice da alternativa correta; 'fonte': 'prova' = transcrita das questões reais.",
+ "aulas": [
+  {
+   "slug": "aula01",
+   "short": "Aula 01",
+   "kicker": "Aula 01",
+   "title": "Membrana e bioeletricidade",
+   "icon": "⚡",
+   "color": "#DCD6F7",
+   "description": "Como a célula mantém o meio interno estável, move substâncias através da membrana e gera sinais elétricos. Base para entender nervo, músculo e coração.",
+   "topics": [
+    {
+     "id": "t01",
+     "blocks": [
+      {
+       "img": "img/t01-1.svg",
+       "title": "Homeostase",
+       "texto": "**Homeostase** (homeostasia) é a manutenção de condições quase constantes no meio interno — temperatura, pH, glicemia, pressão e volume — mesmo com o ambiente mudando. O mecanismo mais comum é o **feedback negativo**: um **sensor** detecta o desvio, um **centro de controle** compara com o valor de referência e um **efetor** corrige no sentido oposto (ex.: suar quando a temperatura sobe)."
+      },
+      {
+       "img": "img/t01-2.svg",
+       "title": "Líquidos corporais",
+       "texto": "Cerca de **2/3 da água** do corpo fica no **líquido intracelular (LIC)**, rico em **K⁺** e Mg²⁺. O outro **1/3** é o **líquido extracelular (LEC)** — plasma (intravascular) + líquido intersticial —, rico em **Na⁺**, **Cl⁻** e **HCO₃⁻**, além de O₂, glicose, ácidos graxos e aminoácidos. Essa diferença é mantida por transportadores da membrana e é a base da bioeletricidade."
+      }
+     ],
+     "tips": [
+      "K de **Kasa**: o potássio fica em casa (dentro da célula); o sódio fica fora.",
+      "Feedback negativo **nega** o desvio (corrige). Feedback positivo **potencializa** (parto, coagulação).",
+      "LIC ≈ 2/3 da água; LEC ≈ 1/3 (plasma + intersticial)."
+     ],
+     "questions": [
+      {
+       "q": "Um estudante sai de uma sala com ar-condicionado para a rua a 35 °C e começa a suar. Esse ajuste é um exemplo de:",
+       "opts": [
+        "Feedback positivo, que amplifica o aumento da temperatura",
+        "Homeostase por feedback negativo, que corrige o desvio da temperatura",
+        "Transporte ativo de água pela pele, sem participação do sistema nervoso",
+        "Resposta que acontece sem sensores nem efetores"
+       ],
+       "a": 1,
+       "why": "o aumento da temperatura é detectado por sensores, o centro de controle (hipotálamo) compara com o valor de referência e as glândulas sudoríparas (efetores) corrigem no sentido oposto: feedback negativo."
+      },
+      {
+       "q": "O que é homeostase?",
+       "opts": [
+        "A destruição de células velhas pelo sistema imune",
+        "O aumento contínuo da temperatura corporal",
+        "A produção de energia apenas pelas mitocôndrias",
+        "A manutenção de condições relativamente estáveis do meio interno"
+       ],
+       "a": 3,
+       "why": "homeostase é manter o meio interno quase constante (temperatura, glicose, pH, pressão), mesmo com mudanças externas."
+      },
+      {
+       "q": "Qual íon predomina no líquido intracelular?",
+       "opts": [
+        "Sódio (Na⁺)",
+        "Cloreto (Cl⁻)",
+        "Potássio (K⁺)",
+        "Cálcio (Ca²⁺)"
+       ],
+       "a": 2,
+       "why": "dentro da célula sobra potássio (e magnésio). Fora, no LEC, predominam sódio, cloreto e bicarbonato."
+      },
+      {
+       "q": "Sobre a distribuição da água corporal, assinale a alternativa correta.",
+       "opts": [
+        "Cerca de 2/3 da água está no líquido intracelular e 1/3 no extracelular",
+        "A maior parte da água corporal está no plasma",
+        "O líquido intersticial é rico em K⁺ e pobre em Na⁺",
+        "LIC e LEC têm exatamente a mesma composição iônica",
+        "O líquido extracelular corresponde apenas ao plasma"
+       ],
+       "a": 0,
+       "why": "o LIC guarda cerca de 2/3 da água. O LEC (1/3) inclui plasma e líquido intersticial e tem composição diferente: rico em Na⁺ e Cl⁻."
+      },
+      {
+       "q": "Qual das situações abaixo é um exemplo de feedback positivo?",
+       "opts": [
+        "Suor quando a temperatura corporal sobe",
+        "Liberação de insulina após uma refeição",
+        "Aumento da frequência cardíaca quando a pressão arterial cai",
+        "Contrações do parto cada vez mais fortes, estimuladas pela ocitocina"
+       ],
+       "a": 3,
+       "why": "no feedback positivo a resposta amplifica o estímulo até o evento terminar (parto, coagulação). As outras alternativas corrigem desvios: são feedback negativo."
+      }
+     ],
+     "title": "Homeostase e líquidos do corpo"
+    },
+    {
+     "id": "t02",
+     "blocks": [
+      {
+       "img": "img/t02-1.svg",
+       "title": "Estrutura",
+       "texto": "A membrana plasmática é fina, flexível e elástica, formada por **proteínas (~55%)** e **lipídios** (fosfolipídios ~25%, colesterol ~13%). Os fosfolipídios formam uma **bicamada**: cabeça **hidrofílica** voltada para a água e cauda **hidrofóbica** para dentro. **Proteínas integrais** formam canais, transportadores e receptores muito seletivos. É uma barreira seletiva: Na⁺ e K⁺ não atravessam livremente."
+      },
+      {
+       "img": "img/t02-2.svg",
+       "title": "Difusão simples",
+       "texto": "Na **difusão simples** a substância passa **a favor do gradiente**, **sem ATP** e **sem proteína transportadora**: atravessa direto a bicamada (moléculas pequenas e lipossolúveis, como **O₂, CO₂** e esteroides) ou passa por canais aquosos."
+      },
+      {
+       "img": "img/t02-3.svg",
+       "title": "Difusão facilitada",
+       "texto": "A **difusão facilitada** também é a favor do gradiente e **sem ATP**, mas **exige uma proteína transportadora** que se liga à molécula e a ajuda a atravessar. Exemplo clássico: **glicose** entrando pelos transportadores **GLUT**."
+      },
+      {
+       "img": "img/t02-4.svg",
+       "title": "Osmose",
+       "texto": "**Osmose** é a passagem de **água** pela membrana, do lado com **menos soluto** para o lado com **mais soluto** (pela bicamada e pelas aquaporinas). É fundamental nos rins e explica o **edema** e a **hemólise** de hemácias colocadas em solução hipotônica."
+      }
+     ],
+     "tips": [
+      "Passivo = “descer a ladeira”: a favor do gradiente e **sem ATP**.",
+      "Pequeno e apolar (O₂, CO₂) passa direto; glicose e íons precisam de proteína.",
+      "Na osmose, a água vai para onde tem **mais soluto**."
+     ],
+     "questions": [
+      {
+       "q": "Durante uma aula prática de fisiologia celular, os alunos analisaram como moléculas pequenas e apolares, como os gases oxigênio e dióxido de carbono, entram e saem das células sem gasto de energia. Sobre o transporte passivo através da membrana plasmática, assinale a alternativa correta.",
+       "opts": [
+        "Os canais iônicos realizam apenas transporte ativo, gastando ATP para bombear substâncias contra o gradiente.",
+        "O transporte passivo depende diretamente da produção de ATP pelas mitocôndrias para acontecer.",
+        "A osmose é o transporte ativo de íons do meio menos concentrado para o meio mais concentrado.",
+        "A difusão facilitada ocorre contra o gradiente de concentração, exigindo gasto direto de ATP pela célula.",
+        "A difusão simples ocorre a favor do gradiente de concentração, sem gasto direto de ATP e sem o auxílio de proteínas transportadoras."
+       ],
+       "a": 4,
+       "why": "difusão simples: a favor do gradiente, sem ATP e sem proteína transportadora (ex.: O₂ e CO₂). Difusão facilitada também é a favor do gradiente; osmose é movimento de água, não de íons.",
+       "fonte": "prova"
+      },
+      {
+       "q": "A glicose entra nas células pelo transportador GLUT, a favor do seu gradiente de concentração e sem gasto de ATP. Que tipo de transporte é esse?",
+       "opts": [
+        "Difusão simples",
+        "Difusão facilitada",
+        "Transporte ativo primário",
+        "Exocitose"
+       ],
+       "a": 1,
+       "why": "usa uma proteína (carreador GLUT), mas não gasta ATP e segue o gradiente: difusão facilitada."
+      },
+      {
+       "q": "Hemácias colocadas em água destilada (meio hipotônico) incham e podem se romper (hemólise). Isso ocorre porque:",
+       "opts": [
+        "O Na⁺ entra na hemácia por transporte ativo",
+        "A água sai da hemácia para o meio externo",
+        "A água entra na hemácia por osmose, em direção ao meio com mais soluto (o interior da célula)",
+        "A bomba Na⁺/K⁺ bombeia água para dentro da célula"
+       ],
+       "a": 2,
+       "why": "na osmose a água vai do meio com menos soluto (água destilada) para o com mais soluto (citoplasma). A hemácia enche de água e pode se romper."
+      },
+      {
+       "q": "Sobre a membrana plasmática, assinale a alternativa correta.",
+       "opts": [
+        "É formada apenas por proteínas, sem lipídios",
+        "As caudas dos fosfolipídios são hidrofílicas e ficam voltadas para a água",
+        "Na⁺ e K⁺ atravessam livremente a bicamada lipídica",
+        "Proteínas integrais podem formar canais, transportadores e receptores altamente seletivos"
+       ],
+       "a": 3,
+       "why": "a bicamada tem cabeças hidrofílicas e caudas hidrofóbicas; íons não passam livremente por ela e dependem das proteínas integrais (canais e transportadores)."
+      },
+      {
+       "q": "O que diferencia a difusão facilitada da difusão simples?",
+       "opts": [
+        "A facilitada precisa de uma proteína transportadora; ambas ocorrem a favor do gradiente, sem gastar ATP",
+        "A facilitada gasta ATP e a simples não",
+        "A facilitada ocorre contra o gradiente de concentração",
+        "A simples só transporta glicose"
+       ],
+       "a": 0,
+       "why": "as duas são passivas. A única diferença é que a facilitada depende de proteína carreadora (ex.: GLUT)."
+      }
+     ],
+     "title": "Membrana e transporte passivo"
+    },
+    {
+     "id": "t03",
+     "blocks": [
+      {
+       "img": "img/t03-1.svg",
+       "title": "Transporte ativo",
+       "texto": "O **transporte ativo** move moléculas ou íons **contra o gradiente** (do menos para o mais concentrado) e, por isso, **gasta energia**. **Primário**: usa o ATP diretamente (ex.: bomba Na⁺/K⁺, bomba de Ca²⁺). **Secundário (cotransporte)**: aproveita a energia do gradiente de Na⁺ criado por um transporte primário (ex.: SGLT, que leva glicose junto com Na⁺)."
+      },
+      {
+       "img": "img/t03-2.svg",
+       "title": "Bomba Na⁺/K⁺-ATPase",
+       "texto": "A **Na⁺/K⁺-ATPase** gasta **1 ATP** para tirar **3 Na⁺** e colocar **2 K⁺**. Assim mantém K⁺ alto dentro e Na⁺ alto fora, contribui para o interior negativo (é **eletrogênica**: sai mais carga positiva do que entra) e ajuda a controlar o volume celular."
+      },
+      {
+       "img": "img/t03-3.svg",
+       "title": "Transporte em grande escala",
+       "texto": "**Endocitose**: a membrana envolve o material e forma uma vesícula — **fagocitose** (partículas grandes, ex.: macrófago engolindo bactéria), **pinocitose** (líquidos e solutos) e endocitose **mediada por receptor** (ex.: LDL). **Exocitose**: a vesícula se funde à membrana e libera o conteúdo — ex.: insulina pelas células β e neurotransmissores na fenda sináptica."
+      }
+     ],
+     "tips": [
+      "“3 sai, 2 entra”: 3 Na⁺ para fora, 2 K⁺ para dentro, 1 ATP.",
+      "Ativo = **contra** o gradiente = **paga ATP**.",
+      "**Endo** = entra. **Exo** = sai (exit)."
+     ],
+     "questions": [
+      {
+       "q": "Para manter o meio intracelular rico em potássio e pobre em sódio em comparação ao meio extracelular, as células realizam processos que contrariam o fluxo espontâneo desses íons. Considerando o transporte ativo, assinale a alternativa correta.",
+       "opts": [
+        "O transporte ativo ocorre apenas para moléculas grandes, sem participar do transporte de sódio e potássio.",
+        "A difusão simples é o principal mecanismo que acumula íons contra o gradiente de concentração.",
+        "O transporte ativo ocorre espontaneamente, sem gasto de energia, do meio mais concentrado para o menos concentrado.",
+        "A osmose é um tipo de transporte ativo que exige gasto de ATP para mover moléculas de água.",
+        "A bomba de sódio e potássio utiliza energia do ATP para transportar esses íons contra seus gradientes de concentração."
+       ],
+       "a": 4,
+       "why": "a Na⁺/K⁺-ATPase é transporte ativo primário: gasta ATP e move 3 Na⁺ para fora e 2 K⁺ para dentro, contra o gradiente. Difusão e osmose são passivas.",
+       "fonte": "prova"
+      },
+      {
+       "q": "A cada ciclo, a bomba Na⁺/K⁺-ATPase transporta:",
+       "opts": [
+        "2 Na⁺ para dentro e 3 K⁺ para fora",
+        "1 Na⁺ e 1 K⁺ para dentro, sem gasto de energia",
+        "3 Na⁺ para dentro e 2 K⁺ para fora",
+        "3 Na⁺ para fora e 2 K⁺ para dentro, gastando 1 ATP"
+       ],
+       "a": 3,
+       "why": "3 sódios saem, 2 potássios entram, com 1 ATP. Por sair mais carga positiva do que entra, a bomba é eletrogênica."
+      },
+      {
+       "q": "A liberação de insulina pelas células β do pâncreas, em que vesículas se fundem à membrana e despejam seu conteúdo para fora da célula, é um exemplo de:",
+       "opts": [
+        "Endocitose",
+        "Fagocitose",
+        "Exocitose",
+        "Osmose"
+       ],
+       "a": 2,
+       "why": "exo = para fora. A vesícula se funde à membrana e libera o conteúdo (também é assim que neurotransmissores são liberados)."
+      },
+      {
+       "q": "Um macrófago engloba uma bactéria, formando uma vesícula dentro da célula. Esse processo é chamado de:",
+       "opts": [
+        "Fagocitose, um tipo de endocitose",
+        "Exocitose",
+        "Difusão facilitada",
+        "Pinocitose, que capta apenas líquidos"
+       ],
+       "a": 0,
+       "why": "fagocitose é a endocitose de partículas grandes (bactérias, restos celulares). Pinocitose capta líquidos e solutos."
+      },
+      {
+       "q": "Um fármaco inibe a bomba Na⁺/K⁺-ATPase de uma célula. Qual consequência é esperada?",
+       "opts": [
+        "Aumento da concentração de K⁺ dentro da célula",
+        "Acúmulo de Na⁺ dentro da célula e perda gradual dos gradientes de Na⁺ e K⁺",
+        "Aumento da produção de ATP pela mitocôndria",
+        "Entrada de K⁺ por transporte ativo mais intenso"
+       ],
+       "a": 1,
+       "why": "sem a bomba, o Na⁺ que vaza para dentro não é retirado e o K⁺ não é reposto: os gradientes se desfazem aos poucos."
+      },
+      {
+       "q": "O cotransporte de glicose com Na⁺ no intestino e nos túbulos renais (SGLT) é um transporte ativo secundário porque:",
+       "opts": [
+        "Usa ATP diretamente na própria proteína transportadora",
+        "Ocorre sem nenhuma fonte de energia, a favor do gradiente da glicose",
+        "Aproveita a energia do gradiente de Na⁺ criado pela bomba Na⁺/K⁺",
+        "É um tipo de osmose"
+       ],
+       "a": 2,
+       "why": "o SGLT não gasta ATP diretamente: usa a entrada de Na⁺ a favor do gradiente (mantido pela bomba, que gasta ATP) para levar a glicose contra o gradiente."
+      }
+     ],
+     "title": "Transporte ativo e bomba Na⁺/K⁺"
+    },
+    {
+     "id": "t04",
+     "blocks": [
+      {
+       "img": "img/t04-1.svg",
+       "title": "Repouso",
+       "texto": "Em repouso, o interior da membrana é **negativo (~−70 mV)**. Isso se deve à bomba Na⁺/K⁺ e à **permeabilidade predominante ao K⁺**: o K⁺ tende a sair pelos canais de vazamento e deixa cargas negativas dentro."
+      },
+      {
+       "img": "img/t04-2.svg",
+       "title": "Despolarização",
+       "texto": "Um estímulo leva a membrana ao **limiar (~−55 mV)**. Os **canais de Na⁺ voltagem-dependentes** abrem e o **Na⁺ entra em massa**, levando o interior a cerca de **+30 mV**. Vale a lei do **tudo-ou-nada**: atingiu o limiar, o potencial de ação acontece inteiro."
+      },
+      {
+       "img": "img/t04-3.svg",
+       "title": "Repolarização",
+       "texto": "Os canais de Na⁺ **inativam** e os **canais de K⁺** voltagem-dependentes abrem: o **K⁺ sai** da célula e o interior volta a ficar negativo."
+      },
+      {
+       "img": "img/t04-4.svg",
+       "title": "Hiperpolarização",
+       "texto": "Os canais de K⁺ demoram a fechar; a **saída excessiva de K⁺** deixa a membrana mais negativa que o repouso (**−80 a −90 mV**). Depois, a bomba e os canais de vazamento restabelecem o potencial de repouso."
+      }
+     ],
+     "tips": [
+      "**SÓdio SObe** (despolariza); o **potássio** puxa de volta para baixo (repolariza).",
+      "Ordem: repouso → despolarização → repolarização → hiperpolarização → repouso.",
+      "Células excitáveis: neurônios, músculos e coração."
+     ],
+     "questions": [
+      {
+       "q": "Ao sofrer um pequeno estímulo na ponta do dedo, um neurônio gera um impulso elétrico que segue em direção ao sistema nervoso central. Sobre o potencial de ação neuronal, assinale a alternativa correta.",
+       "opts": [
+        "A despolarização ocorre principalmente pela entrada de sódio (Na⁺) na célula, e a repolarização ocorre principalmente pela saída de potássio (K⁺).",
+        "A despolarização ocorre pela entrada de cloro (Cl⁻), e a repolarização ocorre pela saída de sódio (Na⁺).",
+        "A despolarização ocorre pela saída de sódio (Na⁺) da célula, e a repolarização ocorre pela entrada de potássio (K⁺).",
+        "A despolarização e a repolarização ocorrem apenas pela entrada de cálcio (Ca²⁺), sem participação de sódio ou potássio.",
+        "A despolarização ocorre pela saída de potássio (K⁺), e a repolarização ocorre pela entrada de sódio (Na⁺)."
+       ],
+       "a": 0,
+       "why": "sódio entra = despolariza (interior fica positivo). Potássio sai = repolariza (interior volta a ser negativo).",
+       "fonte": "prova"
+      },
+      {
+       "q": "O que é a hiperpolarização?",
+       "opts": [
+        "Quando o interior fica mais positivo que o limiar",
+        "A entrada maciça de sódio na célula",
+        "Quando o interior fica mais negativo que o repouso (−80 a −90 mV), pela saída excessiva de K⁺",
+        "A parada definitiva da bomba Na⁺/K⁺"
+       ],
+       "a": 2,
+       "why": "os canais de K⁺ demoram a fechar, sai potássio demais e a membrana fica abaixo do potencial de repouso por um instante."
+      },
+      {
+       "q": "O potencial de repouso de um neurônio típico fica em torno de:",
+       "opts": [
+        "+30 mV",
+        "0 mV",
+        "−200 mV",
+        "−70 mV"
+       ],
+       "a": 3,
+       "why": "em repouso o interior é negativo, cerca de −70 mV. +30 mV é o pico da despolarização."
+      },
+      {
+       "q": "Um anestésico local, como a lidocaína, bloqueia os canais de Na⁺ voltagem-dependentes da fibra nervosa. O efeito esperado é:",
+       "opts": [
+        "O neurônio não consegue despolarizar e o impulso de dor não é conduzido",
+        "A repolarização fica mais rápida e a dor aumenta",
+        "Aumenta a saída de K⁺ e surgem mais potenciais de ação",
+        "A bomba Na⁺/K⁺ passa a gerar os impulsos no lugar dos canais"
+       ],
+       "a": 0,
+       "why": "sem a entrada de Na⁺ não há despolarização, então o potencial de ação não acontece e o sinal não chega ao SNC."
+      },
+      {
+       "q": "Sobre o potencial de ação, assinale a alternativa correta.",
+       "opts": [
+        "Ocorre com qualquer intensidade de estímulo, mesmo abaixo do limiar",
+        "É uma alteração rápida e transitória do potencial de membrana que segue a lei do tudo-ou-nada",
+        "Só ocorre em células do tecido ósseo",
+        "Depende da entrada de K⁺ na fase de subida"
+       ],
+       "a": 1,
+       "why": "o potencial de ação permite a comunicação elétrica entre células excitáveis; só dispara se o limiar for atingido e, quando dispara, é completo."
+      }
+     ],
+     "title": "Potencial de ação"
+    }
+   ]
+  },
+  {
+   "slug": "aula02",
+   "short": "Aula 02",
+   "kicker": "Aula 02",
+   "title": "Sistema nervoso",
+   "icon": "🧠",
+   "color": "#F9C6B8",
+   "description": "Como o sistema nervoso recebe, processa e responde aos estímulos, e como o sinal passa de um neurônio para outra célula nas sinapses.",
+   "topics": [
+    {
+     "id": "t05",
+     "blocks": [
+      {
+       "img": "img/t05-1.svg",
+       "title": "Funções do SNC",
+       "texto": "O SNC (**encéfalo + medula espinal**) recebe milhões de informações por minuto e decide as respostas; o SNP (nervos, gânglios e terminações) liga o SNC ao corpo. Funções: **receptora** (receptores sensoriais captam os estímulos), **integrativa** (processa a informação e escolhe a resposta) e **efetora** (controla a contração do músculo esquelético e do liso e a secreção das glândulas)."
+      },
+      {
+       "img": "img/t05-2.svg",
+       "title": "Neurônio",
+       "texto": "O **neurônio** é a unidade funcional do sistema nervoso. A informação segue um caminho: **dendritos** (recebem) → **corpo celular** (manutenção e integração) → **axônio** (conduz o potencial de ação) → **terminal axônico** (comunica com a próxima célula)."
+      }
+     ],
+     "tips": [
+      "Macete **DCAT**: Dendrito → Corpo → Axônio → Terminal.",
+      "Receptor **sente**, SNC **pensa**, efetor **faz**.",
+      "SNC = encéfalo + medula. SNP = nervos, gânglios e terminações."
+     ],
+     "questions": [
+      {
+       "q": "Qual parte do neurônio conduz o potencial de ação até os terminais?",
+       "opts": [
+        "Dendrito",
+        "Núcleo",
+        "Axônio",
+        "Fenda sináptica"
+       ],
+       "a": 2,
+       "why": "o axônio conduz o impulso até o terminal axônico. Dendritos recebem; o corpo celular integra."
+      },
+      {
+       "q": "Você encosta a mão em uma panela quente e retira o braço rapidamente. A contração dos músculos que afastam a mão representa qual função do sistema nervoso?",
+       "opts": [
+        "Receptora",
+        "Integrativa",
+        "Sensitiva",
+        "Efetora"
+       ],
+       "a": 3,
+       "why": "efetora = executar a resposta (contrair músculos, secretar glândulas). Sentir o calor é a função receptora; decidir é a integrativa."
+      },
+      {
+       "q": "Qual estrutura do neurônio é especializada principalmente em receber a informação?",
+       "opts": [
+        "Dendritos",
+        "Terminal do axônio",
+        "Bainha de mielina",
+        "Nó de Ranvier"
+       ],
+       "a": 0,
+       "why": "dendritos recebem; axônio conduz; terminal transmite para a próxima célula."
+      },
+      {
+       "q": "Assinale a alternativa que apresenta a divisão anatômica correta do sistema nervoso.",
+       "opts": [
+        "SNC: nervos e gânglios; SNP: encéfalo",
+        "SNC: encéfalo e medula espinal; SNP: gânglios, nervos e terminações nervosas",
+        "SNC: apenas o cérebro; SNP: medula espinal",
+        "SNC e SNP são nomes diferentes para a mesma estrutura"
+       ],
+       "a": 1,
+       "why": "o SNC é formado pelo encéfalo e pela medula espinal. O SNP reúne nervos, gânglios e terminações nervosas."
+      },
+      {
+       "q": "A função integrativa do sistema nervoso central corresponde a:",
+       "opts": [
+        "Captar estímulos pelos receptores sensoriais",
+        "Contrair músculos e secretar hormônios",
+        "Processar a informação recebida e decidir a resposta adequada",
+        "Produzir neurotransmissores no núcleo do neurônio"
+       ],
+       "a": 2,
+       "why": "integrar é processar a informação aferente para gerar respostas mentais e motoras apropriadas."
+      }
+     ],
+     "title": "Neurônio e funções do SNC"
+    },
+    {
+     "id": "t06",
+     "blocks": [
+      {
+       "img": "img/t06-1.svg",
+       "title": "Sinapse elétrica",
+       "texto": "A **sinapse elétrica** é formada por **junções comunicantes (gap)**, pequenos túneis de proteína que ligam o citoplasma de uma célula ao da outra. Os íons passam diretamente, então a transmissão é **muito rápida**. Ocorre no **músculo cardíaco** e no **músculo liso visceral**."
+      },
+      {
+       "img": "img/t06-2.svg",
+       "title": "Sinapse química",
+       "texto": "Na **sinapse química**, o **potencial de ação** chega ao terminal pré-sináptico → abrem **canais de Ca²⁺ voltagem-dependentes** → **Ca²⁺ entra** → as vesículas se fundem à membrana (**exocitose**) → o neurotransmissor é liberado na **fenda** → liga-se a **receptores** da célula pós-sináptica, que pode ser excitada, inibida ou ter a sensibilidade modificada."
+      },
+      {
+       "img": "img/t06-3.svg",
+       "title": "Receptores",
+       "texto": "**Ionotrópicos**: o receptor é o próprio **canal iônico** — resposta **rápida** (canais de cátions como Na⁺ excitam; de ânions como Cl⁻ inibem). **Metabotrópicos**: ativam **proteína G** (a subunidade α se solta) e **segundos mensageiros** (AMPc, GMPc), abrindo canais, ativando enzimas ou a transcrição gênica — resposta **lenta e duradoura**. O efeito de um neurotransmissor depende do receptor da célula-alvo."
+      }
+     ],
+     "tips": [
+      "“**Cálcio Chama a Carta**”: sem Ca²⁺ a vesícula não sai.",
+      "**GABA** = grande acalmador (inibitório); **glutamato** = acelerador (excitatório).",
+      "Iono = canal (rápido). Metabo = proteína G (lento)."
+     ],
+     "questions": [
+      {
+       "q": "Para passar informação de um neurônio para outra célula em uma sinapse química, o impulso nervoso chega ao terminal do axônio. Sobre esse processo, assinale a alternativa correta.",
+       "opts": [
+        "O neurotransmissor fica guardado no núcleo do neurônio e só é liberado durante a divisão celular.",
+        "Os neurotransmissores entram na célula seguinte e se ligam ao DNA, causando sempre excitação.",
+        "Na sinapse química, o impulso passa direto pelo citoplasma sem precisar de vesículas ou receptores.",
+        "A chegada do potencial de ação ao terminal pré-sináptico favorece a entrada de cálcio (Ca²⁺), estimulando a liberação de neurotransmissores.",
+        "A chegada do impulso ao terminal pré-sináptico impede a entrada de cálcio e bloqueia a liberação de neurotransmissores."
+       ],
+       "a": 3,
+       "why": "potencial chega → canais de Ca²⁺ abrem → Ca²⁺ entra → vesículas se fundem e liberam o neurotransmissor na fenda, que age em receptores da membrana pós-sináptica.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Imagine que um medicamento impeça a abertura dos canais de Ca²⁺ dependentes de voltagem no terminal pré-sináptico. O que aconteceria com a transmissão sináptica?",
+       "opts": [
+        "Aumentaria a liberação de neurotransmissores",
+        "O neurônio pararia de produzir ATP",
+        "Haveria redução da liberação do neurotransmissor e a transmissão do sinal ficaria prejudicada",
+        "Nada mudaria, pois a sinapse química só depende de Na⁺"
+       ],
+       "a": 2,
+       "why": "o Ca²⁺ é o gatilho para a fusão das vesículas com a membrana. Sem a entrada de cálcio, menos neurotransmissor chega à fenda."
+      },
+      {
+       "q": "Sobre a sinapse química, assinale a alternativa que apresenta a sequência CORRETA dos eventos.",
+       "opts": [
+        "Neurotransmissor → potencial de ação → entrada de Ca²⁺ → receptor → exocitose",
+        "Potencial de ação → entrada de Ca²⁺ → exocitose de vesículas → liberação do neurotransmissor → ligação ao receptor",
+        "Entrada de Ca²⁺ → potencial de ação → receptor → exocitose → neurotransmissor",
+        "Potencial de ação → entrada de Na⁺ → síntese do neurotransmissor → receptor → exocitose"
+       ],
+       "a": 1,
+       "why": "primeiro chega o potencial de ação, depois entra o Ca²⁺, as vesículas fazem exocitose e só então o neurotransmissor se liga ao receptor pós-sináptico."
+      },
+      {
+       "q": "Sobre as sinapses elétricas e químicas, assinale a alternativa CORRETA.",
+       "opts": [
+        "As sinapses elétricas dependem da liberação de neurotransmissores na fenda sináptica.",
+        "As sinapses químicas permitem a passagem direta de íons entre as células por meio de junções comunicantes.",
+        "As sinapses elétricas são, em geral, mais rápidas porque permitem a passagem direta de corrente elétrica entre as células.",
+        "As sinapses químicas são sempre bidirecionais, enquanto as elétricas são sempre unidirecionais.",
+        "Não existem diferenças funcionais importantes entre os dois tipos de sinapse."
+       ],
+       "a": 2,
+       "why": "nas sinapses elétricas os íons passam direto pelas junções gap, sem neurotransmissor, por isso são mais rápidas (ex.: músculo cardíaco)."
+      },
+      {
+       "q": "Os receptores metabotrópicos diferem dos ionotrópicos principalmente porque:",
+       "opts": [
+        "Não possuem capacidade de reconhecer neurotransmissores.",
+        "Atuam diretamente como canais iônicos.",
+        "Estão presentes exclusivamente no núcleo celular.",
+        "Produzem seus efeitos por mecanismos intracelulares que podem envolver proteínas G e segundos mensageiros.",
+        "Produzem respostas obrigatoriamente mais rápidas que os receptores ionotrópicos."
+       ],
+       "a": 3,
+       "why": "o ionotrópico é o próprio canal (rápido). O metabotrópico ativa proteína G e segundos mensageiros (AMPc, GMPc), gerando efeitos mais lentos e duradouros."
+      },
+      {
+       "q": "Qual é o principal neurotransmissor inibitório do sistema nervoso central?",
+       "opts": [
+        "Glutamato",
+        "Acetilcolina",
+        "Noradrenalina",
+        "GABA"
+       ],
+       "a": 3,
+       "why": "o GABA (ácido gama-aminobutírico) tem efeito inibitório; o glutamato é o principal excitatório."
+      }
+     ],
+     "title": "Sinapses"
+    }
+   ]
+  },
+  {
+   "slug": "aula03",
+   "short": "Aula 03",
+   "kicker": "Aula 03",
+   "title": "Músculo",
+   "icon": "💪",
+   "color": "#FBE3A0",
+   "description": "Os três tipos de músculo, a comunicação entre nervo e músculo na junção neuromuscular e o mecanismo molecular da contração no sarcômero.",
+   "topics": [
+    {
+     "id": "t07",
+     "blocks": [
+      {
+       "img": "img/t07-1.svg",
+       "title": "Esquelético",
+       "texto": "O **esquelético** é **estriado** e **voluntário**, preso aos ossos por tendões. Tem fibras longas, cilíndricas e **multinucleadas** (núcleos na periferia) e contração **rápida**: movimento, postura e força. Nomes próprios: célula = **fibra**, citoplasma = **sarcoplasma**, membrana = **sarcolema**."
+      },
+      {
+       "img": "img/t07-2.svg",
+       "title": "Cardíaco",
+       "texto": "O **cardíaco** é **estriado** e **involuntário** e só existe no coração. Suas células (1–2 núcleos centrais) são unidas por **discos intercalados** com **junções gap**: o impulso passa de célula em célula e o coração contrai como uma unidade, de forma **rítmica e automática**."
+      },
+      {
+       "img": "img/t07-3.svg",
+       "title": "Liso",
+       "texto": "O **liso** **não tem estrias** e é **involuntário**. Fica na parede das **vísceras** (estômago, intestino, bexiga) e dos **vasos sanguíneos**. Contração **lenta e sustentada**: move o conteúdo interno e controla o calibre dos vasos."
+      }
+     ],
+     "tips": [
+      "“**Esquelético Escolhe**”: é o único voluntário.",
+      "Disco intercalado = **coração** (exclusivo).",
+      "Liso = “liso” de estrias; está nas vísceras e nos vasos."
+     ],
+     "questions": [
+      {
+       "q": "Durante uma caminhada, o corpo utiliza músculos para movimentar as pernas, o coração para bombear sangue e os vasos sanguíneos para ajustar o fluxo. Sobre os tipos de tecido muscular, assinale a alternativa correta.",
+       "opts": [
+        "O músculo liso fica apenas no coração e realiza contrações voluntárias para bombear sangue.",
+        "O músculo estriado cardíaco tem contração voluntária e é responsável por movimentar braços e pernas.",
+        "O músculo estriado esquelético tem contração voluntária, fibras alongadas e multinucleadas e atua na movimentação do esqueleto.",
+        "O músculo liso apresenta estriações transversais e tem contração voluntária ligada aos ossos.",
+        "O músculo estriado esquelético tem contração involuntária e forma a parede do estômago e dos vasos sanguíneos."
+       ],
+       "a": 2,
+       "why": "esquelético: estriado, voluntário, multinucleado, move os ossos. Cardíaco: estriado e involuntário. Liso: sem estrias, involuntário, em vísceras e vasos.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Qual tipo de músculo possui discos intercalados com junções comunicantes?",
+       "opts": [
+        "Liso",
+        "Cardíaco",
+        "Esquelético",
+        "Todos os três tipos"
+       ],
+       "a": 1,
+       "why": "os discos intercalados com junções gap são exclusivos do músculo cardíaco e permitem que o impulso passe rápido entre as células."
+      },
+      {
+       "q": "Em um dia frio, os vasos da pele sofrem vasoconstrição. Qual tecido muscular da parede dos vasos realiza essa contração?",
+       "opts": [
+        "Estriado esquelético, de controle voluntário",
+        "Estriado cardíaco",
+        "Liso, de controle involuntário",
+        "Nenhum: os vasos não possuem músculo"
+       ],
+       "a": 2,
+       "why": "a parede dos vasos tem músculo liso, involuntário, que controla o calibre vascular."
+      },
+      {
+       "q": "Na nomenclatura do músculo esquelético, o sarcolema corresponde à:",
+       "opts": [
+        "Membrana plasmática da fibra muscular",
+        "Citoplasma da fibra muscular",
+        "Unidade contrátil entre duas linhas Z",
+        "Camada de tecido conjuntivo que envolve o músculo inteiro"
+       ],
+       "a": 0,
+       "why": "sarcolema = membrana; sarcoplasma = citoplasma; sarcômero = unidade contrátil; epimísio = envoltório do músculo."
+      },
+      {
+       "q": "Sobre o músculo cardíaco, assinale a alternativa correta.",
+       "opts": [
+        "É voluntário e não possui estrias",
+        "Suas células são isoladas, sem comunicação elétrica entre si",
+        "Está presente na parede do estômago e do intestino",
+        "É estriado, involuntário e tem contração rítmica e automática"
+       ],
+       "a": 3,
+       "why": "o cardíaco é estriado como o esquelético, mas involuntário; as junções gap dos discos intercalados coordenam a contração."
+      }
+     ],
+     "title": "Tipos de tecido muscular"
+    },
+    {
+     "id": "t08",
+     "blocks": [
+      {
+       "img": "img/t08-1.svg",
+       "title": "Passo a passo",
+       "texto": "A junção neuromuscular liga o neurônio motor à fibra esquelética: **terminal pré-sináptico → fenda → placa motora**. O potencial de ação chega ao terminal → **Ca²⁺ entra** → vesículas liberam **acetilcolina (ACh)** → a ACh se liga aos **receptores nicotínicos** (canais de cátion) da placa motora → **Na⁺ entra** → a despolarização local abre canais de Na⁺ voltagem-dependentes e dispara o **potencial de ação muscular**."
+      },
+      {
+       "img": "img/t08-2.svg",
+       "title": "Fim do sinal",
+       "texto": "A **acetilcolinesterase**, presente na fenda, degrada a ACh rapidamente. O sinal termina, a placa motora repolariza e o músculo pode relaxar até chegar um novo impulso."
+      },
+      {
+       "img": "img/t08-3.svg",
+       "title": "Clínica",
+       "texto": "A **toxina botulínica** impede a liberação de ACh (paralisia flácida). **Bloqueadores neuromusculares** usados na anestesia (rocurônio, vecurônio, atracúrio, cisatracúrio) bloqueiam os receptores nicotínicos. Na **miastenia grave**, **autoanticorpos** atacam os receptores de ACh e causam fraqueza — o biomédico investiga esses autoanticorpos no laboratório."
+      }
+     ],
+     "tips": [
+      "**ACh = Ação** do músculo esquelético (receptor **nicotínico**).",
+      "Terminal = lado do neurônio. Placa motora = lado do músculo.",
+      "Biofísica: elétrico → químico (ACh) → elétrico → mecânico (ATP)."
+     ],
+     "questions": [
+      {
+       "q": "Um paciente apresenta fraqueza muscular por alteração na passagem do sinal entre o nervo motor e o músculo esquelético. Sobre a transmissão na junção neuromuscular, assinale a alternativa correta.",
+       "opts": [
+        "A acetilcolina é liberada na fenda sináptica e liga-se a receptores na fibra muscular, iniciando a despolarização para a contração.",
+        "O GABA é liberado pelo neurônio motor para bloquear a entrada de sódio e causar a contração muscular.",
+        "A noradrenalina é o principal neurotransmissor responsável pela contração na junção neuromuscular esquelética.",
+        "A acetilcolina entra no núcleo da fibra muscular e liga-se ao DNA para produzir proteínas contráteis.",
+        "A dopamina é liberada na placa motora e impede a contração ao fechar todos os canais da membrana."
+       ],
+       "a": 0,
+       "why": "ACh → receptor nicotínico da placa motora → entrada de Na⁺ → despolarização → potencial de ação muscular → contração.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Durante uma cirurgia, o paciente recebe um medicamento que bloqueia os receptores nicotínicos de acetilcolina da junção neuromuscular (ex.: rocurônio). Qual efeito é esperado?",
+       "opts": [
+        "Aumento da transmissão neuromuscular e contração muscular intensa",
+        "Aumento da liberação de Ca²⁺ pelo retículo sarcoplasmático",
+        "Redução da despolarização da fibra muscular e, consequentemente, da contração",
+        "Interação entre actina e miosina independente de Ca²⁺"
+       ],
+       "a": 2,
+       "why": "sem receptor ativado, o Na⁺ não entra, a fibra não despolariza e não contrai: é assim que os bloqueadores neuromusculares relaxam a musculatura na anestesia."
+      },
+      {
+       "q": "Qual enzima encerra o sinal na junção neuromuscular?",
+       "opts": [
+        "Amilase",
+        "Renina",
+        "ATP sintase",
+        "Acetilcolinesterase"
+       ],
+       "a": 3,
+       "why": "a acetilcolinesterase quebra a ACh na fenda, encerrando a estimulação da placa motora."
+      },
+      {
+       "q": "O potencial de ação chega ao terminal do neurônio motor e desencadeia eventos que ativam a fibra muscular. Assinale a alternativa que apresenta corretamente um desses eventos.",
+       "opts": [
+        "A chegada do potencial de ação provoca a saída de Ca²⁺ do terminal nervoso, impedindo a liberação de neurotransmissores.",
+        "A entrada de Ca²⁺ no terminal do neurônio motor favorece a liberação de acetilcolina na fenda sináptica.",
+        "A acetilcolina atravessa diretamente a membrana da fibra muscular e atua no núcleo celular.",
+        "A acetilcolina promove diretamente a ligação entre actina e miosina, sem necessidade de alterações elétricas."
+       ],
+       "a": 1,
+       "why": "como em toda sinapse química, o Ca²⁺ que entra no terminal dispara a exocitose das vesículas de ACh."
+      },
+      {
+       "q": "Na miastenia grave, a fraqueza muscular ocorre porque:",
+       "opts": [
+        "Autoanticorpos atacam os receptores de acetilcolina da placa motora, reduzindo a transmissão neuromuscular",
+        "O neurônio motor produz acetilcolina em excesso",
+        "A fibra muscular perde todas as mitocôndrias",
+        "A acetilcolinesterase deixa de existir na fenda"
+       ],
+       "a": 0,
+       "why": "é uma doença autoimune: com menos receptores funcionais, a ACh não consegue despolarizar bem a fibra. O diagnóstico inclui a pesquisa desses autoanticorpos."
+      }
+     ],
+     "title": "Junção neuromuscular"
+    },
+    {
+     "id": "t09",
+     "blocks": [
+      {
+       "img": "img/t09-1.svg",
+       "title": "Organização",
+       "texto": "Do maior para o menor: **músculo** (envolto pelo epimísio) → **fascículo** (perimísio) → **fibra** (endomísio + sarcolema) → **miofibrila** → **miofilamentos**. O **sarcômero**, entre duas **linhas Z**, é a unidade funcional da contração. No sarcoplasma ficam o **retículo sarcoplasmático** (estoque de Ca²⁺) e muitas **mitocôndrias** (ATP)."
+      },
+      {
+       "img": "img/t09-2.svg",
+       "title": "Filamentos",
+       "texto": "**Actina** é o filamento fino, preso às linhas Z e associado à **troponina** e à **tropomiosina**. **Miosina** é o filamento grosso, central, com cabeças que formam as pontes cruzadas. A **titina** funciona como uma mola."
+      },
+      {
+       "img": "img/t09-3.svg",
+       "title": "Contração",
+       "texto": "O potencial de ação percorre a fibra e faz o **retículo sarcoplasmático liberar Ca²⁺** → o Ca²⁺ liga-se à **troponina** → a **tropomiosina** sai de cima dos sítios da actina → as cabeças de miosina se ligam e puxam (**pontes cruzadas**, com **ATP**) → os filamentos **deslizam** e o sarcômero encurta."
+      },
+      {
+       "img": "img/t09-4.svg",
+       "title": "Relaxamento",
+       "texto": "Quando o estímulo acaba, a **bomba de Ca²⁺** (que gasta ATP) devolve o cálcio ao retículo sarcoplasmático, a tropomiosina volta a cobrir a actina e o músculo relaxa. O ATP também é necessário para **soltar** a miosina da actina."
+      }
+     ],
+     "tips": [
+      "Os filamentos **não encolhem**: deslizam.",
+      "Ca²⁺ liga-se à **troponina** (não à miosina).",
+      "Sem ATP a miosina não solta: **rigor mortis**."
+     ],
+     "questions": [
+      {
+       "q": "Em uma aula de fisiologia muscular, os estudantes observam a organização do sarcômero, unidade básica da contração na fibra muscular esquelética. Quais são os principais filamentos responsáveis pela contração muscular?",
+       "opts": [
+        "Os filamentos de actina e miosina, cuja interação permite o deslizamento dos filamentos e a contração do sarcômero.",
+        "Os filamentos de colágeno e elastina, que formam as pontes contráteis dentro do sarcômero.",
+        "Os filamentos de hemoglobina e mioglobina, que realizam o deslizamento durante a contração.",
+        "Os filamentos de cálcio e sódio, que formam as fibras contráteis do músculo esquelético.",
+        "Os filamentos de queratina e tubulina, que encurtam diretamente as fibras musculares."
+       ],
+       "a": 0,
+       "why": "teoria dos filamentos deslizantes: a miosina (grosso) puxa a actina (fino) e o sarcômero encurta.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Durante a contração do músculo esquelético, o aumento da concentração de Ca²⁺ no sarcoplasma é essencial para permitir a interação entre actina e miosina. Isso ocorre porque o Ca²⁺:",
+       "opts": [
+        "Liga-se à miosina e fornece diretamente a energia para seu movimento.",
+        "Liga-se à troponina, promovendo alterações que permitem a exposição dos sítios de interação da actina.",
+        "Substitui o ATP durante o ciclo das pontes cruzadas.",
+        "Degrada a tropomiosina, eliminando permanentemente o bloqueio da actina."
+       ],
+       "a": 1,
+       "why": "Ca²⁺ + troponina → a tropomiosina se desloca → os sítios da actina ficam livres para a miosina. A energia vem do ATP."
+      },
+      {
+       "q": "Após o término do estímulo nervoso, a fibra muscular precisa voltar ao relaxamento. Qual evento é fundamental nesse processo?",
+       "opts": [
+        "Aumento contínuo da concentração de Ca²⁺ no citoplasma.",
+        "Liberação adicional de acetilcolina na junção neuromuscular.",
+        "Remoção do Ca²⁺ do sarcoplasma, com seu retorno ao retículo sarcoplasmático.",
+        "Aumento da exposição dos sítios de ligação da actina."
+       ],
+       "a": 2,
+       "why": "sem Ca²⁺ livre, a tropomiosina volta a cobrir a actina e a miosina não consegue se ligar: o músculo relaxa."
+      },
+      {
+       "q": "Qual é a unidade funcional da contração da miofibrila?",
+       "opts": [
+        "A fibra muscular inteira",
+        "O fascículo",
+        "O epimísio",
+        "O sarcômero, delimitado entre duas linhas Z"
+       ],
+       "a": 3,
+       "why": "o sarcômero é o trecho da miofibrila entre duas linhas Z; seu encurtamento é a contração."
+      },
+      {
+       "q": "Do ponto de vista da biofísica, na contração muscular a energia química do ATP é convertida principalmente em:",
+       "opts": [
+        "Energia luminosa",
+        "Energia mecânica (força e movimento)",
+        "Energia nuclear",
+        "Energia térmica apenas, sem movimento"
+       ],
+       "a": 1,
+       "why": "a contração é uma sequência de transformações: energia eletroquímica (gradientes) → sinal químico (ACh) → elétrico → e, por fim, o ATP vira energia mecânica."
+      }
+     ],
+     "title": "Contração muscular: sarcômero"
+    }
+   ]
+  },
+  {
+   "slug": "aula04",
+   "short": "Aula 04",
+   "kicker": "Aula 04",
+   "title": "Coração",
+   "icon": "❤️",
+   "color": "#BFE8D3",
+   "description": "O caminho do sangue pelo coração, o sistema elétrico que gera cada batimento, o eletrocardiograma e as fases de contração e relaxamento.",
+   "topics": [
+    {
+     "id": "t10",
+     "blocks": [
+      {
+       "img": "img/t10-1.svg",
+       "title": "Anatomia",
+       "texto": "O coração é uma **bomba muscular dupla** com **4 cavidades**: átrio direito (AD), ventrículo direito (VD), átrio esquerdo (AE) e ventrículo esquerdo (VE). As **valvas** garantem o **fluxo unidirecional**: abertas deixam o sangue passar; fechadas impedem o retorno. O lado direito bombeia sangue pobre em O₂; o esquerdo, sangue rico em O₂."
+      },
+      {
+       "img": "img/t10-2.svg",
+       "title": "Pequena circulação",
+       "texto": "**Circulação pulmonar (pequena)**: veias cavas → **AD** → **VD** → **artéria pulmonar** (sangue pobre em O₂) → pulmões, onde ocorre a troca gasosa → o sangue volta oxigenado pelas veias pulmonares."
+      },
+      {
+       "img": "img/t10-3.svg",
+       "title": "Grande circulação",
+       "texto": "**Circulação sistêmica (grande)**: **veias pulmonares** (sangue rico em O₂) → **AE** → **VE** → **aorta** → tecidos do corpo → o sangue volta pelas veias cavas ao AD."
+      }
+     ],
+     "tips": [
+      "“**Direito = Desoxigenado**”.",
+      "**Artéria** = afasta do coração (mesmo levando sangue pobre em O₂, como a pulmonar).",
+      "Veias pulmonares trazem sangue **rico em O₂** para o átrio esquerdo."
+     ],
+     "questions": [
+      {
+       "q": "O coração funciona como uma bomba que impulsiona o sangue para a circulação pulmonar e sistêmica. Considerando o percurso normal do sangue pelo coração, assinale a alternativa correta.",
+       "opts": [
+        "O sangue chega ao átrio esquerdo pelas veias cavas e é direcionado ao ventrículo esquerdo.",
+        "O sangue chega ao átrio direito pelas veias cavas, passa ao ventrículo direito e é direcionado aos pulmões.",
+        "O sangue chega ao ventrículo direito pelas veias pulmonares e é bombeado diretamente para a aorta.",
+        "O sangue chega ao átrio direito pelas artérias pulmonares e segue para o ventrículo esquerdo.",
+        "O sangue chega ao átrio esquerdo pelas artérias pulmonares e é bombeado para os pulmões pelo ventrículo esquerdo."
+       ],
+       "a": 1,
+       "why": "veias cavas → AD → VD → artéria pulmonar → pulmões. Depois: veias pulmonares → AE → VE → aorta."
+      },
+      {
+       "q": "Por qual vaso o sangue rico em O₂ sai do coração em direção ao corpo?",
+       "opts": [
+        "Aorta",
+        "Artéria pulmonar",
+        "Veia cava superior",
+        "Veia pulmonar"
+       ],
+       "a": 0,
+       "why": "ventrículo esquerdo → aorta → tecidos. A artéria pulmonar sai do VD levando sangue pobre em O₂."
+      },
+      {
+       "q": "A artéria pulmonar transporta:",
+       "opts": [
+        "Sangue rico em O₂ para o corpo",
+        "Sangue rico em O₂ para o átrio esquerdo",
+        "Linfa de volta para o coração",
+        "Sangue pobre em O₂ do ventrículo direito para os pulmões"
+       ],
+       "a": 3,
+       "why": "artéria = sai do coração. A pulmonar leva sangue venoso (pobre em O₂) do VD aos pulmões para ser oxigenado."
+      },
+      {
+       "q": "O sangue que volta oxigenado dos pulmões chega em qual cavidade do coração?",
+       "opts": [
+        "Átrio direito",
+        "Ventrículo direito",
+        "Átrio esquerdo",
+        "Ventrículo esquerdo"
+       ],
+       "a": 2,
+       "why": "veias pulmonares → átrio esquerdo → ventrículo esquerdo → aorta."
+      },
+      {
+       "q": "Qual é a principal função das valvas cardíacas?",
+       "opts": [
+        "Gerar o impulso elétrico do coração",
+        "Garantir que o sangue flua em um só sentido, impedindo o refluxo",
+        "Produzir hemácias",
+        "Realizar a troca gasosa"
+       ],
+       "a": 1,
+       "why": "abertas deixam o sangue passar; fechadas impedem que ele volte. Por isso o fluxo é unidirecional."
+      }
+     ],
+     "title": "Coração e caminho do sangue"
+    },
+    {
+     "id": "t11",
+     "blocks": [
+      {
+       "img": "img/t11-1.svg",
+       "title": "Sistema de condução",
+       "texto": "O **nó sinoatrial (SA)**, no átrio direito, tem células **autoexcitáveis** que disparam sozinhas: é o **marca-passo** e define a frequência cardíaca. O impulso se espalha pelos átrios → **nó AV** (atraso, para os ventrículos encherem) → **feixe de His** → **fibras de Purkinje** → ventrículos. O potencial de ação cardíaco tem um **platô** (canais lentos de Ca²⁺ tipo L); o Ca²⁺ que entra estimula o retículo a liberar mais Ca²⁺ e o músculo contrai."
+      },
+      {
+       "img": "img/t11-2.svg",
+       "title": "ECG",
+       "texto": "O **ECG** registra, por eletrodos na pele, a atividade elétrica do coração. **Onda P**: despolarização atrial. **Complexo QRS**: despolarização ventricular. **Onda T**: repolarização ventricular. Distúrbios de eletrólitos aparecem no ECG: a hipocalcemia pode prolongar o intervalo QT, a hipercalcemia encurta, e alterações de K⁺ aumentam o risco de arritmias."
+      },
+      {
+       "img": "img/t11-3.svg",
+       "title": "Clínica",
+       "texto": "Na **fibrilação**, as células do miocárdio perdem a coordenação. A **atrial** é comum, muitas vezes sem sintomas, mas aumenta o risco de AVE. A **ventricular** ameaça a vida: o coração não bombeia e falta O₂ no encéfalo. A **desfibrilação** despolariza todas as células ao mesmo tempo para que o ritmo coordenado seja retomado."
+      }
+     ],
+     "tips": [
+      "Ordem: **SA → AV → His → Purkinje**.",
+      "ECG: **P** = átrios; **QRS** = ventrículos despolarizam; **T** = ventrículos repolarizam.",
+      "Esquelético: potencial rápido, sem platô. Cardíaco: platô de Ca²⁺."
+     ],
+     "questions": [
+      {
+       "q": "O coração possui células especializadas que geram e conduzem impulsos elétricos para coordenar os batimentos cardíacos. Qual estrutura é o marcapasso natural do coração em condições normais?",
+       "opts": [
+        "O nó sinoatrial (SA), que gera impulsos elétricos espontaneamente e inicia o ritmo cardíaco normal.",
+        "O músculo do ventrículo esquerdo, que inicia espontaneamente todos os batimentos normais.",
+        "O nó atrioventricular (AV), que inicia todos os batimentos antes da contração dos átrios.",
+        "As fibras de Purkinje, que ficam nos átrios e iniciam o impulso elétrico cardíaco.",
+        "O feixe de His, que gera os impulsos iniciais e bloqueia a passagem para os ventrículos."
+       ],
+       "a": 0,
+       "why": "o nó SA, no átrio direito, tem células autoexcitáveis e dispara mais rápido que as demais, por isso comanda o ritmo. As fibras de Purkinje ficam nos ventrículos.",
+       "fonte": "prova"
+      },
+      {
+       "q": "O eletrocardiograma registra a atividade elétrica do coração. Em um ECG normal, assinale a alternativa correta.",
+       "opts": [
+        "A onda P representa a despolarização ventricular.",
+        "O complexo QRS representa a despolarização ventricular.",
+        "A onda T representa a despolarização atrial.",
+        "A onda P representa a contração mecânica dos ventrículos.",
+        "O complexo QRS representa diretamente a força de contração do coração."
+       ],
+       "a": 1,
+       "why": "P = despolarização atrial; QRS = despolarização ventricular; T = repolarização ventricular. O ECG mostra eventos elétricos, não a força."
+      },
+      {
+       "q": "Qual é a função do atraso na condução do impulso pelo nó atrioventricular (AV)?",
+       "opts": [
+        "Impedir que o coração bata",
+        "Gerar o ritmo principal do coração",
+        "Dar tempo para os átrios esvaziarem nos ventrículos antes da contração ventricular",
+        "Repolarizar os átrios"
+       ],
+       "a": 2,
+       "why": "o atraso no nó AV permite que os ventrículos se encham completamente antes de contrair."
+      },
+      {
+       "q": "No músculo cardíaco, o Ca²⁺ liga a atividade elétrica à contração mecânica. Assinale a alternativa que descreve corretamente esse mecanismo.",
+       "opts": [
+        "O Ca²⁺ impede a interação entre actina e miosina, promovendo o relaxamento cardíaco.",
+        "O Ca²⁺ é utilizado apenas para gerar o potencial de ação, não participando diretamente da contração.",
+        "O Ca²⁺ atua destruindo a tropomiosina, permitindo que a miosina seja produzida durante a contração.",
+        "O Ca²⁺ entra na célula cardíaca durante o potencial de ação e contribui para estimular a liberação de mais Ca²⁺ pelo retículo sarcoplasmático.",
+        "O Ca²⁺ substitui o ATP no ciclo das pontes cruzadas e fornece diretamente toda a energia necessária para a contração."
+       ],
+       "a": 3,
+       "why": "no coração, o Ca²⁺ que entra pelos canais tipo L (platô) dispara a liberação de mais Ca²⁺ do retículo; esse Ca²⁺ liga-se à troponina e permite a contração."
+      },
+      {
+       "q": "Um paciente em fibrilação ventricular recebe um choque do desfibrilador. O objetivo do choque é:",
+       "opts": [
+        "Aumentar a liberação de acetilcolina nos ventrículos",
+        "Bloquear permanentemente o nó sinoatrial",
+        "Fazer os átrios contraírem mais forte que os ventrículos",
+        "Despolarizar todas as células ao mesmo tempo, para que o ritmo coordenado seja retomado"
+       ],
+       "a": 3,
+       "why": "o choque dispara um potencial de ação em todas as células simultaneamente, “zerando” a desorganização; o nó SA pode então voltar a comandar."
+      }
+     ],
+     "title": "Elétrica do coração e ECG"
+    },
+    {
+     "id": "t12",
+     "blocks": [
+      {
+       "img": "img/t12-1.svg",
+       "title": "Diástole",
+       "texto": "A **diástole** é o período de **relaxamento**. A pressão nos ventrículos cai, as **valvas AV** (tricúspide e mitral) **abrem** e as cavidades **se enchem** de sangue, enquanto as semilunares ficam fechadas. A contração dos átrios, no fim da diástole, completa o enchimento."
+      },
+      {
+       "img": "img/t12-2.svg",
+       "title": "Sístole",
+       "texto": "A **sístole** é o período de **contração**. A pressão ventricular sobe, as **valvas AV fecham** (1ª bulha, “tum”), as **semilunares** (aórtica e pulmonar) **abrem** e o sangue é **ejetado** para a aorta e a artéria pulmonar. Quando o ventrículo relaxa, as semilunares fecham (2ª bulha, “tá”). O sangue sempre vai da **maior para a menor pressão**."
+      }
+     ],
+     "tips": [
+      "**Sístole = Sai** (ejeta). **Diástole = Dentro** (enche).",
+      "“Tum” = fecham as AV (início da sístole). “Tá” = fecham as semilunares (início da diástole).",
+      "Contração ↑ pressão; relaxamento ↓ pressão."
+     ],
+     "questions": [
+      {
+       "q": "O ciclo cardíaco envolve fases alternadas de contração e relaxamento para encher as cavidades e bombear o sangue. Sobre a sístole e a diástole, assinale a alternativa correta.",
+       "opts": [
+        "A sístole corresponde ao relaxamento dos ventrículos, e a diástole corresponde à contração e ejeção do sangue.",
+        "A sístole é o período em que todo o coração fica relaxado para receber sangue.",
+        "A sístole e a diástole ocorrem apenas nos átrios, sem envolver os ventrículos.",
+        "A diástole é a fase de contração que abre as valvas semilunares para ejetar sangue na aorta.",
+        "A sístole corresponde à contração e ejeção de sangue, enquanto a diástole corresponde ao relaxamento e enchimento das cavidades."
+       ],
+       "a": 4,
+       "why": "sístole = contrai e ejeta. Diástole = relaxa e enche.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Durante a ejeção ventricular, as valvas semilunares estão:",
+       "opts": [
+        "Abertas, enquanto as valvas atrioventriculares estão fechadas",
+        "Fechadas, junto com as valvas atrioventriculares",
+        "Abertas, junto com as valvas atrioventriculares",
+        "Ausentes no coração adulto"
+       ],
+       "a": 0,
+       "why": "na sístole a pressão do ventrículo fecha as AV e abre as semilunares (aórtica e pulmonar), e o sangue sai para as artérias."
+      },
+      {
+       "q": "Durante o ciclo cardíaco, os ventrículos se enchem de sangue principalmente:",
+       "opts": [
+        "Na sístole ventricular",
+        "Durante o complexo QRS",
+        "Na diástole ventricular, com as valvas AV abertas",
+        "Apenas quando as valvas semilunares estão abertas"
+       ],
+       "a": 2,
+       "why": "diástole = relaxamento e enchimento. As valvas AV abertas deixam o sangue passar dos átrios para os ventrículos."
+      },
+      {
+       "q": "Ao auscultar o coração, o primeiro som (“tum”, B1) corresponde ao:",
+       "opts": [
+        "Fechamento das valvas semilunares",
+        "Abertura das valvas atrioventriculares",
+        "Fluxo de sangue nos capilares",
+        "Fechamento das valvas atrioventriculares, no início da sístole"
+       ],
+       "a": 3,
+       "why": "B1 (“tum”) = fecham mitral e tricúspide quando o ventrículo começa a contrair. B2 (“tá”) = fecham as semilunares."
+      },
+      {
+       "q": "Pensando no fluxo de sangue durante o ciclo cardíaco, assinale a alternativa correta.",
+       "opts": [
+        "O sangue flui da menor para a maior pressão",
+        "A contração diminui a pressão dentro da cavidade",
+        "A contração aumenta a pressão na cavidade e o sangue flui da área de maior para a de menor pressão",
+        "Durante a diástole, o coração fica sem atividade elétrica ou mecânica"
+       ],
+       "a": 2,
+       "why": "a contração eleva a pressão e empurra o sangue para onde a pressão é menor; o relaxamento baixa a pressão e permite o enchimento."
+      }
+     ],
+     "title": "Ciclo cardíaco: sístole e diástole"
+    }
+   ]
+  },
+  {
+   "slug": "aula05",
+   "short": "Aula 05",
+   "kicker": "Aula 05",
+   "title": "Hemodinâmica e pressão arterial",
+   "icon": "🩺",
+   "color": "#DCD6F7",
+   "description": "Por que o sangue flui, o que determina a resistência dos vasos e como o corpo mede e controla a pressão arterial.",
+   "topics": [
+    {
+     "id": "t13",
+     "blocks": [
+      {
+       "img": "img/t13-1.svg",
+       "title": "Gradiente de pressão",
+       "texto": "O sangue sempre flui da **maior para a menor pressão**. A pressão é gerada no ventrículo esquerdo (P₁); no átrio direito (P₂) ela fica perto de 0 mmHg. **Fluxo = ΔP ÷ Resistência**: quanto maior a diferença de pressão, maior o fluxo. Sem gradiente, o fluxo é **zero**, mesmo com sangue dentro do vaso."
+      },
+      {
+       "img": "img/t13-2.svg",
+       "title": "Resistência",
+       "texto": "**Resistência** é o atrito que se opõe ao fluxo. Depende do **comprimento** do vaso (constante no adulto), da **viscosidade** do sangue (↑ na policitemia e na desidratação; ↓ na anemia) e, principalmente, do **raio**: **R ∝ 1/r⁴**. Reduzir o raio pela metade aumenta a resistência **16 vezes**."
+      },
+      {
+       "img": "img/t13-3.svg",
+       "title": "Vasoconstrição × vasodilatação",
+       "texto": "**Vasoconstrição**: o músculo liso contrai, o raio diminui → **↑ resistência e ↓ fluxo local** (ex.: pele no frio, para reter calor). **Vasodilatação**: o músculo liso relaxa, o raio aumenta → **↓ resistência e ↑ fluxo** (ex.: músculo em exercício). As **arteríolas** são as principais controladoras da resistência."
+      },
+      {
+       "img": "img/t13-4.svg",
+       "title": "Capilares",
+       "texto": "Os **capilares** têm parede de **uma única camada de endotélio**. Formam a **microcirculação**, onde ocorrem as trocas de **O₂, CO₂, nutrientes e resíduos** entre sangue e tecidos (perfusão tecidual). Artérias são vasos de alta pressão e condução; veias são vasos de complacência que devolvem o sangue ao coração."
+      }
+     ],
+     "tips": [
+      "Fluxo = ΔP ÷ R. **Sem ΔP, sem fluxo.**",
+      "Raio pela metade = resistência **16×** maior (1/r⁴).",
+      "Hematócrito alto = sangue “grosso” = mais resistência."
+     ],
+     "questions": [
+      {
+       "q": "Em um ambiente frio, os vasos sanguíneos da pele sofrem vasoconstrição para reduzir a perda de calor. Considerando a diferença de pressão constante, assinale a alternativa correta sobre o efeito dessa vasoconstrição.",
+       "opts": [
+        "A vasoconstrição diminui a resistência vascular e aumenta o fluxo sanguíneo sem mudar o raio do vaso.",
+        "A vasoconstrição não altera a resistência do vaso, pois só o comprimento do vaso importa.",
+        "A vasoconstrição diminui o raio do vaso, aumenta a resistência ao fluxo e tende a diminuir o fluxo sanguíneo local.",
+        "A redução do raio do vaso sempre aumenta o fluxo sanguíneo, mesmo sem diferença de pressão.",
+        "A vasoconstrição aumenta o diâmetro do vaso, diminui a resistência e reduz o fluxo sanguíneo."
+       ],
+       "a": 2,
+       "why": "menor raio = maior resistência (R ∝ 1/r⁴) = menor fluxo, com a mesma ΔP. Menos sangue na pele = menos perda de calor.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Os capilares sanguíneos ligam arteríolas a vênulas e participam diretamente das trocas entre o sangue e os tecidos. Sobre os capilares sanguíneos, assinale a alternativa correta.",
+       "opts": [
+        "Os capilares têm paredes bem espessas, com várias camadas de músculo liso para bombear sangue ao coração.",
+        "Os capilares servem apenas para levar sangue de volta ao coração, sem participar das trocas.",
+        "Os capilares têm paredes impermeáveis à água e aos solutos, impedindo as trocas com os tecidos.",
+        "Os capilares têm paredes finas, formadas por uma camada de células endoteliais, facilitando as trocas de gases, nutrientes e resíduos.",
+        "Os capilares possuem valvas como as veias para impedir o refluxo do sangue nos tecidos."
+       ],
+       "a": 3,
+       "why": "parede de endotélio único = distância mínima para a difusão. É o local das trocas (microcirculação).",
+       "fonte": "prova"
+      },
+      {
+       "q": "Um paciente com policitemia (excesso de hemácias) tende a apresentar:",
+       "opts": [
+        "Menor viscosidade do sangue e menor resistência ao fluxo",
+        "Nenhuma alteração no fluxo, pois só o raio importa",
+        "Maior viscosidade do sangue e maior resistência ao fluxo, exigindo mais esforço do coração",
+        "Dilatação automática de todos os vasos"
+       ],
+       "a": 2,
+       "why": "mais hemácias = hematócrito alto = sangue mais viscoso = mais resistência. Na anemia ocorre o contrário."
+      },
+      {
+       "q": "Se o raio de uma arteríola cai pela metade, mantendo os outros fatores constantes, a resistência ao fluxo:",
+       "opts": [
+        "Dobra",
+        "Cai pela metade",
+        "Não se altera",
+        "Aumenta cerca de 16 vezes"
+       ],
+       "a": 3,
+       "why": "a resistência é proporcional a 1/r⁴: (1/2)⁴ = 1/16, então a resistência fica 16 vezes maior."
+      },
+      {
+       "q": "Sobre o gradiente de pressão na circulação, assinale a alternativa correta.",
+       "opts": [
+        "O sangue flui da região de maior pressão para a de menor pressão; sem diferença de pressão, não há fluxo",
+        "O sangue flui da menor para a maior pressão",
+        "O fluxo independe da pressão, dependendo apenas da quantidade de sangue",
+        "O átrio direito tem a maior pressão de todo o sistema circulatório"
+       ],
+       "a": 0,
+       "why": "fluxo = ΔP ÷ R. A maior pressão é gerada no ventrículo esquerdo e a menor está no átrio direito (≈ 0 mmHg)."
+      }
+     ],
+     "title": "Hemodinâmica: fluxo, resistência e vasos"
+    },
+    {
+     "id": "t14",
+     "blocks": [
+      {
+       "img": "img/t14-1.svg",
+       "title": "Sistólica × diastólica",
+       "texto": "**Pressão arterial** é a força do sangue contra a parede das artérias; ela mantém o gradiente que leva sangue aos capilares (sem PA não há perfusão cerebral, renal ou coronariana). **Sistólica (~120 mmHg)**: pressão máxima, na contração ventricular. **Diastólica (~80 mmHg)**: pressão mínima, no relaxamento. No **método auscultatório**, o manguito é inflado (~200 mmHg) e desinflado a 2 mmHg/s: o **1º som de Korotkoff** (fase I) = sistólica; o **desaparecimento dos sons** (fase V) = diastólica."
+      },
+      {
+       "img": "img/t14-2.svg",
+       "title": "Fórmula",
+       "texto": "**PA = DC × RVP**. O **débito cardíaco** é **DC = FC × VS** — em repouso, ~70 bpm × ~70 mL ≈ **5 L/min**. A **resistência vascular periférica (RVP)** depende principalmente do calibre das **arteríolas**. Tudo que aumenta FC, volume sistólico, volemia ou vasoconstrição tende a aumentar a PA."
+      },
+      {
+       "img": "img/t14-3.svg",
+       "title": "Controle rápido",
+       "texto": "**Barorreceptores** (sensores de estiramento no **seio carotídeo** e no **arco aórtico**) informam o **bulbo** (centro cardiovascular). PA sobe → **parassimpático** → ↓ FC. PA cai → **simpático** → ↑ FC, ↑ força e **vasoconstrição**. É a regulação rápida, em segundos."
+      },
+      {
+       "img": "img/t14-4.svg",
+       "title": "SRAA",
+       "texto": "Regulação hormonal de médio/longo prazo. Queda da PA ou do volume → o rim libera **renina** → angiotensinogênio vira **angiotensina I** → a **ECA** converte em **angiotensina II** → **vasoconstrição** + liberação de **aldosterona** → reabsorção de **Na⁺** e água nos túbulos → ↑ volume → ↑ PA. A longo prazo, os rins também fazem **natriurese de pressão**: com PA alta, eliminam mais Na⁺ e água."
+      }
+     ],
+     "tips": [
+      "PA = DC × RVP; DC = FC × VS (~5 L/min).",
+      "“**Aldosterona Aguenta o sódio**” — e a água vai junto.",
+      "Simpático sobe tudo (FC, força, resistência); parassimpático freia o coração.",
+      "Korotkoff: 1º som = sistólica; sumiu o som = diastólica."
+     ],
+     "questions": [
+      {
+       "q": "Durante uma consulta, um profissional mede a pressão arterial de um paciente e encontra 120/80 mmHg. Sobre esses valores da pressão arterial, assinale a alternativa correta.",
+       "opts": [
+        "A pressão sistólica ocorre durante a contração ventricular, e a pressão diastólica ocorre durante o relaxamento ventricular.",
+        "A pressão diastólica indica que o sangue parou de circular nas artérias.",
+        "A pressão sistólica é sempre menor que a diastólica durante a ejeção de sangue.",
+        "A pressão diastólica é a maior pressão nas artérias durante a contração dos ventrículos.",
+        "A pressão arterial depende apenas da frequência cardíaca, sem influência do volume bombeado ou da resistência."
+       ],
+       "a": 0,
+       "why": "120 = sistólica (pico, na contração). 80 = diastólica (mínimo, no relaxamento). O fluxo não para, e a PA depende de DC × RVP.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Quando há queda do volume de sangue, o organismo ativa o sistema renina-angiotensina-aldosterona e aumenta a secreção de aldosterona. Sobre a ação da aldosterona nos rins, assinale a alternativa correta.",
+       "opts": [
+        "A aldosterona faz o rim eliminar sódio e água ao mesmo tempo, diminuindo o volume circulante.",
+        "A aldosterona aumenta a reabsorção de sódio (Na⁺) nos túbulos renais, favorecendo a retenção de água e a manutenção do volume sanguíneo.",
+        "A aldosterona aumenta a perda de sódio na urina e diminui a reabsorção de água, reduzindo o volume sanguíneo.",
+        "A aldosterona bloqueia a angiotensina II e relaxa os vasos sanguíneos, reduzindo a resistência.",
+        "A aldosterona atua apenas no glomérulo para aumentar a filtração de proteínas e baixar a pressão."
+       ],
+       "a": 1,
+       "why": "aldosterona = guarda sódio nos túbulos. Onde o sódio vai, a água vai junto: o volume e a PA sobem.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Após uma perda moderada de sangue que provoca queda da pressão arterial, o organismo integra respostas nervosas e hormonais para restabelecer o equilíbrio circulatório. Considerando a atuação conjunta desses sistemas, assinale a alternativa correta.",
+       "opts": [
+        "A redução do volume sanguíneo ativa os receptores cardíacos para liberar insulina e glucagon, promovendo vasodilatação periférica imediata.",
+        "A queda da pressão arterial estimula o sistema nervoso parassimpático, provocando dilatação dos vasos sanguíneos e aumentando a eliminação de água pelos rins para normalizar a circulação.",
+        "A resposta integrada à queda da pressão bloqueia o sistema renina-angiotensina-aldosterona e reduz a resistência vascular periférica para facilitar o retorno venoso.",
+        "O aumento da atividade simpática reduz os batimentos cardíacos e inibe a secreção de aldosterona, favorecendo a perda de sódio na urina.",
+        "A queda da pressão arterial aumenta a atividade do sistema nervoso simpático, elevando a frequência cardíaca e causando vasoconstrição, além de estimular a liberação de renina pelos rins para reter sódio e água."
+       ],
+       "a": 4,
+       "why": "hemorragia: barorreceptores → ↑ simpático (↑ FC, vasoconstrição, em segundos) + renina → angiotensina II → aldosterona (retém Na⁺ e água, mais lento). Os dois atuam juntos para subir a PA.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Um adulto em repouso tem frequência cardíaca de 70 bpm e volume sistólico de 70 mL. O débito cardíaco aproximado é:",
+       "opts": [
+        "70 mL/min",
+        "140 mL/min",
+        "≈ 4,9 L/min (cerca de 5 L/min)",
+        "49 L/min"
+       ],
+       "a": 2,
+       "why": "DC = FC × VS = 70 × 70 mL = 4.900 mL/min ≈ 5 L/min, o valor médio em repouso."
+      },
+      {
+       "q": "Ao levantar rápido da cama, a pressão arterial cai por um instante. Qual resposta reflexa corrige isso em segundos?",
+       "opts": [
+        "O parassimpático é ativado e reduz a frequência cardíaca",
+        "Os barorreceptores do seio carotídeo e do arco aórtico detectam a queda, e o bulbo aumenta o simpático (↑ FC e vasoconstrição)",
+        "O pâncreas libera insulina para elevar a PA",
+        "Os rins liberam aldosterona, que corrige a PA em poucos segundos"
+       ],
+       "a": 1,
+       "why": "o reflexo barorreceptor é o controle rápido da PA. O SRAA também ajuda, mas atua em médio/longo prazo."
+      },
+      {
+       "q": "Na aferição da PA pelo método auscultatório, o primeiro som claro e ritmado (fase I de Korotkoff) corresponde à:",
+       "opts": [
+        "Pressão diastólica",
+        "Frequência respiratória",
+        "Pressão venosa central",
+        "Pressão sistólica"
+       ],
+       "a": 3,
+       "why": "fase I (primeiro som) = sistólica. Fase V (desaparecimento dos sons) = diastólica."
+      }
+     ],
+     "title": "Pressão arterial e sua regulação"
+    }
+   ]
+  },
+  {
+   "slug": "aula06",
+   "short": "Aula 06",
+   "kicker": "Aula 06",
+   "title": "Sistema respiratório",
+   "icon": "🫁",
+   "color": "#F9C6B8",
+   "description": "Das vias aéreas aos alvéolos: como o ar entra e sai, como O₂ e CO₂ se difundem e são transportados no sangue e como a respiração é regulada.",
+   "topics": [
+    {
+     "id": "r1",
+     "blocks": [
+      {
+       "img": "img/r1-1.svg",
+       "title": "Trato respiratório superior",
+       "texto": "Inclui **cavidade nasal**, **seios paranasais**, **faringe** e a parte da **laringe acima das pregas vocais**: conduz, **filtra, aquece e umidifica** o ar. O nariz é revestido por **epitélio pseudoestratificado ciliado** com **células caliciformes** (muco que prende partículas). As **conchas nasais**, com mucosa muito vascularizada, criam turbulência e aumentam a área de contato. A faringe é via comum de ar e alimento; na laringe, a **epiglote** fecha a via aérea na deglutição e as **pregas vocais** produzem a voz."
+      },
+      {
+       "img": "img/r1-2.svg",
+       "title": "Trato respiratório inferior",
+       "texto": "Laringe abaixo das pregas vocais, **traqueia**, **brônquios**, **bronquíolos** e **pulmões**. A traqueia tem **anéis de cartilagem em “C”** abertos atrás (mantêm a via aberta e deixam o esôfago se expandir). O brônquio principal **direito** é mais **vertical, curto e calibroso**. Brônquios secundários: **3 à direita e 2 à esquerda** (um por lobo). Nos terciários a cartilagem diminui e o músculo liso aumenta; os **bronquíolos** (< 1 mm) **não têm cartilagem** e fazem broncoconstrição e broncodilatação. Os pulmões são envolvidos pela **pleura** (visceral e parietal)."
+      },
+      {
+       "img": "img/r1-3.svg",
+       "title": "Alvéolos",
+       "texto": "Os **alvéolos** são pequenos sacos de parede finíssima, cercados por capilares: são a **unidade funcional** do sistema respiratório, onde ocorre a **hematose** — a troca gasosa entre o ar alveolar e o sangue. As trocas começam já nos bronquíolos respiratórios."
+      }
+     ],
+     "tips": [
+      "Superior **prepara** o ar (filtra, aquece, umidifica); inferior conduz e **troca** gases.",
+      "Direito = 3 lobos (3 brônquios lobares); esquerdo = 2 (espaço para o coração).",
+      "Bronquíolo = **sem cartilagem**, só músculo liso (asma = broncoconstrição).",
+      "Epiglote = tampa que protege a via aérea quando engolimos."
+     ],
+     "questions": [
+      {
+       "q": "Ao respirar pelo nariz em um dia frio e seco, o ar chega aos pulmões mais quente e úmido. Isso ocorre principalmente porque:",
+       "opts": [
+        "O ar é aquecido pelos alvéolos antes de entrar no nariz",
+        "A mucosa das conchas nasais é muito vascularizada e cria turbulência, aquecendo e umidificando o ar",
+        "A traqueia produz calor por contração voluntária",
+        "As pregas vocais filtram e aquecem todo o ar inspirado"
+       ],
+       "a": 1,
+       "why": "as conchas nasais aumentam a superfície de contato e geram turbulência; a mucosa vascularizada aquece e umidifica, e o muco filtra."
+      },
+      {
+       "q": "Sobre a traqueia, assinale a alternativa correta.",
+       "opts": [
+        "É formada por anéis completos de osso que impedem qualquer deformação",
+        "É o principal local onde ocorre a hematose",
+        "Fica acima da laringe e faz parte do trato respiratório superior",
+        "Possui anéis de cartilagem em formato de “C”, abertos atrás, que mantêm a via aérea aberta e permitem que o esôfago se expanda na deglutição"
+       ],
+       "a": 3,
+       "why": "a traqueia é fibrocartilaginosa, vai da laringe até a bifurcação dos brônquios e pertence ao trato inferior. A troca gasosa ocorre nos alvéolos."
+      },
+      {
+       "q": "Uma criança aspira um pequeno objeto, que vai parar no pulmão direito. Isso é mais comum porque o brônquio principal direito é:",
+       "opts": [
+        "Mais vertical, mais curto e mais calibroso que o esquerdo",
+        "Mais longo, mais fino e mais horizontal que o esquerdo",
+        "Desprovido de cartilagem",
+        "Ligado diretamente ao esôfago"
+       ],
+       "a": 0,
+       "why": "por ser mais vertical e largo, o brônquio direito continua quase em linha reta com a traqueia, e objetos aspirados tendem a cair nele."
+      },
+      {
+       "q": "Durante uma crise de asma ocorre broncoconstrição. Qual estrutura é a principal responsável, por ter parede rica em músculo liso e sem cartilagem?",
+       "opts": [
+        "Traqueia",
+        "Laringe",
+        "Bronquíolos",
+        "Cavidade nasal",
+        "Seios paranasais"
+       ],
+       "a": 2,
+       "why": "os bronquíolos (< 1 mm) não têm cartilagem; o músculo liso da parede pode contrair (broncoconstrição) ou relaxar (broncodilatação)."
+      },
+      {
+       "q": "Qual estrutura é considerada a unidade funcional do sistema respiratório, onde ocorre a hematose?",
+       "opts": [
+        "Brônquio principal",
+        "Faringe",
+        "Pleura",
+        "Alvéolo pulmonar"
+       ],
+       "a": 3,
+       "why": "os alvéolos têm parede finíssima envolta por capilares: é ali que O₂ e CO₂ são trocados entre o ar e o sangue."
+      },
+      {
+       "q": "Durante a deglutição, qual estrutura impede que o alimento seja aspirado para as vias aéreas inferiores?",
+       "opts": [
+        "Conchas nasais",
+        "Epiglote",
+        "Seios paranasais",
+        "Pleura visceral"
+       ],
+       "a": 1,
+       "why": "a epiglote, uma das cartilagens da laringe, funciona como válvula que fecha a entrada da laringe quando engolimos."
+      }
+     ],
+     "title": "Vias aéreas e alvéolos"
+    },
+    {
+     "id": "r2",
+     "blocks": [
+      {
+       "img": "img/r2-1.svg",
+       "title": "Diafragma",
+       "texto": "O **diafragma** é um músculo esquelético largo, fino e em **cúpula**, que separa o tórax do abdome. Na **respiração tranquila** ele faz quase todo o trabalho: na **inspiração contrai e desce**, puxando a base dos pulmões para baixo e aumentando o volume do tórax. Na **expiração tranquila** ele apenas **relaxa**, e a **retração elástica** dos pulmões e da parede torácica expulsa o ar — a expiração em repouso é **passiva**."
+      },
+      {
+       "img": "img/r2-2.svg",
+       "title": "Músculos acessórios",
+       "texto": "Também se respira elevando e abaixando as costelas. **Inspiração**: os **intercostais externos** elevam a caixa torácica, ajudados pelos **esternocleidomastóideos** (elevam o esterno) e pelos **escalenos** (elevam as duas primeiras costelas). **Expiração forçada**: o **reto abdominal** puxa as costelas inferiores para baixo e empurra o conteúdo abdominal contra o diafragma, junto com os **intercostais internos**."
+      },
+      {
+       "img": "img/r2-3.svg",
+       "title": "Pressões na ventilação",
+       "texto": "O ar se move por **diferença de pressão** (volume e pressão são inversos). **Inspiração**: ↑ volume do tórax → ↓ pressão alveolar (abaixo da atmosférica) → **o ar entra**. **Expiração**: ↓ volume → ↑ pressão alveolar (acima da atmosférica) → **o ar sai**. A respiração tem 4 funções: ventilação, difusão, transporte de gases e regulação."
+      }
+     ],
+     "tips": [
+      "Intercostais **E**xternos = **E**ntra ar (inspiração). Internos = expiração forçada.",
+      "Expiração tranquila = **passiva** (o diafragma só relaxa).",
+      "Volume ↑ → pressão ↓ → ar **entra**."
+     ],
+     "questions": [
+      {
+       "q": "Na respiração tranquila, em repouso, qual alternativa descreve corretamente a inspiração e a expiração?",
+       "opts": [
+        "A inspiração é passiva e a expiração depende da contração do reto abdominal",
+        "Na inspiração o diafragma contrai e desce; na expiração ele relaxa e a retração elástica dos pulmões expulsa o ar",
+        "O diafragma sobe na inspiração e desce na expiração",
+        "Na inspiração tranquila os músculos abdominais são os principais responsáveis"
+       ],
+       "a": 1,
+       "why": "em repouso só a inspiração é ativa (diafragma). A expiração tranquila é passiva: o diafragma relaxa e os pulmões retraem."
+      },
+      {
+       "q": "Durante a inspiração, o ar entra nos pulmões porque:",
+       "opts": [
+        "A pressão alveolar fica maior que a atmosférica",
+        "O diafragma relaxa e o volume do tórax diminui",
+        "O volume do tórax aumenta e a pressão alveolar fica menor que a atmosférica",
+        "Os alvéolos bombeiam o ar ativamente, gastando ATP"
+       ],
+       "a": 2,
+       "why": "o ar vai da maior para a menor pressão: com o tórax maior, a pressão alveolar cai abaixo da atmosférica e o ar entra."
+      },
+      {
+       "q": "Após uma corrida intensa, um atleta usa músculos do pescoço para ajudar a respirar. Quais músculos acessórios elevam o esterno e as primeiras costelas na inspiração forçada?",
+       "opts": [
+        "Reto abdominal e intercostais internos",
+        "Diafragma e reto abdominal",
+        "Bíceps e tríceps",
+        "Esternocleidomastóideo e escalenos"
+       ],
+       "a": 3,
+       "why": "o esternocleidomastóideo eleva o esterno e os escalenos elevam as duas primeiras costelas, aumentando o tórax na inspiração forçada."
+      },
+      {
+       "q": "Na expiração forçada (por exemplo, ao tossir ou soprar velas), os principais músculos que atuam são:",
+       "opts": [
+        "Reto abdominal e intercostais internos",
+        "Intercostais externos e escalenos",
+        "Esternocleidomastóideo e diafragma contraindo",
+        "Nenhum, pois toda expiração é passiva"
+       ],
+       "a": 0,
+       "why": "o reto abdominal puxa as costelas para baixo e empurra as vísceras contra o diafragma; os intercostais internos ajudam a abaixar a caixa torácica."
+      },
+      {
+       "q": "Sobre o diafragma, assinale a alternativa correta.",
+       "opts": [
+        "É um músculo liso involuntário localizado no abdome",
+        "Separa a cavidade craniana da cavidade torácica",
+        "É um músculo esquelético em forma de cúpula que separa as cavidades torácica e abdominal e é o principal músculo da inspiração",
+        "Contrai na expiração tranquila e relaxa na inspiração",
+        "Não participa da respiração em repouso"
+       ],
+       "a": 2,
+       "why": "o diafragma é esquelético, em cúpula, separa tórax e abdome e faz quase todo o trabalho da respiração tranquila."
+      }
+     ],
+     "title": "Músculos e mecânica da ventilação"
+    },
+    {
+     "id": "r4",
+     "blocks": [
+      {
+       "img": "img/r4-1.svg",
+       "title": "Difusão",
+       "texto": "A **difusão** é o **mecanismo fundamental** da troca gasosa: movimento aleatório de moléculas da área de **maior pressão (concentração)** para a de **menor**, até o equilíbrio. O O₂ e o CO₂ atravessam as membranas alveolar e capilar **somente por difusão** — **não há transporte ativo de gases** nem gasto de ATP."
+      },
+      {
+       "img": "img/r4-2.svg",
+       "title": "Pressões parciais (Lei de Dalton)",
+       "texto": "Em uma mistura de gases, a **pressão total** é a **soma** das pressões de cada gás (**Lei de Dalton**). **Pressão parcial** é a pressão exercida por um gás isoladamente. A **velocidade de difusão** é proporcional à **diferença de pressão parcial** entre os dois lados da membrana: quanto maior a diferença, mais rápida a difusão. Ex.: PO₂ alveolar ≈ 100 mmHg × sangue venoso ≈ 40 mmHg; PCO₂ venosa ≈ 45 × alveolar ≈ 40 mmHg."
+      }
+     ],
+     "tips": [
+      "O gás vai de onde tem **mais pressão parcial** para onde tem **menos**.",
+      "Troca gasosa **nunca** gasta ATP: é só difusão.",
+      "Dalton = pressão total é a **soma** das pressões parciais."
+     ],
+     "questions": [
+      {
+       "q": "Sobre a passagem de O₂ e CO₂ pela membrana alvéolo-capilar, assinale a alternativa correta.",
+       "opts": [
+        "Ocorre por transporte ativo primário, com gasto de ATP",
+        "Depende de bombas específicas para cada gás",
+        "Ocorre somente por difusão, sem gasto de energia, a favor da diferença de pressão parcial de cada gás",
+        "Ocorre por exocitose de vesículas contendo gás",
+        "Só ocorre quando a pressão parcial é igual dos dois lados"
+       ],
+       "a": 2,
+       "why": "os gases atravessam as membranas apenas por difusão; não existe transporte ativo de gases. Com pressões iguais, não há difusão efetiva."
+      },
+      {
+       "q": "De acordo com a Lei de Dalton, assinale a alternativa correta.",
+       "opts": [
+        "A pressão total de uma mistura gasosa é a soma das pressões parciais de cada gás",
+        "A pressão de um gás independe da sua proporção na mistura",
+        "Todos os gases do ar têm a mesma pressão parcial",
+        "A pressão total é igual à pressão do gás mais abundante"
+       ],
+       "a": 0,
+       "why": "cada gás contribui com sua pressão parcial; somadas, dão a pressão total do ar."
+      },
+      {
+       "q": "Em grandes altitudes, a PO₂ do ar é menor, e a diferença de PO₂ entre o alvéolo e o sangue diminui. O que acontece com a difusão de O₂?",
+       "opts": [
+        "Aumenta, pois um gradiente menor acelera a passagem",
+        "Não se altera",
+        "Passa a ocorrer por transporte ativo",
+        "Fica mais lenta, pois a velocidade de difusão é proporcional à diferença de pressão parcial"
+       ],
+       "a": 3,
+       "why": "quanto menor a diferença de pressão parcial, mais lenta a difusão; por isso há menos O₂ entrando no sangue na altitude."
+      },
+      {
+       "q": "A pressão parcial de um gás corresponde a:",
+       "opts": [
+        "A pressão total do ar atmosférico",
+        "A pressão exercida por esse gás isoladamente dentro da mistura gasosa",
+        "A quantidade de gás ligada à hemoglobina",
+        "A pressão que o diafragma exerce sobre os pulmões"
+       ],
+       "a": 1,
+       "why": "pressão parcial é a “parte” da pressão total que cabe a cada gás. É ela que determina o sentido da difusão daquele gás."
+      },
+      {
+       "q": "Considere PO₂ alveolar ≈ 100 mmHg e PO₂ no sangue venoso que chega ao pulmão ≈ 40 mmHg. Assinale a alternativa correta.",
+       "opts": [
+        "O O₂ difunde do sangue para o alvéolo",
+        "Não há difusão, pois a diferença é pequena",
+        "O O₂ difunde do alvéolo para o sangue, a favor da diferença de cerca de 60 mmHg",
+        "O O₂ é bombeado ativamente para dentro do sangue"
+       ],
+       "a": 2,
+       "why": "o gás vai da maior para a menor pressão parcial: do alvéolo (100) para o sangue (40)."
+      }
+     ],
+     "title": "Princípios físicos da troca de gases"
+    },
+    {
+     "id": "t16",
+     "blocks": [
+      {
+       "img": "img/t16-1.svg",
+       "title": "Hematose",
+       "texto": "No pulmão, a **PO₂ alveolar** é maior que a do sangue capilar → o **O₂ difunde do alvéolo para o sangue**. A **PCO₂ do sangue** é maior que a alveolar → o **CO₂ difunde do sangue para o alvéolo**. É **difusão simples**, sem ATP e sem transportadores, e é contínua (não para na expiração). Nos tecidos acontece o inverso: o O₂ sai do capilar para as células e o CO₂ produzido entra no sangue."
+      },
+      {
+       "img": "img/t16-2.svg",
+       "title": "Transporte de O₂",
+       "texto": "Quase todo o O₂ (**~97%**, segundo a aula; livros citam 97–98%) viaja **ligado à hemoglobina** nas hemácias, como **oxi-hemoglobina**; só uma pequena parte vai dissolvida no plasma. Onde a **PO₂ é alta** (capilar pulmonar) o O₂ **se liga** à hemoglobina; onde é **baixa** (tecidos) ele **se solta** e difunde para as células."
+      },
+      {
+       "img": "img/t16-3.svg",
+       "title": "Transporte de CO₂",
+       "texto": "Cerca de **60–70%** do CO₂ viaja como **bicarbonato (HCO₃⁻)**: na hemácia, a **anidrase carbônica** catalisa CO₂ + H₂O → H₂CO₃ → H⁺ + HCO₃⁻, e o HCO₃⁻ sai para o plasma. Uma parte vai ligada à hemoglobina (**carbamino-hemoglobina**, ~20–30%) e uma parte menor dissolvida no plasma (~7–10%). No pulmão a reação se inverte e o CO₂ é expirado."
+      }
+     ],
+     "tips": [
+      "“O₂ pega carona na **Hemoglobina**; CO₂ vira **Bicarbonato**”.",
+      "CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻ (anidrase carbônica).",
+      "PO₂ alta = Hb **pega** O₂; PO₂ baixa = Hb **solta** O₂."
+     ],
+     "questions": [
+      {
+       "q": "Nos pulmões, ocorre a hematose, com troca de gases entre o ar dos alvéolos e o sangue dos capilares pulmonares. Sobre essas trocas gasosas, assinale a alternativa correta.",
+       "opts": [
+        "As trocas gasosas só ocorrem na inspiração e param totalmente na expiração.",
+        "O oxigênio e o dióxido de carbono só atravessam a membrana por proteínas transportadoras específicas.",
+        "O dióxido de carbono atravessa a membrana alveolar por transporte ativo com gasto de ATP.",
+        "O oxigênio passa do alvéolo para o sangue e o dióxido de carbono passa do sangue para o alvéolo, a favor de suas pressões parciais.",
+        "O oxigênio passa do sangue venoso para o alvéolo porque sua pressão parcial é maior no sangue."
+       ],
+       "a": 3,
+       "why": "difusão simples e contínua: cada gás segue seu próprio gradiente de pressão parcial (PO₂ maior no alvéolo; PCO₂ maior no sangue).",
+       "fonte": "prova"
+      },
+      {
+       "q": "O oxigênio que entra pelos pulmões precisa ser levado pelo sangue até os tecidos do corpo. Sobre o transporte de oxigênio no sangue, assinale a alternativa correta.",
+       "opts": [
+        "O oxigênio fica preso para sempre na hemoglobina e não é liberado nos tecidos.",
+        "A maior parte do oxigênio é transportada ligada à hemoglobina nas hemácias, formando a oxi-hemoglobina.",
+        "As plaquetas transportam a maior parte do oxigênio porque possuem hemoglobina em sua estrutura.",
+        "A hemoglobina leva oxigênio apenas dos tecidos para os pulmões para ser eliminado.",
+        "A maior parte do oxigênio vai dissolvida no plasma, e a hemoglobina transporta apenas gás carbônico."
+       ],
+       "a": 1,
+       "why": "cerca de 97% do O₂ vai ligado à hemoglobina das hemácias. Nos tecidos, onde a PO₂ é baixa, o O₂ se solta e vai para as células.",
+       "fonte": "prova"
+      },
+      {
+       "q": "As células produzem dióxido de carbono (CO₂), que vai para o sangue e precisa ser eliminado pelos pulmões. Sobre o transporte de CO₂ no sangue, assinale a alternativa correta.",
+       "opts": [
+        "Todo o CO₂ fica na forma de gás livre no plasma até chegar aos alvéolos pulmonares.",
+        "As plaquetas são as principais responsáveis por transportar CO₂ até os pulmões.",
+        "A maior parte do CO₂ é transformada em oxigênio pelas hemácias antes de chegar aos pulmões.",
+        "A maior parte do CO₂ é transportada na forma de bicarbonato (HCO₃⁻), formado principalmente a partir de reações nas hemácias.",
+        "O CO₂ é transportado apenas ligado à hemoglobina, sem circular dissolvido ou na forma de íons."
+       ],
+       "a": 3,
+       "why": "cerca de 60–70% do CO₂ vira bicarbonato dentro das hemácias, graças à anidrase carbônica. O restante vai ligado à hemoglobina ou dissolvido.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Qual enzima, presente nas hemácias, acelera a conversão do CO₂ em ácido carbônico, que se dissocia em H⁺ e bicarbonato?",
+       "opts": [
+        "Anidrase carbônica",
+        "Acetilcolinesterase",
+        "Renina",
+        "Enzima conversora de angiotensina (ECA)"
+       ],
+       "a": 0,
+       "why": "a anidrase carbônica catalisa CO₂ + H₂O → H₂CO₃, que se dissocia em H⁺ + HCO₃⁻; o bicarbonato sai para o plasma."
+      },
+      {
+       "q": "Nos capilares dos tecidos, a hemoglobina libera O₂ porque:",
+       "opts": [
+        "A PO₂ nos tecidos é maior que no sangue",
+        "A hemoglobina é destruída nos tecidos",
+        "A PO₂ nos tecidos é baixa, o que faz o O₂ se soltar da hemoglobina e difundir para as células",
+        "O O₂ é bombeado com ATP para fora das hemácias"
+       ],
+       "a": 2,
+       "why": "PO₂ alta (pulmão) favorece a ligação; PO₂ baixa (tecidos, que consomem O₂) favorece a liberação."
+      }
+     ],
+     "title": "Trocas gasosas e transporte de gases"
+    },
+    {
+     "id": "r3",
+     "blocks": [
+      {
+       "img": "img/r3-1.svg",
+       "title": "Centro respiratório",
+       "texto": "A regulação da respiração é um mecanismo de **homeostase** muito preciso, que mantém a **PO₂ e a PCO₂ arteriais** em faixas estreitas. Envolve 3 pontos: **centro respiratório**, **quimiorreceptores** e **controle voluntário**. O centro respiratório fica no **tronco encefálico (bulbo e ponte)**: gera o ritmo automático e ajusta frequência e profundidade. O córtex permite o controle voluntário por um tempo (prender a respiração, falar, cantar)."
+      },
+      {
+       "img": "img/r3-2.svg",
+       "title": "Quimiorreceptores",
+       "texto": "**Centrais** (no bulbo): sensíveis ao **CO₂/H⁺** — são o **principal estímulo** da respiração no dia a dia: ↑ CO₂ → ↑ ventilação. **Periféricos** (**corpos carotídeos e aórticos**): respondem principalmente à **queda de O₂** (hipoxemia), mas também ao ↑ CO₂ e à queda do pH. Por isso, depois de prender a respiração, o que obriga a respirar é o acúmulo de CO₂."
+      }
+     ],
+     "tips": [
+      "Quem manda na respiração no dia a dia é o **CO₂** (via H⁺ no bulbo).",
+      "Centrais = **bulbo** (CO₂/H⁺). Periféricos = **carótida e aorta** (O₂ baixo).",
+      "Ritmo automático = **bulbo e ponte**; voluntário = córtex."
+     ],
+     "questions": [
+      {
+       "q": "Ao prender a respiração por muito tempo, surge uma vontade incontrolável de respirar. O principal estímulo responsável é:",
+       "opts": [
+        "A queda da glicemia",
+        "O acúmulo de CO₂ (e H⁺), detectado principalmente pelos quimiorreceptores centrais do bulbo",
+        "O aumento da PO₂ arterial",
+        "A liberação de insulina pelo pâncreas"
+       ],
+       "a": 1,
+       "why": "o CO₂ acumulado aumenta o H⁺ no líquido em volta do bulbo; os quimiorreceptores centrais estimulam o centro respiratório."
+      },
+      {
+       "q": "Onde fica o centro respiratório que gera o ritmo automático da respiração?",
+       "opts": [
+        "No córtex motor",
+        "No cerebelo",
+        "Na medula espinal lombar",
+        "No tronco encefálico (bulbo e ponte)"
+       ],
+       "a": 3,
+       "why": "os neurônios do bulbo e da ponte geram o ritmo e ajustam frequência e profundidade sem precisarmos pensar."
+      },
+      {
+       "q": "Os quimiorreceptores periféricos, localizados nos corpos carotídeos e aórticos, respondem principalmente a:",
+       "opts": [
+        "Queda da PO₂ arterial (hipoxemia)",
+        "Aumento da glicose no sangue",
+        "Estiramento da parede dos vasos, regulando a PA",
+        "Alterações de temperatura da pele"
+       ],
+       "a": 0,
+       "why": "os periféricos são os sensores de O₂ baixo (também respondem a CO₂ e pH). Quem detecta estiramento para a PA são os barorreceptores."
+      },
+      {
+       "q": "Sobre a regulação da ventilação, assinale a alternativa correta.",
+       "opts": [
+        "A respiração é controlada apenas de forma voluntária pelo córtex",
+        "Os quimiorreceptores centrais respondem principalmente à queda de O₂",
+        "A regulação mantém PO₂ e PCO₂ arteriais em faixas estreitas, integrando centro respiratório, quimiorreceptores e controle voluntário",
+        "A ventilação diminui quando o CO₂ arterial aumenta"
+       ],
+       "a": 2,
+       "why": "o controle é centralizado no sistema nervoso e envolve três pontos: centro respiratório, quimiorreceptores e controle voluntário. ↑ CO₂ aumenta a ventilação."
+      },
+      {
+       "q": "Durante uma crise de ansiedade, uma pessoa hiperventila (respira rápido e fundo). O que acontece com o CO₂ arterial?",
+       "opts": [
+        "Aumenta, e o sangue fica mais ácido",
+        "Não se altera",
+        "Vira bicarbonato e é eliminado imediatamente pela urina",
+        "Diminui, pois mais CO₂ é eliminado pelos pulmões, e o pH sanguíneo tende a subir"
+       ],
+       "a": 3,
+       "why": "ventilar demais “lava” o CO₂; com menos CO₂ forma-se menos H⁺ e o sangue tende à alcalose."
+      }
+     ],
+     "title": "Regulação da ventilação"
+    }
+   ]
+  },
+  {
+   "slug": "aula07",
+   "short": "Aula 07",
+   "kicker": "Aula 07",
+   "title": "Sistema endócrino",
+   "icon": "🧪",
+   "color": "#FBE3A0",
+   "description": "Como os hormônios agem, o controle da glicemia pela insulina e pelo glucagon, o diabetes mellitus e os principais hipoglicemiantes.",
+   "topics": [
+    {
+     "id": "t17",
+     "blocks": [
+      {
+       "img": "img/t17-1.svg",
+       "title": "Como funciona",
+       "texto": "As **glândulas endócrinas** não têm ducto: liberam **hormônios no sangue**, que chegam ao corpo todo, mas só agem nas **células-alvo** que têm **receptor específico** (sem receptor, sem efeito). As **exócrinas** liberam a secreção por **ductos** (ex.: sudoríparas, salivares). O pâncreas é misto: exócrino (enzimas digestivas) e endócrino (ilhotas)."
+      },
+      {
+       "img": "img/t17-2.svg",
+       "title": "Eixo hipotálamo-hipófise",
+       "texto": "O **hipotálamo** é a ponte entre o sistema nervoso e o endócrino: comanda a **hipófise**, que estimula a glândula-alvo. O hormônio final **inibe** o hipotálamo e a hipófise (**feedback negativo**). O hipotálamo também age pelo sistema autônomo: o **parassimpático** estimula a insulina no início da refeição; o **simpático** (estresse, exercício, hipoglicemia) favorece o glucagon e inibe a insulina."
+      }
+     ],
+     "tips": [
+      "**Endo** = dentro (sangue). **Exo** = fora (ducto).",
+      "Sem receptor, sem efeito.",
+      "Hipotálamo → hipófise → glândula → hormônio que freia o eixo."
+     ],
+     "questions": [
+      {
+       "q": "O sistema endócrino ajuda a regular funções como crescimento, metabolismo e glicemia por meio de mensageiros químicos. Sobre o funcionamento do sistema endócrino, assinale a alternativa correta.",
+       "opts": [
+        "O sistema endócrino funciona apenas na infância e deixa de atuar na vida adulta.",
+        "As glândulas endócrinas liberam hormônios por ductos diretamente na superfície externa do corpo.",
+        "As glândulas endócrinas liberam hormônios no sangue, que atuam em células-alvo com receptores específicos.",
+        "Todos os hormônios causam exatamente o mesmo efeito em qualquer célula do corpo.",
+        "Os hormônios atuam apenas no cérebro, transmitindo impulsos elétricos entre os neurônios."
+       ],
+       "a": 2,
+       "why": "endócrino = hormônio no sangue + receptor específico na célula-alvo. Ductos são das glândulas exócrinas.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Glândulas que liberam suas secreções por ductos, como as sudoríparas e as salivares, são classificadas como:",
+       "opts": [
+        "Endócrinas",
+        "Neuro-hormonais",
+        "Exócrinas",
+        "Hipofisárias"
+       ],
+       "a": 2,
+       "why": "exócrina = secreção por ducto. Endócrina = secreção direto no sangue."
+      },
+      {
+       "q": "Qual estrutura faz a ponte entre o sistema nervoso e o sistema endócrino?",
+       "opts": [
+        "Baço",
+        "Pâncreas exócrino",
+        "Medula óssea",
+        "Hipotálamo"
+       ],
+       "a": 3,
+       "why": "o hipotálamo comanda a hipófise e também influencia glândulas como o pâncreas pelo sistema nervoso autônomo."
+      },
+      {
+       "q": "Nos eixos hormonais (hipotálamo → hipófise → glândula-alvo), quando o hormônio final está alto no sangue, ocorre:",
+       "opts": [
+        "Inibição do hipotálamo e da hipófise (feedback negativo), reduzindo a produção",
+        "Estímulo ainda maior do eixo (feedback positivo)",
+        "Destruição da glândula-alvo",
+        "Nenhuma alteração, pois o eixo não é regulado"
+       ],
+       "a": 0,
+       "why": "o próprio hormônio final freia o eixo: é o feedback negativo que mantém os níveis hormonais estáveis."
+      },
+      {
+       "q": "Durante uma situação de estresse ou exercício intenso, o sistema nervoso simpático atua sobre o pâncreas e:",
+       "opts": [
+        "Estimula a insulina e inibe o glucagon",
+        "Favorece a liberação de glucagon e inibe a secreção de insulina",
+        "Bloqueia tanto a insulina quanto o glucagon",
+        "Estimula apenas a produção de enzimas digestivas"
+       ],
+       "a": 1,
+       "why": "no estresse o corpo precisa de glicose disponível: o simpático aumenta o glucagon e reduz a insulina. O parassimpático faz o contrário no início da refeição."
+      }
+     ],
+     "title": "Sistema endócrino"
+    },
+    {
+     "id": "t18",
+     "blocks": [
+      {
+       "img": "img/t18-1.svg",
+       "title": "Insulina",
+       "texto": "A **insulina** é produzida pelas **células β** das ilhotas. Após a refeição, a glicose sobe e as **incretinas** intestinais (**GLP-1** e **GIP**) reforçam a liberação de insulina. Ela leva o **GLUT4** à membrana do **músculo e do tecido adiposo** (a glicose entra), estimula o fígado a guardar glicose como **glicogênio** e **↓ a glicemia**. As células δ produzem **somatostatina**."
+      },
+      {
+       "img": "img/t18-2.svg",
+       "title": "Glucagon",
+       "texto": "O **glucagon** é produzido pelas **células α**. No **jejum** (glicose baixa) estimula o fígado a **quebrar o glicogênio** (glicogenólise) e liberar glicose: **↑ glicemia**. É o par oposto da insulina."
+      },
+      {
+       "img": "img/t18-3.svg",
+       "title": "Diabetes",
+       "texto": "**Diabetes mellitus** é uma doença metabólica crônica com **hiperglicemia**, por defeito na **secreção** e/ou na **ação** da insulina. **DM1**: deficiência de insulina (autoimune). **DM2**: **resistência à insulina** (genética + obesidade, sedentarismo, alimentação), com deficiência relativa ao longo do tempo. A hiperglicemia crônica causa **glicação** de proteínas: anticorpos perdem função, nervos (**neuropatia**) e endotélio são lesados, e no rim surgem hipertensão glomerular, **proteinúria** e perda de néfrons (**nefropatia diabética**)."
+      },
+      {
+       "img": "img/t18-4.svg",
+       "title": "Hipoglicemiantes",
+       "texto": "Além da mudança de estilo de vida: **sensibilizadores** — metformina e pioglitazona (↑ sensibilidade à insulina, ↓ glicose do fígado); **secretagogos** — sulfonilureias (glibenclamida, glimepirida, gliclazida) e glinidas ligam-se ao **SUR-1**, fecham o canal de K⁺, a célula β despolariza, entra Ca²⁺ e sai insulina; **incretinomiméticos** — análogos de GLP-1 (liraglutida), GLP-1/GIP (tirzepatida) e inibidores da DPP-4 (gliptinas); **inibidores da α-glicosidase** (acarbose) retardam a absorção de carboidratos; **inibidores de SGLT2** (dapagliflozina, empagliflozina) fazem a glicose filtrada sair na **urina**."
+      }
+     ],
+     "tips": [
+      "“**Beta Baixa, Alfa Aumenta**” (β = insulina ↓ glicemia; α = glucagon ↑).",
+      "Insulina = **chave**; GLUT4 = **porta**.",
+      "SGLT2 bloqueado = glicose na urina (glicosúria proposital).",
+      "Sulfonilureia: SUR-1 → fecha K⁺ → despolariza → Ca²⁺ entra → insulina sai."
+     ],
+     "questions": [
+      {
+       "q": "Após uma refeição rica em carboidratos, a glicose no sangue sobe e o pâncreas libera um hormônio para ajudar a reduzir essa taxa. Sobre os hormônios pancreáticos, assinale a alternativa correta.",
+       "opts": [
+        "A insulina é produzida pelas células alfa do pâncreas e quebra o glicogênio do fígado para subir a glicemia.",
+        "A insulina aumenta a glicemia ao estimular o fígado a liberar glicose e bloquear sua entrada nas células.",
+        "O glucagon é liberado quando a glicose sobe e faz a glicose entrar nos músculos para baixar a glicemia.",
+        "A insulina é produzida pelas células beta pancreáticas e ajuda a reduzir a glicemia ao facilitar a entrada de glicose nas células.",
+        "A insulina e o glucagon têm a mesma função e ambos reduzem a glicose no sangue após comer."
+       ],
+       "a": 3,
+       "why": "células β → insulina → GLUT4 na membrana → glicose entra nas células → glicemia cai. O glucagon (células α) faz o oposto.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Em jejum prolongado, qual hormônio estimula o fígado a quebrar glicogênio e liberar glicose no sangue?",
+       "opts": [
+        "Insulina",
+        "Aldosterona",
+        "Glucagon",
+        "Acetilcolina"
+       ],
+       "a": 2,
+       "why": "glucagon (células α) → glicogenólise hepática → ↑ glicemia."
+      },
+      {
+       "q": "Os inibidores de SGLT2 (ex.: dapagliflozina) reduzem a glicemia porque:",
+       "opts": [
+        "Impedem a reabsorção renal de glicose, que passa a ser eliminada na urina",
+        "Aumentam a absorção intestinal de glicose",
+        "Destroem as células alfa do pâncreas",
+        "Bloqueiam a ação da insulina nos músculos"
+       ],
+       "a": 0,
+       "why": "o SGLT2 reabsorve a glicose filtrada no túbulo. Bloqueado, a glicose sai na urina."
+      },
+      {
+       "q": "Um paciente com DM2 e obesidade apresenta principalmente resistência à insulina. Qual fármaco age aumentando a sensibilidade dos tecidos à insulina?",
+       "opts": [
+        "Acarbose (inibidor da α-glicosidase)",
+        "Glibenclamida (sulfonilureia)",
+        "Dapagliflozina (inibidor de SGLT2)",
+        "Metformina (biguanida)"
+       ],
+       "a": 3,
+       "why": "a metformina é um sensibilizador: aumenta a ação da insulina e reduz a produção de glicose pelo fígado."
+      },
+      {
+       "q": "As sulfonilureias (ex.: glibenclamida) estimulam a secreção de insulina porque:",
+       "opts": [
+        "Bloqueiam a enzima DPP-4 no intestino",
+        "Ligam-se ao receptor SUR-1, fecham canais de K⁺, despolarizam a célula β e permitem a entrada de Ca²⁺, que libera a insulina",
+        "Inibem a maltase intestinal",
+        "Aumentam a eliminação de glicose na urina"
+       ],
+       "a": 1,
+       "why": "é um secretagogo: a despolarização abre canais de Ca²⁺ voltagem-dependentes e o Ca²⁺ dispara a exocitose da insulina."
+      },
+      {
+       "q": "Na nefropatia diabética, a hiperglicemia crônica leva a:",
+       "opts": [
+        "Aumento da seletividade do glomérulo e urina sem proteínas",
+        "Produção de insulina pelos rins",
+        "Hipertensão glomerular, perda da seletividade da filtração, proteinúria e perda de néfrons",
+        "Cura espontânea do diabetes"
+       ],
+       "a": 2,
+       "why": "a glicação e a hipertensão glomerular lesam a barreira de filtração: proteínas passam para a urina e os néfrons vão sendo perdidos."
+      }
+     ],
+     "title": "Pâncreas, insulina e diabetes"
+    }
+   ]
+  },
+  {
+   "slug": "rins",
+   "short": "Rins",
+   "kicker": "Complementar",
+   "title": "Rins",
+   "icon": "💧",
+   "color": "#BFE8D3",
+   "description": "Conteúdo complementar: o néfron, os três processos de formação da urina e as funções dos rins no equilíbrio do corpo.",
+   "topics": [
+    {
+     "id": "t15",
+     "blocks": [
+      {
+       "img": "img/t15-1.svg",
+       "title": "Néfron",
+       "texto": "O **néfron** é a **unidade funcional** do rim. Tem o **corpúsculo renal** — **glomérulo** (novelo de capilares) + **cápsula de Bowman** —, onde o sangue é filtrado, e os **túbulos** (proximal, alça de Henle, distal e coletor), onde o filtrado é modificado até virar urina. Ureter transporta e bexiga armazena: eles não filtram."
+      },
+      {
+       "img": "img/t15-2.svg",
+       "title": "Três processos",
+       "texto": "**Filtração**: sangue → cápsula de Bowman (passam água e pequenos solutos; células e proteínas grandes ficam). **Reabsorção**: túbulo → sangue (recupera glicose, aminoácidos, Na⁺ e água). **Secreção**: sangue → túbulo (H⁺, K⁺, fármacos). O que sobra é excretado na urina."
+      },
+      {
+       "img": "img/t15-3.svg",
+       "title": "Funções",
+       "texto": "Os rins regulam **água e eletrólitos** (Na⁺, K⁺), ajudam no **pH** (eliminam H⁺ e recuperam HCO₃⁻), eliminam **resíduos** (ureia, creatinina, fármacos), controlam a **pressão arterial** (renina/SRAA e natriurese de pressão) e produzem **eritropoetina**, que estimula a medula óssea a formar hemácias."
+      }
+     ],
+     "tips": [
+      "“**FRS**”: Filtra, Reabsorve, Secreta.",
+      "Glicose na urina (**glicosúria**) = o túbulo não deu conta de reabsorver (ex.: diabetes).",
+      "Rim doente → menos eritropoetina → anemia."
+     ],
+     "questions": [
+      {
+       "q": "Os rins filtram o sangue e processam o líquido filtrado até formar a urina por meio de estruturas microscópicas. Qual estrutura é considerada a unidade funcional dos rins?",
+       "opts": [
+        "O néfron, responsável pela filtração, reabsorção e secreção que levam à formação da urina.",
+        "A pelve renal, que produz hormônios para controlar diretamente a filtração.",
+        "O cálice renal, que absorve nutrientes do sangue antes da formação da urina.",
+        "O ureter, que leva a urina do rim até a bexiga urinária.",
+        "A bexiga urinária, que filtra o sangue e elimina substâncias tóxicas."
+       ],
+       "a": 0,
+       "why": "néfron = glomérulo + cápsula de Bowman + túbulos. Ureter transporta e bexiga armazena; nenhum dos dois filtra.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Os rins realizam funções importantes para manter o equilíbrio do organismo além da formação da urina. Sobre as funções dos rins, assinale a alternativa correta.",
+       "opts": [
+        "A principal função dos rins é produzir enzimas digestivas para absorver alimentos no intestino.",
+        "Os rins armazenam bile e metabolizam todos os hormônios do corpo.",
+        "A função renal principal é produzir hemácias, sem eliminar substâncias do sangue.",
+        "Os rins regulam água e eletrólitos, ajudam no controle do pH, eliminam resíduos e participam do controle da pressão arterial.",
+        "Os rins servem apenas para formar urina, sem participar do controle de eletrólitos ou da pressão arterial."
+       ],
+       "a": 3,
+       "why": "o rim regula volume, eletrólitos, pH e PA (renina), elimina resíduos e produz eritropoetina (mas não produz hemácias diretamente).",
+       "fonte": "prova"
+      },
+      {
+       "q": "O retorno da glicose filtrada, do túbulo renal de volta para o sangue, é chamado de:",
+       "opts": [
+        "Filtração",
+        "Secreção",
+        "Reabsorção",
+        "Excreção"
+       ],
+       "a": 2,
+       "why": "reabsorção = do túbulo para o sangue. Secreção é o caminho inverso (sangue → túbulo)."
+      },
+      {
+       "q": "Um paciente com doença renal crônica desenvolve anemia. Qual função renal comprometida ajuda a explicar isso?",
+       "opts": [
+        "Produção de renina",
+        "Reabsorção de glicose",
+        "Secreção de H⁺",
+        "Produção de eritropoetina, que estimula a formação de hemácias na medula óssea"
+       ],
+       "a": 3,
+       "why": "com menos néfrons funcionando, cai a produção de eritropoetina e a medula forma menos hemácias."
+      },
+      {
+       "q": "A presença de grande quantidade de proteína na urina (proteinúria) sugere lesão principalmente em qual parte do néfron?",
+       "opts": [
+        "Ureter",
+        "Glomérulo, cuja barreira de filtração normalmente impede a passagem de proteínas grandes",
+        "Bexiga",
+        "Pelve renal"
+       ],
+       "a": 1,
+       "why": "o glomérulo filtra água e pequenos solutos, mas retém proteínas grandes. Se a barreira é lesada (ex.: nefropatia diabética), as proteínas aparecem na urina."
+      }
+     ],
+     "title": "Rins e néfron"
+    }
+   ]
+  }
+ ]
+}

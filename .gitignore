@@ -1,0 +1,6 @@
+# dependências do compilador do Tailwind
+.tw/node_modules/
+# arquivos de rascunho
+aula-exemplo.html
+README-template.md
+__pycache__/

@@ -1,0 +1,515 @@
+{
+ "note": "Manifesto compartilhado. Agente de conteúdo usa topic ids e caminhos de imagem; agente de imagens cria cada arquivo em site/<img>.",
+ "aulas": [
+  {
+   "slug": "aula01",
+   "title": "Aula 01 · Membrana e bioeletricidade",
+   "topics": [
+    {
+     "id": "t01",
+     "title": "Homeostase e líquidos do corpo",
+     "images": [
+      {
+       "img": "img/t01-1.svg",
+       "title": "Homeostase",
+       "conteudo": "É a manutenção do meio interno relativamente estável. O corpo usa sensores, um centro de controle e efetores para corrigir desvios."
+      },
+      {
+       "img": "img/t01-2.svg",
+       "title": "Líquidos corporais",
+       "conteudo": "LIC (dentro das células) ≈ 2/3 da água. LEC (plasma + intersticial) ≈ 1/3. Dentro predomina K⁺; fora predominam Na⁺ e Cl⁻."
+      }
+     ]
+    },
+    {
+     "id": "t02",
+     "title": "Membrana e transporte passivo",
+     "images": [
+      {
+       "img": "img/t02-1.svg",
+       "title": "Estrutura",
+       "conteudo": "Bicamada de fosfolipídios: cabeça hidrofílica (para fora) e cauda hidrofóbica (para dentro). Proteínas funcionam como canais e carreadores."
+      },
+      {
+       "img": "img/t02-2.svg",
+       "title": "Difusão simples",
+       "conteudo": "Moléculas pequenas e apolares (O₂, CO₂) passam direto pela bicamada, a favor do gradiente, sem ATP."
+      },
+      {
+       "img": "img/t02-3.svg",
+       "title": "Difusão facilitada",
+       "conteudo": "A favor do gradiente, sem ATP, mas precisa de canal ou carreador (ex.: glicose via GLUT)."
+      },
+      {
+       "img": "img/t02-4.svg",
+       "title": "Osmose",
+       "conteudo": "Movimento de água através da membrana em direção ao meio mais concentrado em soluto."
+      }
+     ]
+    },
+    {
+     "id": "t03",
+     "title": "Transporte ativo e bomba Na⁺/K⁺",
+     "images": [
+      {
+       "img": "img/t03-1.svg",
+       "title": "Transporte ativo",
+       "conteudo": "Move substâncias contra o gradiente de concentração, com gasto de ATP."
+      },
+      {
+       "img": "img/t03-2.svg",
+       "title": "Bomba Na⁺/K⁺-ATPase",
+       "conteudo": "1 ATP: 3 Na⁺ saem e 2 K⁺ entram. Mantém K⁺ alto dentro e Na⁺ alto fora, e deixa o interior negativo."
+      },
+      {
+       "img": "img/t03-3.svg",
+       "title": "Transporte em grande escala",
+       "conteudo": "Endocitose: a célula engole e forma vesícula. Exocitose: a vesícula se funde à membrana e libera o conteúdo."
+      }
+     ]
+    },
+    {
+     "id": "t04",
+     "title": "Potencial de ação",
+     "images": [
+      {
+       "img": "img/t04-1.svg",
+       "title": "Repouso",
+       "conteudo": "Interior negativo (~−70 mV), mantido pelos gradientes de Na⁺ e K⁺ e pela bomba Na⁺/K⁺."
+      },
+      {
+       "img": "img/t04-2.svg",
+       "title": "Despolarização",
+       "conteudo": "Estímulo atinge o limiar, canais de Na⁺ voltagem-dependentes abrem, Na⁺ entra e o interior fica positivo."
+      },
+      {
+       "img": "img/t04-3.svg",
+       "title": "Repolarização",
+       "conteudo": "Canais de Na⁺ fecham, canais de K⁺ abrem, K⁺ sai e o interior volta a ficar negativo."
+      },
+      {
+       "img": "img/t04-4.svg",
+       "title": "Hiperpolarização",
+       "conteudo": "Os canais de K⁺ demoram a fechar e a membrana fica mais negativa que o repouso por um instante."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "aula02",
+   "title": "Aula 02 · Sistema nervoso",
+   "topics": [
+    {
+     "id": "t05",
+     "title": "Neurônio e funções do SNC",
+     "images": [
+      {
+       "img": "img/t05-1.svg",
+       "title": "Funções do SNC",
+       "conteudo": "Receptora (captar estímulos), integrativa (processar e decidir) e efetora (músculos e glândulas respondem)."
+      },
+      {
+       "img": "img/t05-2.svg",
+       "title": "Neurônio",
+       "conteudo": "Dendritos recebem, corpo celular integra, axônio conduz o potencial de ação, terminal transmite para a próxima célula."
+      }
+     ]
+    },
+    {
+     "id": "t06",
+     "title": "Sinapses",
+     "images": [
+      {
+       "img": "img/t06-1.svg",
+       "title": "Sinapse elétrica",
+       "conteudo": "Junções gap ligam o citoplasma das células. Íons passam direto. Muito rápida (ex.: músculo cardíaco)."
+      },
+      {
+       "img": "img/t06-2.svg",
+       "title": "Sinapse química",
+       "conteudo": "Potencial de ação chega ao terminal, canais de Ca²⁺ abrem, Ca²⁺ entra, vesículas liberam o neurotransmissor por exocitose na fenda."
+      },
+      {
+       "img": "img/t06-3.svg",
+       "title": "Receptores",
+       "conteudo": "Ionotrópicos: são canais iônicos, resposta rápida. Metabotrópicos: proteína G e segundos mensageiros, resposta lenta e duradoura."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "aula03",
+   "title": "Aula 03 · Músculo",
+   "topics": [
+    {
+     "id": "t07",
+     "title": "Tipos de tecido muscular",
+     "images": [
+      {
+       "img": "img/t07-1.svg",
+       "title": "Esquelético",
+       "conteudo": "Estriado, voluntário, fibras longas e multinucleadas (núcleos na periferia). Move o esqueleto."
+      },
+      {
+       "img": "img/t07-2.svg",
+       "title": "Cardíaco",
+       "conteudo": "Estriado, involuntário, discos intercalados com junções gap, 1–2 núcleos centrais."
+      },
+      {
+       "img": "img/t07-3.svg",
+       "title": "Liso",
+       "conteudo": "Sem estrias, involuntário, contração lenta. Vísceras e vasos sanguíneos."
+      }
+     ]
+    },
+    {
+     "id": "t08",
+     "title": "Junção neuromuscular",
+     "images": [
+      {
+       "img": "img/t08-1.svg",
+       "title": "Passo a passo",
+       "conteudo": "Potencial de ação chega ao terminal → Ca²⁺ entra → vesículas liberam acetilcolina → ACh liga-se a receptores nicotínicos → Na⁺ entra → fibra despolariza."
+      },
+      {
+       "img": "img/t08-2.svg",
+       "title": "Fim do sinal",
+       "conteudo": "A acetilcolinesterase degrada a ACh na fenda e o músculo pode relaxar."
+      },
+      {
+       "img": "img/t08-3.svg",
+       "title": "Clínica",
+       "conteudo": "Toxina botulínica bloqueia a liberação de ACh. Miastenia grave: anticorpos contra os receptores, causando fraqueza."
+      }
+     ]
+    },
+    {
+     "id": "t09",
+     "title": "Contração muscular: sarcômero",
+     "images": [
+      {
+       "img": "img/t09-1.svg",
+       "title": "Organização",
+       "conteudo": "Músculo → fascículo → fibra → miofibrila → sarcômero (entre duas linhas Z)."
+      },
+      {
+       "img": "img/t09-2.svg",
+       "title": "Filamentos",
+       "conteudo": "Actina (fina, presa às linhas Z, com troponina e tropomiosina) e miosina (grossa, central, com cabeças)."
+      },
+      {
+       "img": "img/t09-3.svg",
+       "title": "Contração",
+       "conteudo": "Ca²⁺ sai do retículo sarcoplasmático → liga-se à troponina → sítios da actina expostos → miosina puxa com ATP → sarcômero encurta."
+      },
+      {
+       "img": "img/t09-4.svg",
+       "title": "Relaxamento",
+       "conteudo": "Ca²⁺ volta ao retículo (bomba com ATP), a tropomiosina cobre a actina."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "aula04",
+   "title": "Aula 04 · Coração",
+   "topics": [
+    {
+     "id": "t10",
+     "title": "Coração e caminho do sangue",
+     "images": [
+      {
+       "img": "img/t10-1.svg",
+       "title": "Anatomia",
+       "conteudo": "4 cavidades (AD, VD, AE, VE) e valvas que impedem o refluxo."
+      },
+      {
+       "img": "img/t10-2.svg",
+       "title": "Pequena circulação",
+       "conteudo": "Veias cavas → AD → VD → artéria pulmonar → pulmões (troca gasosa)."
+      },
+      {
+       "img": "img/t10-3.svg",
+       "title": "Grande circulação",
+       "conteudo": "Veias pulmonares → AE → VE → aorta → corpo."
+      }
+     ]
+    },
+    {
+     "id": "t11",
+     "title": "Elétrica do coração e ECG",
+     "images": [
+      {
+       "img": "img/t11-1.svg",
+       "title": "Sistema de condução",
+       "conteudo": "Nó SA (marcapasso) → átrios → nó AV (atraso) → feixe de His → fibras de Purkinje → ventrículos."
+      },
+      {
+       "img": "img/t11-2.svg",
+       "title": "ECG",
+       "conteudo": "Onda P: despolarização atrial. QRS: despolarização ventricular. Onda T: repolarização ventricular."
+      },
+      {
+       "img": "img/t11-3.svg",
+       "title": "Clínica",
+       "conteudo": "Fibrilação: células sem coordenação, sem bombeamento eficaz. Tratamento: desfibrilação."
+      }
+     ]
+    },
+    {
+     "id": "t12",
+     "title": "Ciclo cardíaco: sístole e diástole",
+     "images": [
+      {
+       "img": "img/t12-1.svg",
+       "title": "Diástole",
+       "conteudo": "Relaxamento. Valvas AV abertas, cavidades enchem."
+      },
+      {
+       "img": "img/t12-2.svg",
+       "title": "Sístole",
+       "conteudo": "Contração. Valvas AV fecham, semilunares abrem, sangue ejetado para aorta e artéria pulmonar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "aula05",
+   "title": "Aula 05 · Hemodinâmica e PA",
+   "topics": [
+    {
+     "id": "t13",
+     "title": "Hemodinâmica: fluxo, resistência e vasos",
+     "images": [
+      {
+       "img": "img/t13-1.svg",
+       "title": "Gradiente de pressão",
+       "conteudo": "O sangue flui da maior para a menor pressão. Fluxo = ΔP ÷ Resistência."
+      },
+      {
+       "img": "img/t13-2.svg",
+       "title": "Resistência",
+       "conteudo": "Aumenta com o comprimento e a viscosidade, e diminui muito quando o raio aumenta. O raio é o fator mais importante."
+      },
+      {
+       "img": "img/t13-3.svg",
+       "title": "Vasoconstrição × vasodilatação",
+       "conteudo": "Constrição: ↓ raio, ↑ resistência, ↓ fluxo. Dilatação: ↑ raio, ↓ resistência, ↑ fluxo."
+      },
+      {
+       "img": "img/t13-4.svg",
+       "title": "Capilares",
+       "conteudo": "Uma camada de endotélio. Trocas de O₂, CO₂, nutrientes e resíduos entre sangue e tecidos."
+      }
+     ]
+    },
+    {
+     "id": "t14",
+     "title": "Pressão arterial e sua regulação",
+     "images": [
+      {
+       "img": "img/t14-1.svg",
+       "title": "Sistólica × diastólica",
+       "conteudo": "Sistólica: pico de pressão na contração ventricular. Diastólica: menor pressão no relaxamento. Medida pelo método auscultatório (sons de Korotkoff)."
+      },
+      {
+       "img": "img/t14-2.svg",
+       "title": "Fórmula",
+       "conteudo": "PA = DC × RVP. DC = FC × volume sistólico."
+      },
+      {
+       "img": "img/t14-3.svg",
+       "title": "Controle rápido",
+       "conteudo": "Barorreceptores (seio carotídeo e arco aórtico): PA cai → ↑ simpático → ↑ FC e vasoconstrição."
+      },
+      {
+       "img": "img/t14-4.svg",
+       "title": "SRAA",
+       "conteudo": "Renina → angiotensina I → (ECA) angiotensina II → vasoconstrição + aldosterona → reabsorção de Na⁺ e água → ↑ volume → ↑ PA."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "aula06",
+   "title": "Aula 06 · Sistema respiratório",
+   "topics": [
+    {
+     "id": "r1",
+     "title": "Vias aéreas e alvéolos",
+     "images": [
+      {
+       "img": "img/r1-1.svg",
+       "title": "Trato respiratório superior",
+       "conteudo": "Cavidade nasal (epitélio ciliado, muco, conchas aquecem e umidificam o ar), seios paranasais, faringe e laringe acima das pregas vocais."
+      },
+      {
+       "img": "img/r1-2.svg",
+       "title": "Trato respiratório inferior",
+       "conteudo": "Traqueia (anéis de cartilagem em C), brônquios principais → secundários (3 à direita, 2 à esquerda) → terciários → bronquíolos (sem cartilagem, músculo liso)."
+      },
+      {
+       "img": "img/r1-3.svg",
+       "title": "Alvéolos",
+       "conteudo": "Sacos de parede finíssima envoltos por capilares: unidade funcional da troca gasosa."
+      }
+     ]
+    },
+    {
+     "id": "r2",
+     "title": "Músculos e mecânica da ventilação",
+     "images": [
+      {
+       "img": "img/r2-1.svg",
+       "title": "Diafragma",
+       "conteudo": "Músculo em cúpula. Na inspiração contrai e desce, aumenta o volume do tórax e o ar entra. Na expiração tranquila relaxa (processo passivo)."
+      },
+      {
+       "img": "img/r2-2.svg",
+       "title": "Músculos acessórios",
+       "conteudo": "Inspiração forçada: esternocleidomastoideo, escalenos, intercostais externos elevam as costelas. Expiração forçada: intercostais internos e abdominais."
+      },
+      {
+       "img": "img/r2-3.svg",
+       "title": "Pressões na ventilação",
+       "conteudo": "Volume do tórax ↑ → pressão alveolar ↓ (menor que a atmosférica) → ar entra. Volume ↓ → pressão ↑ → ar sai."
+      }
+     ]
+    },
+    {
+     "id": "r4",
+     "title": "Princípios físicos da troca de gases",
+     "images": [
+      {
+       "img": "img/r4-1.svg",
+       "title": "Difusão",
+       "conteudo": "Movimento de moléculas da área de maior pressão parcial para a de menor, sem gasto de energia."
+      },
+      {
+       "img": "img/r4-2.svg",
+       "title": "Pressões parciais (Lei de Dalton)",
+       "conteudo": "A pressão total do ar é a soma das pressões de cada gás. Cada gás difunde segundo a sua própria pressão parcial (PO₂, PCO₂)."
+      }
+     ]
+    },
+    {
+     "id": "t16",
+     "title": "Trocas gasosas e transporte de gases",
+     "images": [
+      {
+       "img": "img/t16-1.svg",
+       "title": "Hematose",
+       "conteudo": "O₂: alvéolo → sangue. CO₂: sangue → alvéolo. Difusão simples a favor das pressões parciais, sem ATP, contínua."
+      },
+      {
+       "img": "img/t16-2.svg",
+       "title": "Transporte de O₂",
+       "conteudo": "~98% ligado à hemoglobina (oxi-hemoglobina), ~2% dissolvido no plasma."
+      },
+      {
+       "img": "img/t16-3.svg",
+       "title": "Transporte de CO₂",
+       "conteudo": "~70% como bicarbonato (anidrase carbônica na hemácia), ~20–23% ligado à hemoglobina (carbaminoemoglobina), ~7–10% dissolvido."
+      }
+     ]
+    },
+    {
+     "id": "r3",
+     "title": "Regulação da ventilação",
+     "images": [
+      {
+       "img": "img/r3-1.svg",
+       "title": "Centro respiratório",
+       "conteudo": "Neurônios no bulbo e na ponte geram o ritmo da respiração e ajustam frequência e profundidade."
+      },
+      {
+       "img": "img/r3-2.svg",
+       "title": "Quimiorreceptores",
+       "conteudo": "Centrais (bulbo) respondem ao CO₂/H⁺ — principal estímulo. Periféricos (corpos carotídeos e aórticos) respondem principalmente à queda de O₂."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "aula07",
+   "title": "Aula 07 · Sistema endócrino",
+   "topics": [
+    {
+     "id": "t17",
+     "title": "Sistema endócrino",
+     "images": [
+      {
+       "img": "img/t17-1.svg",
+       "title": "Como funciona",
+       "conteudo": "Glândula endócrina libera hormônio no sangue → hormônio chega a todo o corpo → age só nas células-alvo com receptor."
+      },
+      {
+       "img": "img/t17-2.svg",
+       "title": "Eixo hipotálamo-hipófise",
+       "conteudo": "Hipotálamo → hipófise → glândula-alvo → hormônio. O hormônio final inibe o eixo (feedback negativo)."
+      }
+     ]
+    },
+    {
+     "id": "t18",
+     "title": "Pâncreas, insulina e diabetes",
+     "images": [
+      {
+       "img": "img/t18-1.svg",
+       "title": "Insulina",
+       "conteudo": "Produzida pelas células β. Após refeição, leva GLUT4 à membrana; glicose entra em músculo e tecido adiposo; ↓ glicemia."
+      },
+      {
+       "img": "img/t18-2.svg",
+       "title": "Glucagon",
+       "conteudo": "Produzido pelas células α. No jejum, estimula o fígado a quebrar glicogênio; ↑ glicemia."
+      },
+      {
+       "img": "img/t18-3.svg",
+       "title": "Diabetes",
+       "conteudo": "DM1: deficiência de insulina (autoimune). DM2: resistência à insulina. Hiperglicemia crônica causa glicação e lesão de nervos, rins (nefropatia) e vasos."
+      },
+      {
+       "img": "img/t18-4.svg",
+       "title": "Hipoglicemiantes",
+       "conteudo": "Secretagogos (sulfonilureias, SUR-1), incretinomiméticos (GLP-1), sensibilizadores (metformina), inibidores de SGLT2, inibidores da α-glicosidase."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "rins",
+   "title": "Rins",
+   "topics": [
+    {
+     "id": "t15",
+     "title": "Rins e néfron",
+     "images": [
+      {
+       "img": "img/t15-1.svg",
+       "title": "Néfron",
+       "conteudo": "Glomérulo + cápsula de Bowman (filtração) e túbulos (reabsorção e secreção)."
+      },
+      {
+       "img": "img/t15-2.svg",
+       "title": "Três processos",
+       "conteudo": "Filtração: sangue → cápsula. Reabsorção: túbulo → sangue. Secreção: sangue → túbulo."
+      },
+      {
+       "img": "img/t15-3.svg",
+       "title": "Funções",
+       "conteudo": "Água e eletrólitos, pH, eliminação de resíduos, pressão arterial (renina), eritropoetina."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
