@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sistema urinário · divando com Jadynha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tw.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen overflow-x-hidden bg-neutral-100 font-sans text-neutral-900 antialiased" data-page="anat-urinario">
+  <div class="mx-auto max-w-6xl bg-white sm:my-8 sm:rounded-2xl sm:border sm:border-neutral-200">
+
+    <!-- Top bar -->
+    <header class="anim-fade flex items-center justify-between gap-3 border-b border-neutral-200 px-5 py-4 sm:px-8">
+      <div class="flex min-w-0 items-center gap-3">
+        <a href="index.html#anatomia" aria-label="Voltar para o início" class="-ml-2 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-neutral-700 transition hover:bg-neutral-100 active:bg-neutral-200">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5"><path d="M15 18l-6-6 6-6"/></svg>
+        </a>
+        <a href="index.html" class="truncate text-xl font-bold tracking-tight">divando com Jadynha</a>
+      </div>
+      <span class="hidden shrink-0 rounded-full bg-rose-50 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-rose-600 sm:inline-block">Anatomia · prova prática</span>
+    </header>
+
+    <main class="px-5 pb-16 pt-6 sm:px-8">
+      <!-- Breadcrumb -->
+      <nav class="anim-up mb-4 text-xs text-neutral-500" style="--d:60ms" aria-label="breadcrumb">
+        <a href="index.html" class="hover:text-neutral-900">Início</a>
+        <span class="mx-1.5 text-neutral-300">/</span>
+        <a href="index.html#anatomia" class="hover:text-neutral-900">Anatomia</a>
+        <span class="mx-1.5 text-neutral-300">/</span>
+        <span class="text-neutral-400">Urinário</span>
+      </nav>
+
+      <!-- Sistemas (chips) -->
+      <nav class="anim-up no-scrollbar -mx-5 mb-8 overflow-x-auto px-5 sm:-mx-8 sm:px-8" style="--d:100ms" aria-label="Sistemas">
+        <div class="flex w-max gap-2 pb-1">
+          <a href="anat-esqueletico.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>🦴</span>Esquelético</a>
+          <a href="anat-articular.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>🦵</span>Articular</a>
+          <a href="anat-muscular.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>💪</span>Muscular</a>
+          <a href="anat-nervoso.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>🧠</span>Nervoso</a>
+          <a href="anat-cardiovascular.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>🫀</span>Cardiovascular</a>
+          <a href="anat-respiratorio.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>🫁</span>Respiratório</a>
+          <a href="anat-digestorio.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>🍽️</span>Digestório</a>
+          <a href="anat-urinario.html" class="border-neutral-900 bg-neutral-900 text-white flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition" aria-current="page"><span>💧</span>Urinário</a>
+        </div>
+      </nav>
+
+      <!-- Mobile: vídeo → resumo → questões · Desktop: vídeo | questões, resumo embaixo -->
+      <div class="flex flex-col gap-10 lg:grid lg:grid-cols-5">
+
+        <!-- ================= ESQUERDA: vídeo ================= -->
+        <section class="anim-up order-1 min-w-0 lg:order-none lg:col-span-3" style="--d:140ms">
+          <div class="rounded-2xl bg-neutral-100 p-4 sm:p-6">
+            <div class="mx-auto flex aspect-[9/16] w-full max-w-[45vh] items-center justify-center overflow-hidden rounded-2xl bg-neutral-200">
+              <span class="text-sm font-medium text-neutral-500">Vídeo em produção</span>
+            </div>
+          </div>
+
+          <!-- Capítulos (barra estilo YouTube) -->
+          <div class="mt-5">
+            <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-neutral-400">Capítulos</div>
+            <div class="flex h-1.5 gap-1" id="chapter-bar">
+              <!-- CHAPTER_SEG:START -->
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Rim e néfron" aria-label="Ir para Rim e néfron"></button>
+              <!-- CHAPTER_SEG:END -->
+              <!-- CHAPTER_SEG:START -->
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Vias urinárias" aria-label="Ir para Vias urinárias"></button>
+              <!-- CHAPTER_SEG:END -->
+            </div>
+
+            <ul class="mt-3 divide-y divide-neutral-100 text-sm" id="chapter-list">
+              <!-- CHAPTER:START -->
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
+                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="chapter-title text-neutral-700">Rim e néfron</span>
+              </button></li>
+              <!-- CHAPTER:END -->
+              <!-- CHAPTER:START -->
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
+                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="chapter-title text-neutral-700">Vias urinárias</span>
+              </button></li>
+              <!-- CHAPTER:END -->
+            </ul>
+          </div>
+
+          <div class="reveal mt-8 border-t border-neutral-200 pt-8">
+            <p class="text-xs text-neutral-400">Anatomia · Prova prática · 2 tópicos · vídeo em breve</p>
+            <h1 class="mt-1 text-3xl font-normal leading-tight tracking-tight sm:text-4xl">Sistema urinário</h1>
+            <p class="mt-4 max-w-prose text-sm leading-relaxed text-neutral-600">Rim por fora e por dentro, o néfron e as vias urinárias (ureter, bexiga e uretra). Inclui o que apontar no corte do rim e as diferenças entre uretra masculina e feminina.</p>
+          </div>
+        </section>
+
+        <!-- ================= DIREITA: questões ================= -->
+        <aside class="anim-up order-3 min-w-0 lg:order-none lg:col-span-2" style="--d:240ms">
+          <div id="painel-questoes" class="lg:sticky lg:top-6 lg:max-h-[calc(100vh-3rem)] lg:overflow-y-auto lg:pr-1 lg:pb-2">
+            <div class="mb-4 flex items-baseline justify-between">
+              <h2 class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questões</h2>
+              <span class="text-[11px] text-neutral-400">10 questões</span>
+            </div>
+
+            <div class="space-y-8">
+              <!-- QGROUP:START -->
+              <div class="space-y-4">
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-500">Tópico 01 · <span class="normal-case tracking-normal">Rim e néfron</span></div>
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q1">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 1</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">No corte do rim, as estruturas triangulares e estriadas da medula são as…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Colunas renais</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Pirâmides renais</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Cálices maiores</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Papilas</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> as pirâmides formam a medula; entre elas ficam as colunas renais (córtex).</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q2">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 2</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">A estrutura em funil que recebe os cálices maiores e continua como ureter é a…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Papila</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Cápsula renal</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Pelve renal</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Bexiga</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> a pelve renal fica no seio renal e se estreita para formar o ureter.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q3">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 3</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">O glomérulo fica dentro da…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Alça de Henle</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Papila</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Pelve renal</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Cápsula de Bowman</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> glomérulo + cápsula de Bowman = corpúsculo renal.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q4">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 4</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Qual segmento do néfron forma um U que desce até a medula?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Alça de Henle</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Túbulo proximal</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Túbulo distal</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Glomérulo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> a alça de Henle tem um ramo descendente e um ascendente.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q5">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 5</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Pelo hilo renal passam…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Uretra e ureter</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Artéria renal, veia renal e ureter</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Aorta e cava</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Só o ureter</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o hilo é a porta de entrada e saída do rim.</p>
+                </div>
+                <!-- QUESTION:END -->
+              </div>
+              <!-- QGROUP:END -->
+              <!-- QGROUP:START -->
+              <div class="space-y-4">
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-500">Tópico 02 · <span class="normal-case tracking-normal">Vias urinárias</span></div>
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q6">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 6</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Os tubos que levam a urina dos rins até a bexiga são os…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Uretras</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Ductos coletores</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Ureteres</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Cálices</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> ureteres (2) ligam rins e bexiga; a uretra (1) leva a urina para fora.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q7">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 7</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">O triângulo liso no assoalho da bexiga, entre os óstios dos ureteres e o da uretra, é o…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Hilo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Colo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Piloro</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Trígono vesical</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o trígono vesical é delimitado por 3 óstios.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q8">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 8</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">O esfíncter da uretra que controlamos voluntariamente é o…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Externo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Interno</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Pilórico</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Cárdico</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o externo é de músculo esquelético; o interno é involuntário.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q9">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 9</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Qual afirmação sobre a uretra está correta?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A feminina é mais longa</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A masculina mede cerca de 16 cm e a feminina cerca de 4-5 cm</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>As duas têm o mesmo tamanho</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A uretra liga o rim à bexiga</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> a uretra masculina é bem mais longa; a feminina é curta.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q10">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 10</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Em relação à bexiga vazia, a sínfise púbica fica…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Atrás</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Acima</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>À frente</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Dentro</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> a bexiga fica atrás (posterior) da sínfise púbica.</p>
+                </div>
+                <!-- QUESTION:END -->
+              </div>
+              <!-- QGROUP:END -->
+            </div>
+          </div>
+        </aside>
+
+        <!-- ================= RESUMO (largura total) ================= -->
+        <section class="reveal order-2 min-w-0 border-t border-neutral-200 pt-10 lg:order-none lg:col-span-5 lg:mt-4">
+          <div class="mb-1 text-[11px] font-medium uppercase tracking-wider text-neutral-400">Resumo</div>
+          <h2 class="mb-6 text-2xl font-normal tracking-tight">Resumo do sistema</h2>
+
+          <div class="space-y-2 rounded-2xl bg-neutral-100 p-2 sm:p-3">
+            <!-- TOPIC:START -->
+          <article id="a21" class="reveal scroll-mt-4 rounded-xl bg-white">
+            <header class="px-4 py-4 sm:px-5">
+              <div>
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Tópico 01</div>
+                <h3 class="mt-0.5 text-base font-medium">Rim e néfron</h3>
+              </div>
+            </header>
+            <div class="space-y-6 border-t border-neutral-100 px-4 pb-6 pt-5 sm:px-5">
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a21-1.svg" alt="Corte do rim" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Corte do rim.</strong> O rim tem forma de <strong class="font-semibold text-neutral-900">feijão</strong> (cerca de 11 cm) e é envolvido pela <strong class="font-semibold text-neutral-900">cápsula renal</strong> fibrosa. No corte frontal, de fora para dentro: <strong class="font-semibold text-neutral-900">córtex</strong> (faixa externa, mais clara e granulosa), <strong class="font-semibold text-neutral-900">medula</strong> com as <strong class="font-semibold text-neutral-900">pirâmides renais</strong> (triângulos estriados com a base para fora), separadas pelas <strong class="font-semibold text-neutral-900">colunas renais</strong> (extensões do córtex). A ponta da pirâmide é a <strong class="font-semibold text-neutral-900">papila</strong>, que goteja urina no <strong class="font-semibold text-neutral-900">cálice menor</strong>; vários cálices menores formam os <strong class="font-semibold text-neutral-900">cálices maiores</strong>, que se juntam na <strong class="font-semibold text-neutral-900">pelve renal</strong> (funil) e continuam como <strong class="font-semibold text-neutral-900">ureter</strong>. Pelo <strong class="font-semibold text-neutral-900">hilo</strong> (a reentrância medial) passam a <strong class="font-semibold text-neutral-900">artéria renal</strong>, a <strong class="font-semibold text-neutral-900">veia renal</strong> e o <strong class="font-semibold text-neutral-900">ureter</strong>.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a21-2.svg" alt="Néfron" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Néfron.</strong> O <strong class="font-semibold text-neutral-900">néfron</strong> é a unidade que forma a urina (cerca de <strong class="font-semibold text-neutral-900">1 milhão por rim</strong>). Começa no <strong class="font-semibold text-neutral-900">corpúsculo renal</strong> (no córtex) = <strong class="font-semibold text-neutral-900">glomérulo</strong> (novelo de capilares) + <strong class="font-semibold text-neutral-900">cápsula de Bowman</strong> (cápsula glomerular) que o envolve. Depois: <strong class="font-semibold text-neutral-900">túbulo contorcido proximal</strong> → <strong class="font-semibold text-neutral-900">alça de Henle</strong> (desce até a medula e volta, em U) → <strong class="font-semibold text-neutral-900">túbulo contorcido distal</strong> → <strong class="font-semibold text-neutral-900">ducto coletor</strong> (recebe vários néfrons e desce pela pirâmide até a papila).</p>
+              </div>
+              <!-- BLOCK:END -->
+
+              <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4">
+                <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-amber-700">Macetes</div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Corte do rim de fora para dentro: <strong class="font-semibold">'Cá Com Pi Pa Ca Pe'</strong> = Cápsula, Córtex, Pirâmides, Papila, Cálices, Pelve.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Hilo, de frente para trás: <strong class="font-semibold">VAU</strong> = <strong class="font-semibold">V</strong>eia, <strong class="font-semibold">A</strong>rtéria, <strong class="font-semibold">U</strong>reter.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Néfron: <strong class="font-semibold">G-B-P-H-D-C</strong> = Glomérulo, Bowman, Proximal, Henle, Distal, Coletor ('Gosto de Bolo Pão Hambúrguer Doce e Café').</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Pirâmides = medula (estriadas); colunas = córtex que desce entre elas.</span></li>
+                  <!-- TIP:END -->
+                </ul>
+              </div>
+
+              <div class="rounded-xl border border-teal-200 bg-teal-50/70 p-4">
+                <div class="mb-2 flex items-center gap-1.5 text-[11px] font-medium uppercase tracking-wider text-teal-700">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+                  Como estudar em casa
+                </div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Compre um rim de boi ou de porco no açougue e corte ao meio no sentido do comprimento: identifique córtex, pirâmides, pelve e o hilo com os vasos.</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Use um feijão grande (ou desenhe um) e marque o hilo na parte côncava; amarre dois barbantes vermelho e azul (artéria e veia) e um branco (ureter).</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Faça o néfron com limpador de cachimbo ou canudo dobrado: uma bolinha de lã (glomérulo) dentro de um copinho (Bowman), um trecho enrolado (proximal), um U (Henle), outro enrolado (distal) e um canudo reto (coletor).</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Grave um áudio com o caminho da urina dentro do rim (papila, cálice menor, cálice maior, pelve, ureter) e repita até sair sem pensar.</span></li>
+                </ul>
+              </div>
+
+
+              <div class="idq rounded-xl border border-neutral-200 p-4" data-idq>
+                <div class="mb-4 flex flex-wrap items-start justify-between gap-3">
+                  <div class="min-w-0">
+                    <div class="text-[11px] font-medium uppercase tracking-wider text-violet-600">Teste de identificação</div>
+                    <div class="mt-0.5 text-sm font-medium text-neutral-900">Identifique: estruturas do rim</div>
+                    <p class="mt-1 text-xs text-neutral-500">Diga o nome de cada número em voz alta e toque para conferir.</p>
+                  </div>
+                  <button type="button" class="idq-all shrink-0 rounded-full border border-neutral-300 px-3 py-1.5 text-xs font-medium text-neutral-700 transition hover:border-neutral-900 hover:text-neutral-900">Revelar todos</button>
+                </div>
+                <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                  <button type="button" class="lb-open skel block w-full shrink-0 overflow-hidden rounded-xl border border-neutral-200 bg-white sm:w-[300px] lg:w-[380px]" data-full="img/a21-q.svg" data-cap="Identifique: estruturas do rim" aria-label="Ampliar figura do teste">
+                    <img src="img/a21-q.svg" alt="Figura numerada: Identifique: estruturas do rim" loading="lazy" decoding="async" class="h-auto w-full bg-white" onerror="this.parentNode.classList.remove('skel');this.parentNode.classList.add('img-fallback','aspect-video');this.style.display='none'">
+                  </button>
+                  <ol class="grid min-w-0 flex-1 grid-cols-1 gap-1.5 min-[460px]:grid-cols-2 sm:grid-cols-1 lg:grid-cols-2">
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">1</span><span class="idq-name min-w-0">Córtex renal</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">2</span><span class="idq-name min-w-0">Cápsula renal</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">3</span><span class="idq-name min-w-0">Pirâmide renal (medula)</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">4</span><span class="idq-name min-w-0">Coluna renal</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">5</span><span class="idq-name min-w-0">Papila renal</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">6</span><span class="idq-name min-w-0">Cálice menor</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">7</span><span class="idq-name min-w-0">Cálice maior</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">8</span><span class="idq-name min-w-0">Artéria renal</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">9</span><span class="idq-name min-w-0">Veia renal</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">10</span><span class="idq-name min-w-0">Pelve renal</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">11</span><span class="idq-name min-w-0">Ureter</span></button></li>
+                  </ol>
+                </div>
+                <div class="mt-3 text-right text-[11px] text-neutral-400"><span class="idq-count">0</span>/11 revelados</div>
+              </div>
+            </div>
+          </article>
+          <!-- TOPIC:END -->
+          <!-- TOPIC:START -->
+          <article id="a22" class="reveal scroll-mt-4 rounded-xl bg-white">
+            <header class="px-4 py-4 sm:px-5">
+              <div>
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Tópico 02</div>
+                <h3 class="mt-0.5 text-base font-medium">Vias urinárias</h3>
+              </div>
+            </header>
+            <div class="space-y-6 border-t border-neutral-100 px-4 pb-6 pt-5 sm:px-5">
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a22-1.svg" alt="Do rim à uretra" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Do rim à uretra.</strong> Os <strong class="font-semibold text-neutral-900">rins</strong> ficam na parede posterior do abdome, <strong class="font-semibold text-neutral-900">atrás do peritônio</strong> (retroperitoneais), dos lados da coluna, entre T12 e L3; o <strong class="font-semibold text-neutral-900">direito fica um pouco mais baixo</strong> por causa do fígado. Em cima de cada rim fica a <strong class="font-semibold text-neutral-900">glândula suprarrenal</strong>. Os <strong class="font-semibold text-neutral-900">ureteres</strong> (cerca de 25-30 cm, finos) descem levando a urina por <strong class="font-semibold text-neutral-900">peristaltismo</strong> e gravidade até a <strong class="font-semibold text-neutral-900">bexiga</strong>, que fica na pelve, <strong class="font-semibold text-neutral-900">atrás da sínfise púbica</strong>. A <strong class="font-semibold text-neutral-900">uretra</strong> leva a urina para fora.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a22-2.svg" alt="Bexiga e uretra" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Bexiga e uretra.</strong> A <strong class="font-semibold text-neutral-900">bexiga</strong> é um reservatório muscular (capacidade média de 700-800 mL, menor na mulher por causa do útero). No assoalho interno fica o <strong class="font-semibold text-neutral-900">trígono vesical</strong>, triângulo liso formado pelos <strong class="font-semibold text-neutral-900">2 óstios dos ureteres</strong> e pelo <strong class="font-semibold text-neutral-900">óstio interno da uretra</strong>. Na saída há o <strong class="font-semibold text-neutral-900">esfíncter interno</strong> (<strong class="font-semibold text-neutral-900">involuntário</strong>, músculo liso) e, abaixo, o <strong class="font-semibold text-neutral-900">esfíncter externo</strong> (<strong class="font-semibold text-neutral-900">voluntário</strong>, músculo esquelético, o que você segura). A <strong class="font-semibold text-neutral-900">uretra masculina</strong> é longa (<strong class="font-semibold text-neutral-900">~16 cm</strong>), passa pela próstata e pelo pênis e conduz urina e sêmen; a <strong class="font-semibold text-neutral-900">feminina</strong> é curta (<strong class="font-semibold text-neutral-900">~4-5 cm</strong>), por isso a mulher tem mais infecção urinária.</p>
+              </div>
+              <!-- BLOCK:END -->
+
+              <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4">
+                <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-amber-700">Macetes</div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Caminho: <strong class="font-semibold">Rim → Ureter → Bexiga → Uretra</strong> ('<strong class="font-semibold">U</strong>re<strong class="font-semibold">t</strong>er vem antes, ure<strong class="font-semibold">tra</strong> é a <strong class="font-semibold">tra</strong>seira, a saída').</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="font-semibold">Ureter = 2</strong> (um por rim); <strong class="font-semibold">uretra = 1</strong>.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Trígono = <strong class="font-semibold">3 pontos</strong>: 2 ureteres + 1 uretra.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Esfíncter <strong class="font-semibold">interno = involuntário</strong>; <strong class="font-semibold">externo = voluntário</strong> (o de fora é o que você controla).</span></li>
+                  <!-- TIP:END -->
+                </ul>
+              </div>
+
+              <div class="rounded-xl border border-teal-200 bg-teal-50/70 p-4">
+                <div class="mb-2 flex items-center gap-1.5 text-[11px] font-medium uppercase tracking-wider text-teal-700">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+                  Como estudar em casa
+                </div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Ponha as mãos na cintura com os polegares nas costas, logo abaixo das últimas costelas: ali ficam os rins (direito um pouco mais baixo).</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Encha uma bexiga de festa com água e faça 3 furinhos marcados com caneta formando um triângulo na base (2 ureteres e a uretra): esse é o trígono.</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Monte o sistema com dois feijões (rins), dois barbantes longos (ureteres), uma bexiga de festa (bexiga) e um canudo (uretra); compare um canudo longo (masculina) e um curto (feminina).</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Peça para alguém apontar numa foto do sistema urinário e responda em 5 s: rim, ureter, bexiga, uretra, suprarrenal.</span></li>
+                </ul>
+              </div>
+
+
+              <div class="idq rounded-xl border border-neutral-200 p-4" data-idq>
+                <div class="mb-4 flex flex-wrap items-start justify-between gap-3">
+                  <div class="min-w-0">
+                    <div class="text-[11px] font-medium uppercase tracking-wider text-violet-600">Teste de identificação</div>
+                    <div class="mt-0.5 text-sm font-medium text-neutral-900">Identifique: órgãos do sistema urinário</div>
+                    <p class="mt-1 text-xs text-neutral-500">Diga o nome de cada número em voz alta e toque para conferir.</p>
+                  </div>
+                  <button type="button" class="idq-all shrink-0 rounded-full border border-neutral-300 px-3 py-1.5 text-xs font-medium text-neutral-700 transition hover:border-neutral-900 hover:text-neutral-900">Revelar todos</button>
+                </div>
+                <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                  <button type="button" class="lb-open skel block w-full shrink-0 overflow-hidden rounded-xl border border-neutral-200 bg-white sm:w-[300px] lg:w-[380px]" data-full="img/a22-q.svg" data-cap="Identifique: órgãos do sistema urinário" aria-label="Ampliar figura do teste">
+                    <img src="img/a22-q.svg" alt="Figura numerada: Identifique: órgãos do sistema urinário" loading="lazy" decoding="async" class="h-auto w-full bg-white" onerror="this.parentNode.classList.remove('skel');this.parentNode.classList.add('img-fallback','aspect-video');this.style.display='none'">
+                  </button>
+                  <ol class="grid min-w-0 flex-1 grid-cols-1 gap-1.5 min-[460px]:grid-cols-2 sm:grid-cols-1 lg:grid-cols-2">
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">1</span><span class="idq-name min-w-0">Veia cava inferior</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">2</span><span class="idq-name min-w-0">Glândula suprarrenal</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">3</span><span class="idq-name min-w-0">Rim direito</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">4</span><span class="idq-name min-w-0">Veia renal</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">5</span><span class="idq-name min-w-0">Ureter</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">6</span><span class="idq-name min-w-0">Aorta</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">7</span><span class="idq-name min-w-0">Artéria renal</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">8</span><span class="idq-name min-w-0">Rim esquerdo</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">9</span><span class="idq-name min-w-0">Bexiga urinária</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">10</span><span class="idq-name min-w-0">Uretra</span></button></li>
+                  </ol>
+                </div>
+                <div class="mt-3 text-right text-[11px] text-neutral-400"><span class="idq-count">0</span>/10 revelados</div>
+              </div>
+            </div>
+          </article>
+          <!-- TOPIC:END -->
+          </div>
+        </section>
+      </div>
+
+      <!-- Anterior / próximo sistema -->
+      <nav class="mt-12 flex gap-3 border-t border-neutral-200 pt-8" aria-label="Outros sistemas">
+          <a href="anat-digestorio.html" class="group flex min-w-0 flex-1 flex-col rounded-2xl border border-neutral-200 p-4 transition hover:border-neutral-400 items-start text-left">
+            <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">← Anterior</span>
+            <span class="mt-1 truncate text-sm font-semibold text-neutral-900">🍽️ Sistema digestório</span>
+          </a>
+      </nav>
+      <div class="mt-6 text-center">
+        <a href="index.html#anatomia" class="text-xs font-medium text-neutral-500 hover:text-neutral-900">← Voltar para o início</a>
+      </div>
+    </main>
+  </div>
+
+  <!-- Lightbox (fotos reais e figuras do teste) -->
+  <div id="lb" class="lb" hidden role="dialog" aria-modal="true" aria-label="Imagem ampliada">
+    <div class="lb-top">
+      <span class="lb-hint">toque na imagem para dar zoom</span>
+      <button type="button" class="lb-close" aria-label="Fechar (Esc)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="lb-stage"><img id="lb-img" alt=""></div>
+    <div class="lb-cap"><span id="lb-cap"></span><span id="lb-credit"></span></div>
+  </div>
+
+  <script>
+    // Capítulos: clicar = seek; durante a reprodução, destaca o capítulo atual
+    (function () {
+      var v = document.getElementById('player');
+      if (!v) return; // vídeo ainda em produção
+      var segs = document.querySelectorAll('.chapter-seg');
+      var items = document.querySelectorAll('.chapter-item');
+      var starts = Array.prototype.map.call(segs, function (s) { return +s.dataset.start; });
+      function mark() {
+        var i = 0, t = v.currentTime;
+        starts.forEach(function (s, k) { if (t >= s) i = k; });
+        segs.forEach(function (s, k) { s.classList.toggle('is-active', k === i); });
+        items.forEach(function (s, k) { s.classList.toggle('is-active', k === i); });
+      }
+      document.querySelectorAll('[data-start]').forEach(function (el) {
+        el.addEventListener('click', function () { v.currentTime = +el.dataset.start; var p = v.play(); if (p) p.catch(function () {}); mark(); });
+      });
+      v.addEventListener('timeupdate', mark);
+      mark();
+    })();
+  </script>
+  <script>
+    // Desktop: a coluna de questões cabe sempre na parte visível da tela (sem cortar alternativas)
+    (function () {
+      var p = document.getElementById('painel-questoes'), mq = window.matchMedia('(min-width: 1024px)'), raf = 0;
+      function fit() {
+        raf = 0;
+        if (!mq.matches) { p.style.maxHeight = ''; return; }
+        var top = Math.max(p.getBoundingClientRect().top, 24);
+        p.style.maxHeight = Math.max(window.innerHeight - top - 24, 240) + 'px';
+      }
+      function req() { if (!raf) raf = requestAnimationFrame(fit); }
+      window.addEventListener('scroll', req, { passive: true });
+      window.addEventListener('resize', req);
+      fit();
+    })();
+  </script>
+  <script>
+    // Teste de identificação: toque revela o nome; botão revela/esconde todos
+    (function () {
+      document.querySelectorAll('[data-idq]').forEach(function (box) {
+        var items = box.querySelectorAll('.idq-item'), all = box.querySelector('.idq-all'), count = box.querySelector('.idq-count');
+        function sync() {
+          var n = box.querySelectorAll('.idq-item.is-shown').length;
+          count.textContent = n;
+          all.textContent = n === items.length ? 'Esconder todos' : 'Revelar todos';
+        }
+        function set(el, on) { el.classList.toggle('is-shown', on); el.setAttribute('aria-pressed', on ? 'true' : 'false'); }
+        items.forEach(function (el) { el.addEventListener('click', function () { set(el, !el.classList.contains('is-shown')); sync(); }); });
+        all.addEventListener('click', function () {
+          var on = box.querySelectorAll('.idq-item.is-shown').length !== items.length;
+          items.forEach(function (el) { set(el, on); }); sync();
+        });
+      });
+    })();
+  </script>
+  <script>
+    // Lightbox: abre fotos/figuras ampliadas; toque = zoom; Esc, X ou clique fora fecham
+    (function () {
+      var lb = document.getElementById('lb'), img = document.getElementById('lb-img'), stage = lb.querySelector('.lb-stage');
+      var cap = document.getElementById('lb-cap'), cred = document.getElementById('lb-credit'), last = null;
+      function close() { lb.hidden = true; img.removeAttribute('src'); document.documentElement.classList.remove('lb-lock'); if (last) last.focus(); }
+      document.querySelectorAll('.lb-open').forEach(function (b) {
+        b.addEventListener('click', function () {
+          last = b;
+          lb.classList.remove('is-zoomed');
+          img.src = b.dataset.full; img.alt = b.dataset.cap || '';
+          cap.textContent = b.dataset.cap || '';
+          cred.textContent = b.dataset.credit ? '  ·  ' + b.dataset.credit : '';
+          lb.hidden = false; document.documentElement.classList.add('lb-lock');
+          lb.querySelector('.lb-close').focus();
+        });
+      });
+      img.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var r = img.getBoundingClientRect(), fx = (e.clientX - r.left) / r.width, fy = (e.clientY - r.top) / r.height;
+        var z = lb.classList.toggle('is-zoomed');
+        if (z) { stage.scrollLeft = fx * img.offsetWidth - stage.clientWidth / 2; stage.scrollTop = fy * img.offsetHeight - stage.clientHeight / 2; }
+      });
+      lb.addEventListener('click', function (e) { if (e.target !== img) close(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !lb.hidden) close(); });
+    })();
+  </script>
+  <script src="simulado.js" defer></script>
+</body>
+</html>

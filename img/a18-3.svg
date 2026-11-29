@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="system-ui, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+<rect width="800" height="640" fill="#F8F6FE"/>
+<text x="400" y="54" font-size="24" font-weight="800" text-anchor="middle" fill="#1f2937">Pleura, diafragma e respiração</text>
+<path d="M110 140 C141.7 109.7 210 118 260 118 C310 118 378.3 109.7 410 140 C441.7 170.3 443.3 245 450 300 C456.7 355 513.3 441.7 450 470 C386.7 498.3 133.3 498.3 70 470 C6.7 441.7 63.3 355 70 300 C76.7 245 78.3 170.3 110 140Z" fill="#F6E1D3" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="428" cy="180" rx="9" ry="12" fill="#F4E6C8" stroke="#1f2937" stroke-width="1.4"/>
+<path d="M428 192 L427 218" fill="none" stroke="#C95F55" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="92" cy="180" rx="9" ry="12" fill="#F4E6C8" stroke="#1f2937" stroke-width="1.4"/>
+<path d="M92 192 L93 218" fill="none" stroke="#C95F55" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="426" cy="230" rx="9" ry="12" fill="#F4E6C8" stroke="#1f2937" stroke-width="1.4"/>
+<path d="M426 242 L425 268" fill="none" stroke="#C95F55" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="94" cy="230" rx="9" ry="12" fill="#F4E6C8" stroke="#1f2937" stroke-width="1.4"/>
+<path d="M94 242 L95 268" fill="none" stroke="#C95F55" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="424" cy="280" rx="9" ry="12" fill="#F4E6C8" stroke="#1f2937" stroke-width="1.4"/>
+<path d="M424 292 L423 318" fill="none" stroke="#C95F55" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="96" cy="280" rx="9" ry="12" fill="#F4E6C8" stroke="#1f2937" stroke-width="1.4"/>
+<path d="M96 292 L97 318" fill="none" stroke="#C95F55" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="422" cy="330" rx="9" ry="12" fill="#F4E6C8" stroke="#1f2937" stroke-width="1.4"/>
+<path d="M422 342 L421 368" fill="none" stroke="#C95F55" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="98" cy="330" rx="9" ry="12" fill="#F4E6C8" stroke="#1f2937" stroke-width="1.4"/>
+<path d="M98 342 L99 368" fill="none" stroke="#C95F55" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="420" cy="380" rx="9" ry="12" fill="#F4E6C8" stroke="#1f2937" stroke-width="1.4"/>
+<path d="M420 392 L419 418" fill="none" stroke="#C95F55" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="100" cy="380" rx="9" ry="12" fill="#F4E6C8" stroke="#1f2937" stroke-width="1.4"/>
+<path d="M100 392 L101 418" fill="none" stroke="#C95F55" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="418" cy="430" rx="9" ry="12" fill="#F4E6C8" stroke="#1f2937" stroke-width="1.4"/>
+<ellipse cx="102" cy="430" rx="9" ry="12" fill="#F4E6C8" stroke="#1f2937" stroke-width="1.4"/>
+<path d="M400 160 C378.7 135 318.3 126.7 300 150 C281.7 173.3 290 258.3 290 300 C290 341.7 293.3 378.3 300 400 C306.7 421.7 311.7 421.7 330 430 C348.3 438.3 393.7 471.7 410 450 C426.3 428.3 429.7 348.3 428 300 C426.3 251.7 421.3 185 400 160Z" fill="#EAF4FC" stroke="#3F7FD0" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M391.6 168.4 C371.5 144.9 314.8 137.1 297.6 159 C280.4 180.9 288.2 260.8 288.2 300 C288.2 339.2 291.3 373.6 297.6 394 C303.9 414.4 308.6 414.4 325.8 422.2 C343 430 385.6 461.4 401 441 C416.4 420.6 419.5 345.4 417.9 300 C416.4 254.6 411.7 191.9 391.6 168.4Z" fill="#F6C6CF" stroke="#D0506E" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120 160 C141.3 135 201.7 126.7 220 150 C238.3 173.3 230 258.3 230 300 C230 341.7 226.7 378.3 220 400 C213.3 421.7 208.3 421.7 190 430 C171.7 438.3 126.3 471.7 110 450 C93.7 428.3 90.3 348.3 92 300 C93.7 251.7 98.7 185 120 160Z" fill="#EAF4FC" stroke="#3F7FD0" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M128.4 168.4 C148.5 144.9 205.2 137.1 222.4 159 C239.6 180.9 231.8 260.8 231.8 300 C231.8 339.2 228.7 373.6 222.4 394 C216.1 414.4 211.4 414.4 194.2 422.2 C177 430 134.4 461.4 119 441 C103.6 420.6 100.5 345.4 102.1 300 C103.6 254.6 108.3 191.9 128.4 168.4Z" fill="#F6C6CF" stroke="#D0506E" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M226 300 C238.7 288.3 274.3 276.7 290 290 C305.7 303.3 320 356.7 320 380 C320 403.3 305 423.3 290 430 C275 436.7 242.7 431.7 230 420 C217.3 408.3 214.7 380 214 360 C213.3 340 213.3 311.7 226 300Z" fill="#E98C8C" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M70 470 Q160 400 260 440 Q360 400 450 470" fill="none" stroke="#C95F55" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M212 110 C211.3 133.3 210 205 208 250 C206 295 203.7 349.7 200 380 C196.3 410.3 188.3 423.3 186 432" fill="none" stroke="#E2A900" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M580 170 C605.3 153.3 694.7 153.3 720 170 C745.3 186.7 757.3 253.3 732 270 C706.7 286.7 593.3 286.7 568 270 C542.7 253.3 554.7 186.7 580 170Z" fill="#F6E1D3" stroke="#1f2937" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M568 270 Q650 240 732 270" fill="none" stroke="#C95F55" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="650" y="156" font-size="16" font-weight="800" text-anchor="middle" fill="#2E8B57" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Inspiração</text>
+<text x="650" y="298" font-size="14" font-weight="650" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">diafragma desce (contrai)</text>
+<path d="M750 220 L750 250" fill="none" stroke="#2E8B57" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M750 250 L745.7 241 L754.3 241 Z" fill="#2E8B57" stroke="#2E8B57" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M587 370 C609.8 353.3 690.2 353.3 713 370 C735.8 386.7 746.6 453.3 723.8 470 C701 486.7 599 486.7 576.2 470 C553.4 453.3 564.2 386.7 587 370Z" fill="#F6E1D3" stroke="#1f2937" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M576 470 Q650 400 723 470" fill="none" stroke="#C95F55" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="650" y="356" font-size="16" font-weight="800" text-anchor="middle" fill="#B4582A" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Expiração</text>
+<text x="650" y="498" font-size="14" font-weight="650" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">diafragma sobe (relaxa)</text>
+<path d="M750 450 L750 420" fill="none" stroke="#B4582A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M750 420 L754.3 429 L745.7 429 Z" fill="#B4582A" stroke="#B4582A" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="94" y1="250" x2="90" y2="520" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="94" cy="250" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="90" y="516.8">Pleura parietal</tspan><tspan x="90" y="534.7">(na parede)</tspan></text>
+<line x1="110" y1="330" x2="230" y2="540" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="110" cy="330" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="230" y="536.8">Pleura visceral</tspan><tspan x="230" y="554.7">(no pulmão)</tspan></text>
+<line x1="420" y1="300" x2="400" y2="520" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="420" cy="300" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="400" y="516.8">Cavidade pleural</tspan><tspan x="400" y="534.7">(líquido)</tspan></text>
+<line x1="360" y1="430" x2="465" y2="470" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="360" cy="430" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="470" y="475.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Diafragma</text>
+<line x1="210" y1="200" x2="165" y2="112" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="210" cy="200" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="160" y="117.8" font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Nervo frênico</text>
+<line x1="428" y1="205" x2="465" y2="230" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="428" cy="205" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="470" y="235.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Intercostais</text>
+</svg>

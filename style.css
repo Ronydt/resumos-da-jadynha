@@ -54,15 +54,15 @@ details[open] .acc-icon::before { content: '×'; }
 .anim-up   { animation: fadeUp .7s var(--ease) backwards; animation-delay: var(--d, 0ms); } /* backwards: libera transform no fim (hover funciona) */
 
 /* Cards da home entram em cascata (e reaparecem suaves ao filtrar) */
-#grid > .card:nth-child(1)  { --d: 280ms; }
-#grid > .card:nth-child(2)  { --d: 330ms; }
-#grid > .card:nth-child(3)  { --d: 380ms; }
-#grid > .card:nth-child(4)  { --d: 430ms; }
-#grid > .card:nth-child(5)  { --d: 480ms; }
-#grid > .card:nth-child(6)  { --d: 530ms; }
-#grid > .card:nth-child(7)  { --d: 580ms; }
-#grid > .card:nth-child(8)  { --d: 630ms; }
-#grid > .card:nth-child(n+9){ --d: 680ms; }
+.card-grid > .card:nth-child(1)  { --d: 280ms; }
+.card-grid > .card:nth-child(2)  { --d: 330ms; }
+.card-grid > .card:nth-child(3)  { --d: 380ms; }
+.card-grid > .card:nth-child(4)  { --d: 430ms; }
+.card-grid > .card:nth-child(5)  { --d: 480ms; }
+.card-grid > .card:nth-child(6)  { --d: 530ms; }
+.card-grid > .card:nth-child(7)  { --d: 580ms; }
+.card-grid > .card:nth-child(8)  { --d: 630ms; }
+.card-grid > .card:nth-child(n+9){ --d: 680ms; }
 
 /* Hover dos cards: leve elevação, sem sombra pesada */
 .card { transition: transform .35s var(--ease), border-color .25s; }
@@ -111,3 +111,65 @@ details > summary:hover h3 { transform: translateX(2px); }
 .skel-dark { background: linear-gradient(100deg, #1c1c1f 30%, #2a2a2e 50%, #1c1c1f 70%); background-size: 200% 100%; }
 @keyframes skel { to { background-position: -200% 0; } }
 @media (prefers-reduced-motion: reduce) { .skel { animation: none; } }
+
+/* ================= Anatomia (prova prática) ================= */
+/* Index: divisor entre seções (só entre seções visíveis) */
+.secao[hidden] { display: none; }
+.secao:not([hidden]) ~ .secao:not([hidden]) { margin-top: 4rem; padding-top: 3.5rem; border-top: 1px solid #e5e5e5; }
+@media (min-width: 640px) { .secao:not([hidden]) ~ .secao:not([hidden]) { margin-top: 5rem; padding-top: 4.5rem; } }
+
+/* Simulado */
+.sim[hidden], .sim [hidden] { display: none !important; }
+.sim-bar { transition: width .3s linear, background-color .3s; }
+.sim.is-paused #sim-time { opacity: .55; }
+.sim.is-done #sim-time { color: #fb7185; animation: simBlink 1s steps(2, start) infinite; }
+.sim.is-done .sim-bar { background: #fb7185; }
+@keyframes simBlink { to { visibility: hidden; } }
+.sim-pick { display: flex; align-items: center; gap: .6rem; min-width: 0; border-radius: .9rem; padding: .7rem .85rem;
+  background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.12); color: #fff; font-size: .875rem; font-weight: 500;
+  transition: background-color .2s, border-color .2s, transform .2s var(--ease); }
+a.sim-pick:hover { background: rgba(255,255,255,.14); border-color: rgba(255,255,255,.3); transform: translateY(-1px); }
+.sim-pick-empty { justify-content: center; border-style: dashed; color: rgba(255,255,255,.35); font-weight: 600; min-height: 2.9rem; background: transparent; }
+.sim-pick-n { display: inline-flex; width: 1.4rem; height: 1.4rem; flex-shrink: 0; align-items: center; justify-content: center; border-radius: 999px; background: #fb7185; color: #171717; font-size: .7rem; font-weight: 700; }
+.sim-pick-icon { font-size: 1.15rem; line-height: 1; }
+.sim-pick-title { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sim-pick-go { color: rgba(255,255,255,.45); }
+.sim-pop { animation: simPop .5s var(--ease) both; }
+@keyframes simPop { from { opacity: 0; transform: translateY(8px) scale(.96); } to { opacity: 1; transform: none; } }
+
+/* Mini-cronômetro flutuante nas páginas de anatomia */
+.sim-pill { position: fixed; right: 12px; bottom: 12px; z-index: 40; display: flex; align-items: center; gap: .5rem;
+  padding: .35rem .35rem .35rem .9rem; border-radius: 999px; background: #171717; color: #fff; box-shadow: 0 6px 24px rgba(0,0,0,.22);
+  font-size: .75rem; animation: fadeUp .4s var(--ease) both; }
+.sim-pill-link { color: #fda4af; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; font-size: .65rem; }
+.sim-pill.is-mine .sim-pill-link::after { content: ' · sorteado'; color: #a3a3a3; }
+.sim-pill-time { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 1rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.sim-pill.is-done .sim-pill-time { color: #fb7185; }
+.sim-pill-btn { width: 2rem; height: 2rem; border-radius: 999px; background: rgba(255,255,255,.12); font-size: .7rem; }
+.sim-pill-btn:hover { background: rgba(255,255,255,.22); }
+
+/* Chips de sistemas: rolagem lateral sem barra */
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Teste de identificação: nomes borrados até tocar */
+.idq-name { filter: blur(6px); user-select: none; -webkit-user-select: none; color: #737373; transition: filter .25s var(--ease), color .25s; }
+.idq-item.is-shown { border-color: #c4b5fd; background: #f5f3ff; }
+.idq-item.is-shown .idq-name { filter: none; color: #171717; user-select: text; -webkit-user-select: text; }
+.idq-item:active { transform: scale(.985); }
+
+/* Lightbox */
+.lb { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; background: rgba(10,10,10,.97); color: #fff; animation: fadeIn .2s ease both; }
+.lb[hidden] { display: none; }
+.lb-top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .6rem .75rem .6rem 1.1rem; }
+.lb-hint { font-size: .7rem; color: #a3a3a3; }
+.lb-close { display: flex; width: 2.5rem; height: 2.5rem; align-items: center; justify-content: center; border-radius: 999px; background: rgba(255,255,255,.1); }
+.lb-close:hover { background: rgba(255,255,255,.2); }
+.lb-close svg { width: 1.25rem; height: 1.25rem; }
+.lb-stage { flex: 1; min-height: 0; display: flex; overflow: auto; padding: 0 .75rem; overscroll-behavior: contain; }
+.lb-stage img { margin: auto; max-width: 100%; max-height: 100%; object-fit: contain; background: #fff; border-radius: .5rem; cursor: zoom-in; }
+.lb.is-zoomed .lb-stage img { max-width: none; max-height: none; width: 220%; cursor: zoom-out; }
+@media (min-width: 1024px) { .lb.is-zoomed .lb-stage img { width: 160%; } }
+.lb-cap { padding: .75rem 1.1rem 1rem; font-size: .8rem; line-height: 1.4; text-align: center; }
+#lb-credit { color: #a3a3a3; font-size: .7rem; }
+html.lb-lock, html.lb-lock body { overflow: hidden; }

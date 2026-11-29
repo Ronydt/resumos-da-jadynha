@@ -32,36 +32,39 @@
         </button>
       </form>
 
-      <section id="aulas" class="mt-12">
-        <div class="anim-up mb-4 flex items-baseline justify-between" style="--d:220ms">
-          <h2 class="text-lg font-semibold">Aulas</h2>
-          <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400"><span id="contagem">{{lesson_count}}</span> aulas</span>
-        </div>
-        <div id="grid" class="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-4">
-{{cards}}
-        </div>
+      <div id="aulas" class="mt-12 sm:mt-14">
+{{sections}}
         <p id="vazio" class="hidden py-16 text-center text-sm text-neutral-400">Nenhuma aula encontrada.</p>
-      </section>
+      </div>
     </main>
   </div>
 
   <script>
-    // Filtro de busca (título/descrição/tópicos), ignora acentos
+    // Filtro de busca (título/descrição/tópicos), ignora acentos — por seção
     (function () {
       var norm = function (s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); };
       var input = document.getElementById('busca');
-      var cards = document.querySelectorAll('[data-card]');
+      var secs = document.querySelectorAll('[data-secao]');
+      var sim = document.getElementById('simulado');
       input.addEventListener('input', function () {
-        var q = norm(input.value.trim()), n = 0;
-        cards.forEach(function (c) {
-          var ok = !q || norm(c.dataset.search + ' ' + c.textContent).indexOf(q) > -1;
-          c.style.display = ok ? '' : 'none';
-          if (ok) n++;
+        var q = norm(input.value.trim()), total = 0;
+        secs.forEach(function (sec) {
+          var n = 0;
+          sec.querySelectorAll('[data-card]').forEach(function (c) {
+            var ok = !q || norm(c.dataset.search + ' ' + c.textContent).indexOf(q) > -1;
+            c.style.display = ok ? '' : 'none';
+            if (ok) n++;
+          });
+          sec.querySelector('[data-contagem]').textContent = n;
+          sec.querySelector('[data-rotulo]').textContent = n === 1 ? 'aula' : 'aulas';
+          sec.hidden = n === 0;
+          total += n;
         });
-        document.getElementById('contagem').textContent = n;
-        document.getElementById('vazio').classList.toggle('hidden', n > 0);
+        if (sim) sim.hidden = !!q;
+        document.getElementById('vazio').classList.toggle('hidden', total > 0);
       });
     })();
   </script>
+  <script src="simulado.js" defer></script>
 </body>
 </html>

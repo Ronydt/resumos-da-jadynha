@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="system-ui, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+<rect width="800" height="640" fill="#F8F6FE"/>
+<text x="400" y="54" font-size="24" font-weight="800" text-anchor="middle" fill="#1f2937">Medula espinhal</text>
+<path d="M367.4 259.5 C375.6 255.2 402.2 236.7 416.4 233.6 C430.6 230.5 446.4 239.6 452.4 240.8" fill="none" stroke="#1f2937" stroke-width="14.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M367.4 259.5 C375.6 255.2 402.2 236.7 416.4 233.6 C430.6 230.5 446.4 239.6 452.4 240.8" fill="none" stroke="#F2C94C" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="463.2" cy="245.1" rx="18.7" ry="12.2" fill="#F6D77A" stroke="#1f2937" stroke-width="2" transform="rotate(-15 463.2 245.1)"/>
+<path d="M373.2 377.6 C381.6 380 408 394.4 423.6 392 C439.2 389.6 459.6 368 466.8 363.2" fill="none" stroke="#1f2937" stroke-width="14.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M373.2 377.6 C381.6 380 408 394.4 423.6 392 C439.2 389.6 459.6 368 466.8 363.2" fill="none" stroke="#F5B87A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M478.3 255.2 C480.2 262.4 488.9 284 489.8 298.4 C490.8 312.8 487.2 330.6 484.1 341.6 C481 352.6 473.3 360.8 471.1 364.6" fill="none" stroke="#1f2937" stroke-width="16.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M478.3 255.2 C480.2 262.4 488.9 284 489.8 298.4 C490.8 312.8 487.2 330.6 484.1 341.6 C481 352.6 473.3 360.8 471.1 364.6" fill="none" stroke="#F2C94C" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M482.6 334.4 L499.9 363.2" fill="none" stroke="#1f2937" stroke-width="18.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M482.6 334.4 L499.9 363.2" fill="none" stroke="#F2C94C" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M292.6 259.5 C284.4 255.2 257.8 236.7 243.6 233.6 C229.4 230.5 213.6 239.6 207.6 240.8" fill="none" stroke="#1f2937" stroke-width="14.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M292.6 259.5 C284.4 255.2 257.8 236.7 243.6 233.6 C229.4 230.5 213.6 239.6 207.6 240.8" fill="none" stroke="#F2C94C" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="196.8" cy="245.1" rx="18.7" ry="12.2" fill="#F6D77A" stroke="#1f2937" stroke-width="2" transform="rotate(15 196.8 245.1)"/>
+<path d="M286.8 377.6 C278.4 380 252 394.4 236.4 392 C220.8 389.6 200.4 368 193.2 363.2" fill="none" stroke="#1f2937" stroke-width="14.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M286.8 377.6 C278.4 380 252 394.4 236.4 392 C220.8 389.6 200.4 368 193.2 363.2" fill="none" stroke="#F5B87A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M181.7 255.2 C179.8 262.4 171.1 284 170.2 298.4 C169.2 312.8 172.8 330.6 175.9 341.6 C179 352.6 186.7 360.8 188.9 364.6" fill="none" stroke="#1f2937" stroke-width="16.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M181.7 255.2 C179.8 262.4 171.1 284 170.2 298.4 C169.2 312.8 172.8 330.6 175.9 341.6 C179 352.6 186.7 360.8 188.9 364.6" fill="none" stroke="#F2C94C" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M177.4 334.4 L160.1 363.2" fill="none" stroke="#1f2937" stroke-width="18.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M177.4 334.4 L160.1 363.2" fill="none" stroke="#F2C94C" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M330 248 C345.1 248 366.4 245.1 380.4 249.4 C394.4 253.8 415 266.2 423.6 276.8 C432.2 287.4 438 306.8 438 320 C438 333.2 433.3 353.8 423.6 364.6 C413.9 375.4 385.9 387.5 373.2 392 C360.5 396.5 345.1 395.7 338.6 394.9 C332.2 394 332.6 386.2 330 386.2 C327.4 386.2 327.8 394 321.4 394.9 C314.9 395.7 299.5 396.5 286.8 392 C274.1 387.5 246.1 375.4 236.4 364.6 C226.7 353.8 222 333.2 222 320 C222 306.8 227.8 287.4 236.4 276.8 C245 266.2 265.6 253.8 279.6 249.4 C293.6 245.1 314.9 248 330 248Z" fill="#F7F2FA" stroke="#1f2937" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M324.2 307 C320.6 304.9 312.4 297 308.4 291.2 C304.4 285.4 296.9 268.1 294 263.8 C291.1 259.6 287.4 258.8 286.8 259.5 C286.2 260.3 288.1 265 289.7 269.6 C291.2 274.2 297.4 287.9 298.3 294.1 C299.3 300.2 298.4 312.2 296.9 315.7 C295.3 319.1 286.8 318.5 286.8 320 C286.8 321.5 298.8 323.4 296.9 327.2 C295 331 276.2 343.4 272.4 348.8 C268.6 354.2 266.2 364.4 268.1 367.5 C270 370.6 281 374.7 286.8 371.8 C292.6 369 305.5 350 311.3 345.9 C317 341.9 325 341.6 330 341.6 C335 341.6 343 341.9 348.7 345.9 C354.5 350 367.4 369 373.2 371.8 C379 374.7 390 370.6 391.9 367.5 C393.8 364.4 391.4 354.2 387.6 348.8 C383.8 343.4 365 331 363.1 327.2 C361.2 323.4 373.2 321.5 373.2 320 C373.2 318.5 364.7 319.1 363.1 315.7 C361.6 312.2 360.7 300.2 361.7 294.1 C362.6 287.9 368.8 274.2 370.3 269.6 C371.9 265 373.8 260.3 373.2 259.5 C372.6 258.8 368.9 259.6 366 263.8 C363.1 268.1 355.6 285.4 351.6 291.2 C347.6 297 339.4 304.9 335.8 307 C332.1 309.2 327.9 309.2 324.2 307Z" fill="#C9B8D9" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="330" cy="322.9" r="2.9" fill="#7FB2EE" stroke="#1f2937" stroke-width="1.2"/>
+<path d="M330 386.2 L330 364.6" fill="none" stroke="#1f2937" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330 248 L330 304.2" fill="none" stroke="#9a8fb0" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="330" y="112" font-size="14" font-weight="700" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">posterior (dorsal)</text>
+<text x="330" y="545" font-size="14" font-weight="700" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">anterior (ventral)</text>
+<text x="690" y="112" font-size="14" font-weight="700" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">vista posterior</text>
+<path d="M680 446 L660 540" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M682 446 L666 540" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M684 446 L672 540" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M686 446 L678 540" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M688 446 L684 540" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M690 446 L690 540" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M692 446 L696 540" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M694 446 L702 540" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M696 446 L708 540" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M698 446 L714 540" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M700 446 L720 540" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M704 140 L724 150" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M676 140 L656 150" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M704 158 L724 168" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M676 158 L656 168" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M704 176 L724 186" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M676 176 L656 186" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M704 194 L724 204" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M676 194 L656 204" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M704 212 L724 222" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M676 212 L656 222" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M704 230 L724 240" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M676 230 L656 240" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M704 248 L724 258" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M676 248 L656 258" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M704 266 L724 276" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M676 266 L656 276" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M704 284 L724 294" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M676 284 L656 294" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M704 302 L724 312" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M676 302 L656 312" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M704 320 L724 330" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M676 320 L656 330" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M704 338 L724 348" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M676 338 L656 348" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M704 356 L724 366" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M676 356 L656 366" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M704 374 L724 384" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M676 374 L656 384" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M704 392 L724 402" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M676 392 L656 402" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M704 410 L724 420" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M676 410 L656 420" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M704 428 L724 438" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M676 428 L656 438" fill="none" stroke="#F2C94C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M678 120 C682.3 115 697.7 115 702 120 C706.3 125 702.7 140 704 150 C705.3 160 710 168.3 710 180 C710 191.7 705.7 200 704 220 C702.3 240 700.3 276.7 700 300 C699.7 323.3 700.7 344.7 702 360 C703.3 375.3 708 382 708 392 C708 402 704.3 412 702 420 C699.7 428 696 434.7 694 440 C692 445.3 691.3 452 690 452 C688.7 452 688 445.3 686 440 C684 434.7 680.3 428 678 420 C675.7 412 672 402 672 392 C672 382 676.7 375.3 678 360 C679.3 344.7 680.3 323.3 680 300 C679.7 276.7 677.7 240 676 220 C674.3 200 670 191.7 670 180 C670 168.3 674.7 160 676 150 C677.3 140 673.7 125 678 120Z" fill="#F7F2FA" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="292.6" y1="266.7" x2="155" y2="175" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="292.6" cy="266.7" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="150" y="171.8">Corno posterior</tspan><tspan x="150" y="189.7">(sensitivo)</tspan></text>
+<line x1="250.8" y1="305.6" x2="155" y2="260" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="250.8" cy="305.6" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="150" y="265.8" font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Subst. branca</text>
+<line x1="312.7" y1="334.4" x2="155" y2="340" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="312.7" cy="334.4" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="150" y="336.8">Subst. cinzenta</tspan><tspan x="150" y="354.7">(em H)</tspan></text>
+<line x1="279.6" y1="360.3" x2="155" y2="430" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="279.6" cy="360.3" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="150" y="426.8">Corno anterior</tspan><tspan x="150" y="444.7">(motor)</tspan></text>
+<line x1="330" y1="322.9" x2="395" y2="260" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="330" cy="322.9" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="400" y="265.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Canal central</text>
+<line x1="463.2" y1="245.1" x2="330" y2="150" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="463.2" cy="245.1" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="330" y="155.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Gânglio da raiz dorsal</text>
+<line x1="243.6" y1="236.5" x2="205" y2="130" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="243.6" cy="236.5" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="200" y="135.8" font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Raiz dorsal</text>
+<line x1="229.2" y1="386.2" x2="205" y2="500" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="229.2" cy="386.2" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="200" y="505.8" font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Raiz ventral</text>
+<line x1="497" y1="360.3" x2="470" y2="470" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="497" cy="360.3" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="470" y="475.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Nervo espinhal</text>
+<line x1="330" y1="377.6" x2="330" y2="510" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="330" cy="377.6" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="330" y="515.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Fissura mediana anterior</text>
+<line x1="670" y1="182" x2="655" y2="230" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="670" cy="182" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="650" y="226.8">Intumescência</tspan><tspan x="650" y="244.7">cervical</tspan></text>
+<line x1="672" y1="392" x2="655" y2="360" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="672" cy="392" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="650" y="356.8">Intumescência</tspan><tspan x="650" y="374.7">lombar</tspan></text>
+<line x1="690" y1="450" x2="655" y2="430" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="690" cy="450" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="650" y="426.8">Cone</tspan><tspan x="650" y="444.7">medular</tspan></text>
+<line x1="700" y1="510" x2="665" y2="525" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="700" cy="510" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="660" y="521.8">Cauda</tspan><tspan x="660" y="539.7">equina</tspan></text>
+</svg>

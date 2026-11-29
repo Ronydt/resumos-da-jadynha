@@ -2023,6 +2023,2006 @@
      "title": "Rins e néfron"
     }
    ]
+  },
+  {
+   "slug": "anat-esqueletico",
+   "short": "Esquelético",
+   "kicker": "Anatomia · Prova prática",
+   "title": "Sistema esquelético",
+   "icon": "🦴",
+   "color": "#F3E6D0",
+   "description": "Os 206 ossos: como reconhecer cada um na peça, de que lado fica e quais acidentes (cabeça, colo, maléolo, olécrano) apontar. Inclui partes do osso longo, crânio, coluna, caixa torácica e membros.",
+   "topics": [
+    {
+     "id": "a01",
+     "title": "Osso por dentro: estrutura e medula",
+     "blocks": [
+      {
+       "img": "img/a01-1.svg",
+       "title": "Partes do osso longo",
+       "texto": "No osso longo (ex.: **fêmur**) as pontas são as **epífises** (proximal e distal), o meio é a **diáfise** e a zona de transição é a **metáfise**. Dentro da diáfise fica a **cavidade medular**. Por fora, o osso é revestido pelo **periósteo**; por dentro, pelo **endósteo**. Nas pontas que se articulam há **cartilagem articular** (lisa e brilhante). Na peça, procure a parte lisa e branca na ponta: é cartilagem, não osso."
+      },
+      {
+       "img": "img/a01-2.svg",
+       "title": "Compacto x esponjoso",
+       "texto": "O **osso compacto** é denso e liso, sem buracos visíveis, e forma a parede da diáfise. O **osso esponjoso** tem trabéculas (parece esponja) e enche as epífises. Por dentro do compacto correm os **canais de Havers** (longitudinais, ao longo do osso) ligados pelos **canais de Volkmann** (transversais), por onde passam vasos e nervos. Exemplo do dia a dia: osso de boi serrado para sopa mostra o anel compacto por fora e o miolo esponjoso por dentro."
+      },
+      {
+       "img": "img/a01-3.svg",
+       "title": "Células e medula",
+       "texto": "**Osteoblasto** constrói osso (blasto = broto, jovem), **osteócito** é a célula madura que mantém o tecido, e **osteoclasto** reabsorve (clasto = quebrar). A **medula óssea vermelha** faz a **hematopoiese** (hemácias, leucócitos e plaquetas) e no adulto fica no osso esponjoso (esterno, ilíaco, vértebras, epífises). A **medula amarela** é gordura e ocupa a cavidade medular da diáfise; pode voltar a ser vermelha em grandes perdas de sangue."
+      }
+     ],
+     "tips": [
+      "**Epífise = Extremidade**; **Diáfise = no meio** (dia = através); **Metáfise = Meio-caminho** entre as duas.",
+      "**Peri**ósteo = **peri**feria (fora); **End**ósteo = **dent**ro.",
+      "Blasto **B**uilda (constrói), Clasto **C**ome (reabsorve), Cito **C**uida (mantém).",
+      "**Havers** corre ao longo do osso (longitudinal); **Volkmann** atravessa de um lado ao outro (transversal), ligando os canais de Havers."
+     ],
+     "casa": [
+      "Compre um osso de boi serrado (osso para sopa ou ossobuco): veja o anel de osso compacto, o miolo esponjoso e a medula amarela (gordura) no centro.",
+      "Na coxa de frango cozida, raspe a ponta do osso: a parte lisa e brilhante é a cartilagem articular; a película fina que cobre o osso é o periósteo.",
+      "Desenhe um fêmur numa folha e cole post-its com epífise, metáfise, diáfise, cavidade medular, periósteo e endósteo. Depois tire os post-its e tente recolocar em 30 s."
+     ],
+     "questions": [
+      {
+       "q": "Num osso longo serrado ao meio, a parte central e tubular é a…",
+       "opts": [
+        "Epífise",
+        "Diáfise",
+        "Metáfise",
+        "Cartilagem articular"
+       ],
+       "a": 1,
+       "why": "a diáfise é o corpo do osso longo; as pontas são as epífises."
+      },
+      {
+       "q": "A membrana que reveste a superfície EXTERNA do osso é o…",
+       "opts": [
+        "Endósteo",
+        "Perimísio",
+        "Periósteo",
+        "Pericárdio"
+       ],
+       "a": 2,
+       "why": "periósteo = por fora; endósteo = reveste por dentro (cavidade medular)."
+      },
+      {
+       "q": "Na epífise de um osso cortado, a região com aspecto de esponja, cheia de trabéculas, é o…",
+       "opts": [
+        "Osso compacto",
+        "Periósteo",
+        "Canal de Havers",
+        "Osso esponjoso"
+       ],
+       "a": 3,
+       "why": "o esponjoso tem espaços intercomunicantes e fica nas epífises; o compacto é denso e forma a parede da diáfise."
+      },
+      {
+       "q": "Qual célula é responsável por REABSORVER (destruir) osso?",
+       "opts": [
+        "Osteoclasto",
+        "Osteócito",
+        "Osteoblasto",
+        "Condrócito"
+       ],
+       "a": 0,
+       "why": "clasto = quebrar. O osteoblasto constrói e o osteócito mantém."
+      },
+      {
+       "q": "A medula óssea que produz as células do sangue é a…",
+       "opts": [
+        "Amarela",
+        "Vermelha",
+        "Branca",
+        "Cinzenta"
+       ],
+       "a": 1,
+       "why": "a medula vermelha faz hematopoiese; a amarela armazena gordura."
+      }
+     ]
+    },
+    {
+     "id": "a02",
+     "title": "Classificação e divisão do esqueleto",
+     "blocks": [
+      {
+       "img": "img/a02-1.svg",
+       "title": "Esqueleto axial x apendicular",
+       "texto": "O esqueleto adulto tem **206 ossos**, divididos em **axial** (o eixo do corpo: **crânio**, **face**, **ossículos da audição**, **hioide**, **coluna vertebral**, **costelas** e **esterno**) e **apendicular** (o que pendura no eixo: **cíngulo do membro superior** (clavícula e escápula), **membros superiores**, **cíngulo do membro inferior** (osso do quadril) e **membros inferiores**). O sacro entra no axial, mesmo formando a pelve."
+      },
+      {
+       "img": "img/a02-2.svg",
+       "title": "Classificação pela forma",
+       "texto": "Pela forma: **longo** (comprimento maior que largura: **fêmur**, úmero, falanges), **curto** (cubo: ossos do **carpo** e do **tarso**), **plano** ou chato (lâmina: **parietal**, **esterno**, **escápula**, costelas), **pneumático** (tem cavidade com ar: **maxila**, frontal, esfenoide, etmoide), **irregular** (forma complexa: **vértebra**) e **sesamoide** (dentro de tendão: **patela**)."
+      }
+     ],
+     "tips": [
+      "Axial = **A**xis = eixo: tudo que fica na linha do meio (cabeça, coluna, tórax). Apendicular = **apêndices** (braços e pernas + cinturas).",
+      "Pneumático = **pneu** = ar: osso com seio (sinusite = inflamação dos seios da maxila e do frontal).",
+      "Sesamoide parece semente de **gergelim** (sésamo) dentro do tendão: patela é o maior exemplo."
+     ],
+     "casa": [
+      "Cole post-its azuis nos ossos axiais e amarelos nos apendiculares do próprio corpo (ou de alguém) e diga o nome de cada um em voz alta.",
+      "Pegue objetos de casa e classifique como osso: lápis (longo), dado (curto), tábua de carne (plano), esponja com buraco (pneumático), peça de Lego (irregular), grão de feijão (sesamoide).",
+      "Grave no celular um áudio com os 6 tipos de forma e um exemplo de cada; ouça enquanto faz outra coisa."
+     ],
+     "questions": [
+      {
+       "q": "Quantos ossos tem o esqueleto humano adulto, oficialmente?",
+       "opts": [
+        "186",
+        "212",
+        "206",
+        "226"
+       ],
+       "a": 2,
+       "why": "o número oficial é 206 ossos."
+      },
+      {
+       "q": "Qual destes ossos pertence ao esqueleto APENDICULAR?",
+       "opts": [
+        "Esterno",
+        "Hioide",
+        "Sacro",
+        "Escápula"
+       ],
+       "a": 3,
+       "why": "a escápula faz parte do cíngulo do membro superior; esterno, hioide e sacro são axiais."
+      },
+      {
+       "q": "A patela é classificada como osso…",
+       "opts": [
+        "Sesamoide",
+        "Plano",
+        "Irregular",
+        "Pneumático"
+       ],
+       "a": 0,
+       "why": "a patela se desenvolve dentro do tendão do quadríceps: é sesamoide."
+      },
+      {
+       "q": "A vértebra é exemplo de osso…",
+       "opts": [
+        "Longo",
+        "Irregular",
+        "Curto",
+        "Plano"
+       ],
+       "a": 1,
+       "why": "a vértebra tem forma complexa, com corpo, arco e vários processos: irregular."
+      },
+      {
+       "q": "Qual osso é pneumático?",
+       "opts": [
+        "Patela",
+        "Fêmur",
+        "Maxila",
+        "Parietal"
+       ],
+       "a": 2,
+       "why": "a maxila tem o seio maxilar, cheio de ar."
+      }
+     ]
+    },
+    {
+     "id": "a03",
+     "title": "Crânio, face, ossículos e hioide",
+     "blocks": [
+      {
+       "img": "img/a03-1.svg",
+       "title": "Neurocrânio (8 ossos)",
+       "texto": "O **neurocrânio** (caixa que protege o encéfalo) tem **8 ossos**: **frontal** (testa), **2 parietais** (teto e laterais de cima), **2 temporais** (lateral, onde fica a orelha), **occipital** (nuca, com o **forame magno** por onde passa a medula), **esfenoide** (em forma de borboleta, na base, aparece na lateral atrás da órbita) e **etmoide** (entre as órbitas, atrás do nariz, com a lâmina crivosa). Ímpares: frontal, occipital, esfenoide, etmoide; pares: parietal e temporal."
+      },
+      {
+       "img": "img/a03-2.svg",
+       "title": "Viscerocrânio (14 ossos)",
+       "texto": "O **viscerocrânio** (face) tem **14 ossos**: pares são **maxilas** (dentes de cima), **zigomáticos** (maçã do rosto), **nasais** (ponte do nariz), **lacrimais** (parede medial da órbita, bem pequenos), **conchas nasais inferiores** e **palatinos** (parte de trás do céu da boca). Ímpares: **vômer** (parte baixa do septo nasal) e **mandíbula** (o único osso móvel do crânio, com côndilo que articula com o temporal)."
+      },
+      {
+       "img": "img/a03-3.svg",
+       "title": "Ossículos e hioide",
+       "texto": "Os **ossículos da audição** ficam na orelha média, dentro do temporal: **martelo** (preso ao tímpano), **bigorna** e **estribo** (o menor osso do corpo). São 3 de cada lado, **6 no total**. O **hioide** tem forma de **U**, fica no pescoço abaixo da mandíbula, na altura de C3, e é o único osso que **não se articula com nenhum outro**: fica preso só por músculos e ligamentos e se move ao engolir."
+      }
+     ],
+     "tips": [
+      "Neurocrânio: **PEF TOE** = Parietais, Etmoide, Frontal, Temporais, Occipital, Esfenoide (8 ossos).",
+      "Ordem dos ossículos de fora para dentro: **MaBiEs** (Martelo, Bigorna, Estribo), igual ao som: o martelo bate, a bigorna recebe, o estribo passa adiante.",
+      "Conta: 8 (crânio) + 14 (face) + 6 (ossículos) + 1 (hioide) = **29 ossos da cabeça**.",
+      "Vômer parece uma **relha de arado** (lâmina fina): é a parte óssea de baixo do septo nasal."
+     ],
+     "casa": [
+      "Apalpe no próprio rosto: testa (frontal), maçã do rosto (zigomático), ponte do nariz (nasal), queixo e ângulo da mandíbula, atrás da orelha (processo mastoide do temporal) e a protuberância da nuca (occipital).",
+      "Ponha o dedo no pescoço abaixo do queixo e engula: o 'U' duro que sobe é o hioide.",
+      "Abra e feche a boca com o dedo na frente da orelha: você sente o côndilo da mandíbula deslizando no temporal (ATM).",
+      "Imprima uma foto de crânio, cubra os nomes e peça para alguém apontar: você tem 5 s para responder cada osso."
+     ],
+     "questions": [
+      {
+       "q": "Na peça, a estrutura em forma de U abaixo da mandíbula, que não se articula com nenhum osso, é o…",
+       "opts": [
+        "Vômer",
+        "Estribo",
+        "Atlas",
+        "Hioide"
+       ],
+       "a": 3,
+       "why": "o hioide fica no pescoço, preso só por músculos e ligamentos."
+      },
+      {
+       "q": "O osso da nuca, com o forame magno, é o…",
+       "opts": [
+        "Occipital",
+        "Temporal",
+        "Parietal",
+        "Esfenoide"
+       ],
+       "a": 0,
+       "why": "o occipital forma a parte de trás e a base do crânio; pelo forame magno passa a medula."
+      },
+      {
+       "q": "Qual é o único osso móvel do crânio?",
+       "opts": [
+        "Maxila",
+        "Mandíbula",
+        "Zigomático",
+        "Vômer"
+       ],
+       "a": 1,
+       "why": "a mandíbula se articula com o temporal (ATM) e se movimenta na mastigação."
+      },
+      {
+       "q": "O menor osso do corpo humano é o…",
+       "opts": [
+        "Lacrimal",
+        "Martelo",
+        "Estribo",
+        "Hioide"
+       ],
+       "a": 2,
+       "why": "o estribo, na orelha média, é o menor osso do corpo."
+      },
+      {
+       "q": "Quantos ossos formam o neurocrânio?",
+       "opts": [
+        "6",
+        "22",
+        "14",
+        "8"
+       ],
+       "a": 3,
+       "why": "8: frontal, 2 parietais, 2 temporais, occipital, esfenoide e etmoide."
+      }
+     ]
+    },
+    {
+     "id": "a04",
+     "title": "Coluna vertebral e caixa torácica",
+     "blocks": [
+      {
+       "img": "img/a04-1.svg",
+       "title": "Regiões da coluna",
+       "texto": "A coluna tem **7 cervicais** (C1 = **atlas**, sem corpo; C2 = **áxis**, com o **dente**), **12 torácicas**, **5 lombares**, o **sacro** (5 vértebras fundidas) e o **cóccix** (4 a 5 fundidas). Entre os corpos ficam os **discos intervertebrais**. Vista de lado, tem 4 curvaturas: **lordose cervical**, **cifose torácica**, **lordose lombar** e **cifose sacral**. C7 é a **vértebra proeminente**: o caroço que você sente na base do pescoço ao abaixar a cabeça."
+      },
+      {
+       "img": "img/a04-2.svg",
+       "title": "Vértebras comparadas",
+       "texto": "Partes de toda vértebra: **corpo** (frente, apoia peso), **arco vertebral**, **forame vertebral** (passa a medula), **processo espinhoso** (atrás), **processos transversos** (lados) e articulares. Para reconhecer: **cervical** é pequena, tem **forame transverso** (buraco no processo transverso) e espinhoso bífido; **torácica** tem **fóveas costais** (onde encaixa a costela) e espinhoso longo apontando para baixo; **lombar** tem **corpo grande** em forma de rim e espinhoso curto e quadrado."
+      },
+      {
+       "img": "img/a04-3.svg",
+       "title": "Costelas e esterno",
+       "texto": "São **12 pares de costelas**: **7 verdadeiras** (1 a 7, ligam direto ao esterno pela própria cartilagem costal), **3 falsas** (8 a 10, ligam pela cartilagem da costela de cima) e **2 flutuantes** (11 e 12, ponta anterior livre). A professora também conta como 5 falsas, sendo 2 delas flutuantes. O **esterno** é plano e tem 3 partes: **manúbrio** (em cima, com a incisura jugular), **corpo** e **processo xifoide** (pontinha de baixo)."
+      }
+     ],
+     "tips": [
+      "**Café às 7, almoço às 12, jantar às 5**: 7 cervicais, 12 torácicas, 5 lombares.",
+      "**Atlas** segura o mundo (a cabeça) como o titã; o **áxis** é o eixo onde ela gira (dizer 'não').",
+      "Costelas **7-3-2**: 7 verdadeiras, 3 falsas, 2 flutuantes.",
+      "Reconhecer vértebra: tem buraco no transverso? **cervical**. Tem fóvea de costela? **torácica**. Corpo enorme e nada disso? **lombar**."
+     ],
+     "casa": [
+      "Abaixe a cabeça e passe o dedo na nuca: o caroço mais saliente é o processo espinhoso de C7. Conte descendo para achar as torácicas.",
+      "Passe o dedo da incisura jugular (o 'buraquinho' acima do esterno) até o xifoide (pontinha no fim do esterno) e diga manúbrio, corpo, xifoide.",
+      "Monte uma coluna com carretéis, tampinhas ou bobes empilhados e borrachas entre eles (discos). Marque 7, 12 e 5 com cores diferentes.",
+      "Deitado de lado, conte as costelas apertando de baixo para cima: as duas últimas (flutuantes) terminam soltas no flanco."
+     ],
+     "questions": [
+      {
+       "q": "Na peça, a vértebra que tem um orifício em cada processo transverso (forame transverso) é…",
+       "opts": [
+        "Cervical",
+        "Torácica",
+        "Lombar",
+        "Sacral"
+       ],
+       "a": 0,
+       "why": "o forame transverso é exclusivo das cervicais; por ele passa a artéria vertebral."
+      },
+      {
+       "q": "Qual vértebra NÃO tem corpo vertebral?",
+       "opts": [
+        "C2 (áxis)",
+        "C1 (atlas)",
+        "C7",
+        "L5"
+       ],
+       "a": 1,
+       "why": "o atlas é um anel, sem corpo e sem processo espinhoso típico; o áxis tem o dente."
+      },
+      {
+       "q": "As costelas 11 e 12 são chamadas…",
+       "opts": [
+        "Verdadeiras",
+        "Falsas ligadas ao esterno",
+        "Flutuantes",
+        "Cervicais"
+       ],
+       "a": 2,
+       "why": "não se ligam ao esterno nem à cartilagem: a ponta anterior fica livre."
+      },
+      {
+       "q": "A parte mais inferior do esterno é o…",
+       "opts": [
+        "Manúbrio",
+        "Acrômio",
+        "Corpo",
+        "Processo xifoide"
+       ],
+       "a": 3,
+       "why": "o esterno tem manúbrio (em cima), corpo e processo xifoide (embaixo)."
+      },
+      {
+       "q": "Quantas vértebras lombares temos?",
+       "opts": [
+        "5",
+        "7",
+        "12",
+        "4"
+       ],
+       "a": 0,
+       "why": "7 cervicais, 12 torácicas e 5 lombares."
+      }
+     ]
+    },
+    {
+     "id": "a05",
+     "title": "Membro superior",
+     "blocks": [
+      {
+       "img": "img/a05-1.svg",
+       "title": "Cíngulo e braço",
+       "texto": "O **cíngulo do membro superior** é formado pela **clavícula** (osso em S, horizontal, que você sente na frente do ombro) e pela **escápula** (osso triangular e plano nas costas). Na escápula, aponte a **espinha da escápula** (crista atrás), o **acrômio** (ponta do ombro), o **processo coracoide** (gancho na frente) e a **cavidade glenoidal** (onde encaixa o úmero). O **úmero** tem **cabeça** (redonda, em cima), **tubérculos maior e menor**, e embaixo os **epicôndilos medial e lateral**, a **tróclea** e o **capítulo**."
+      },
+      {
+       "img": "img/a05-2.svg",
+       "title": "Antebraço",
+       "texto": "Em posição anatômica (palmas para frente) o **rádio** fica **lateral**, do lado do **polegar**, e a **ulna** fica **medial**, do lado do **dedo mínimo**. A ulna é maior em cima: tem o **olécrano** (a ponta do cotovelo) e a incisura troclear em forma de gancho. O rádio é maior embaixo (punho) e tem a cabeça em forma de disco no cotovelo. Ao girar a mão (pronação), o rádio cruza sobre a ulna."
+      },
+      {
+       "img": "img/a05-3.svg",
+       "title": "Mão",
+       "texto": "A mão tem **27 ossos**: **carpo (8)** em duas fileiras, **metacarpo (5)** (palma) e **falanges (14)**. O **polegar** tem só 2 falanges (proximal e distal); os outros dedos têm 3 (proximal, média e distal). Carpo, de lateral para medial: fileira proximal **escafoide, semilunar, piramidal, pisiforme**; fileira distal **trapézio, trapezoide, capitato, hamato**."
+      }
+     ],
+     "tips": [
+      "**Rádio** = lado do **polegar** (pense: você mede o pulso radial do lado do dedão).",
+      "**Ulna** = **U**nha do mínimo; o **olécrano** é o 'cotovelo' que bate na mesa.",
+      "Carpo: **'Escafandrista Sem Pé Pisa, Trapezista Trapalhão Capota no Hamaca'** (escafoide, semilunar, piramidal, pisiforme / trapézio, trapezoide, capitato, hamato).",
+      "Mão = 8 + 5 + 14 = **27** de cada lado. Membros superiores = **64 ossos** no total."
+     ],
+     "casa": [
+      "Palpe em você: clavícula inteira, acrômio (ponta do ombro), espinha da escápula nas costas (peça ajuda), olécrano e epicôndilos no cotovelo, processo estiloide do rádio no punho (lado do polegar).",
+      "Desenhe com caneta no próprio antebraço o rádio (lado do polegar) e a ulna (lado do mínimo). Gire a palma para baixo e veja as linhas cruzarem.",
+      "Na asa de frango, separe os dois ossos do 'antebraço' (rádio e ulna da ave) e compare: um é mais grosso que o outro.",
+      "Conte as falanges dobrando cada dedo: as dobrinhas mostram 3 segmentos nos dedos e 2 no polegar."
+     ],
+     "questions": [
+      {
+       "q": "Em posição anatômica, qual osso do antebraço fica do lado do polegar?",
+       "opts": [
+        "Ulna",
+        "Rádio",
+        "Úmero",
+        "Fíbula"
+       ],
+       "a": 1,
+       "why": "o rádio é lateral (polegar); a ulna é medial (dedo mínimo)."
+      },
+      {
+       "q": "A ponta óssea do cotovelo que você apoia na mesa é o…",
+       "opts": [
+        "Acrômio",
+        "Epicôndilo lateral",
+        "Olécrano",
+        "Processo coracoide"
+       ],
+       "a": 2,
+       "why": "o olécrano é a extremidade proximal da ulna."
+      },
+      {
+       "q": "A ponta do ombro, que se articula com a clavícula, é o…",
+       "opts": [
+        "Manúbrio",
+        "Processo coracoide",
+        "Tubérculo maior",
+        "Acrômio"
+       ],
+       "a": 3,
+       "why": "o acrômio é a continuação lateral da espinha da escápula."
+      },
+      {
+       "q": "Quantos ossos tem o carpo?",
+       "opts": [
+        "8",
+        "7",
+        "5",
+        "14"
+       ],
+       "a": 0,
+       "why": "8 ossos em 2 fileiras de 4; o tarso (pé) é que tem 7."
+      },
+      {
+       "q": "Quantas falanges tem o polegar?",
+       "opts": [
+        "1",
+        "2",
+        "3",
+        "4"
+       ],
+       "a": 1,
+       "why": "o polegar tem falange proximal e distal; os demais dedos têm 3."
+      }
+     ]
+    },
+    {
+     "id": "a06",
+     "title": "Membro inferior",
+     "blocks": [
+      {
+       "img": "img/a06-1.svg",
+       "title": "Pelve e osso do quadril",
+       "texto": "O **osso do quadril** (ilíaco) é a fusão de 3 ossos que se encontram no **acetábulo** (o soquete do fêmur): **ílio** (a asa grande de cima, com a **crista ilíaca**), **ísquio** (embaixo e atrás, o osso em que você senta: **túber isquiático**) e **púbis** (na frente). Os dois ilíacos se unem na frente pela **sínfise púbica**. A **pelve** = 2 ossos do quadril + **sacro** (+ cóccix). Pelve feminina é mais larga e com abertura mais arredondada."
+      },
+      {
+       "img": "img/a06-2.svg",
+       "title": "Coxa e perna",
+       "texto": "O **fêmur** é o osso **mais longo e pesado** do corpo: **cabeça** (encaixa no acetábulo), **colo**, **trocânter maior** (lateral, palpável no quadril) e **menor** (medial), e embaixo os **côndilos medial e lateral**. A **patela** fica na frente do joelho, deslizando na tróclea do fêmur. Na perna, a **tíbia** é **medial e grossa** (a canela, com o **maléolo medial**) e a **fíbula** é **lateral e fina** (com o **maléolo lateral**, que desce mais)."
+      },
+      {
+       "img": "img/a06-3.svg",
+       "title": "Pé",
+       "texto": "O pé tem **26 ossos**: **tarso (7)**: **tálus** (articula com a tíbia), **calcâneo** (o calcanhar, maior do tarso), **navicular**, **cuboide** e **3 cuneiformes** (medial, intermédio, lateral); **metatarso (5)**; **falanges (14)**. O **hálux** (dedão) tem 2 falanges; os outros dedos têm 3."
+      }
+     ],
+     "tips": [
+      "Osso do quadril: **I-I-P** = **Í**lio em cima, **Í**squio embaixo (senta), **P**úbis na frente.",
+      "**Tíbia = Tora** (grossa, medial, canela). **Fíbula = Fininha** e **Fora** (lateral).",
+      "Maléolo **lateral** (fíbula) desce mais que o medial (tíbia): é o 'tornozelo de fora' mais baixo.",
+      "Tarso: **'Tia Cal Na Cuba com 3 Cunhadas'** = Tálus, Calcâneo, Navicular, Cuboide, 3 Cuneiformes."
+     ],
+     "casa": [
+      "Palpe em você: crista ilíaca (mão na cintura), trocânter maior (lado do quadril, gira quando você roda a perna), patela, tuberosidade da tíbia (abaixo da patela), canela inteira (tíbia), cabeça da fíbula (lado de fora abaixo do joelho), maléolos e calcâneo.",
+      "Sente numa cadeira dura e balance o quadril: os dois ossos que você sente embaixo são os túberes isquiáticos.",
+      "Na coxa de frango, ache o 'fêmur' com cabeça e côndilos; na sobrecoxa/coxa, a fíbula da ave é um palito fino colado ao osso maior, igual à nossa relação tíbia x fíbula.",
+      "Desenhe com caneta na própria perna a tíbia (medial) e a fíbula (lateral) e escreva o nome de cada maléolo."
+     ],
+     "questions": [
+      {
+       "q": "Qual osso fica LATERAL na perna?",
+       "opts": [
+        "Tíbia",
+        "Fêmur",
+        "Fíbula",
+        "Patela"
+       ],
+       "a": 2,
+       "why": "a fíbula é lateral e fina; a tíbia é medial e grossa."
+      },
+      {
+       "q": "O osso mais longo e pesado do corpo é o…",
+       "opts": [
+        "Úmero",
+        "Tíbia",
+        "Ilíaco",
+        "Fêmur"
+       ],
+       "a": 3,
+       "why": "o fêmur, na coxa."
+      },
+      {
+       "q": "O acetábulo é formado pela união de…",
+       "opts": [
+        "Ílio, ísquio e púbis",
+        "Sacro e cóccix",
+        "Fêmur e tíbia",
+        "Ílio e sacro apenas"
+       ],
+       "a": 0,
+       "why": "os três ossos do quadril se fundem no acetábulo."
+      },
+      {
+       "q": "O maléolo medial pertence ao osso…",
+       "opts": [
+        "Fíbula",
+        "Tíbia",
+        "Tálus",
+        "Calcâneo"
+       ],
+       "a": 1,
+       "why": "maléolo medial = tíbia; maléolo lateral = fíbula."
+      },
+      {
+       "q": "O osso do calcanhar é o…",
+       "opts": [
+        "Tálus",
+        "Navicular",
+        "Calcâneo",
+        "Cuboide"
+       ],
+       "a": 2,
+       "why": "o calcâneo é o maior osso do tarso; o tálus fica em cima dele, articulado com a tíbia."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "anat-articular",
+   "short": "Articular",
+   "kicker": "Anatomia · Prova prática",
+   "title": "Sistema articular",
+   "icon": "🦵",
+   "color": "#D6E6F7",
+   "description": "Como os ossos se unem: articulações fibrosas, cartilagíneas e sinoviais. Saiba apontar cada tipo e as partes de uma sinovial, como o joelho.",
+   "topics": [
+    {
+     "id": "a07",
+     "title": "Tipos de articulação",
+     "blocks": [
+      {
+       "img": "img/a07-1.svg",
+       "title": "Três grupos",
+       "texto": "As articulações se dividem pelo tecido que une os ossos e pela mobilidade: **fibrosas** = **sinartroses** (tecido fibroso, **imóveis**), **cartilagíneas** = **anfiartroses** (cartilagem, **pouco móveis**) e **sinoviais** = **diartroses** (com cavidade e líquido sinovial, **muito móveis**). Exemplos: sutura do crânio (fibrosa), sínfise púbica (cartilagínea), joelho (sinovial)."
+      },
+      {
+       "img": "img/a07-2.svg",
+       "title": "Fibrosas",
+       "texto": "Tipos de fibrosas: **suturas** (só no crânio: **coronal**, **sagital**, **lambdoide**, **escamosa**), **sindesmose** (lâmina fibrosa mais longa, como a **tibiofibular distal**) e **gonfose** (o **dente** cravado no alvéolo da maxila e da mandíbula). No bebê, as suturas ainda não fecharam e deixam as **fontanelas** ('moleiras'): a **anterior** (maior, em losango) e a **posterior**."
+      },
+      {
+       "img": "img/a07-3.svg",
+       "title": "Cartilagíneas",
+       "texto": "Tipos de cartilagíneas: **sincondrose** (cartilagem **hialina** temporária, como a **placa epifisária** de crescimento dos ossos longos) e **sínfise** (**fibrocartilagem** resistente no meio: **sínfise púbica** e **discos intervertebrais**). Na peça, a sínfise aparece como um 'disco' entre dois ossos na linha média."
+      }
+     ],
+     "tips": [
+      "**Sin**artrose = **sem** movimento; **Anfi**artrose = **ambos** (um pouco); **Di**artrose = movimento **di**reto, amplo.",
+      "**F-C-S** em ordem de mobilidade crescente: **F**ibrosa, **C**artilagínea, **S**inovial.",
+      "Gonfose = **gomo** do dente no alvéolo. Sindesmose = **desmo** = ligamento.",
+      "Sutura **coronal** passa onde fica a **coroa** (de orelha a orelha); **sagital** corta como uma **seta** (frente para trás); **lambdoide** tem forma de **λ** (atrás)."
+     ],
+     "casa": [
+      "Mexa um dente com a língua: ele quase não se move (gonfose). Tente mexer a sínfise púbica: impossível sentir movimento (cartilagínea). Agora dobre o joelho: sinovial.",
+      "Desenhe as suturas numa bola ou num ovo cozido com caneta (coronal, sagital e lambdoide) e marque onde ficam as fontanelas.",
+      "Num pé de galinha ou osso de frango jovem, procure a faixa de cartilagem entre a epífise e a diáfise: é a placa de crescimento (sincondrose).",
+      "Faça uma tabela de 3 colunas (fibrosa, cartilagínea, sinovial) num papel e cole na parede; leia em voz alta 3 vezes."
+     ],
+     "questions": [
+      {
+       "q": "A articulação entre o dente e o alvéolo é uma…",
+       "opts": [
+        "Sutura",
+        "Sindesmose",
+        "Sínfise",
+        "Gonfose"
+       ],
+       "a": 3,
+       "why": "gonfose é a fibrosa do dente cravado no osso."
+      },
+      {
+       "q": "Os discos intervertebrais formam articulações do tipo…",
+       "opts": [
+        "Cartilagínea (sínfise)",
+        "Fibrosa (sutura)",
+        "Sinovial (plana)",
+        "Cartilagínea (sincondrose)"
+       ],
+       "a": 0,
+       "why": "sínfise: fibrocartilagem entre os corpos vertebrais, como na sínfise púbica."
+      },
+      {
+       "q": "A placa epifisária de crescimento é exemplo de…",
+       "opts": [
+        "Sindesmose",
+        "Sincondrose",
+        "Gonfose",
+        "Diartrose"
+       ],
+       "a": 1,
+       "why": "sincondrose: cartilagem hialina temporária que permite o crescimento."
+      },
+      {
+       "q": "Articulações sinoviais também são chamadas…",
+       "opts": [
+        "Sinartroses",
+        "Anfiartroses",
+        "Diartroses",
+        "Suturas"
+       ],
+       "a": 2,
+       "why": "diartroses = muito móveis; sinartroses = imóveis; anfiartroses = pouco móveis."
+      }
+     ]
+    },
+    {
+     "id": "a08",
+     "title": "Articulação sinovial: partes e tipos",
+     "blocks": [
+      {
+       "img": "img/a08-1.svg",
+       "title": "Anatomia da sinovial",
+       "texto": "Toda **sinovial** tem: **cartilagem articular** (reveste as pontas dos ossos e evita atrito), **cápsula articular** (manga fibrosa que envolve a articulação), **membrana sinovial** (forra a cápsula por dentro e produz o líquido), **cavidade articular** com **líquido sinovial** (lubrifica, viscoso como clara de ovo) e **ligamentos** (cordões que ligam osso a osso). No **joelho** há ainda os **meniscos** (medial em C e lateral quase em O), os **ligamentos cruzados anterior e posterior** e **bursas**."
+      },
+      {
+       "img": "img/a08-2.svg",
+       "title": "Seis tipos de sinovial",
+       "texto": "São 6 tipos de sinovial: **gínglimo/dobradiça** (**cotovelo**, joelho, interfalângicas), **trocóidea/pivô** (**atlas-áxis**, rádio-ulnar proximal), **elipsóidea/condilar** (**punho**), **selar/em sela** (**base do polegar**, carpometacarpal), **esferoide/bola e soquete** (**ombro** e **quadril**) e **plana** (**entre os ossos do carpo**). Na peça, olhe o formato das superfícies: bola em cavidade = esferoide; carretel = gínglimo."
+      },
+      {
+       "img": "img/a08-3.svg",
+       "title": "Eixos de movimento",
+       "texto": "Pelos eixos: **uniaxial** (1 eixo: gínglimo e trocóidea), **biaxial** (2 eixos: elipsóidea e selar) e **multiaxial** (3 eixos: esferoide). Movimentos: **flexão/extensão** (dobrar e esticar), **abdução/adução** (afastar e aproximar da linha média), **rotação** e **circundução** (desenhar um círculo, só nas biaxiais e multiaxiais)."
+      }
+     ],
+     "tips": [
+      "O **líquido** sinovial lubrifica; a **membrana** sinovial é a fábrica que o produz; a **cápsula** é a embalagem por fora.",
+      "Gínglimo = **porta** (abre e fecha); trocóidea = **maçaneta** (gira); esferoide = **joystick** (para todo lado); selar = **cavaleiro na sela**.",
+      "**Abdução** = **abduzir** (levar embora, afastar); **adução** = **aduzir** (trazer para perto).",
+      "Ombro é a articulação mais móvel e a que mais luxa: cabeça grande em cavidade glenoidal rasa."
+     ],
+     "casa": [
+      "Na coxa de frango crua, abra a articulação do 'joelho': veja a cartilagem brilhante, a cápsula, o líquido viscoso e os ligamentos (cordões brancos que não esticam).",
+      "Faça cada movimento em você e diga o tipo: dobrar cotovelo (gínglimo), virar a cabeça dizendo 'não' (trocóidea), girar o braço em círculo (esferoide), mexer o polegar em todas as direções (selar).",
+      "Use uma porta, uma maçaneta, uma bola dentro de um copo e um mouse deslizando na mesa como modelos de gínglimo, pivô, esferoide e plana.",
+      "Encha uma luva de látex com um pouco de água e aperte entre as mãos: o líquido amortece e lubrifica, como o líquido sinovial dentro da cápsula."
+     ],
+     "questions": [
+      {
+       "q": "A membrana que produz o líquido sinovial é a…",
+       "opts": [
+        "Membrana sinovial",
+        "Cápsula fibrosa",
+        "Cartilagem articular",
+        "Periósteo"
+       ],
+       "a": 0,
+       "why": "a membrana sinovial forra a cápsula por dentro e secreta o líquido."
+      },
+      {
+       "q": "A articulação entre atlas e áxis (dizer 'não') é do tipo…",
+       "opts": [
+        "Gínglimo",
+        "Trocóidea (pivô)",
+        "Selar",
+        "Plana"
+       ],
+       "a": 1,
+       "why": "trocóidea: rotação em um eixo, como uma maçaneta."
+      },
+      {
+       "q": "Ombro e quadril são articulações…",
+       "opts": [
+        "Planas",
+        "Elipsóideas",
+        "Esferoides",
+        "Gínglimos"
+       ],
+       "a": 2,
+       "why": "cabeça arredondada encaixada numa cavidade: multiaxial."
+      },
+      {
+       "q": "A base do polegar é exemplo de articulação…",
+       "opts": [
+        "Plana",
+        "Sutura",
+        "Trocóidea",
+        "Selar"
+       ],
+       "a": 3,
+       "why": "as superfícies se encaixam como um cavaleiro na sela: biaxial."
+      },
+      {
+       "q": "As estruturas em C de fibrocartilagem dentro do joelho são os…",
+       "opts": [
+        "Meniscos",
+        "Ligamentos cruzados",
+        "Bursas",
+        "Côndilos"
+       ],
+       "a": 0,
+       "why": "os meniscos medial e lateral distribuem a carga entre fêmur e tíbia."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "anat-muscular",
+   "short": "Muscular",
+   "kicker": "Anatomia · Prova prática",
+   "title": "Sistema muscular",
+   "icon": "💪",
+   "color": "#F9C6B8",
+   "description": "Tipos de músculo, partes (ventre, tendão, aponeurose), classificações e o mapa dos principais músculos para apontar no boneco, de frente e de costas.",
+   "topics": [
+    {
+     "id": "a09",
+     "title": "Tecido muscular e estrutura do músculo",
+     "blocks": [
+      {
+       "img": "img/a09-1.svg",
+       "title": "Três tecidos musculares",
+       "texto": "Existem 3 tecidos musculares: **liso** (não estriado, **involuntário**, nas paredes de vísceras ocas e vasos: esôfago, estômago, útero), **estriado esquelético** (**voluntário**, preso aos ossos, move o corpo) e **estriado cardíaco** (**involuntário**, só no coração). O corpo tem cerca de **650 músculos**."
+      },
+      {
+       "img": "img/a09-2.svg",
+       "title": "Partes do músculo",
+       "texto": "O músculo esquelético tem o **ventre muscular** (parte carnosa e vermelha, que contrai) e o **tendão** (branco, brilhante, em fita ou cordão, que prende o ventre ao osso). Quando o tendão é uma **lâmina larga**, chama-se **aponeurose** (ex.: a do oblíquo externo no abdome). A **fáscia** é a lâmina de tecido conjuntivo sob a pele que envolve os músculos. **Bainhas sinoviais** formam túneis para os tendões deslizarem e **bolsas sinoviais** reduzem o atrito entre músculo e osso."
+      },
+      {
+       "img": "img/a09-3.svg",
+       "title": "Do músculo ao sarcômero",
+       "texto": "De fora para dentro: o **epimísio** envolve o músculo inteiro, o **perimísio** envolve cada feixe (**fascículo**) e o **endomísio** envolve cada **fibra muscular** (célula). Dentro da fibra há **miofibrilas**, formadas por **sarcômeros**, a unidade contrátil, com filamentos finos de **actina** e grossos de **miosina**."
+      }
+     ],
+     "tips": [
+      "**Epi** = em cima (o todo), **Peri** = ao redor (do feixe), **Endo** = dentro (da fibra).",
+      "Miosina é **M**aior (grossa); actina é fina.",
+      "Tendão liga **músculo ao osso**; ligamento liga **osso a osso**.",
+      "Cardíaco e liso são involuntários; só o esquelético obedece à sua vontade."
+     ],
+     "casa": [
+      "No peito ou coxa de frango cru, separe o ventre (carne), o tendão (cordão branco brilhante na ponta) e a fáscia (película transparente por cima). Puxe o tendão e veja a 'garra' do frango mexer.",
+      "Num bife ou peito de frango cozido, desfie a carne: os fiapos são fascículos; a película entre eles é o perimísio.",
+      "Fique na ponta dos pés e apalpe o tendão do calcâneo atrás do tornozelo; no punho fechado, veja os tendões flexores saltarem.",
+      "Dobre uma folha várias vezes em tubos dentro de tubos para montar músculo, fascículo e fibra e escreva epimísio, perimísio e endomísio em cada camada."
+     ],
+     "questions": [
+      {
+       "q": "Na peça, a porção carnosa e contrátil do músculo é o…",
+       "opts": [
+        "Tendão",
+        "Ventre muscular",
+        "Aponeurose",
+        "Fáscia"
+       ],
+       "a": 1,
+       "why": "o ventre é a parte média, vermelha, que contrai."
+      },
+      {
+       "q": "Um tendão em forma de lâmina larga é chamado…",
+       "opts": [
+        "Menisco",
+        "Ligamento",
+        "Aponeurose",
+        "Bursa"
+       ],
+       "a": 2,
+       "why": "aponeurose = tendão laminar, como no abdome."
+      },
+      {
+       "q": "A camada de tecido conjuntivo que envolve cada fascículo é o…",
+       "opts": [
+        "Epimísio",
+        "Sarcolema",
+        "Endomísio",
+        "Perimísio"
+       ],
+       "a": 3,
+       "why": "epimísio = músculo todo; perimísio = fascículo; endomísio = fibra."
+      },
+      {
+       "q": "O músculo do coração é…",
+       "opts": [
+        "Estriado e involuntário",
+        "Estriado e voluntário",
+        "Liso e voluntário",
+        "Liso e involuntário"
+       ],
+       "a": 0,
+       "why": "o cardíaco é estriado, mas involuntário."
+      }
+     ]
+    },
+    {
+     "id": "a10",
+     "title": "Classificação dos músculos",
+     "blocks": [
+      {
+       "img": "img/a10-1.svg",
+       "title": "Forma e fibras",
+       "texto": "Pela **forma**: **longos** (nos membros, ex.: **bíceps braquial**), **curtos** (em articulações de pouca amplitude, ex.: **interósseos** da mão) e **largos** (laminares, em leque, ex.: **latíssimo do dorso**, **diafragma**, **glúteo máximo**). Pela **direção das fibras**: **reto** (paralelo à linha média: **reto do abdome**), **transverso** (perpendicular: **transverso do abdome**) e **oblíquo** (diagonal: **oblíquos externo e interno**)."
+      },
+      {
+       "img": "img/a10-2.svg",
+       "title": "Origem, inserção e ventres",
+       "texto": "Pela **origem** (número de cabeças): **bíceps** (2), **tríceps** (3), **quadríceps** (4). Pela **inserção** (número de tendões finais): **bicaudado** (2) e **policaudado** (3 ou mais, como os **flexores e extensores dos dedos**). Pelo **número de ventres**: **digástrico** (2 ventres ligados por tendão, abaixo da mandíbula) e **poligástrico** (vários ventres, como o **reto do abdome** com suas intersecções tendíneas, o 'tanquinho')."
+      },
+      {
+       "img": "img/a10-3.svg",
+       "title": "Função na prática",
+       "texto": "Pela **função**, na flexão do cotovelo: o **bíceps** é o **agonista** (faz o movimento), o **tríceps** é o **antagonista** (relaxa para permitir e faz o oposto), os **sinergistas** estabilizam articulações para evitar movimentos indesejados e os **fixadores** (como o **deltoide** e os músculos do ombro) firmam a origem do agonista. Na extensão do cotovelo, os papéis se invertem."
+      }
+     ],
+     "tips": [
+      "**Bi-tri-quadri** = 2-3-4 cabeças: bíceps no braço (frente), tríceps no braço (trás), quadríceps na coxa (frente).",
+      "**Gástrico** = barriga (ventre): digástrico tem 2 barrigas. **Caudado** = cauda (tendão de inserção).",
+      "O nome do músculo conta a história: forma (deltoide = Δ), posição (peitoral), direção (oblíquo), número de cabeças (tríceps), ação (flexor).",
+      "Agonista **age**, antagonista se **antepõe**."
+     ],
+     "casa": [
+      "Dobre o cotovelo segurando uma garrafa de água: apalpe o bíceps contraindo (agonista) e o tríceps mole atrás (antagonista). Depois empurre a parede e inverta.",
+      "Contraia o abdome em frente ao espelho e conte as 'barrigas' do reto do abdome (poligástrico); veja as fibras oblíquas descendo para a cintura.",
+      "Abra e feche a mão vendo os tendões no dorso: 4 tendões para os dedos saindo de um só músculo = policaudado.",
+      "Faça flashcards: na frente o nome (ex.: quadríceps), atrás a classificação (4 origens, longo). Grave áudio e ouça."
+     ],
+     "questions": [
+      {
+       "q": "O quadríceps femoral recebe esse nome porque tem…",
+       "opts": [
+        "4 ventres",
+        "4 tendões de inserção",
+        "4 origens (cabeças)",
+        "4 fáscias"
+       ],
+       "a": 2,
+       "why": "quadríceps = 4 cabeças: reto femoral, vasto lateral, vasto medial e vasto intermédio."
+      },
+      {
+       "q": "O reto do abdome, com intersecções tendíneas formando o 'tanquinho', é classificado como…",
+       "opts": [
+        "Digástrico",
+        "Curto",
+        "Bicaudado",
+        "Poligástrico"
+       ],
+       "a": 3,
+       "why": "tem vários ventres separados por intersecções: poligástrico."
+      },
+      {
+       "q": "Na flexão do cotovelo, o tríceps braquial atua como…",
+       "opts": [
+        "Antagonista",
+        "Agonista",
+        "Fixador",
+        "Sinergista"
+       ],
+       "a": 0,
+       "why": "o tríceps se opõe ao bíceps e relaxa progressivamente."
+      },
+      {
+       "q": "O transverso do abdome tem fibras…",
+       "opts": [
+        "Paralelas à linha média",
+        "Perpendiculares à linha média",
+        "Diagonais",
+        "Circulares"
+       ],
+       "a": 1,
+       "why": "transverso = perpendicular; reto = paralelo; oblíquo = diagonal."
+      },
+      {
+       "q": "Qual destes é um músculo largo (laminar)?",
+       "opts": [
+        "Bíceps braquial",
+        "Interósseo dorsal",
+        "Latíssimo do dorso",
+        "Adutor curto"
+       ],
+       "a": 2,
+       "why": "o latíssimo do dorso é uma lâmina em leque nas costas."
+      }
+     ]
+    },
+    {
+     "id": "a11",
+     "title": "Principais músculos para identificar",
+     "blocks": [
+      {
+       "img": "img/a11-1.svg",
+       "title": "Vista anterior",
+       "texto": "Vista **anterior**, de cima para baixo: **masseter** (bochecha, mastigação), **esternocleidomastóideo** (faixa oblíqua do pescoço, do esterno e clavícula até atrás da orelha), **platisma** (lâmina fina sob a pele do pescoço), **peitoral maior** (peito), **deltoide** (capa do ombro), **bíceps braquial** (frente do braço), **reto do abdome**, **oblíquo externo** (lateral do abdome), **quadríceps** (**reto femoral** no meio, **vasto lateral** e **vasto medial**), **sartório** (faixa diagonal da coxa, o mais longo do corpo) e **tibial anterior** (ao lado da canela). No slide aparecem nomes antigos: grande peitoral, costureiro (sartório), vasto interno/externo."
+      },
+      {
+       "img": "img/a11-2.svg",
+       "title": "Vista posterior",
+       "texto": "Vista **posterior**: **trapézio** (losango do pescoço e parte alta das costas), **latíssimo do dorso** (grande dorsal, lâmina nas costas baixas até a axila), **deltoide**, **tríceps braquial** (atrás do braço), **glúteo máximo** (nádega), **isquiotibiais** atrás da coxa (**bíceps femoral** lateral, **semitendíneo** e **semimembranáceo** mediais), **gastrocnêmio** (a 'batata da perna', com 2 cabeças), **sóleo** (abaixo e por baixo do gastrocnêmio; no slide, 'solhar') e o **tendão do calcâneo** (de Aquiles), que prende os dois ao calcanhar."
+      }
+     ],
+     "tips": [
+      "**ECM** = **E**sterno + **C**lavícula até o **M**astoide: o nome diz origem e inserção.",
+      "Isquiotibiais: '**Bi**ceps fica **fora**, **Semi-Semi** ficam **dentro**' (bíceps femoral lateral; semitendíneo e semimembranáceo mediais).",
+      "Gastrocnêmio + sóleo = **tríceps sural**: os três ventres terminam no tendão do calcâneo.",
+      "Sartório = **costureiro**: é o músculo que você usa para sentar de pernas cruzadas como alfaiate."
+     ],
+     "casa": [
+      "Contraia e apalpe em você: masseter (morda forte), ECM (vire a cabeça para o lado oposto), peitoral (junte as palmas e empurre), deltoide (abra o braço), bíceps, tríceps, quadríceps (estique o joelho), gastrocnêmio (fique na ponta dos pés), tibial anterior (puxe o pé para cima).",
+      "Cole post-its com nomes de músculos numa pessoa (ou num boneco/foto impressa) e depois tire e recoloque sem olhar.",
+      "Simule a prova: peça para alguém apontar músculos numa foto de mapa muscular e você tem 5 s para nomear cada um; faça 3 rodadas de 10 min.",
+      "Desenhe com caneta no braço a divisão entre bíceps (frente) e tríceps (trás), e na perna o gastrocnêmio e o tendão do calcâneo."
+     ],
+     "questions": [
+      {
+       "q": "Na vista posterior, o músculo em forma de losango que cobre o pescoço e a parte alta das costas é o…",
+       "opts": [
+        "Latíssimo do dorso",
+        "Romboide",
+        "Deltoide",
+        "Trapézio"
+       ],
+       "a": 3,
+       "why": "o trapézio vai do occipital à coluna torácica e até a escápula."
+      },
+      {
+       "q": "O músculo diagonal mais longo do corpo, na face anterior da coxa, é o…",
+       "opts": [
+        "Sartório",
+        "Reto femoral",
+        "Vasto medial",
+        "Grácil"
+       ],
+       "a": 0,
+       "why": "o sartório (costureiro) cruza a coxa da espinha ilíaca até a face medial do joelho."
+      },
+      {
+       "q": "A 'batata da perna' é formada principalmente pelo…",
+       "opts": [
+        "Tibial anterior",
+        "Gastrocnêmio",
+        "Bíceps femoral",
+        "Quadríceps"
+       ],
+       "a": 1,
+       "why": "o gastrocnêmio, com o sóleo por baixo, insere-se no tendão do calcâneo."
+      },
+      {
+       "q": "Qual destes NÃO faz parte dos isquiotibiais?",
+       "opts": [
+        "Bíceps femoral",
+        "Semitendíneo",
+        "Reto femoral",
+        "Semimembranáceo"
+       ],
+       "a": 2,
+       "why": "o reto femoral faz parte do quadríceps, na frente da coxa."
+      },
+      {
+       "q": "O músculo que vai do esterno e da clavícula ao processo mastoide é o…",
+       "opts": [
+        "Platisma",
+        "Masseter",
+        "Trapézio",
+        "Esternocleidomastóideo"
+       ],
+       "a": 3,
+       "why": "o nome mostra as inserções: esterno, cleido (clavícula) e mastoide."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "anat-nervoso",
+   "short": "Nervoso",
+   "kicker": "Anatomia · Prova prática",
+   "title": "Sistema nervoso",
+   "icon": "🧠",
+   "color": "#DCD6F7",
+   "description": "Neurônio, divisão SNC x SNP, partes do encéfalo, meninges, medula espinhal, nervos cranianos e espinhais e o autônomo. Foco no que se aponta no modelo de encéfalo e no corte de medula.",
+   "topics": [
+    {
+     "id": "a12",
+     "title": "Neurônio, glia e sinapse",
+     "blocks": [
+      {
+       "img": "img/a12-1.svg",
+       "title": "Partes do neurônio",
+       "texto": "O **neurônio** tem **dendritos** (ramificações curtas que **recebem** sinais), **corpo celular** (com o **núcleo**, centro metabólico), **axônio** (prolongamento longo e único que **leva** o impulso), coberto pela **bainha de mielina** (isolante, como a capa de um fio elétrico), interrompida pelos **nódulos de Ranvier** (onde o impulso 'salta', acelerando a condução), e termina nos **terminais axônicos** (botões sinápticos)."
+      },
+      {
+       "img": "img/a12-2.svg",
+       "title": "Células da glia e sinapse",
+       "texto": "A **glia** sustenta, protege, isola e nutre os neurônios. No **SNC**: **astrócito** (em estrela, forma a barreira hematoencefálica), **oligodendrócito** (faz mielina no SNC), **micróglia** (defesa, 'macrófago' do encéfalo) e **ependimária** (reveste os ventrículos). No **SNP**: **célula de Schwann** (faz mielina nos nervos). A **sinapse** é o encontro entre neurônios: o **neurotransmissor** é liberado na **fenda sináptica** e excita ou inibe a célula seguinte."
+      }
+     ],
+     "tips": [
+      "Caminho do sinal: **D-C-A** = **D**endrito → **C**orpo → **A**xônio (de 'dar recado', 'contar', 'avisar').",
+      "Mielina no **SNC = Oligodendrócito**; no **SNP = Schwann** ('O Centro é Oligo, a Periferia é Schwann').",
+      "**Astro** = estrela; **micro**glia = pequena e come invasores.",
+      "Ranvier = **pulo**: o impulso salta de nódulo em nódulo (condução saltatória)."
+     ],
+     "casa": [
+      "Pegue um fio elétrico ou cabo de carregador: o cobre é o axônio, a capa plástica é a mielina; faça cortes na capa com fita isolante colorida para marcar os nódulos de Ranvier.",
+      "Desenhe um neurônio na palma e no antebraço: dedos abertos = dendritos, palma = corpo celular, antebraço = axônio, pontas no cotovelo = terminais.",
+      "Monte um neurônio de massinha ou com limpador de cachimbo e miçangas (mielina) e nomeie cada parte em voz alta."
+     ],
+     "questions": [
+      {
+       "q": "A parte do neurônio que recebe sinais de outros neurônios é o…",
+       "opts": [
+        "Dendrito",
+        "Axônio",
+        "Terminal axônico",
+        "Nódulo de Ranvier"
+       ],
+       "a": 0,
+       "why": "os dendritos recebem; o axônio conduz para longe do corpo celular."
+      },
+      {
+       "q": "As interrupções da bainha de mielina são os…",
+       "opts": [
+        "Botões sinápticos",
+        "Nódulos de Ranvier",
+        "Corpos de Nissl",
+        "Dendritos"
+       ],
+       "a": 1,
+       "why": "nos nódulos de Ranvier o axônio fica descoberto e o impulso salta."
+      },
+      {
+       "q": "A célula que forma mielina no sistema nervoso periférico é a…",
+       "opts": [
+        "Oligodendrócito",
+        "Astrócito",
+        "Célula de Schwann",
+        "Micróglia"
+       ],
+       "a": 2,
+       "why": "Schwann no SNP; oligodendrócito no SNC."
+      },
+      {
+       "q": "O espaço entre dois neurônios onde é liberado o neurotransmissor é a…",
+       "opts": [
+        "Sinóvia",
+        "Bainha de mielina",
+        "Cavidade medular",
+        "Fenda sináptica"
+       ],
+       "a": 3,
+       "why": "o neurotransmissor atravessa a fenda sináptica."
+      }
+     ]
+    },
+    {
+     "id": "a13",
+     "title": "Encéfalo e medula espinhal",
+     "blocks": [
+      {
+       "img": "img/a13-1.svg",
+       "title": "Divisão do sistema nervoso",
+       "texto": "O **SNC** é o **encéfalo** (dentro do crânio: cérebro, cerebelo e tronco encefálico) + a **medula espinhal** (dentro do canal vertebral). O **SNP** é tudo que fica fora: **nervos cranianos**, **nervos espinhais** e **gânglios** (aglomerados de corpos de neurônios fora do SNC)."
+      },
+      {
+       "img": "img/a13-2.svg",
+       "title": "Partes do encéfalo",
+       "texto": "No **cérebro** (telencéfalo), aponte os lobos: **frontal** (frente, movimento e personalidade), **parietal** (topo, sensibilidade), **temporal** (lateral, abaixo do sulco lateral, audição), **occipital** (atrás, visão) e a **ínsula** (escondida no fundo do sulco lateral). O **sulco central** separa frontal e parietal. No meio fica o **diencéfalo**: **tálamo** (retransmissão sensorial), **hipotálamo** (temperatura, fome, sede, hormônios) e **epitálamo** (glândula pineal, melatonina). O **tronco encefálico** tem, de cima para baixo, **mesencéfalo**, **ponte** (abaulada na frente) e **bulbo** (respiração e batimentos). O **cerebelo** fica atrás do tronco, embaixo do occipital (equilíbrio e coordenação)."
+      },
+      {
+       "img": "img/a13-3.svg",
+       "title": "Meninges e líquor",
+       "texto": "As **meninges**, de fora para dentro: **dura-máter** (grossa e dura), **aracnoide** (aspecto de teia) e **pia-máter** (fina, colada no tecido nervoso). Espaços: **epidural** (entre osso e dura, contém veias), **subdural** (entre dura e aracnoide, virtual) e **subaracnóideo** (entre aracnoide e pia, com o **líquor/LCR**). O líquor é produzido nos **ventrículos cerebrais** (2 laterais, 3º e 4º): circulam cerca de 150 mL e se produzem cerca de 500 mL por dia."
+      },
+      {
+       "img": "img/a13-4.svg",
+       "title": "Medula espinhal",
+       "texto": "No corte transversal da medula, a **substância cinzenta** fica **dentro**, em forma de **H/borboleta** (corpos de neurônios), e a **substância branca** fica **fora** (axônios com mielina). É o contrário do cérebro, onde a cinzenta fica no córtex, por fora. Atrás entra a **raiz dorsal** (sensitiva), com o **gânglio espinhal**; na frente sai a **raiz ventral** (motora). As duas se juntam no nervo espinhal. A medula tem duas **intumescências**: **cervical** (nervos do braço) e **lombar** (nervos da perna)."
+      }
+     ],
+     "tips": [
+      "Lobos com o nome do osso que está por cima: frontal, parietal, temporal e occipital.",
+      "Meninges de fora para dentro: **DAP** = **D**ura, **A**racnoide, **P**ia ('a Dura Aranha Pia').",
+      "Medula: **cinzenta no centro**; cérebro: **cinzenta na casca**. Raiz **D**orsal = **D**etecta (sensitiva); raiz **V**entral = **V**ai para o músculo (motora).",
+      "Tronco de cima para baixo: **M-P-B** = **M**esencéfalo, **P**onte, **B**ulbo ('Meu Pé Baixo')."
+     ],
+     "casa": [
+      "Use as duas mãos fechadas lado a lado como hemisférios: os dedos são o frontal, os nós dos dedos o parietal, o polegar dobrado o temporal, o punho o occipital, e o antebraço o tronco encefálico.",
+      "Corte uma cenoura, um pepino ou uma salsicha e desenhe o H da substância cinzenta no centro com caneta; marque raiz dorsal e ventral com palitos.",
+      "Para as meninges, use uma laranja: casca grossa (dura-máter), a pele branca (aracnoide) e a película colada no gomo (pia-máter).",
+      "Escreva os lobos num boné ou numa touca com post-its e peça para alguém apontar e você nomear em 5 s."
+     ],
+     "questions": [
+      {
+       "q": "No modelo de encéfalo, o lobo localizado na parte posterior, responsável pela visão, é o…",
+       "opts": [
+        "Frontal",
+        "Occipital",
+        "Temporal",
+        "Parietal"
+       ],
+       "a": 1,
+       "why": "o lobo occipital fica atrás, sob o osso occipital."
+      },
+      {
+       "q": "A estrutura atrás do tronco encefálico, abaixo do lobo occipital, responsável pelo equilíbrio, é o…",
+       "opts": [
+        "Bulbo",
+        "Tálamo",
+        "Cerebelo",
+        "Hipotálamo"
+       ],
+       "a": 2,
+       "why": "o cerebelo coordena movimentos e equilíbrio."
+      },
+      {
+       "q": "O líquor circula no espaço…",
+       "opts": [
+        "Epidural",
+        "Subdural",
+        "Intracapsular",
+        "Subaracnóideo"
+       ],
+       "a": 3,
+       "why": "entre a aracnoide e a pia-máter fica o espaço subaracnóideo, com o LCR."
+      },
+      {
+       "q": "No corte da medula espinhal, a substância cinzenta…",
+       "opts": [
+        "Fica no centro, em forma de H",
+        "Fica por fora, como no cérebro",
+        "Não existe",
+        "Fica só na raiz dorsal"
+       ],
+       "a": 0,
+       "why": "na medula a cinzenta é central (H) e a branca é periférica."
+      },
+      {
+       "q": "A meninge mais interna, aderida ao tecido nervoso, é a…",
+       "opts": [
+        "Dura-máter",
+        "Pia-máter",
+        "Aracnoide",
+        "Periósteo"
+       ],
+       "a": 1,
+       "why": "ordem de fora para dentro: dura, aracnoide e pia."
+      }
+     ]
+    },
+    {
+     "id": "a14",
+     "title": "Nervos e sistema autônomo",
+     "blocks": [
+      {
+       "img": "img/a14-1.svg",
+       "title": "Nervos cranianos e espinhais",
+       "texto": "São **12 pares de nervos cranianos** (saem do encéfalo, numerados de frente para trás): **I olfatório**, **II óptico**, **III oculomotor**, **IV troclear**, **V trigêmeo** (sensibilidade da face e mastigação), **VI abducente**, **VII facial** (mímica da face), **VIII vestibulococlear** (audição e equilíbrio), **IX glossofaríngeo**, **X vago** (vai até coração, pulmões e vísceras), **XI acessório** e **XII hipoglosso** (língua). São **31 pares de nervos espinhais**: **8 cervicais**, **12 torácicos**, **5 lombares**, **5 sacrais** e **1 coccígeo**."
+      },
+      {
+       "img": "img/a14-2.svg",
+       "title": "Simpático x parassimpático",
+       "texto": "O **sistema nervoso autônomo** controla as vísceras sem a nossa vontade. **Simpático** = **luta ou fuga**: pupila **dilata**, coração **acelera**, brônquios dilatam, digestão **freia**. **Parassimpático** = **repouso e digestão**: pupila contrai, coração desacelera, digestão acelera. Exemplo do dia a dia: susto no escuro (simpático) x cochilo depois do almoço (parassimpático)."
+      }
+     ],
+     "tips": [
+      "Nervos cranianos: **'Oh, Oh, Oh, Tia Tereza, Abra a Fonte Verde, Gaste o Vale A Hora'** = Olfatório, Óptico, Oculomotor, Troclear, Trigêmeo, Abducente, Facial, Vestibulococlear, Glossofaríngeo, Vago, Acessório, Hipoglosso.",
+      "Espinhais = **8-12-5-5-1** = 31. Cervical tem 8 nervos e só 7 vértebras (o C8 sai abaixo de C7).",
+      "Simpático = **S**usto; **Para**ssimpático = **Para** e descansa.",
+      "Só sensitivos: **I, II e VIII** (cheirar, ver, ouvir)."
+     ],
+     "casa": [
+      "Teste em você os nervos cranianos: cheire café (I), leia uma placa (II), siga um dedo com os olhos (III, IV, VI), morda e toque o rosto (V), sorria e franza a testa (VII), estale os dedos perto da orelha (VIII), coloque a língua para fora (XII), encolha os ombros (XI).",
+      "Grave no celular a frase do mnemônico e a lista de números (8-12-5-5-1) e ouça antes de dormir.",
+      "Desenhe no papel duas colunas, simpático e parassimpático, e escreva o efeito em cada órgão (olho, coração, pulmão, estômago, bexiga)."
+     ],
+     "questions": [
+      {
+       "q": "Quantos pares de nervos espinhais temos?",
+       "opts": [
+        "12",
+        "33",
+        "31",
+        "26"
+       ],
+       "a": 2,
+       "why": "31 pares: 8 cervicais, 12 torácicos, 5 lombares, 5 sacrais e 1 coccígeo."
+      },
+      {
+       "q": "O nervo craniano X, que inerva coração, pulmões e vísceras abdominais, é o…",
+       "opts": [
+        "Hipoglosso",
+        "Facial",
+        "Trigêmeo",
+        "Vago"
+       ],
+       "a": 3,
+       "why": "o vago (X) é o grande nervo parassimpático das vísceras."
+      },
+      {
+       "q": "O nervo craniano responsável pelos movimentos da língua é o…",
+       "opts": [
+        "Hipoglosso (XII)",
+        "Glossofaríngeo (IX)",
+        "Facial (VII)",
+        "Acessório (XI)"
+       ],
+       "a": 0,
+       "why": "hipoglosso = abaixo da língua; motor da língua."
+      },
+      {
+       "q": "Ao levar um susto, a pupila dilata e o coração acelera. Isso é ação do…",
+       "opts": [
+        "Parassimpático",
+        "Simpático",
+        "Sistema nervoso somático",
+        "Cerebelo"
+       ],
+       "a": 1,
+       "why": "o simpático prepara o corpo para luta ou fuga."
+      },
+      {
+       "q": "Quantos pares de nervos cranianos existem?",
+       "opts": [
+        "10",
+        "31",
+        "12",
+        "8"
+       ],
+       "a": 2,
+       "why": "são 12 pares, numerados de I a XII."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "anat-cardiovascular",
+   "short": "Cardiovascular",
+   "kicker": "Anatomia · Prova prática",
+   "title": "Sistema cardiovascular",
+   "icon": "🫀",
+   "color": "#F7C9D0",
+   "description": "Coração (câmaras, valvas, camadas e condução), pequena e grande circulação, diferença entre artéria e veia e os principais vasos para apontar no modelo.",
+   "topics": [
+    {
+     "id": "a15",
+     "title": "Coração: câmaras, valvas e camadas",
+     "blocks": [
+      {
+       "img": "img/a15-1.svg",
+       "title": "Localização e forma",
+       "texto": "O coração fica no **mediastino** (entre os dois pulmões), atrás do esterno, com dois terços à esquerda da linha média. Tem forma de pirâmide/cone: a **base** fica em cima e atrás (de onde saem os grandes vasos) e o **ápice** aponta **para baixo, para frente e para a esquerda** (é onde se sente a batida, no 5º espaço intercostal esquerdo). Faces: **esternocostal** (frente), **diafragmática** (embaixo, apoiada no diafragma) e **pulmonar** (lados)."
+      },
+      {
+       "img": "img/a15-2.svg",
+       "title": "Câmaras e valvas",
+       "texto": "São 4 câmaras: **átrio direito** (recebe as **veias cavas superior e inferior**), **ventrículo direito** (manda sangue ao **tronco pulmonar**), **átrio esquerdo** (recebe as **4 veias pulmonares**) e **ventrículo esquerdo** (manda sangue à **aorta**; tem a **parede mais grossa**). **Septo interatrial** e **septo interventricular** separam os lados. Valvas atrioventriculares: **tricúspide** (3 cúspides, lado **direito**) e **mitral/bicúspide** (2 cúspides, lado **esquerdo**), presas por **cordas tendíneas** aos **músculos papilares**. Valvas semilunares: **pulmonar** (saída do VD) e **aórtica** (saída do VE)."
+      },
+      {
+       "img": "img/a15-3.svg",
+       "title": "Camadas e condução",
+       "texto": "Camadas, de fora para dentro: **pericárdio** (saco protetor: **fibroso** por fora e **seroso** por dentro), **epicárdio** (lâmina serosa colada no coração), **miocárdio** (músculo estriado cardíaco, **a camada mais espessa**) e **endocárdio** (forro interno das câmaras e valvas). Sistema de condução: **nó sinoatrial** (no átrio direito, o **marca-passo natural**) → **nó atrioventricular** → **feixe de His** (ramos direito e esquerdo no septo) → **fibras de Purkinje** (nas paredes dos ventrículos)."
+      }
+     ],
+     "tips": [
+      "**Tri** à **Di**reita: a tricúspide fica à direita. A **mitra** do bispo tem 2 pontas = mitral bicúspide, à esquerda.",
+      "Na peça, ache o **VE** pela parede muito mais grossa (bombeia para o corpo todo); o VD tem parede fina.",
+      "Átrio **recebe** (veias chegam), ventrículo **expulsa** (artérias saem).",
+      "Condução: **SA → AV → His → Purkinje** ('Sempre Anda Valente, Hoje e Para sempre')."
+     ],
+     "casa": [
+      "Monte um coração de massinha com 4 cores: azul para o lado direito (sangue pobre em O2) e vermelho para o esquerdo; espete palitos com papel para nomear aorta, tronco pulmonar, cavas e veias pulmonares.",
+      "Compre um coração de frango ou de boi no açougue e corte ao meio: compare a parede grossa do ventrículo esquerdo com a do direito e procure as cordas tendíneas.",
+      "Ponha a mão no peito à esquerda, abaixo do mamilo, e sinta o ápice batendo (5º espaço intercostal).",
+      "Desenhe o caminho do impulso elétrico com setas num desenho do coração na sua mão (SA no polegar, AV na palma, His no punho)."
+     ],
+     "questions": [
+      {
+       "q": "Qual câmara do coração tem a parede muscular mais espessa?",
+       "opts": [
+        "Átrio direito",
+        "Ventrículo direito",
+        "Átrio esquerdo",
+        "Ventrículo esquerdo"
+       ],
+       "a": 3,
+       "why": "o VE bombeia sangue para a aorta e todo o corpo; por isso tem o miocárdio mais grosso."
+      },
+      {
+       "q": "A valva entre o átrio esquerdo e o ventrículo esquerdo é a…",
+       "opts": [
+        "Mitral (bicúspide)",
+        "Tricúspide",
+        "Pulmonar",
+        "Aórtica"
+       ],
+       "a": 0,
+       "why": "mitral à esquerda, tricúspide à direita."
+      },
+      {
+       "q": "As veias cavas desembocam no…",
+       "opts": [
+        "Átrio esquerdo",
+        "Átrio direito",
+        "Ventrículo direito",
+        "Ventrículo esquerdo"
+       ],
+       "a": 1,
+       "why": "as cavas trazem o sangue do corpo para o AD."
+      },
+      {
+       "q": "O marca-passo natural do coração é o…",
+       "opts": [
+        "Nó atrioventricular",
+        "Feixe de His",
+        "Nó sinoatrial",
+        "Fibras de Purkinje"
+       ],
+       "a": 2,
+       "why": "o nó sinoatrial, no átrio direito, gera o impulso."
+      },
+      {
+       "q": "A camada mais espessa da parede cardíaca é o…",
+       "opts": [
+        "Endocárdio",
+        "Epicárdio",
+        "Pericárdio fibroso",
+        "Miocárdio"
+       ],
+       "a": 3,
+       "why": "o miocárdio é o músculo cardíaco, camada média e mais grossa."
+      }
+     ]
+    },
+    {
+     "id": "a16",
+     "title": "Vasos e circulação",
+     "blocks": [
+      {
+       "img": "img/a16-1.svg",
+       "title": "Pequena e grande circulação",
+       "texto": "**Pequena circulação** (pulmonar): **ventrículo direito → tronco/artérias pulmonares → pulmões** (hematose: troca de gases nos alvéolos) **→ veias pulmonares → átrio esquerdo**. **Grande circulação** (sistêmica): **ventrículo esquerdo → aorta → corpo** (capilares) **→ veias cavas → átrio direito**. Atenção: as **artérias pulmonares** levam sangue **pobre** em O2 e as **veias pulmonares** trazem sangue **rico** em O2."
+      },
+      {
+       "img": "img/a16-2.svg",
+       "title": "Artéria, veia e capilar",
+       "texto": "**Artéria** = sai do coração; parede **grossa e elástica**, luz redonda, mantém a forma no corte. **Veia** = volta ao coração; parede **fina**, luz mais larga e achatada, e tem **válvulas** que impedem o refluxo (principalmente nas pernas). **Capilar** = vaso finíssimo (calibre de um fio de cabelo), parede de **uma só camada de células**, onde ocorrem as trocas."
+      },
+      {
+       "img": "img/a16-3.svg",
+       "title": "Principais artérias e veias",
+       "texto": "Do **arco da aorta** saem 3 ramos: **tronco braquiocefálico** (que se divide em **subclávia direita** e **carótida comum direita**), **carótida comum esquerda** e **subclávia esquerda**. A subclávia continua como **axilar** → **braquial** (no braço) → **radial** (lado do polegar, onde se mede o pulso) e **ulnar**. A aorta desce (torácica e abdominal), dá o **tronco celíaco**, as **mesentéricas** e as **renais**, e se divide nas **ilíacas comuns** → **femoral** (coxa) → **poplítea** (atrás do joelho). Veias: **cava superior** (cabeça e braços, recebe as **jugulares** interna e externa e as subclávias), **cava inferior** (pernas e abdome), **safena magna** (a maior veia do corpo, superficial, na face medial da perna e coxa), safena parva e a **veia porta hepática** (leva o sangue do intestino ao fígado)."
+      }
+     ],
+     "tips": [
+      "**A**rtéria = **A**fasta do coração; **V**eia = **V**olta ao coração. Não tem a ver com a cor do sangue.",
+      "Arco da aorta: **'BCS'** = **B**raquiocefálico, **C**arótida comum esquerda, **S**ubclávia esquerda (da direita para a esquerda).",
+      "Pulsos que você pode apalpar: carotídeo (pescoço), braquial (dobra do cotovelo), radial (punho, lado do polegar), femoral (virilha), poplíteo (atrás do joelho), pedioso (dorso do pé).",
+      "Pulmonar é a exceção: artéria pulmonar com sangue venoso, veia pulmonar com sangue arterial."
+     ],
+     "casa": [
+      "Apalpe seus pulsos: carótida (lado do pescoço), radial (punho, lado do polegar), braquial (dentro do braço). Onde pulsa é artéria.",
+      "Garrote o braço com um elástico de cabelo (leve, por segundos) e veja as veias do antebraço saltarem; passe o dedo para cima e para baixo e perceba os 'nozinhos' das válvulas.",
+      "Compare uma mangueira grossa de jardim (artéria, parede firme) com um saquinho plástico tubular ou canudo mole (veia, parede fina que achata).",
+      "Desenhe com caneta vermelha no próprio braço e perna o trajeto subclávia-axilar-braquial-radial e femoral-poplítea, e em azul a safena magna na face medial da perna."
+     ],
+     "questions": [
+      {
+       "q": "Na peça, o vaso de parede grossa e elástica que mantém a luz redonda no corte é…",
+       "opts": [
+        "Artéria",
+        "Veia",
+        "Capilar",
+        "Vaso linfático"
+       ],
+       "a": 0,
+       "why": "artérias têm parede espessa e elástica; veias têm parede fina e luz achatada."
+      },
+      {
+       "q": "O sangue rico em oxigênio chega ao átrio esquerdo pelas…",
+       "opts": [
+        "Veias cavas",
+        "Veias pulmonares",
+        "Artérias pulmonares",
+        "Artérias coronárias"
+       ],
+       "a": 1,
+       "why": "as 4 veias pulmonares trazem sangue oxigenado dos pulmões ao AE."
+      },
+      {
+       "q": "Qual destes é o primeiro ramo do arco da aorta?",
+       "opts": [
+        "Carótida comum esquerda",
+        "Subclávia esquerda",
+        "Tronco braquiocefálico",
+        "Artéria femoral"
+       ],
+       "a": 2,
+       "why": "ordem: tronco braquiocefálico, carótida comum esquerda e subclávia esquerda."
+      },
+      {
+       "q": "A maior veia superficial do corpo, na face medial da perna e coxa, é a…",
+       "opts": [
+        "Safena parva",
+        "Femoral",
+        "Poplítea",
+        "Safena magna"
+       ],
+       "a": 3,
+       "why": "a safena magna é usada em pontes de safena."
+      },
+      {
+       "q": "A veia que leva o sangue dos intestinos para o fígado é a…",
+       "opts": [
+        "Porta hepática",
+        "Cava inferior",
+        "Renal",
+        "Jugular"
+       ],
+       "a": 0,
+       "why": "a veia porta hepática leva os nutrientes absorvidos ao fígado."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "anat-respiratorio",
+   "short": "Respiratório",
+   "kicker": "Anatomia · Prova prática",
+   "title": "Sistema respiratório",
+   "icon": "🫁",
+   "color": "#CDE7F0",
+   "description": "Do nariz aos alvéolos: cavidade nasal, seios, faringe, laringe, traqueia, brônquios, pulmões, pleura e diafragma, com os detalhes que permitem reconhecer cada peça.",
+   "topics": [
+    {
+     "id": "a17",
+     "title": "Vias aéreas superiores",
+     "blocks": [
+      {
+       "img": "img/a17-1.svg",
+       "title": "Vias superiores x inferiores",
+       "texto": "Vias **superiores**: **nariz**, **cavidade nasal**, **faringe** e **laringe** (e a parte de cima da traqueia). Vias **inferiores**: **traqueia**, **brônquios**, **bronquíolos**, **alvéolos** e **pulmões**. O ar é filtrado, aquecido e umedecido no nariz antes de descer."
+      },
+      {
+       "img": "img/a17-2.svg",
+       "title": "Cavidade nasal e seios",
+       "texto": "O **septo nasal** divide a cavidade nasal em direita e esquerda (parte de trás óssea, com o vômer e o etmoide, e frente cartilaginosa). Na parede lateral ficam as **conchas nasais superior, média e inferior** (os cornetos), que aumentam a superfície para aquecer e umedecer o ar. As **coanas** ligam o nariz à faringe. Os **seios paranasais** são cavidades com ar nos ossos: **frontal** (testa), **maxilar** (bochecha, o maior), **etmoidal** (entre os olhos) e **esfenoidal** (no fundo, atrás)."
+      },
+      {
+       "img": "img/a17-3.svg",
+       "title": "Faringe e laringe",
+       "texto": "A **faringe** é comum ao ar e ao alimento: **nasofaringe** (atrás do nariz, com a abertura da tuba auditiva), **orofaringe** (atrás da boca) e **laringofaringe** (atrás da laringe). A **laringe** fica na frente do pescoço (C4 a C6) e tem 9 cartilagens: a **tireóidea** (a maior, forma o **pomo de adão**), a **cricóidea** (anel completo logo abaixo), a **epiglote** (tampa que fecha a laringe ao engolir) e as **aritenoides** (pares, atrás). Dentro estão as **pregas vestibulares** (cordas vocais falsas, em cima) e as **pregas vocais** (verdadeiras, embaixo); o espaço entre as pregas vocais é a **glote**."
+      }
+     ],
+     "tips": [
+      "Faringe de cima para baixo: **Naso → Oro → Laringo** (nariz, boca, laringe).",
+      "**Tire**óidea = maior, na frente, o pomo de adão; **cric**óidea = **c**ircular, anel completo (anel de sinete).",
+      "Seios: **F-M-E-E** = Frontal, Maxilar, Etmoidal, Esfenoidal. Sinusite dói na testa (frontal) e na bochecha (maxilar).",
+      "Pregas **vestibulares** = falsas, em cima; **vocais** = verdadeiras, embaixo (as que vibram)."
+     ],
+     "casa": [
+      "Apalpe a frente do pescoço: a saliência é a cartilagem tireóidea; logo abaixo, o anel duro é a cricóidea. Engula e sinta a laringe subir (a epiglote fechando a passagem).",
+      "Fale 'aaaa' com a mão na laringe e sinta as pregas vocais vibrarem; cochiche e veja que a vibração some.",
+      "Bata de leve na testa e nas bochechas: ali ficam os seios frontal e maxilar. Desenhe-os num selfie impresso.",
+      "Olhe com lanterna do celular dentro do nariz no espelho: o septo no meio e a 'carninha' na parede lateral é a concha nasal inferior."
+     ],
+     "questions": [
+      {
+       "q": "A cartilagem que forma o pomo de adão é a…",
+       "opts": [
+        "Cricóidea",
+        "Tireóidea",
+        "Epiglote",
+        "Aritenóidea"
+       ],
+       "a": 1,
+       "why": "a tireóidea é a maior cartilagem da laringe, com a proeminência laríngea."
+      },
+      {
+       "q": "A estrutura que fecha a entrada da laringe durante a deglutição é a…",
+       "opts": [
+        "Úvula",
+        "Glote",
+        "Epiglote",
+        "Concha nasal"
+       ],
+       "a": 2,
+       "why": "a epiglote funciona como válvula e impede que o alimento entre nas vias aéreas."
+      },
+      {
+       "q": "Qual é o maior seio paranasal, localizado na bochecha?",
+       "opts": [
+        "Frontal",
+        "Etmoidal",
+        "Esfenoidal",
+        "Maxilar"
+       ],
+       "a": 3,
+       "why": "o seio maxilar fica dentro da maxila."
+      },
+      {
+       "q": "A parte da faringe que fica atrás da cavidade nasal é a…",
+       "opts": [
+        "Nasofaringe",
+        "Laringofaringe",
+        "Orofaringe",
+        "Glote"
+       ],
+       "a": 0,
+       "why": "a nasofaringe é a parte mais alta, onde abre a tuba auditiva."
+      },
+      {
+       "q": "Qual destas estruturas pertence às vias aéreas INFERIORES?",
+       "opts": [
+        "Laringe",
+        "Brônquios",
+        "Faringe",
+        "Cavidade nasal"
+       ],
+       "a": 1,
+       "why": "inferiores: traqueia, brônquios, bronquíolos, alvéolos e pulmões."
+      }
+     ]
+    },
+    {
+     "id": "a18",
+     "title": "Traqueia, brônquios e pulmões",
+     "blocks": [
+      {
+       "img": "img/a18-1.svg",
+       "title": "Árvore brônquica",
+       "texto": "A **traqueia** (cerca de 10-12 cm) tem **anéis de cartilagem em forma de C**, abertos **para trás**, onde encosta o **esôfago**. Embaixo, na **carina** (altura do ângulo do esterno), ela se divide nos **brônquios principais direito e esquerdo**. O **direito** é **mais curto, mais largo e mais vertical**, por isso objetos aspirados costumam cair nele. Depois vêm os **brônquios lobares** (3 à direita, 2 à esquerda), **segmentares**, **bronquíolos** e os **alvéolos**, envolvidos por **capilares** (onde ocorre a hematose)."
+      },
+      {
+       "img": "img/a18-2.svg",
+       "title": "Pulmões",
+       "texto": "Cada pulmão é um cone com **ápice** (em cima, passa acima da clavícula), **base** (apoiada no diafragma), face **costal** e face **medial/mediastinal**, onde fica o **hilo** (entrada de **brônquio principal**, **artéria pulmonar** e saída das **veias pulmonares**). **Pulmão direito: 3 lobos** (superior, médio, inferior), separados pelas fissuras **oblíqua** e **horizontal**. **Pulmão esquerdo: 2 lobos** (superior e inferior), só com a fissura **oblíqua**, e tem a **incisura cardíaca** (encaixe do coração) e a **língula**. O esquerdo é menor por causa do coração."
+      },
+      {
+       "img": "img/a18-3.svg",
+       "title": "Pleura e diafragma",
+       "texto": "A **pleura** é uma membrana dupla: a **visceral** colada no pulmão e a **parietal** forrando a parede do tórax, o diafragma e o mediastino; entre elas fica o **espaço (cavidade) pleural** com um pouco de líquido lubrificante. O **diafragma** é o músculo em cúpula que separa tórax e abdome, comandado pelo **nervo frênico**: na **inspiração** ele **contrai e desce**; na **expiração** **relaxa e sobe**. Os **músculos intercostais**, entre as costelas, ajudam."
+      }
+     ],
+     "tips": [
+      "**Direito = 3 lobos, Esquerdo = 2 lobos** (o esquerdo cede espaço ao coração). Na peça: tem fissura horizontal? É o direito. Tem incisura cardíaca? É o esquerdo.",
+      "Brônquio direito: **curto, largo e reto** ('o caroço de feijão cai sempre à direita').",
+      "Anéis da traqueia em **C**: a parte aberta fica para trás, para o esôfago dilatar quando você engole.",
+      "Inspiração: diafragma **desce** e o tórax aumenta; expiração: diafragma **sobe**."
+     ],
+     "casa": [
+      "Use uma mangueira de aspirador ou de chuveiro sanfonada como traqueia: os anéis são as cartilagens. Corte um rolo de papel higiênico em 'C' para lembrar que o anel é aberto atrás.",
+      "Desenhe uma árvore de cabeça para baixo: tronco = traqueia, dois galhos = brônquios principais (o direito mais vertical), galhos menores = lobares, folhas = alvéolos (cachos de uva).",
+      "Faça o modelo do pulmão com garrafa PET, dois balões e uma luva/bexiga no fundo como diafragma: puxe a bexiga para baixo e os balões enchem (inspiração).",
+      "Com as mãos nas costelas, respire fundo e sinta o tórax expandir; com a mão logo abaixo do esterno, sinta o abdome sair quando o diafragma desce."
+     ],
+     "questions": [
+      {
+       "q": "Na peça, o pulmão que tem 3 lobos e fissura horizontal é o…",
+       "opts": [
+        "Esquerdo",
+        "Ambos",
+        "Direito",
+        "Nenhum"
+       ],
+       "a": 2,
+       "why": "o direito tem 3 lobos (fissuras oblíqua e horizontal); o esquerdo tem 2."
+      },
+      {
+       "q": "A incisura cardíaca e a língula são características do…",
+       "opts": [
+        "Pulmão direito",
+        "Diafragma",
+        "Brônquio direito",
+        "Pulmão esquerdo"
+       ],
+       "a": 3,
+       "why": "o pulmão esquerdo tem o encaixe do coração e a língula no lobo superior."
+      },
+      {
+       "q": "O ponto onde a traqueia se divide nos brônquios principais é a…",
+       "opts": [
+        "Carina",
+        "Glote",
+        "Hilo",
+        "Coana"
+       ],
+       "a": 0,
+       "why": "a carina é a crista na bifurcação da traqueia."
+      },
+      {
+       "q": "Qual brônquio principal é mais curto, largo e vertical?",
+       "opts": [
+        "Esquerdo",
+        "Direito",
+        "Os dois são iguais",
+        "Nenhum, são horizontais"
+       ],
+       "a": 1,
+       "why": "por isso corpos estranhos aspirados vão mais para a direita."
+      },
+      {
+       "q": "O nervo que controla o diafragma é o…",
+       "opts": [
+        "Vago",
+        "Intercostal",
+        "Frênico",
+        "Hipoglosso"
+       ],
+       "a": 2,
+       "why": "o nervo frênico (C3-C5) faz o diafragma contrair na inspiração."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "anat-digestorio",
+   "short": "Digestório",
+   "kicker": "Anatomia · Prova prática",
+   "title": "Sistema digestório",
+   "icon": "🍽️",
+   "color": "#FBE3A0",
+   "description": "O caminho do alimento da boca ao ânus e as glândulas anexas. Saiba diferenciar delgado de grosso, as partes do estômago e onde ficam fígado, vesícula e pâncreas.",
+   "topics": [
+    {
+     "id": "a19",
+     "title": "Tubo digestório",
+     "blocks": [
+      {
+       "img": "img/a19-1.svg",
+       "title": "Visão geral do trato",
+       "texto": "O tubo digestório segue: **boca → faringe → esôfago → estômago → intestino delgado → intestino grosso → reto → ânus**. As **glândulas anexas** ficam fora do tubo e lançam secreções nele: **glândulas salivares**, **fígado** (com a **vesícula biliar**) e **pâncreas**. Dentes e língua também são anexos."
+      },
+      {
+       "img": "img/a19-2.svg",
+       "title": "Esôfago e estômago",
+       "texto": "O **esôfago** é um tubo muscular de cerca de 25 cm que fica **atrás da traqueia** e à frente da coluna. Tem porções **cervical**, **torácica** e **abdominal** e atravessa o diafragma para chegar ao estômago; empurra o alimento por **peristaltismo**. O **estômago** fica no **quadrante superior esquerdo**, entre o fígado e o baço. Partes: **cárdia** (entrada, junto ao esôfago), **fundo** (cúpula acima da cárdia, com ar), **corpo** (a maior parte) e **piloro** (saída, com o esfíncter pilórico, para o duodeno). A borda côncava, à direita, é a **curvatura menor**; a borda convexa, à esquerda, é a **curvatura maior**."
+      },
+      {
+       "img": "img/a19-3.svg",
+       "title": "Intestinos",
+       "texto": "**Intestino delgado** (4 a 7 m, mais fino): **duodeno** (cerca de 25 cm, em forma de **C** abraçando a cabeça do pâncreas), **jejuno** e **íleo** (enovelados no centro do abdome). **Intestino grosso** (cerca de 1,5 m, mais calibroso, em moldura): **ceco** (fossa ilíaca direita) com o **apêndice vermiforme**, **cólon ascendente** (direita, sobe), **transverso** (cruza), **descendente** (esquerda, desce), **sigmoide** (em S), **reto** e **ânus**. Para diferenciar na peça: o grosso tem **tênias** (3 fitas longitudinais), **haustros** (saculações) e **apêndices omentais** (bolinhas de gordura); o delgado é liso. O **peritônio** é a serosa que forra a parede (parietal) e as vísceras (visceral)."
+      }
+     ],
+     "tips": [
+      "Delgado: **DJI** = **D**uodeno, **J**ejuno, **Í**leo ('Dá Já o Íleo').",
+      "Cólon em moldura no sentido horário a partir da direita: **Ceco → Ascendente → Transverso → Descendente → Sigmoide → Reto** ('Cada Ano Tem Dez Sábados Raros').",
+      "Estômago: **'Cá Fui Correndo Pro'** = **C**árdia, **F**undo, **C**orpo, **P**iloro. Piloro = **porteiro** da saída.",
+      "Delgado é **longo e fino**; grosso é **curto e largo**, com tênias, haustros e bolinhas de gordura."
+     ],
+     "casa": [
+      "Use uma meia-calça ou uma mangueira fina (delgado, 6 m) e uma meia grossa amarrada em gomos com elásticos (grosso, com haustros) e monte a moldura do cólon sobre sua barriga.",
+      "Desenhe com caneta lavável na própria barriga: estômago no lado esquerdo em cima, fígado à direita sob as costelas, ceco e apêndice na parte baixa direita, cólon em moldura.",
+      "Encha uma bexiga com água e dê forma de 'J' para o estômago; marque cárdia, fundo, corpo, piloro e as duas curvaturas com caneta.",
+      "Compare na cozinha linguiça fina (delgado) e linguiça calabresa grossa ou bucho (grosso/estômago) para fixar calibre e textura."
+     ],
+     "questions": [
+      {
+       "q": "A porção do estômago que se comunica com o duodeno é o…",
+       "opts": [
+        "Cárdia",
+        "Fundo",
+        "Corpo",
+        "Piloro"
+       ],
+       "a": 3,
+       "why": "o piloro é a saída, com o esfíncter pilórico."
+      },
+      {
+       "q": "Na peça, o intestino com tênias, haustros e apêndices omentais é o…",
+       "opts": [
+        "Grosso",
+        "Delgado (íleo)",
+        "Delgado (jejuno)",
+        "Duodeno"
+       ],
+       "a": 0,
+       "why": "essas três marcas são exclusivas do intestino grosso."
+      },
+      {
+       "q": "A primeira porção do intestino delgado, em forma de C, é o…",
+       "opts": [
+        "Íleo",
+        "Duodeno",
+        "Jejuno",
+        "Ceco"
+       ],
+       "a": 1,
+       "why": "o duodeno abraça a cabeça do pâncreas."
+      },
+      {
+       "q": "O apêndice vermiforme está ligado ao…",
+       "opts": [
+        "Duodeno",
+        "Sigmoide",
+        "Ceco",
+        "Reto"
+       ],
+       "a": 2,
+       "why": "o apêndice sai do ceco, na fossa ilíaca direita."
+      },
+      {
+       "q": "O esôfago fica em que posição em relação à traqueia?",
+       "opts": [
+        "À frente",
+        "Dentro dela",
+        "À direita",
+        "Atrás"
+       ],
+       "a": 3,
+       "why": "o esôfago passa atrás da traqueia, na frente da coluna."
+      }
+     ]
+    },
+    {
+     "id": "a20",
+     "title": "Glândulas anexas",
+     "blocks": [
+      {
+       "img": "img/a20-1.svg",
+       "title": "Boca e glândulas salivares",
+       "texto": "Os 3 pares de **glândulas salivares** maiores: **parótida** (a maior, **na frente da orelha**, sobre o masseter; o ducto abre na bochecha perto do 2º molar superior; é a que incha na caxumba), **submandibular** (sob o corpo da mandíbula) e **sublingual** (embaixo da língua, a menor). A saliva tem **amilase salivar**, que começa a quebrar o amido. A **língua** é muscular (fala, mastigação, deglutição e paladar). O adulto tem **32 dentes** (criança, 20 de leite)."
+      },
+      {
+       "img": "img/a20-2.svg",
+       "title": "Fígado, vesícula e pâncreas",
+       "texto": "O **fígado** é a **maior glândula** do corpo: fica no **quadrante superior direito**, logo abaixo do diafragma, protegido pelas costelas. Tem **lobo direito** (maior) e **lobo esquerdo**, separados pelo ligamento falciforme na face anterior (mais os lobos quadrado e caudado vistos por baixo). Produz a **bile**, que é guardada na **vesícula biliar** (bolsa em forma de pera, 7-10 cm, **na face inferior do fígado**). Ductos: **hepáticos** direito e esquerdo → **hepático comum** + **cístico** (da vesícula) → **colédoco**, que se une ao **ducto pancreático** e abre no duodeno pela **ampola hepatopancreática** (de Vater). O **pâncreas** fica atrás do estômago: **cabeça** encaixada no **C do duodeno**, **corpo** e **cauda** perto do **baço**. Ele produz suco pancreático (exócrino) e **insulina** e **glucagon** (endócrino)."
+      }
+     ],
+     "tips": [
+      "**Par**ótida = **para** (ao lado) + **oto** (orelha): fica ao lado da orelha; **sub**mandibular = sob a mandíbula; **sub**lingual = sob a língua.",
+      "Bile: **fígado fabrica, vesícula guarda, colédoco entrega** no duodeno.",
+      "Cístico **C**onecta a vesícula; **C**olédoco **C**onduz ao duodeno.",
+      "Pâncreas de lado como um **cachorro-quente**: a cabeça no pão em C (duodeno) e a cauda apontando para o baço."
+     ],
+     "casa": [
+      "Apalpe à frente da orelha enquanto morde (parótida sobre o masseter) e embaixo da mandíbula (submandibular). Levante a língua no espelho para ver as carúnculas sublinguais onde a saliva sai.",
+      "Compre fígado de boi ou de frango: veja os lobos e, no de frango com miúdos, a vesícula verde colada embaixo.",
+      "Monte com massinha o fígado (marrom, à direita), a vesícula (verde, por baixo), o duodeno em C e o pâncreas (amarelo) com a cabeça no C e a cauda à esquerda; ligue os ductos com barbante.",
+      "Conte seus dentes com a língua e um espelho: incisivos, caninos, pré-molares e molares (até 32)."
+     ],
+     "questions": [
+      {
+       "q": "A maior glândula salivar, localizada na frente da orelha, é a…",
+       "opts": [
+        "Parótida",
+        "Submandibular",
+        "Sublingual",
+        "Tireoide"
+       ],
+       "a": 0,
+       "why": "a parótida fica à frente da orelha e incha na caxumba."
+      },
+      {
+       "q": "A vesícula biliar fica…",
+       "opts": [
+        "Atrás do estômago",
+        "Na face inferior (visceral) do fígado",
+        "Dentro do pâncreas",
+        "Junto ao baço"
+       ],
+       "a": 1,
+       "why": "a vesícula fica embaixo do fígado, à direita."
+      },
+      {
+       "q": "A cabeça do pâncreas está encaixada no…",
+       "opts": [
+        "Baço",
+        "Ceco",
+        "C do duodeno",
+        "Esôfago"
+       ],
+       "a": 2,
+       "why": "a cabeça fica no C do duodeno e a cauda chega perto do baço."
+      },
+      {
+       "q": "O ducto formado pela união do hepático comum com o cístico é o…",
+       "opts": [
+        "Ducto pancreático",
+        "Ureter",
+        "Ducto parotídeo",
+        "Colédoco"
+       ],
+       "a": 3,
+       "why": "o colédoco leva a bile ao duodeno."
+      },
+      {
+       "q": "Em que quadrante do abdome fica a maior parte do fígado?",
+       "opts": [
+        "Superior direito",
+        "Superior esquerdo",
+        "Inferior direito",
+        "Inferior esquerdo"
+       ],
+       "a": 0,
+       "why": "o fígado fica sob o diafragma, mais à direita."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "anat-urinario",
+   "short": "Urinário",
+   "kicker": "Anatomia · Prova prática",
+   "title": "Sistema urinário",
+   "icon": "💧",
+   "color": "#BFE8D3",
+   "description": "Rim por fora e por dentro, o néfron e as vias urinárias (ureter, bexiga e uretra). Inclui o que apontar no corte do rim e as diferenças entre uretra masculina e feminina.",
+   "topics": [
+    {
+     "id": "a21",
+     "title": "Rim e néfron",
+     "blocks": [
+      {
+       "img": "img/a21-1.svg",
+       "title": "Corte do rim",
+       "texto": "O rim tem forma de **feijão** (cerca de 11 cm) e é envolvido pela **cápsula renal** fibrosa. No corte frontal, de fora para dentro: **córtex** (faixa externa, mais clara e granulosa), **medula** com as **pirâmides renais** (triângulos estriados com a base para fora), separadas pelas **colunas renais** (extensões do córtex). A ponta da pirâmide é a **papila**, que goteja urina no **cálice menor**; vários cálices menores formam os **cálices maiores**, que se juntam na **pelve renal** (funil) e continuam como **ureter**. Pelo **hilo** (a reentrância medial) passam a **artéria renal**, a **veia renal** e o **ureter**."
+      },
+      {
+       "img": "img/a21-2.svg",
+       "title": "Néfron",
+       "texto": "O **néfron** é a unidade que forma a urina (cerca de **1 milhão por rim**). Começa no **corpúsculo renal** (no córtex) = **glomérulo** (novelo de capilares) + **cápsula de Bowman** (cápsula glomerular) que o envolve. Depois: **túbulo contorcido proximal** → **alça de Henle** (desce até a medula e volta, em U) → **túbulo contorcido distal** → **ducto coletor** (recebe vários néfrons e desce pela pirâmide até a papila)."
+      }
+     ],
+     "tips": [
+      "Corte do rim de fora para dentro: **'Cá Com Pi Pa Ca Pe'** = Cápsula, Córtex, Pirâmides, Papila, Cálices, Pelve.",
+      "Hilo, de frente para trás: **VAU** = **V**eia, **A**rtéria, **U**reter.",
+      "Néfron: **G-B-P-H-D-C** = Glomérulo, Bowman, Proximal, Henle, Distal, Coletor ('Gosto de Bolo Pão Hambúrguer Doce e Café').",
+      "Pirâmides = medula (estriadas); colunas = córtex que desce entre elas."
+     ],
+     "casa": [
+      "Compre um rim de boi ou de porco no açougue e corte ao meio no sentido do comprimento: identifique córtex, pirâmides, pelve e o hilo com os vasos.",
+      "Use um feijão grande (ou desenhe um) e marque o hilo na parte côncava; amarre dois barbantes vermelho e azul (artéria e veia) e um branco (ureter).",
+      "Faça o néfron com limpador de cachimbo ou canudo dobrado: uma bolinha de lã (glomérulo) dentro de um copinho (Bowman), um trecho enrolado (proximal), um U (Henle), outro enrolado (distal) e um canudo reto (coletor).",
+      "Grave um áudio com o caminho da urina dentro do rim (papila, cálice menor, cálice maior, pelve, ureter) e repita até sair sem pensar."
+     ],
+     "questions": [
+      {
+       "q": "No corte do rim, as estruturas triangulares e estriadas da medula são as…",
+       "opts": [
+        "Colunas renais",
+        "Pirâmides renais",
+        "Cálices maiores",
+        "Papilas"
+       ],
+       "a": 1,
+       "why": "as pirâmides formam a medula; entre elas ficam as colunas renais (córtex)."
+      },
+      {
+       "q": "A estrutura em funil que recebe os cálices maiores e continua como ureter é a…",
+       "opts": [
+        "Papila",
+        "Cápsula renal",
+        "Pelve renal",
+        "Bexiga"
+       ],
+       "a": 2,
+       "why": "a pelve renal fica no seio renal e se estreita para formar o ureter."
+      },
+      {
+       "q": "O glomérulo fica dentro da…",
+       "opts": [
+        "Alça de Henle",
+        "Papila",
+        "Pelve renal",
+        "Cápsula de Bowman"
+       ],
+       "a": 3,
+       "why": "glomérulo + cápsula de Bowman = corpúsculo renal."
+      },
+      {
+       "q": "Qual segmento do néfron forma um U que desce até a medula?",
+       "opts": [
+        "Alça de Henle",
+        "Túbulo proximal",
+        "Túbulo distal",
+        "Glomérulo"
+       ],
+       "a": 0,
+       "why": "a alça de Henle tem um ramo descendente e um ascendente."
+      },
+      {
+       "q": "Pelo hilo renal passam…",
+       "opts": [
+        "Uretra e ureter",
+        "Artéria renal, veia renal e ureter",
+        "Aorta e cava",
+        "Só o ureter"
+       ],
+       "a": 1,
+       "why": "o hilo é a porta de entrada e saída do rim."
+      }
+     ]
+    },
+    {
+     "id": "a22",
+     "title": "Vias urinárias",
+     "blocks": [
+      {
+       "img": "img/a22-1.svg",
+       "title": "Do rim à uretra",
+       "texto": "Os **rins** ficam na parede posterior do abdome, **atrás do peritônio** (retroperitoneais), dos lados da coluna, entre T12 e L3; o **direito fica um pouco mais baixo** por causa do fígado. Em cima de cada rim fica a **glândula suprarrenal**. Os **ureteres** (cerca de 25-30 cm, finos) descem levando a urina por **peristaltismo** e gravidade até a **bexiga**, que fica na pelve, **atrás da sínfise púbica**. A **uretra** leva a urina para fora."
+      },
+      {
+       "img": "img/a22-2.svg",
+       "title": "Bexiga e uretra",
+       "texto": "A **bexiga** é um reservatório muscular (capacidade média de 700-800 mL, menor na mulher por causa do útero). No assoalho interno fica o **trígono vesical**, triângulo liso formado pelos **2 óstios dos ureteres** e pelo **óstio interno da uretra**. Na saída há o **esfíncter interno** (**involuntário**, músculo liso) e, abaixo, o **esfíncter externo** (**voluntário**, músculo esquelético, o que você segura). A **uretra masculina** é longa (**~16 cm**), passa pela próstata e pelo pênis e conduz urina e sêmen; a **feminina** é curta (**~4-5 cm**), por isso a mulher tem mais infecção urinária."
+      }
+     ],
+     "tips": [
+      "Caminho: **Rim → Ureter → Bexiga → Uretra** ('**U**re**t**er vem antes, ure**tra** é a **tra**seira, a saída').",
+      "**Ureter = 2** (um por rim); **uretra = 1**.",
+      "Trígono = **3 pontos**: 2 ureteres + 1 uretra.",
+      "Esfíncter **interno = involuntário**; **externo = voluntário** (o de fora é o que você controla)."
+     ],
+     "casa": [
+      "Ponha as mãos na cintura com os polegares nas costas, logo abaixo das últimas costelas: ali ficam os rins (direito um pouco mais baixo).",
+      "Encha uma bexiga de festa com água e faça 3 furinhos marcados com caneta formando um triângulo na base (2 ureteres e a uretra): esse é o trígono.",
+      "Monte o sistema com dois feijões (rins), dois barbantes longos (ureteres), uma bexiga de festa (bexiga) e um canudo (uretra); compare um canudo longo (masculina) e um curto (feminina).",
+      "Peça para alguém apontar numa foto do sistema urinário e responda em 5 s: rim, ureter, bexiga, uretra, suprarrenal."
+     ],
+     "questions": [
+      {
+       "q": "Os tubos que levam a urina dos rins até a bexiga são os…",
+       "opts": [
+        "Uretras",
+        "Ductos coletores",
+        "Ureteres",
+        "Cálices"
+       ],
+       "a": 2,
+       "why": "ureteres (2) ligam rins e bexiga; a uretra (1) leva a urina para fora."
+      },
+      {
+       "q": "O triângulo liso no assoalho da bexiga, entre os óstios dos ureteres e o da uretra, é o…",
+       "opts": [
+        "Hilo",
+        "Colo",
+        "Piloro",
+        "Trígono vesical"
+       ],
+       "a": 3,
+       "why": "o trígono vesical é delimitado por 3 óstios."
+      },
+      {
+       "q": "O esfíncter da uretra que controlamos voluntariamente é o…",
+       "opts": [
+        "Externo",
+        "Interno",
+        "Pilórico",
+        "Cárdico"
+       ],
+       "a": 0,
+       "why": "o externo é de músculo esquelético; o interno é involuntário."
+      },
+      {
+       "q": "Qual afirmação sobre a uretra está correta?",
+       "opts": [
+        "A feminina é mais longa",
+        "A masculina mede cerca de 16 cm e a feminina cerca de 4-5 cm",
+        "As duas têm o mesmo tamanho",
+        "A uretra liga o rim à bexiga"
+       ],
+       "a": 1,
+       "why": "a uretra masculina é bem mais longa; a feminina é curta."
+      },
+      {
+       "q": "Em relação à bexiga vazia, a sínfise púbica fica…",
+       "opts": [
+        "Atrás",
+        "Acima",
+        "À frente",
+        "Dentro"
+       ],
+       "a": 2,
+       "why": "a bexiga fica atrás (posterior) da sínfise púbica."
+      }
+     ]
+    }
+   ]
   }
  ]
 }

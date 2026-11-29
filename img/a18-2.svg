@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="system-ui, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+<defs><clipPath id="rl"><path d="M285 130 C298.3 133.7 311.5 143.3 320 160 C328.5 176.7 332.3 201.7 336 230 C339.7 258.3 340.5 298.3 342 330 C343.5 361.7 347 399.2 345 420 C343 440.8 344.2 446.7 330 455 C315.8 463.3 285 468.8 260 470 C235 471.2 198.3 467 180 462 C161.7 457 155.3 457 150 440 C144.7 423 146.3 391.7 148 360 C149.7 328.3 152.2 281.7 160 250 C167.8 218.3 181.7 188.7 195 170 C208.3 151.3 225 144.7 240 138 C255 131.3 271.7 126.3 285 130Z"/></clipPath><clipPath id="ll"><path d="M515 130 C501.7 133.7 488.5 143.3 480 160 C471.5 176.7 466.3 208.3 464 230 C461.7 251.7 458.3 275 466 290 C473.7 305 501 309.7 510 320 C519 330.3 522.7 340 520 352 C517.3 364 499.3 380.7 494 392 C488.7 403.3 485.3 410.3 488 420 C490.7 429.7 498 441.7 510 450 C522 458.3 540 468 560 470 C580 472 614.7 467 630 462 C645.3 457 648.3 457 652 440 C655.7 423 654 391.7 652 360 C650 328.3 647.8 281.7 640 250 C632.2 218.3 618.3 188.7 605 170 C591.7 151.3 575 144.7 560 138 C545 131.3 528.3 126.3 515 130Z"/></clipPath></defs>
+<rect width="800" height="640" fill="#F8F6FE"/>
+<text x="400" y="54" font-size="24" font-weight="800" text-anchor="middle" fill="#1f2937">Pulmões: lobos e fissuras</text>
+<rect x="386" y="100" width="28" height="130" rx="8" fill="#CFE8F3" stroke="#1f2937" stroke-width="2"/>
+<path d="M388 104 L412 104" fill="none" stroke="#9FC3D6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M388 116 L412 116" fill="none" stroke="#9FC3D6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M388 128 L412 128" fill="none" stroke="#9FC3D6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M388 140 L412 140" fill="none" stroke="#9FC3D6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M388 152 L412 152" fill="none" stroke="#9FC3D6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M388 164 L412 164" fill="none" stroke="#9FC3D6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M388 176 L412 176" fill="none" stroke="#9FC3D6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M388 188 L412 188" fill="none" stroke="#9FC3D6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M388 200 L412 200" fill="none" stroke="#9FC3D6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M388 212 L412 212" fill="none" stroke="#9FC3D6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M388 224 L412 224" fill="none" stroke="#9FC3D6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M396 228 C391.7 231.7 379.3 243 370 250 C360.7 257 345 266.7 340 270" fill="none" stroke="#1f2937" stroke-width="19.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M396 228 C391.7 231.7 379.3 243 370 250 C360.7 257 345 266.7 340 270" fill="none" stroke="#CFE8F3" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M404 228 C410 231.3 429 242.3 440 248 C451 253.7 465 259.7 470 262" fill="none" stroke="#1f2937" stroke-width="16.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M404 228 C410 231.3 429 242.3 440 248 C451 253.7 465 259.7 470 262" fill="none" stroke="#CFE8F3" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M285 130 C298.3 133.7 311.5 143.3 320 160 C328.5 176.7 332.3 201.7 336 230 C339.7 258.3 340.5 298.3 342 330 C343.5 361.7 347 399.2 345 420 C343 440.8 344.2 446.7 330 455 C315.8 463.3 285 468.8 260 470 C235 471.2 198.3 467 180 462 C161.7 457 155.3 457 150 440 C144.7 423 146.3 391.7 148 360 C149.7 328.3 152.2 281.7 160 250 C167.8 218.3 181.7 188.7 195 170 C208.3 151.3 225 144.7 240 138 C255 131.3 271.7 126.3 285 130Z" fill="#F6C6CF" stroke="#1f2937" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<g clip-path="url(#rl)">
+<path d="M100 100 L380 100 L380 296 L100 300Z" fill="#F6C6CF" stroke="#1f2937" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M380 296 L150 300 L152 332 L300 470 L380 470Z" fill="#F9D9C4" stroke="#1f2937" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M100 300 L150 300 L152 332 L300 470 L100 470Z" fill="#E9C2E0" stroke="#1f2937" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M285 130 C298.3 133.7 311.5 143.3 320 160 C328.5 176.7 332.3 201.7 336 230 C339.7 258.3 340.5 298.3 342 330 C343.5 361.7 347 399.2 345 420 C343 440.8 344.2 446.7 330 455 C315.8 463.3 285 468.8 260 470 C235 471.2 198.3 467 180 462 C161.7 457 155.3 457 150 440 C144.7 423 146.3 391.7 148 360 C149.7 328.3 152.2 281.7 160 250 C167.8 218.3 181.7 188.7 195 170 C208.3 151.3 225 144.7 240 138 C255 131.3 271.7 126.3 285 130Z" fill="none" stroke="#1f2937" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150 300 C166.7 299.3 218 297.3 250 296 C282 294.7 326.7 292.7 342 292" fill="none" stroke="#1f2937" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150 332 C163.3 341.7 205 367.7 230 390 C255 412.3 288.3 453.3 300 466" fill="none" stroke="#1f2937" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M515 130 C501.7 133.7 488.5 143.3 480 160 C471.5 176.7 466.3 208.3 464 230 C461.7 251.7 458.3 275 466 290 C473.7 305 501 309.7 510 320 C519 330.3 522.7 340 520 352 C517.3 364 499.3 380.7 494 392 C488.7 403.3 485.3 410.3 488 420 C490.7 429.7 498 441.7 510 450 C522 458.3 540 468 560 470 C580 472 614.7 467 630 462 C645.3 457 648.3 457 652 440 C655.7 423 654 391.7 652 360 C650 328.3 647.8 281.7 640 250 C632.2 218.3 618.3 188.7 605 170 C591.7 151.3 575 144.7 560 138 C545 131.3 528.3 126.3 515 130Z" fill="#F6C6CF" stroke="#1f2937" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<g clip-path="url(#ll)">
+<path d="M440 100 L700 100 L700 270 L560 400 L520 470 L440 470Z" fill="#F6C6CF" stroke="#1f2937" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M700 270 L560 400 L520 470 L700 470Z" fill="#E9C2E0" stroke="#1f2937" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M515 130 C501.7 133.7 488.5 143.3 480 160 C471.5 176.7 466.3 208.3 464 230 C461.7 251.7 458.3 275 466 290 C473.7 305 501 309.7 510 320 C519 330.3 522.7 340 520 352 C517.3 364 499.3 380.7 494 392 C488.7 403.3 485.3 410.3 488 420 C490.7 429.7 498 441.7 510 450 C522 458.3 540 468 560 470 C580 472 614.7 467 630 462 C645.3 457 648.3 457 652 440 C655.7 423 654 391.7 652 360 C650 328.3 647.8 281.7 640 250 C632.2 218.3 618.3 188.7 605 170 C591.7 151.3 575 144.7 560 138 C545 131.3 528.3 126.3 515 130Z" fill="none" stroke="#1f2937" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M650 270 C641.7 281.7 615.7 317.7 600 340 C584.3 362.3 569 382.7 556 404 C543 425.3 527.7 457.3 522 468" fill="none" stroke="#1f2937" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="250" y1="220" x2="95" y2="180" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="250" cy="220" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="95" y="176.8">Lobo superior</tspan><tspan x="95" y="194.7">direito</tspan></text>
+<line x1="300" y1="360" x2="270" y2="540" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="300" cy="360" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="270" y="545.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Lobo médio</text>
+<line x1="190" y1="420" x2="110" y2="470" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="190" cy="420" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="110" y="466.8">Lobo inferior</tspan><tspan x="110" y="484.7">direito</tspan></text>
+<line x1="200" y1="298" x2="95" y2="280" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="200" cy="298" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="95" y="276.8">Fissura</tspan><tspan x="95" y="294.7">horizontal</tspan></text>
+<line x1="190" y1="362" x2="95" y2="380" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="190" cy="362" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="95" y="376.8">Fissura</tspan><tspan x="95" y="394.7">oblíqua</tspan></text>
+<line x1="570" y1="230" x2="705" y2="200" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="570" cy="230" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="705" y="196.8">Lobo superior</tspan><tspan x="705" y="214.7">esquerdo</tspan></text>
+<line x1="610" y1="420" x2="705" y2="470" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="610" cy="420" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="705" y="466.8">Lobo inferior</tspan><tspan x="705" y="484.7">esquerdo</tspan></text>
+<line x1="490" y1="330" x2="560" y2="540" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="490" cy="330" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="560" y="545.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Incisura cardíaca</text>
+<line x1="496" y1="412" x2="420" y2="520" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="496" cy="412" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="420" y="525.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Língula</text>
+<line x1="285" y1="134" x2="255" y2="112" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="285" cy="134" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="250" y="117.8" font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Ápice</text>
+<line x1="400" y1="160" x2="465" y2="112" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="400" cy="160" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="470" y="117.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Traqueia</text>
+<line x1="462" y1="262" x2="705" y2="300" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="462" cy="262" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="705" y="296.8">Hilo (brônquio,</tspan><tspan x="705" y="314.7">artéria e veias)</tspan></text>
+<line x1="600" y1="466" x2="705" y2="540" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="600" cy="466" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="705" y="536.8">Base (sobre o</tspan><tspan x="705" y="554.7">diafragma)</tspan></text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="system-ui, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+<rect width="800" height="640" fill="#F8F6FE"/>
+<text x="400" y="54" font-size="24" font-weight="800" text-anchor="middle" fill="#1f2937">Ossículos da audição e osso hioide</text>
+<rect x="109.4" y="104.8" width="221.1" height="25.6" rx="12.8" fill="#CFE6FA" stroke="#1f2937" stroke-width="1.6"/>
+<text x="220" y="125.6" font-size="16" font-weight="700" text-anchor="middle" fill="#1f2937">Orelha média (direita)</text>
+<rect x="475" y="104.8" width="230.1" height="25.6" rx="12.8" fill="#F9C6B8" stroke="#1f2937" stroke-width="1.6"/>
+<text x="590" y="125.6" font-size="16" font-weight="700" text-anchor="middle" fill="#1f2937">Hioide (vista anterior)</text>
+<ellipse cx="95" cy="320" rx="18" ry="70" fill="#E9E4F7" stroke="#1f2937" stroke-width="2" transform="rotate(-10 95 320)"/>
+<path d="M130 220 C134.3 214.3 143 207 150 206 C157 205 167.3 209 172 214 C176.7 219 179 229.7 178 236 C177 242.3 170.7 248.3 166 252 C161.3 255.7 154 251.7 150 258 C146 264.3 145.7 274.7 142 290 C138.3 305.3 132 339.7 128 350 C124 360.3 119 360.3 118 352 C117 343.7 120 315.7 122 300 C124 284.3 129.7 268 130 258 C130.3 248 124 246.3 124 240 C124 233.7 125.7 225.7 130 220Z" fill="#F7C59F" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M172 214 C175.7 206.7 190 201.3 200 200 C210 198.7 223.7 201.7 232 206 C240.3 210.3 247.7 219 250 226 C252.3 233 249 242 246 248 C243 254 235.3 250 232 262 C228.7 274 225 307.7 226 320 C227 332.3 238 332 238 336 C238 340 230 345 226 344 C222 343 216.7 342.3 214 330 C211.3 317.7 213.7 281.3 210 270 C206.3 258.7 197.3 266.3 192 262 C186.7 257.7 181.3 252 178 244 C174.7 236 168.3 221.3 172 214Z" fill="#BDE5CF" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M240 250 C241.7 247 253.7 255 262 258 C270.3 261 286.7 264.3 290 268 C293.3 271.7 288.3 278.7 282 280 C275.7 281.3 259 281 252 276 C245 271 238.3 253 240 250Z" fill="#BDE5CF" stroke="#1f2937" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M228 336 C227.7 331.7 241 330 246 330 C251 330 255.7 333 258 336 C260.3 339 261.7 344.7 260 348 C258.3 351.3 253.3 358 248 356 C242.7 354 228.3 340.3 228 336Z" fill="#B7CBF2" stroke="#1f2937" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M252 352 Q280 330 318 340 L322 352 Q290 348 264 362Z" fill="#B7CBF2" stroke="#1f2937" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M252 352 Q264 396 322 392 L324 380 Q276 380 266 352Z" fill="#B7CBF2" stroke="#1f2937" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="318" y="330" width="14" height="70" rx="4" fill="#B7CBF2" stroke="#1f2937" stroke-width="2"/>
+<ellipse cx="342" cy="365" rx="6" ry="34" fill="#F4E6C8" stroke="#1f2937" stroke-width="1.4"/>
+<text x="220" y="520" font-size="16" font-weight="700" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">3 pares = 6 ossículos</text>
+<path d="M440 300 Q470 345 540 360 Q590 372 640 360 Q710 345 740 300" fill="none" stroke="#1f2937" stroke-width="24" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M440 300 Q470 345 540 360 Q590 372 640 360 Q710 345 740 300" fill="none" stroke="#F4E6C8" stroke-width="19" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M538 342 C547 335.7 572.7 336 590 336 C607.3 336 633 335.7 642 342 C651 348.3 652.7 367 644 374 C635.3 381 608 384 590 384 C572 384 544.7 381 536 374 C527.3 367 529 348.3 538 342Z" fill="#F9C6B8" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="438" cy="298" rx="10" ry="8" fill="#F4E6C8" stroke="#1f2937" stroke-width="2"/>
+<path d="M540 340 C539.7 335.3 532.7 322.7 530 318 C527.3 313.3 524.7 310.7 524 312 C523.3 313.3 524.7 320.3 526 326 C527.3 331.7 529.7 343.7 532 346 C534.3 348.3 540.3 344.7 540 340Z" fill="#E3CB95" stroke="#1f2937" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="742" cy="298" rx="10" ry="8" fill="#F4E6C8" stroke="#1f2937" stroke-width="2"/>
+<path d="M640 340 C640.3 335.3 647.3 322.7 650 318 C652.7 313.3 655.3 310.7 656 312 C656.7 313.3 655.3 320.3 654 326 C652.7 331.7 650.3 343.7 648 346 C645.7 348.3 639.7 344.7 640 340Z" fill="#E3CB95" stroke="#1f2937" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="590" y="490" font-size="16" font-weight="700" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Não se articula com outro osso:</text>
+<text x="590" y="512" font-size="15" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">fica suspenso por músculos e ligamentos</text>
+<line x1="150" y1="232" x2="120" y2="168" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="150" cy="232" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="120" y="173.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Martelo</text>
+<line x1="222" y1="228" x2="255" y2="168" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="222" cy="228" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="255" y="173.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Bigorna</text>
+<line x1="300" y1="343" x2="330" y2="280" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="300" cy="343" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="330" y="285.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Estribo</text>
+<line x1="88" y1="360" x2="110" y2="455" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="88" cy="360" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="110" y="451.8">Membrana</tspan><tspan x="110" y="469.7">timpânica</tspan></text>
+<line x1="344" y1="388" x2="300" y2="455" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="344" cy="388" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="300" y="451.8">Janela do vestíbulo</tspan><tspan x="300" y="469.7">(oval)</tspan></text>
+<line x1="590" y1="370" x2="590" y2="450" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="590" cy="370" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="590" y="455.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Corpo</text>
+<line x1="718" y1="322" x2="710" y2="260" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="718" cy="322" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="710" y="265.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Corno maior</text>
+<line x1="528" y1="318" x2="500" y2="230" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="528" cy="318" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="500" y="235.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Corno menor</text>
+</svg>

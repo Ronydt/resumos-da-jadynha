@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="system-ui, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+<rect width="800" height="640" fill="#F8F6FE"/>
+<text x="400" y="54" font-size="24" font-weight="800" text-anchor="middle" fill="#1f2937">Articulações cartilagíneas</text>
+<rect x="40" y="100" width="230" height="445" rx="18" fill="#FFFFFF" stroke="#D8D2F0" stroke-width="1.4"/>
+<rect x="285" y="100" width="230" height="445" rx="18" fill="#FFFFFF" stroke="#D8D2F0" stroke-width="1.4"/>
+<rect x="530" y="100" width="230" height="445" rx="18" fill="#FFFFFF" stroke="#D8D2F0" stroke-width="1.4"/>
+<rect x="93.7" y="112.8" width="122.6" height="25.6" rx="12.8" fill="#BFE3F2" stroke="#1f2937" stroke-width="1.6"/>
+<text x="155" y="133.6" font-size="16" font-weight="700" text-anchor="middle" fill="#1f2937">Sincondrose</text>
+<rect x="325.3" y="112.8" width="149.4" height="25.6" rx="12.8" fill="#CFE8D8" stroke="#1f2937" stroke-width="1.6"/>
+<text x="400" y="133.6" font-size="16" font-weight="700" text-anchor="middle" fill="#1f2937">Sínfise púbica</text>
+<rect x="543.4" y="112.8" width="203.2" height="25.6" rx="12.8" fill="#CFE8D8" stroke="#1f2937" stroke-width="1.6"/>
+<text x="645" y="133.6" font-size="16" font-weight="700" text-anchor="middle" fill="#1f2937">Disco intervertebral</text>
+<path d="M95 160 C116.7 153.3 193.3 153.3 215 160 C236.7 166.7 226.7 188 225 200 C223.3 212 225 226.7 205 232 C185 237.3 125 237.3 105 232 C85 226.7 86.7 212 85 200 C83.3 188 73.3 166.7 95 160Z" fill="#F4E6C8" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M103 232 L207 232 L203 252 L107 252Z" fill="#BFE3F2" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M115 236 L115 248" fill="none" stroke="#6FA7C4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M132 236 L132 248" fill="none" stroke="#6FA7C4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M149 236 L149 248" fill="none" stroke="#6FA7C4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M166 236 L166 248" fill="none" stroke="#6FA7C4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M183 236 L183 248" fill="none" stroke="#6FA7C4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200 236 L200 248" fill="none" stroke="#6FA7C4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M107 252 L203 252 Q190 290 186 330 L186 430 L124 430 L124 330 Q120 290 107 252Z" fill="#E3CB95" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="155" y="190" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280">epífise</text>
+<text x="155" y="380" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280">diáfise</text>
+<text x="155" y="485" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">cartilagem hialina</text>
+<text x="155" y="508" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">(some no adulto)</text>
+<path d="M300 230 C310 216.7 344.7 219 360 220 C375.3 221 386.7 217.7 392 236 C397.3 254.3 395.7 312 392 330 C388.3 348 380.3 345.7 370 344 C359.7 342.3 341.7 327.3 330 320 C318.3 312.7 305 315 300 300 C295 285 290 243.3 300 230Z" fill="#F4E6C8" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M500 230 C490 216.7 455.3 219 440 220 C424.7 221 413.3 217.7 408 236 C402.7 254.3 404.3 312 408 330 C411.7 348 419.7 345.7 430 344 C440.3 342.3 458.3 327.3 470 320 C481.7 312.7 495 315 500 300 C505 285 510 243.3 500 230Z" fill="#F4E6C8" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="390" y="236" width="20" height="96" rx="6" fill="#CFE8D8" stroke="#1f2937" stroke-width="2"/>
+<text x="340" y="270" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280">púbis</text>
+<text x="460" y="270" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280">púbis</text>
+<text x="400" y="485" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">fibrocartilagem</text>
+<text x="400" y="508" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">(pouco móvel)</text>
+<rect x="565" y="170" width="160" height="70" rx="14" fill="#F4E6C8" stroke="#1f2937" stroke-width="2.2"/>
+<rect x="565" y="330" width="160" height="70" rx="14" fill="#F4E6C8" stroke="#1f2937" stroke-width="2.2"/>
+<path d="M565 246 Q645 238 725 246 L725 324 Q645 334 565 324Z" fill="#CFE8D8" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M575 250 Q645 244 715 250 L715 320 Q645 328 575 320" fill="none" stroke="#6FAE8A" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M583 250 Q645 245 707 250 L707 320 Q645 327 583 320" fill="none" stroke="#6FAE8A" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M591 250 Q645 246 699 250 L699 320 Q645 326 591 320" fill="none" stroke="#6FAE8A" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M599 250 Q645 247 691 250 L691 320 Q645 325 599 320" fill="none" stroke="#6FAE8A" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="645" cy="285" rx="34" ry="22" fill="#9ED3B4" stroke="#1f2937" stroke-width="1.8"/>
+<text x="645" y="210" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280">corpo vertebral</text>
+<text x="645" y="485" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">fibrocartilagem</text>
+<text x="645" y="508" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">(amortece)</text>
+<line x1="205" y1="242" x2="225" y2="290" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="205" cy="242" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="225" y="286.8">Placa</tspan><tspan x="225" y="304.7">epifisária</tspan></text>
+<line x1="400" y1="290" x2="400" y2="400" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="400" cy="290" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="400" y="396.8">Disco</tspan><tspan x="400" y="414.7">fibrocartilagíneo</tspan></text>
+<line x1="645" y1="285" x2="690" y2="445" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="645" cy="285" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="690" y="450.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Núcleo pulposo</text>
+<line x1="580" y1="300" x2="600" y2="420" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="580" cy="300" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="600" y="425.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Anel fibroso</text>
+</svg>

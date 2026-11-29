@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="system-ui, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+<rect width="800" height="640" fill="#F8F6FE"/>
+<text x="400" y="54" font-size="24" font-weight="800" text-anchor="middle" fill="#1f2937">Identifique: partes da articulação sinovial</text>
+<path d="M318 215 Q286 300 300 390 L500 390 Q514 300 482 215" fill="none" stroke="#1f2937" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M326 220 C299.9 230.5 303.3 267.2 300 290 C296.7 312.8 299.5 356.7 304 372 C308.5 387.3 305.1 389 330 392 C354.9 395 445.1 395 470 392 C494.9 389 491.5 387.3 496 372 C500.5 356.7 503.3 312.8 500 290 C496.7 267.2 500.1 230.5 474 220 C447.9 209.5 352.1 209.5 326 220Z" fill="#D9F0FB" stroke="#1f2937" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M355 96 C367.1 82.1 432.9 82.1 445 96 C457.1 109.9 442.7 180.8 446 200 C449.3 219.2 464.4 228 470 240 C475.6 252 486.7 278 488 290 C489.3 302 484.3 322.8 480 330 C475.7 337.2 462.7 343.5 456 344 C449.3 344.5 435.3 339.9 430 334 C424.7 328.1 420 305.6 416 300 C412 294.4 404.3 292 400 292 C395.7 292 388 294.4 384 300 C380 305.6 375.3 328.1 370 334 C364.7 339.9 350.7 344.5 344 344 C337.3 343.5 324.3 337.2 320 330 C315.7 322.8 310.7 302 312 290 C313.3 278 324.4 252 330 240 C335.6 228 350.7 219.2 354 200 C357.3 180.8 342.9 109.9 355 96Z" fill="#F4E6C8" stroke="#1f2937" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M314 300 Q318 336 344 344 Q370 334 374 314 L384 304 Q370 340 344 352 Q314 344 310 306Z" fill="#BFE3F2" stroke="#1f2937" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M486 300 Q482 336 456 344 Q430 334 426 314 L416 304 Q430 340 456 352 Q486 344 490 306Z" fill="#BFE3F2" stroke="#1f2937" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M300 362 C304.4 357.8 328.3 356 340 356 C351.7 356 386 362 400 362 C414 362 448.3 356 460 356 C471.7 356 494.9 358 500 362 C505.1 366 507.5 383.2 504 390 C500.5 396.8 476.8 413 470 420 C463.2 427 448.8 435.4 446 450 C443.2 464.6 456 533.9 446 545 C436 556.1 370 556.1 360 545 C350 533.9 363 464.6 360 450 C357 435.4 340.8 426.8 334 420 C327.2 413.2 306 398.8 302 392 C298 385.2 295.6 366.2 300 362Z" fill="#F7C59F" stroke="#1f2937" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M302 364 Q340 356 400 362 Q460 356 498 364 L498 374 Q460 366 400 372 Q340 366 302 374Z" fill="#BFE3F2" stroke="#1f2937" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M276 410 C280.3 406.3 294 402.3 300 404 C306 405.7 311 414 312 420 C313 426 307.3 419.2 306 440 C304.7 460.8 307.3 527.5 304 545 C300.7 562.5 289.3 562.5 286 545 C282.7 527.5 286 459.8 284 440 C282 420.2 275.3 431 274 426 C272.7 421 271.7 413.7 276 410Z" fill="#BDE5CF" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M300 354 L344 356 L314 340Z" fill="#7FC7A8" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M500 354 L456 356 L486 340Z" fill="#7FC7A8" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M392 300 C395.3 305 407.3 320 412 330 C416.7 340 418.7 355 420 360" fill="none" stroke="#1f2937" stroke-width="9.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M392 300 C395.3 305 407.3 320 412 330 C416.7 340 418.7 355 420 360" fill="none" stroke="#F2A65A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M410 300 C407 305 397 320 392 330 C387 340 382 355 380 360" fill="none" stroke="#1f2937" stroke-width="9.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M410 300 C407 305 397 320 392 330 C387 340 382 355 380 360" fill="none" stroke="#E7884E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M326 220 C299.9 230.5 303.3 267.2 300 290 C296.7 312.8 299.5 356.7 304 372 C308.5 387.3 305.1 389 330 392 C354.9 395 445.1 395 470 392 C494.9 389 491.5 387.3 496 372 C500.5 356.7 503.3 312.8 500 290 C496.7 267.2 500.1 230.5 474 220 C447.9 209.5 352.1 209.5 326 220Z" fill="none" stroke="#F7B6C8" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M318 212 C289.2 223.7 293.6 265.1 290 290 C286.4 314.9 288.6 361.2 294 378 C299.4 394.8 299 398.4 326 402 C353 405.6 447 405.6 474 402 C501 398.4 500.6 394.8 506 378 C511.4 361.2 513.6 314.9 510 290 C506.4 265.1 510.8 223.7 482 212 C453.2 200.3 346.8 200.3 318 212Z" fill="none" stroke="#9C8BDB" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M512 250 C513 261.7 518 290 518 320 C518 350 513 411.7 512 430" fill="none" stroke="#1f2937" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M512 250 C513 261.7 518 290 518 320 C518 350 513 411.7 512 430" fill="none" stroke="#C9BFF5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M284 250 C282.7 263.3 275.3 303.3 276 330 C276.7 356.7 286 396.7 288 410" fill="none" stroke="#1f2937" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M284 250 C282.7 263.3 275.3 303.3 276 330 C276.7 356.7 286 396.7 288 410" fill="none" stroke="#C9BFF5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="400" y1="160" x2="313.7" y2="142.7" stroke="#374151" stroke-width="1.6"/>
+<circle cx="400" cy="160" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="300" cy="140" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
+<text x="300" y="145.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">1</text>
+<line x1="316" y1="210" x2="243.6" y2="193.2" stroke="#374151" stroke-width="1.6"/>
+<circle cx="316" cy="210" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="230" cy="190" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
+<text x="230" y="195.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">2</text>
+<line x1="300" y1="260" x2="243.5" y2="243.8" stroke="#374151" stroke-width="1.6"/>
+<circle cx="300" cy="260" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="230" cy="240" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
+<text x="230" y="245.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">3</text>
+<line x1="318" y1="318" x2="243.7" y2="302.8" stroke="#374151" stroke-width="1.6"/>
+<circle cx="318" cy="318" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="230" cy="300" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
+<text x="230" y="305.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">4</text>
+<line x1="316" y1="350" x2="244" y2="350" stroke="#374151" stroke-width="1.6"/>
+<circle cx="316" cy="350" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="230" cy="350" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
+<text x="230" y="355.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">5</text>
+<line x1="279" y1="320" x2="237" y2="392.9" stroke="#374151" stroke-width="1.6"/>
+<circle cx="279" cy="320" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="230" cy="405" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
+<text x="230" y="410.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">6</text>
+<line x1="460" y1="230" x2="547.5" y2="186.3" stroke="#374151" stroke-width="1.6"/>
+<circle cx="460" cy="230" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="560" cy="180" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
+<text x="560" y="185.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">7</text>
+<line x1="414" y1="336" x2="546.9" y2="285" stroke="#374151" stroke-width="1.6"/>
+<circle cx="414" cy="336" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="560" cy="280" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
+<text x="560" y="285.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">8</text>
+<line x1="410" y1="490" x2="546" y2="499.1" stroke="#374151" stroke-width="1.6"/>
+<circle cx="410" cy="490" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="560" cy="500" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
+<text x="560" y="505.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">9</text>
+</svg>

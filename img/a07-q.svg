@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="system-ui, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+<defs><clipPath id="isk"><path d="M180 162 C188.8 162 197.7 163.4 206.3 166.2 C214.8 169 223.3 173.2 231.2 178.6 C239.1 184 246.7 190.9 253.6 198.7 C260.4 206.4 266.8 215.5 272.3 225.3 C277.7 235 282.5 245.9 286.3 257.1 C290.1 268.3 293.1 280.5 295 292.6 C297 304.8 298 317.5 298 330 C298 342.5 297 355.2 295 367.4 C293.1 379.5 290.1 391.7 286.3 402.9 C282.5 414.1 277.7 425 272.3 434.7 C266.8 444.5 260.4 453.6 253.6 461.3 C246.7 469.1 239.1 476 231.2 481.4 C223.3 486.8 214.8 491 206.3 493.8 C197.7 496.6 188.8 498 180 498 C171.2 498 162.3 496.6 153.7 493.8 C145.2 491 136.7 486.8 128.8 481.4 C120.9 476 113.3 469.1 106.4 461.3 C99.6 453.6 93.2 444.5 87.7 434.7 C82.3 425 77.5 414.1 73.7 402.9 C69.9 391.7 66.9 379.5 65 367.4 C63 355.2 62 342.5 62 330 C62 317.5 63 304.8 65 292.6 C66.9 280.5 69.9 268.3 73.7 257.1 C77.5 245.9 82.3 235 87.7 225.3 C93.2 215.5 99.6 206.4 106.4 198.7 C113.3 190.9 120.9 184 128.8 178.6 C136.7 173.2 145.2 169 153.7 166.2 C162.3 163.4 171.2 162 180 162Z"/></clipPath></defs>
+<rect width="800" height="640" fill="#F8F6FE"/>
+<text x="400" y="54" font-size="24" font-weight="800" text-anchor="middle" fill="#1f2937">Identifique: suturas e fontanelas</text>
+<path d="M180 162 C188.8 162 197.7 163.4 206.3 166.2 C214.8 169 223.3 173.2 231.2 178.6 C239.1 184 246.7 190.9 253.6 198.7 C260.4 206.4 266.8 215.5 272.3 225.3 C277.7 235 282.5 245.9 286.3 257.1 C290.1 268.3 293.1 280.5 295 292.6 C297 304.8 298 317.5 298 330 C298 342.5 297 355.2 295 367.4 C293.1 379.5 290.1 391.7 286.3 402.9 C282.5 414.1 277.7 425 272.3 434.7 C266.8 444.5 260.4 453.6 253.6 461.3 C246.7 469.1 239.1 476 231.2 481.4 C223.3 486.8 214.8 491 206.3 493.8 C197.7 496.6 188.8 498 180 498 C171.2 498 162.3 496.6 153.7 493.8 C145.2 491 136.7 486.8 128.8 481.4 C120.9 476 113.3 469.1 106.4 461.3 C99.6 453.6 93.2 444.5 87.7 434.7 C82.3 425 77.5 414.1 73.7 402.9 C69.9 391.7 66.9 379.5 65 367.4 C63 355.2 62 342.5 62 330 C62 317.5 63 304.8 65 292.6 C66.9 280.5 69.9 268.3 73.7 257.1 C77.5 245.9 82.3 235 87.7 225.3 C93.2 215.5 99.6 206.4 106.4 198.7 C113.3 190.9 120.9 184 128.8 178.6 C136.7 173.2 145.2 169 153.7 166.2 C162.3 163.4 171.2 162 180 162Z" fill="#F4E6C8" stroke="#1f2937" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<g clip-path="url(#isk)">
+<path d="M-20 100 L180 100 L180 260 L-20 285Z" fill="#F7C59F" stroke="#1f2937" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M380 100 L180 100 L180 260 L380 285Z" fill="#F7C59F" stroke="#1f2937" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-20 285 L180 260 L180 440 L-20 380Z" fill="#BDE5CF" stroke="#1f2937" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M380 285 L180 260 L180 440 L380 380Z" fill="#BDE5CF" stroke="#1f2937" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-20 380 L180 440 L380 380 L380 560 L-20 560Z" fill="#F7B6C8" stroke="#1f2937" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M180 162 C188.8 162 197.7 163.4 206.3 166.2 C214.8 169 223.3 173.2 231.2 178.6 C239.1 184 246.7 190.9 253.6 198.7 C260.4 206.4 266.8 215.5 272.3 225.3 C277.7 235 282.5 245.9 286.3 257.1 C290.1 268.3 293.1 280.5 295 292.6 C297 304.8 298 317.5 298 330 C298 342.5 297 355.2 295 367.4 C293.1 379.5 290.1 391.7 286.3 402.9 C282.5 414.1 277.7 425 272.3 434.7 C266.8 444.5 260.4 453.6 253.6 461.3 C246.7 469.1 239.1 476 231.2 481.4 C223.3 486.8 214.8 491 206.3 493.8 C197.7 496.6 188.8 498 180 498 C171.2 498 162.3 496.6 153.7 493.8 C145.2 491 136.7 486.8 128.8 481.4 C120.9 476 113.3 469.1 106.4 461.3 C99.6 453.6 93.2 444.5 87.7 434.7 C82.3 425 77.5 414.1 73.7 402.9 C69.9 391.7 66.9 379.5 65 367.4 C63 355.2 62 342.5 62 330 C62 317.5 63 304.8 65 292.6 C66.9 280.5 69.9 268.3 73.7 257.1 C77.5 245.9 82.3 235 87.7 225.3 C93.2 215.5 99.6 206.4 106.4 198.7 C113.3 190.9 120.9 184 128.8 178.6 C136.7 173.2 145.2 169 153.7 166.2 C162.3 163.4 171.2 162 180 162Z" fill="none" stroke="#1f2937" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M180 164 L180 222" fill="none" stroke="#6b5a3a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150 258 C141.7 259.3 114.3 261.7 100 266 C85.7 270.3 70 281 64 284" fill="none" stroke="#6b5a3a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M210 258 C218.3 259.3 245.7 261.7 260 266 C274.3 270.3 290 281 296 284" fill="none" stroke="#6b5a3a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M180 296 L180 425" fill="none" stroke="#6b5a3a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M162 446 C153.3 441.3 125.3 428.3 110 418 C94.7 407.7 76.7 389.7 70 384" fill="none" stroke="#6b5a3a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M198 446 C206.7 441.3 234.7 428.3 250 418 C265.3 407.7 283.3 389.7 290 384" fill="none" stroke="#6b5a3a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M180 222 L212 258 L180 296 L148 258Z" fill="#FFF8E8" stroke="#A08050" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M180 425 L198 446 L162 446Z" fill="#FFF8E8" stroke="#A08050" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="180" y="120" font-size="15" font-weight="700" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">crânio do bebê (vista superior)</text>
+<text x="125" y="340" font-size="15" font-weight="700" text-anchor="middle" fill="#2E7D4F">Parietal</text>
+<text x="180" y="485" font-size="15" font-weight="700" text-anchor="middle" fill="#B04A6E">Occipital</text>
+<text x="130" y="214" font-size="15" font-weight="700" text-anchor="middle" fill="#9A4A10">Frontal</text>
+<rect x="583.2" y="102.8" width="113.6" height="25.6" rx="12.8" fill="#E9DDF7" stroke="#1f2937" stroke-width="1.6"/>
+<text x="640" y="123.6" font-size="16" font-weight="700" text-anchor="middle" fill="#1f2937">Sindesmose</text>
+<path d="M560 150 C564.7 126.7 584.7 126.7 590 150 C595.3 173.3 590.7 261.7 592 290 C593.3 318.3 598.7 311.3 598 320 C597.3 328.7 593.3 338.3 588 342 C582.7 345.7 571 347 566 342 C561 337 558.7 320.7 558 312 C557.3 303.3 561.7 317 562 290 C562.3 263 555.3 173.3 560 150Z" fill="#BDE5CF" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M616 150 C630.3 126.7 685.7 128.3 700 150 C714.3 171.7 700 251.7 702 280 C704 308.3 710.7 308 712 320 C713.3 332 712.7 346 710 352 C707.3 358 700 359 696 356 C692 353 695.3 337.7 686 334 C676.7 330.3 652 338 640 334 C628 330 618.3 317.3 614 310 C609.7 302.7 613.7 316.7 614 290 C614.3 263.3 601.7 173.3 616 150Z" fill="#F7C59F" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M591 168 L615 176" fill="none" stroke="#7C5CD6" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M591 183 L615 191" fill="none" stroke="#7C5CD6" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M591 198 L615 206" fill="none" stroke="#7C5CD6" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M591 213 L615 221" fill="none" stroke="#7C5CD6" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M591 228 L615 236" fill="none" stroke="#7C5CD6" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M591 243 L615 251" fill="none" stroke="#7C5CD6" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M591 258 L615 266" fill="none" stroke="#7C5CD6" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M591 273 L615 281" fill="none" stroke="#7C5CD6" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M591 288 L615 296" fill="none" stroke="#7C5CD6" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="552" y="365" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">fíbula</text>
+<text x="725" y="300" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">tíbia</text>
+<rect x="596.6" y="409.8" width="86.7" height="25.6" rx="12.8" fill="#E9DDF7" stroke="#1f2937" stroke-width="1.6"/>
+<text x="640" y="430.6" font-size="16" font-weight="700" text-anchor="middle" fill="#1f2937">Gonfose</text>
+<rect x="510" y="480" width="140" height="62" rx="6" fill="#E3CB95" stroke="#1f2937" stroke-width="2"/>
+<path d="M544 545 Q548 494 550 480 L590 480 Q592 494 596 545Z" fill="#E9DDF7" stroke="#1f2937" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M550 545 Q552 500 555 460 L585 460 Q588 500 590 545Z" fill="#FFFDF6" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M546 462 Q542 434 556 430 Q570 438 584 430 Q598 434 594 462Z" fill="#FFFFFF" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="180" y1="196" x2="304.1" y2="181.6" stroke="#374151" stroke-width="1.6"/>
+<circle cx="180" cy="196" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="318" cy="180" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
+<text x="318" y="185.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">1</text>
+<line x1="192" y1="258" x2="304.4" y2="231.2" stroke="#374151" stroke-width="1.6"/>
+<circle cx="192" cy="258" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="318" cy="228" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
+<text x="318" y="233.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">2</text>
+<line x1="250" y1="266" x2="304.2" y2="275.6" stroke="#374151" stroke-width="1.6"/>
+<circle cx="250" cy="266" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="318" cy="278" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
+<text x="318" y="283.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">3</text>
+<line x1="182" y1="360" x2="304.1" y2="342" stroke="#374151" stroke-width="1.6"/>
+<circle cx="182" cy="360" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="318" cy="340" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
+<text x="318" y="345.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">4</text>
+<line x1="250" y1="418" x2="304.5" y2="403.6" stroke="#374151" stroke-width="1.6"/>
+<circle cx="250" cy="418" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="318" cy="400" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
+<text x="318" y="405.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">5</text>
+<line x1="184" y1="440" x2="304.1" y2="453.4" stroke="#374151" stroke-width="1.6"/>
+<circle cx="184" cy="440" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="318" cy="455" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
+<text x="318" y="460.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">6</text>
+</svg>

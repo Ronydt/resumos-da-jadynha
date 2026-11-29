@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="system-ui, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+<rect width="800" height="640" fill="#F8F6FE"/>
+<text x="400" y="54" font-size="24" font-weight="800" text-anchor="middle" fill="#1f2937">Viscerocrânio: 14 ossos da face</text>
+<path d="M330 104 C353.3 104 382 106.7 400 116 C418 125.3 430.3 141 438 160 C445.7 179 446.3 206.7 446 230 C445.7 253.3 439.3 282.3 436 300 C432.7 317.7 431 322.7 426 336 C421 349.3 412 367.7 406 380 C400 392.3 412.7 405 390 410 C367.3 415 292.7 415 270 410 C247.3 405 260 392.3 254 380 C248 367.7 239 349.3 234 336 C229 322.7 227.3 317.7 224 300 C220.7 282.3 214.3 253.3 214 230 C213.7 206.7 214.3 179 222 160 C229.7 141 242 125.3 260 116 C278 106.7 306.7 104 330 104Z" fill="#E9E4D8" stroke="#1f2937" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M278 290 C271.7 280.7 247.7 270 238 270 C228.3 270 221.7 280 220 290 C218.3 300 222.3 320.7 228 330 C233.7 339.3 246 346.7 254 346 C262 345.3 272 335.3 276 326 C280 316.7 284.3 299.3 278 290Z" fill="#FBE38E" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M322 300 C319 296 302 292 294 292 C286 292 278 294.3 274 300 C270 305.7 274 318.3 270 326 C266 333.7 251.7 336 250 346 C248.3 356 255 375.7 260 386 C265 396.3 269 404 280 408 C291 412 318 414.7 326 410 C334 405.3 331 386.3 328 380 C325 373.7 312.7 378.7 308 372 C303.3 365.3 299.3 349.3 300 340 C300.7 330.7 308.3 322.7 312 316 C315.7 309.3 325 304 322 300Z" fill="#F9C6B8" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M310 250 C307.7 240.3 298.3 227.7 290 222 C281.7 216.3 268.7 214.3 260 216 C251.3 217.7 242 224.3 238 232 C234 239.7 234 252.7 236 262 C238 271.3 242.7 283 250 288 C257.3 293 271 293.3 280 292 C289 290.7 299 287 304 280 C309 273 312.3 259.7 310 250Z" fill="#4F4766" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M308 252 C307 246.7 300.3 241.3 298 244 C295.7 246.7 293 262.7 294 268 C295 273.3 301.7 278.7 304 276 C306.3 273.3 309 257.3 308 252Z" fill="#F7B6C8" stroke="#1f2937" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M298 244 C296.7 239 288.7 235 286 238 C283.3 241 280.7 257 282 262 C283.3 267 291.3 271 294 268 C296.7 265 299.3 249 298 244Z" fill="#FFD9A6" stroke="#1f2937" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M328 238 C326.3 228.7 319 231.3 316 240 C313 248.7 308.3 280.7 310 290 C311.7 299.3 323 304.7 326 296 C329 287.3 329.7 247.3 328 238Z" fill="#F6B26B" stroke="#1f2937" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M382 290 C388.3 280.7 412.3 270 422 270 C431.7 270 438.3 280 440 290 C441.7 300 437.7 320.7 432 330 C426.3 339.3 414 346.7 406 346 C398 345.3 388 335.3 384 326 C380 316.7 375.7 299.3 382 290Z" fill="#FBE38E" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M338 300 C341 296 358 292 366 292 C374 292 382 294.3 386 300 C390 305.7 386 318.3 390 326 C394 333.7 408.3 336 410 346 C411.7 356 405 375.7 400 386 C395 396.3 391 404 380 408 C369 412 342 414.7 334 410 C326 405.3 329 386.3 332 380 C335 373.7 347.3 378.7 352 372 C356.7 365.3 360.7 349.3 360 340 C359.3 330.7 351.7 322.7 348 316 C344.3 309.3 335 304 338 300Z" fill="#F9C6B8" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M350 250 C352.3 240.3 361.7 227.7 370 222 C378.3 216.3 391.3 214.3 400 216 C408.7 217.7 418 224.3 422 232 C426 239.7 426 252.7 424 262 C422 271.3 417.3 283 410 288 C402.7 293 389 293.3 380 292 C371 290.7 361 287 356 280 C351 273 347.7 259.7 350 250Z" fill="#4F4766" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M352 252 C353 246.7 359.7 241.3 362 244 C364.3 246.7 367 262.7 366 268 C365 273.3 358.3 278.7 356 276 C353.7 273.3 351 257.3 352 252Z" fill="#F7B6C8" stroke="#1f2937" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M362 244 C363.3 239 371.3 235 374 238 C376.7 241 379.3 257 378 262 C376.7 267 368.7 271 366 268 C363.3 265 360.7 249 362 244Z" fill="#FFD9A6" stroke="#1f2937" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M332 238 C333.7 228.7 341 231.3 344 240 C347 248.7 351.7 280.7 350 290 C348.3 299.3 337 304.7 334 296 C331 287.3 330.3 247.3 332 238Z" fill="#F6B26B" stroke="#1f2937" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330 296 C336.7 296 344.7 292.7 350 300 C355.3 307.3 361.3 328 362 340 C362.7 352 359.3 365.7 354 372 C348.7 378.3 338 378 330 378 C322 378 311.3 378.3 306 372 C300.7 365.7 297.3 352 298 340 C298.7 328 304.7 307.3 310 300 C315.3 292.7 323.3 296 330 296Z" fill="#3F3854" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M326 300 C327.5 294 332.5 294 334 300 C335.5 306 336.5 330 335 336 C333.5 342 326.5 342 325 336 C323.5 330 324.5 306 326 300Z" fill="#FFD9A6" stroke="#1f2937" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M325 336 C326.5 329.7 333.5 329.7 335 336 C336.5 342.3 335.5 367.7 334 374 C332.5 380.3 327.5 380.3 326 374 C324.5 367.7 323.5 342.3 325 336Z" fill="#B7CBF2" stroke="#1f2937" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M322 344 C320 339.7 309.7 334.7 306 336 C302.3 337.3 298 347.7 300 352 C302 356.3 314.3 363.3 318 362 C321.7 360.7 324 348.3 322 344Z" fill="#7CC8C0" stroke="#1f2937" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M338 344 C340 339.7 350.3 334.7 354 336 C357.7 337.3 362 347.7 360 352 C358 356.3 345.7 363.3 342 362 C338.3 360.7 336 348.3 338 344Z" fill="#7CC8C0" stroke="#1f2937" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="275" y="404" width="12" height="16" rx="3" fill="#FFFFFF" stroke="#1f2937" stroke-width="1.1"/>
+<rect x="289" y="404" width="12" height="16" rx="3" fill="#FFFFFF" stroke="#1f2937" stroke-width="1.1"/>
+<rect x="303" y="404" width="12" height="16" rx="3" fill="#FFFFFF" stroke="#1f2937" stroke-width="1.1"/>
+<rect x="317" y="404" width="12" height="16" rx="3" fill="#FFFFFF" stroke="#1f2937" stroke-width="1.1"/>
+<rect x="331" y="404" width="12" height="16" rx="3" fill="#FFFFFF" stroke="#1f2937" stroke-width="1.1"/>
+<rect x="345" y="404" width="12" height="16" rx="3" fill="#FFFFFF" stroke="#1f2937" stroke-width="1.1"/>
+<rect x="359" y="404" width="12" height="16" rx="3" fill="#FFFFFF" stroke="#1f2937" stroke-width="1.1"/>
+<rect x="373" y="404" width="12" height="16" rx="3" fill="#FFFFFF" stroke="#1f2937" stroke-width="1.1"/>
+<path d="M246 392 C248.7 397.9 256.3 413.6 260 424 C263.7 434.4 268.7 459.1 274 470 C279.3 480.9 292.5 500.1 300 506 C307.5 511.9 322 514 330 514 C338 514 352.5 511.9 360 506 C367.5 500.1 380.7 480.9 386 470 C391.3 459.1 396.3 434.4 400 424 C403.7 413.6 411.3 397.9 414 392 C416.7 386.1 422.7 374.9 420 380 C417.3 385.1 399.3 424.1 394 430 C388.7 435.9 395.2 424.8 380 424 C364.8 423.2 295.2 423.2 280 424 C264.8 424.8 271.3 435.9 266 430 C260.7 424.1 242.7 385.1 240 380 C237.3 374.9 243.3 386.1 246 392Z" fill="#C9BFF5" stroke="#1f2937" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="279.5" y="422" width="11" height="14" rx="3" fill="#FFFFFF" stroke="#1f2937" stroke-width="1.1"/>
+<rect x="292.5" y="422" width="11" height="14" rx="3" fill="#FFFFFF" stroke="#1f2937" stroke-width="1.1"/>
+<rect x="305.5" y="422" width="11" height="14" rx="3" fill="#FFFFFF" stroke="#1f2937" stroke-width="1.1"/>
+<rect x="318.5" y="422" width="11" height="14" rx="3" fill="#FFFFFF" stroke="#1f2937" stroke-width="1.1"/>
+<rect x="331.5" y="422" width="11" height="14" rx="3" fill="#FFFFFF" stroke="#1f2937" stroke-width="1.1"/>
+<rect x="344.5" y="422" width="11" height="14" rx="3" fill="#FFFFFF" stroke="#1f2937" stroke-width="1.1"/>
+<rect x="357.5" y="422" width="11" height="14" rx="3" fill="#FFFFFF" stroke="#1f2937" stroke-width="1.1"/>
+<rect x="370.5" y="422" width="11" height="14" rx="3" fill="#FFFFFF" stroke="#1f2937" stroke-width="1.1"/>
+<text x="140" y="132" font-size="15" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Palatino: atrás, no</text>
+<text x="140" y="150" font-size="15" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">palato duro (abaixo →)</text>
+<rect x="60" y="330" width="170" height="150" rx="14" fill="#FFFFFF" stroke="#D8D2F0" stroke-width="1.4"/>
+<text x="145" y="352" font-size="14" font-weight="700" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">palato duro (de baixo)</text>
+<path d="M85 372 Q145 358 205 372 L205 420 Q145 412 85 420Z" fill="#F9C6B8" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M85 420 Q145 412 205 420 L200 450 Q145 444 90 450Z" fill="#FBE38E" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M145 362 L145 448" fill="none" stroke="#1f2937" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60" y="540" font-size="14" font-weight="600" text-anchor="start" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">proc. palatino da maxila</text>
+<line x1="370" y1="380" x2="515" y2="395" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="370" cy="380" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="520" y="400.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Maxila (2)</text>
+<line x1="426" y1="300" x2="515" y2="300" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="426" cy="300" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="520" y="305.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Zigomático (2)</text>
+<line x1="340" y1="262" x2="515" y2="205" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="340" cy="262" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="520" y="210.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Nasal (2)</text>
+<line x1="358" y1="262" x2="515" y2="250" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="358" cy="262" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="520" y="255.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Lacrimal (2)</text>
+<line x1="350" y1="348" x2="515" y2="345" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="350" cy="348" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="520" y="350.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Concha nasal inferior (2)</text>
+<line x1="330" y1="360" x2="330" y2="545" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="330" cy="360" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="330" y="550.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Vômer</text>
+<line x1="360" y1="490" x2="515" y2="480" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="360" cy="490" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="520" y="485.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Mandíbula</text>
+<line x1="180" y1="436" x2="170" y2="520" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="180" cy="436" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="170" y="525.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Palatino (2)</text>
+<line x1="115" y1="395" x2="75" y2="520" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="115" cy="395" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="70" y="525.8" font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"></text>
+</svg>

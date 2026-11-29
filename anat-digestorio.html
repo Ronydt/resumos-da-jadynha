@@ -1,0 +1,804 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sistema digestório · divando com Jadynha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tw.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen overflow-x-hidden bg-neutral-100 font-sans text-neutral-900 antialiased" data-page="anat-digestorio">
+  <div class="mx-auto max-w-6xl bg-white sm:my-8 sm:rounded-2xl sm:border sm:border-neutral-200">
+
+    <!-- Top bar -->
+    <header class="anim-fade flex items-center justify-between gap-3 border-b border-neutral-200 px-5 py-4 sm:px-8">
+      <div class="flex min-w-0 items-center gap-3">
+        <a href="index.html#anatomia" aria-label="Voltar para o início" class="-ml-2 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-neutral-700 transition hover:bg-neutral-100 active:bg-neutral-200">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5"><path d="M15 18l-6-6 6-6"/></svg>
+        </a>
+        <a href="index.html" class="truncate text-xl font-bold tracking-tight">divando com Jadynha</a>
+      </div>
+      <span class="hidden shrink-0 rounded-full bg-rose-50 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-rose-600 sm:inline-block">Anatomia · prova prática</span>
+    </header>
+
+    <main class="px-5 pb-16 pt-6 sm:px-8">
+      <!-- Breadcrumb -->
+      <nav class="anim-up mb-4 text-xs text-neutral-500" style="--d:60ms" aria-label="breadcrumb">
+        <a href="index.html" class="hover:text-neutral-900">Início</a>
+        <span class="mx-1.5 text-neutral-300">/</span>
+        <a href="index.html#anatomia" class="hover:text-neutral-900">Anatomia</a>
+        <span class="mx-1.5 text-neutral-300">/</span>
+        <span class="text-neutral-400">Digestório</span>
+      </nav>
+
+      <!-- Sistemas (chips) -->
+      <nav class="anim-up no-scrollbar -mx-5 mb-8 overflow-x-auto px-5 sm:-mx-8 sm:px-8" style="--d:100ms" aria-label="Sistemas">
+        <div class="flex w-max gap-2 pb-1">
+          <a href="anat-esqueletico.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>🦴</span>Esquelético</a>
+          <a href="anat-articular.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>🦵</span>Articular</a>
+          <a href="anat-muscular.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>💪</span>Muscular</a>
+          <a href="anat-nervoso.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>🧠</span>Nervoso</a>
+          <a href="anat-cardiovascular.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>🫀</span>Cardiovascular</a>
+          <a href="anat-respiratorio.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>🫁</span>Respiratório</a>
+          <a href="anat-digestorio.html" class="border-neutral-900 bg-neutral-900 text-white flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition" aria-current="page"><span>🍽️</span>Digestório</a>
+          <a href="anat-urinario.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>💧</span>Urinário</a>
+        </div>
+      </nav>
+
+      <!-- Mobile: vídeo → resumo → questões · Desktop: vídeo | questões, resumo embaixo -->
+      <div class="flex flex-col gap-10 lg:grid lg:grid-cols-5">
+
+        <!-- ================= ESQUERDA: vídeo ================= -->
+        <section class="anim-up order-1 min-w-0 lg:order-none lg:col-span-3" style="--d:140ms">
+          <div class="rounded-2xl bg-neutral-100 p-4 sm:p-6">
+            <div class="mx-auto flex aspect-[9/16] w-full max-w-[45vh] items-center justify-center overflow-hidden rounded-2xl bg-neutral-200">
+              <span class="text-sm font-medium text-neutral-500">Vídeo em produção</span>
+            </div>
+          </div>
+
+          <!-- Capítulos (barra estilo YouTube) -->
+          <div class="mt-5">
+            <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-neutral-400">Capítulos</div>
+            <div class="flex h-1.5 gap-1" id="chapter-bar">
+              <!-- CHAPTER_SEG:START -->
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Tubo digestório" aria-label="Ir para Tubo digestório"></button>
+              <!-- CHAPTER_SEG:END -->
+              <!-- CHAPTER_SEG:START -->
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Glândulas anexas" aria-label="Ir para Glândulas anexas"></button>
+              <!-- CHAPTER_SEG:END -->
+            </div>
+
+            <ul class="mt-3 divide-y divide-neutral-100 text-sm" id="chapter-list">
+              <!-- CHAPTER:START -->
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
+                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="chapter-title text-neutral-700">Tubo digestório</span>
+              </button></li>
+              <!-- CHAPTER:END -->
+              <!-- CHAPTER:START -->
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
+                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="chapter-title text-neutral-700">Glândulas anexas</span>
+              </button></li>
+              <!-- CHAPTER:END -->
+            </ul>
+          </div>
+
+          <div class="reveal mt-8 border-t border-neutral-200 pt-8">
+            <p class="text-xs text-neutral-400">Anatomia · Prova prática · 2 tópicos · vídeo em breve</p>
+            <h1 class="mt-1 text-3xl font-normal leading-tight tracking-tight sm:text-4xl">Sistema digestório</h1>
+            <p class="mt-4 max-w-prose text-sm leading-relaxed text-neutral-600">O caminho do alimento da boca ao ânus e as glândulas anexas. Saiba diferenciar delgado de grosso, as partes do estômago e onde ficam fígado, vesícula e pâncreas.</p>
+          </div>
+        </section>
+
+        <!-- ================= DIREITA: questões ================= -->
+        <aside class="anim-up order-3 min-w-0 lg:order-none lg:col-span-2" style="--d:240ms">
+          <div id="painel-questoes" class="lg:sticky lg:top-6 lg:max-h-[calc(100vh-3rem)] lg:overflow-y-auto lg:pr-1 lg:pb-2">
+            <div class="mb-4 flex items-baseline justify-between">
+              <h2 class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questões</h2>
+              <span class="text-[11px] text-neutral-400">10 questões</span>
+            </div>
+
+            <div class="space-y-8">
+              <!-- QGROUP:START -->
+              <div class="space-y-4">
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-500">Tópico 01 · <span class="normal-case tracking-normal">Tubo digestório</span></div>
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q1">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 1</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">A porção do estômago que se comunica com o duodeno é o…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Cárdia</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Fundo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Corpo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Piloro</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o piloro é a saída, com o esfíncter pilórico.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q2">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 2</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Na peça, o intestino com tênias, haustros e apêndices omentais é o…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Grosso</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Delgado (íleo)</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Delgado (jejuno)</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Duodeno</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> essas três marcas são exclusivas do intestino grosso.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q3">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 3</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">A primeira porção do intestino delgado, em forma de C, é o…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Íleo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Duodeno</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Jejuno</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Ceco</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o duodeno abraça a cabeça do pâncreas.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q4">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 4</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">O apêndice vermiforme está ligado ao…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Duodeno</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Sigmoide</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Ceco</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Reto</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o apêndice sai do ceco, na fossa ilíaca direita.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q5">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 5</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">O esôfago fica em que posição em relação à traqueia?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>À frente</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Dentro dela</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>À direita</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Atrás</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o esôfago passa atrás da traqueia, na frente da coluna.</p>
+                </div>
+                <!-- QUESTION:END -->
+              </div>
+              <!-- QGROUP:END -->
+              <!-- QGROUP:START -->
+              <div class="space-y-4">
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-500">Tópico 02 · <span class="normal-case tracking-normal">Glândulas anexas</span></div>
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q6">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 6</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">A maior glândula salivar, localizada na frente da orelha, é a…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Parótida</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Submandibular</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Sublingual</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Tireoide</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> a parótida fica à frente da orelha e incha na caxumba.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q7">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 7</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">A vesícula biliar fica…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Atrás do estômago</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Na face inferior (visceral) do fígado</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Dentro do pâncreas</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Junto ao baço</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> a vesícula fica embaixo do fígado, à direita.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q8">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 8</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">A cabeça do pâncreas está encaixada no…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Baço</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Ceco</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>C do duodeno</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Esôfago</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> a cabeça fica no C do duodeno e a cauda chega perto do baço.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q9">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 9</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">O ducto formado pela união do hepático comum com o cístico é o…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Ducto pancreático</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Ureter</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Ducto parotídeo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Colédoco</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o colédoco leva a bile ao duodeno.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q10">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 10</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Em que quadrante do abdome fica a maior parte do fígado?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Superior direito</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Superior esquerdo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Inferior direito</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Inferior esquerdo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o fígado fica sob o diafragma, mais à direita.</p>
+                </div>
+                <!-- QUESTION:END -->
+              </div>
+              <!-- QGROUP:END -->
+            </div>
+          </div>
+        </aside>
+
+        <!-- ================= RESUMO (largura total) ================= -->
+        <section class="reveal order-2 min-w-0 border-t border-neutral-200 pt-10 lg:order-none lg:col-span-5 lg:mt-4">
+          <div class="mb-1 text-[11px] font-medium uppercase tracking-wider text-neutral-400">Resumo</div>
+          <h2 class="mb-6 text-2xl font-normal tracking-tight">Resumo do sistema</h2>
+
+          <div class="space-y-2 rounded-2xl bg-neutral-100 p-2 sm:p-3">
+            <!-- TOPIC:START -->
+          <article id="a19" class="reveal scroll-mt-4 rounded-xl bg-white">
+            <header class="px-4 py-4 sm:px-5">
+              <div>
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Tópico 01</div>
+                <h3 class="mt-0.5 text-base font-medium">Tubo digestório</h3>
+              </div>
+            </header>
+            <div class="space-y-6 border-t border-neutral-100 px-4 pb-6 pt-5 sm:px-5">
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a19-1.svg" alt="Visão geral do trato" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Visão geral do trato.</strong> O tubo digestório segue: <strong class="font-semibold text-neutral-900">boca → faringe → esôfago → estômago → intestino delgado → intestino grosso → reto → ânus</strong>. As <strong class="font-semibold text-neutral-900">glândulas anexas</strong> ficam fora do tubo e lançam secreções nele: <strong class="font-semibold text-neutral-900">glândulas salivares</strong>, <strong class="font-semibold text-neutral-900">fígado</strong> (com a <strong class="font-semibold text-neutral-900">vesícula biliar</strong>) e <strong class="font-semibold text-neutral-900">pâncreas</strong>. Dentes e língua também são anexos.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a19-2.svg" alt="Esôfago e estômago" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Esôfago e estômago.</strong> O <strong class="font-semibold text-neutral-900">esôfago</strong> é um tubo muscular de cerca de 25 cm que fica <strong class="font-semibold text-neutral-900">atrás da traqueia</strong> e à frente da coluna. Tem porções <strong class="font-semibold text-neutral-900">cervical</strong>, <strong class="font-semibold text-neutral-900">torácica</strong> e <strong class="font-semibold text-neutral-900">abdominal</strong> e atravessa o diafragma para chegar ao estômago; empurra o alimento por <strong class="font-semibold text-neutral-900">peristaltismo</strong>. O <strong class="font-semibold text-neutral-900">estômago</strong> fica no <strong class="font-semibold text-neutral-900">quadrante superior esquerdo</strong>, entre o fígado e o baço. Partes: <strong class="font-semibold text-neutral-900">cárdia</strong> (entrada, junto ao esôfago), <strong class="font-semibold text-neutral-900">fundo</strong> (cúpula acima da cárdia, com ar), <strong class="font-semibold text-neutral-900">corpo</strong> (a maior parte) e <strong class="font-semibold text-neutral-900">piloro</strong> (saída, com o esfíncter pilórico, para o duodeno). A borda côncava, à direita, é a <strong class="font-semibold text-neutral-900">curvatura menor</strong>; a borda convexa, à esquerda, é a <strong class="font-semibold text-neutral-900">curvatura maior</strong>.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a19-3.svg" alt="Intestinos" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Intestinos.</strong> <strong class="font-semibold text-neutral-900">Intestino delgado</strong> (4 a 7 m, mais fino): <strong class="font-semibold text-neutral-900">duodeno</strong> (cerca de 25 cm, em forma de <strong class="font-semibold text-neutral-900">C</strong> abraçando a cabeça do pâncreas), <strong class="font-semibold text-neutral-900">jejuno</strong> e <strong class="font-semibold text-neutral-900">íleo</strong> (enovelados no centro do abdome). <strong class="font-semibold text-neutral-900">Intestino grosso</strong> (cerca de 1,5 m, mais calibroso, em moldura): <strong class="font-semibold text-neutral-900">ceco</strong> (fossa ilíaca direita) com o <strong class="font-semibold text-neutral-900">apêndice vermiforme</strong>, <strong class="font-semibold text-neutral-900">cólon ascendente</strong> (direita, sobe), <strong class="font-semibold text-neutral-900">transverso</strong> (cruza), <strong class="font-semibold text-neutral-900">descendente</strong> (esquerda, desce), <strong class="font-semibold text-neutral-900">sigmoide</strong> (em S), <strong class="font-semibold text-neutral-900">reto</strong> e <strong class="font-semibold text-neutral-900">ânus</strong>. Para diferenciar na peça: o grosso tem <strong class="font-semibold text-neutral-900">tênias</strong> (3 fitas longitudinais), <strong class="font-semibold text-neutral-900">haustros</strong> (saculações) e <strong class="font-semibold text-neutral-900">apêndices omentais</strong> (bolinhas de gordura); o delgado é liso. O <strong class="font-semibold text-neutral-900">peritônio</strong> é a serosa que forra a parede (parietal) e as vísceras (visceral).</p>
+              </div>
+              <!-- BLOCK:END -->
+
+              <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4">
+                <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-amber-700">Macetes</div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Delgado: <strong class="font-semibold">DJI</strong> = <strong class="font-semibold">D</strong>uodeno, <strong class="font-semibold">J</strong>ejuno, <strong class="font-semibold">Í</strong>leo ('Dá Já o Íleo').</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Cólon em moldura no sentido horário a partir da direita: <strong class="font-semibold">Ceco → Ascendente → Transverso → Descendente → Sigmoide → Reto</strong> ('Cada Ano Tem Dez Sábados Raros').</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Estômago: <strong class="font-semibold">'Cá Fui Correndo Pro'</strong> = <strong class="font-semibold">C</strong>árdia, <strong class="font-semibold">F</strong>undo, <strong class="font-semibold">C</strong>orpo, <strong class="font-semibold">P</strong>iloro. Piloro = <strong class="font-semibold">porteiro</strong> da saída.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Delgado é <strong class="font-semibold">longo e fino</strong>; grosso é <strong class="font-semibold">curto e largo</strong>, com tênias, haustros e bolinhas de gordura.</span></li>
+                  <!-- TIP:END -->
+                </ul>
+              </div>
+
+              <div class="rounded-xl border border-teal-200 bg-teal-50/70 p-4">
+                <div class="mb-2 flex items-center gap-1.5 text-[11px] font-medium uppercase tracking-wider text-teal-700">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+                  Como estudar em casa
+                </div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Use uma meia-calça ou uma mangueira fina (delgado, 6 m) e uma meia grossa amarrada em gomos com elásticos (grosso, com haustros) e monte a moldura do cólon sobre sua barriga.</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Desenhe com caneta lavável na própria barriga: estômago no lado esquerdo em cima, fígado à direita sob as costelas, ceco e apêndice na parte baixa direita, cólon em moldura.</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Encha uma bexiga com água e dê forma de 'J' para o estômago; marque cárdia, fundo, corpo, piloro e as duas curvaturas com caneta.</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Compare na cozinha linguiça fina (delgado) e linguiça calabresa grossa ou bucho (grosso/estômago) para fixar calibre e textura.</span></li>
+                </ul>
+              </div>
+
+
+              <div class="idq rounded-xl border border-neutral-200 p-4" data-idq>
+                <div class="mb-4 flex flex-wrap items-start justify-between gap-3">
+                  <div class="min-w-0">
+                    <div class="text-[11px] font-medium uppercase tracking-wider text-violet-600">Teste de identificação</div>
+                    <div class="mt-0.5 text-sm font-medium text-neutral-900">Identifique: órgãos do sistema digestório</div>
+                    <p class="mt-1 text-xs text-neutral-500">Diga o nome de cada número em voz alta e toque para conferir.</p>
+                  </div>
+                  <button type="button" class="idq-all shrink-0 rounded-full border border-neutral-300 px-3 py-1.5 text-xs font-medium text-neutral-700 transition hover:border-neutral-900 hover:text-neutral-900">Revelar todos</button>
+                </div>
+                <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                  <button type="button" class="lb-open skel block w-full shrink-0 overflow-hidden rounded-xl border border-neutral-200 bg-white sm:w-[300px] lg:w-[380px]" data-full="img/a19-q.svg" data-cap="Identifique: órgãos do sistema digestório" aria-label="Ampliar figura do teste">
+                    <img src="img/a19-q.svg" alt="Figura numerada: Identifique: órgãos do sistema digestório" loading="lazy" decoding="async" class="h-auto w-full bg-white" onerror="this.parentNode.classList.remove('skel');this.parentNode.classList.add('img-fallback','aspect-video');this.style.display='none'">
+                  </button>
+                  <ol class="grid min-w-0 flex-1 grid-cols-1 gap-1.5 min-[460px]:grid-cols-2 sm:grid-cols-1 lg:grid-cols-2">
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">1</span><span class="idq-name min-w-0">Boca</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">2</span><span class="idq-name min-w-0">Glândula parótida</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">3</span><span class="idq-name min-w-0">Faringe</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">4</span><span class="idq-name min-w-0">Fígado</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">5</span><span class="idq-name min-w-0">Vesícula biliar</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">6</span><span class="idq-name min-w-0">Intestino grosso</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">7</span><span class="idq-name min-w-0">Reto</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">8</span><span class="idq-name min-w-0">Esôfago</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">9</span><span class="idq-name min-w-0">Estômago</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">10</span><span class="idq-name min-w-0">Pâncreas</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">11</span><span class="idq-name min-w-0">Intestino delgado</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">12</span><span class="idq-name min-w-0">Ânus</span></button></li>
+                  </ol>
+                </div>
+                <div class="mt-3 text-right text-[11px] text-neutral-400"><span class="idq-count">0</span>/12 revelados</div>
+              </div>
+            </div>
+          </article>
+          <!-- TOPIC:END -->
+          <!-- TOPIC:START -->
+          <article id="a20" class="reveal scroll-mt-4 rounded-xl bg-white">
+            <header class="px-4 py-4 sm:px-5">
+              <div>
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Tópico 02</div>
+                <h3 class="mt-0.5 text-base font-medium">Glândulas anexas</h3>
+              </div>
+            </header>
+            <div class="space-y-6 border-t border-neutral-100 px-4 pb-6 pt-5 sm:px-5">
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a20-1.svg" alt="Boca e glândulas salivares" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Boca e glândulas salivares.</strong> Os 3 pares de <strong class="font-semibold text-neutral-900">glândulas salivares</strong> maiores: <strong class="font-semibold text-neutral-900">parótida</strong> (a maior, <strong class="font-semibold text-neutral-900">na frente da orelha</strong>, sobre o masseter; o ducto abre na bochecha perto do 2º molar superior; é a que incha na caxumba), <strong class="font-semibold text-neutral-900">submandibular</strong> (sob o corpo da mandíbula) e <strong class="font-semibold text-neutral-900">sublingual</strong> (embaixo da língua, a menor). A saliva tem <strong class="font-semibold text-neutral-900">amilase salivar</strong>, que começa a quebrar o amido. A <strong class="font-semibold text-neutral-900">língua</strong> é muscular (fala, mastigação, deglutição e paladar). O adulto tem <strong class="font-semibold text-neutral-900">32 dentes</strong> (criança, 20 de leite).</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a20-2.svg" alt="Fígado, vesícula e pâncreas" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Fígado, vesícula e pâncreas.</strong> O <strong class="font-semibold text-neutral-900">fígado</strong> é a <strong class="font-semibold text-neutral-900">maior glândula</strong> do corpo: fica no <strong class="font-semibold text-neutral-900">quadrante superior direito</strong>, logo abaixo do diafragma, protegido pelas costelas. Tem <strong class="font-semibold text-neutral-900">lobo direito</strong> (maior) e <strong class="font-semibold text-neutral-900">lobo esquerdo</strong>, separados pelo ligamento falciforme na face anterior (mais os lobos quadrado e caudado vistos por baixo). Produz a <strong class="font-semibold text-neutral-900">bile</strong>, que é guardada na <strong class="font-semibold text-neutral-900">vesícula biliar</strong> (bolsa em forma de pera, 7-10 cm, <strong class="font-semibold text-neutral-900">na face inferior do fígado</strong>). Ductos: <strong class="font-semibold text-neutral-900">hepáticos</strong> direito e esquerdo → <strong class="font-semibold text-neutral-900">hepático comum</strong> + <strong class="font-semibold text-neutral-900">cístico</strong> (da vesícula) → <strong class="font-semibold text-neutral-900">colédoco</strong>, que se une ao <strong class="font-semibold text-neutral-900">ducto pancreático</strong> e abre no duodeno pela <strong class="font-semibold text-neutral-900">ampola hepatopancreática</strong> (de Vater). O <strong class="font-semibold text-neutral-900">pâncreas</strong> fica atrás do estômago: <strong class="font-semibold text-neutral-900">cabeça</strong> encaixada no <strong class="font-semibold text-neutral-900">C do duodeno</strong>, <strong class="font-semibold text-neutral-900">corpo</strong> e <strong class="font-semibold text-neutral-900">cauda</strong> perto do <strong class="font-semibold text-neutral-900">baço</strong>. Ele produz suco pancreático (exócrino) e <strong class="font-semibold text-neutral-900">insulina</strong> e <strong class="font-semibold text-neutral-900">glucagon</strong> (endócrino).</p>
+              </div>
+              <!-- BLOCK:END -->
+
+              <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4">
+                <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-amber-700">Macetes</div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="font-semibold">Par</strong>ótida = <strong class="font-semibold">para</strong> (ao lado) + <strong class="font-semibold">oto</strong> (orelha): fica ao lado da orelha; <strong class="font-semibold">sub</strong>mandibular = sob a mandíbula; <strong class="font-semibold">sub</strong>lingual = sob a língua.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Bile: <strong class="font-semibold">fígado fabrica, vesícula guarda, colédoco entrega</strong> no duodeno.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Cístico <strong class="font-semibold">C</strong>onecta a vesícula; <strong class="font-semibold">C</strong>olédoco <strong class="font-semibold">C</strong>onduz ao duodeno.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Pâncreas de lado como um <strong class="font-semibold">cachorro-quente</strong>: a cabeça no pão em C (duodeno) e a cauda apontando para o baço.</span></li>
+                  <!-- TIP:END -->
+                </ul>
+              </div>
+
+              <div class="rounded-xl border border-teal-200 bg-teal-50/70 p-4">
+                <div class="mb-2 flex items-center gap-1.5 text-[11px] font-medium uppercase tracking-wider text-teal-700">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+                  Como estudar em casa
+                </div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Apalpe à frente da orelha enquanto morde (parótida sobre o masseter) e embaixo da mandíbula (submandibular). Levante a língua no espelho para ver as carúnculas sublinguais onde a saliva sai.</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Compre fígado de boi ou de frango: veja os lobos e, no de frango com miúdos, a vesícula verde colada embaixo.</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Monte com massinha o fígado (marrom, à direita), a vesícula (verde, por baixo), o duodeno em C e o pâncreas (amarelo) com a cabeça no C e a cauda à esquerda; ligue os ductos com barbante.</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Conte seus dentes com a língua e um espelho: incisivos, caninos, pré-molares e molares (até 32).</span></li>
+                </ul>
+              </div>
+
+
+              <div class="idq rounded-xl border border-neutral-200 p-4" data-idq>
+                <div class="mb-4 flex flex-wrap items-start justify-between gap-3">
+                  <div class="min-w-0">
+                    <div class="text-[11px] font-medium uppercase tracking-wider text-violet-600">Teste de identificação</div>
+                    <div class="mt-0.5 text-sm font-medium text-neutral-900">Identifique: fígado, vias biliares e pâncreas</div>
+                    <p class="mt-1 text-xs text-neutral-500">Diga o nome de cada número em voz alta e toque para conferir.</p>
+                  </div>
+                  <button type="button" class="idq-all shrink-0 rounded-full border border-neutral-300 px-3 py-1.5 text-xs font-medium text-neutral-700 transition hover:border-neutral-900 hover:text-neutral-900">Revelar todos</button>
+                </div>
+                <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                  <button type="button" class="lb-open skel block w-full shrink-0 overflow-hidden rounded-xl border border-neutral-200 bg-white sm:w-[300px] lg:w-[380px]" data-full="img/a20-q.svg" data-cap="Identifique: fígado, vias biliares e pâncreas" aria-label="Ampliar figura do teste">
+                    <img src="img/a20-q.svg" alt="Figura numerada: Identifique: fígado, vias biliares e pâncreas" loading="lazy" decoding="async" class="h-auto w-full bg-white" onerror="this.parentNode.classList.remove('skel');this.parentNode.classList.add('img-fallback','aspect-video');this.style.display='none'">
+                  </button>
+                  <ol class="grid min-w-0 flex-1 grid-cols-1 gap-1.5 min-[460px]:grid-cols-2 sm:grid-cols-1 lg:grid-cols-2">
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">1</span><span class="idq-name min-w-0">Lobo direito</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">2</span><span class="idq-name min-w-0">Vesícula biliar</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">3</span><span class="idq-name min-w-0">Ducto cístico</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">4</span><span class="idq-name min-w-0">Ducto colédoco</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">5</span><span class="idq-name min-w-0">Duodeno</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">6</span><span class="idq-name min-w-0">Ligamento falciforme</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">7</span><span class="idq-name min-w-0">Lobo esquerdo</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">8</span><span class="idq-name min-w-0">Ducto hepático comum</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">9</span><span class="idq-name min-w-0">Baço</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">10</span><span class="idq-name min-w-0">Cauda do pâncreas</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">11</span><span class="idq-name min-w-0">Corpo do pâncreas</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">12</span><span class="idq-name min-w-0">Cabeça do pâncreas</span></button></li>
+                  </ol>
+                </div>
+                <div class="mt-3 text-right text-[11px] text-neutral-400"><span class="idq-count">0</span>/12 revelados</div>
+              </div>
+            </div>
+          </article>
+          <!-- TOPIC:END -->
+          </div>
+        </section>
+      </div>
+
+      <!-- Anterior / próximo sistema -->
+      <nav class="mt-12 flex gap-3 border-t border-neutral-200 pt-8" aria-label="Outros sistemas">
+          <a href="anat-respiratorio.html" class="group flex min-w-0 flex-1 flex-col rounded-2xl border border-neutral-200 p-4 transition hover:border-neutral-400 items-start text-left">
+            <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">← Anterior</span>
+            <span class="mt-1 truncate text-sm font-semibold text-neutral-900">🫁 Sistema respiratório</span>
+          </a>
+          <a href="anat-urinario.html" class="group flex min-w-0 flex-1 flex-col rounded-2xl border border-neutral-200 p-4 transition hover:border-neutral-400 items-end text-right">
+            <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Próximo →</span>
+            <span class="mt-1 truncate text-sm font-semibold text-neutral-900">💧 Sistema urinário</span>
+          </a>
+      </nav>
+      <div class="mt-6 text-center">
+        <a href="index.html#anatomia" class="text-xs font-medium text-neutral-500 hover:text-neutral-900">← Voltar para o início</a>
+      </div>
+    </main>
+  </div>
+
+  <!-- Lightbox (fotos reais e figuras do teste) -->
+  <div id="lb" class="lb" hidden role="dialog" aria-modal="true" aria-label="Imagem ampliada">
+    <div class="lb-top">
+      <span class="lb-hint">toque na imagem para dar zoom</span>
+      <button type="button" class="lb-close" aria-label="Fechar (Esc)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="lb-stage"><img id="lb-img" alt=""></div>
+    <div class="lb-cap"><span id="lb-cap"></span><span id="lb-credit"></span></div>
+  </div>
+
+  <script>
+    // Capítulos: clicar = seek; durante a reprodução, destaca o capítulo atual
+    (function () {
+      var v = document.getElementById('player');
+      if (!v) return; // vídeo ainda em produção
+      var segs = document.querySelectorAll('.chapter-seg');
+      var items = document.querySelectorAll('.chapter-item');
+      var starts = Array.prototype.map.call(segs, function (s) { return +s.dataset.start; });
+      function mark() {
+        var i = 0, t = v.currentTime;
+        starts.forEach(function (s, k) { if (t >= s) i = k; });
+        segs.forEach(function (s, k) { s.classList.toggle('is-active', k === i); });
+        items.forEach(function (s, k) { s.classList.toggle('is-active', k === i); });
+      }
+      document.querySelectorAll('[data-start]').forEach(function (el) {
+        el.addEventListener('click', function () { v.currentTime = +el.dataset.start; var p = v.play(); if (p) p.catch(function () {}); mark(); });
+      });
+      v.addEventListener('timeupdate', mark);
+      mark();
+    })();
+  </script>
+  <script>
+    // Desktop: a coluna de questões cabe sempre na parte visível da tela (sem cortar alternativas)
+    (function () {
+      var p = document.getElementById('painel-questoes'), mq = window.matchMedia('(min-width: 1024px)'), raf = 0;
+      function fit() {
+        raf = 0;
+        if (!mq.matches) { p.style.maxHeight = ''; return; }
+        var top = Math.max(p.getBoundingClientRect().top, 24);
+        p.style.maxHeight = Math.max(window.innerHeight - top - 24, 240) + 'px';
+      }
+      function req() { if (!raf) raf = requestAnimationFrame(fit); }
+      window.addEventListener('scroll', req, { passive: true });
+      window.addEventListener('resize', req);
+      fit();
+    })();
+  </script>
+  <script>
+    // Teste de identificação: toque revela o nome; botão revela/esconde todos
+    (function () {
+      document.querySelectorAll('[data-idq]').forEach(function (box) {
+        var items = box.querySelectorAll('.idq-item'), all = box.querySelector('.idq-all'), count = box.querySelector('.idq-count');
+        function sync() {
+          var n = box.querySelectorAll('.idq-item.is-shown').length;
+          count.textContent = n;
+          all.textContent = n === items.length ? 'Esconder todos' : 'Revelar todos';
+        }
+        function set(el, on) { el.classList.toggle('is-shown', on); el.setAttribute('aria-pressed', on ? 'true' : 'false'); }
+        items.forEach(function (el) { el.addEventListener('click', function () { set(el, !el.classList.contains('is-shown')); sync(); }); });
+        all.addEventListener('click', function () {
+          var on = box.querySelectorAll('.idq-item.is-shown').length !== items.length;
+          items.forEach(function (el) { set(el, on); }); sync();
+        });
+      });
+    })();
+  </script>
+  <script>
+    // Lightbox: abre fotos/figuras ampliadas; toque = zoom; Esc, X ou clique fora fecham
+    (function () {
+      var lb = document.getElementById('lb'), img = document.getElementById('lb-img'), stage = lb.querySelector('.lb-stage');
+      var cap = document.getElementById('lb-cap'), cred = document.getElementById('lb-credit'), last = null;
+      function close() { lb.hidden = true; img.removeAttribute('src'); document.documentElement.classList.remove('lb-lock'); if (last) last.focus(); }
+      document.querySelectorAll('.lb-open').forEach(function (b) {
+        b.addEventListener('click', function () {
+          last = b;
+          lb.classList.remove('is-zoomed');
+          img.src = b.dataset.full; img.alt = b.dataset.cap || '';
+          cap.textContent = b.dataset.cap || '';
+          cred.textContent = b.dataset.credit ? '  ·  ' + b.dataset.credit : '';
+          lb.hidden = false; document.documentElement.classList.add('lb-lock');
+          lb.querySelector('.lb-close').focus();
+        });
+      });
+      img.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var r = img.getBoundingClientRect(), fx = (e.clientX - r.left) / r.width, fy = (e.clientY - r.top) / r.height;
+        var z = lb.classList.toggle('is-zoomed');
+        if (z) { stage.scrollLeft = fx * img.offsetWidth - stage.clientWidth / 2; stage.scrollTop = fy * img.offsetHeight - stage.clientHeight / 2; }
+      });
+      lb.addEventListener('click', function (e) { if (e.target !== img) close(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !lb.hidden) close(); });
+    })();
+  </script>
+  <script src="simulado.js" defer></script>
+</body>
+</html>

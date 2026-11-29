@@ -94,7 +94,8 @@
       }
      ]
     }
-   ]
+   ],
+   "secao": "fisiologia"
   },
   {
    "slug": "aula02",
@@ -137,7 +138,8 @@
       }
      ]
     }
-   ]
+   ],
+   "secao": "fisiologia"
   },
   {
    "slug": "aula03",
@@ -211,7 +213,8 @@
       }
      ]
     }
-   ]
+   ],
+   "secao": "fisiologia"
   },
   {
    "slug": "aula04",
@@ -275,7 +278,8 @@
       }
      ]
     }
-   ]
+   ],
+   "secao": "fisiologia"
   },
   {
    "slug": "aula05",
@@ -333,7 +337,8 @@
       }
      ]
     }
-   ]
+   ],
+   "secao": "fisiologia"
   },
   {
    "slug": "aula06",
@@ -434,7 +439,8 @@
       }
      ]
     }
-   ]
+   ],
+   "secao": "fisiologia"
   },
   {
    "slug": "aula07",
@@ -482,7 +488,8 @@
       }
      ]
     }
-   ]
+   ],
+   "secao": "fisiologia"
   },
   {
    "slug": "rins",
@@ -509,7 +516,508 @@
       }
      ]
     }
+   ],
+   "secao": "fisiologia"
+  },
+  {
+   "slug": "anat-esqueletico",
+   "secao": "anatomia",
+   "title": "Sistema esquelético",
+   "topics": [
+    {
+     "id": "a01",
+     "title": "Osso por dentro: estrutura e medula",
+     "images": [
+      {
+       "img": "img/a01-1.svg",
+       "title": "Partes do osso longo",
+       "conteudo": "Corte longitudinal de um fêmur: epífise proximal e distal, metáfise, diáfise, cavidade medular, periósteo (fora) e endósteo (dentro), cartilagem articular."
+      },
+      {
+       "img": "img/a01-2.svg",
+       "title": "Compacto x esponjoso",
+       "conteudo": "Osso compacto (denso, na diáfise) e esponjoso (trabéculas, nas epífises). Canais de Havers (longitudinais) e de Volkmann (transversais) com vasos."
+      },
+      {
+       "img": "img/a01-3.svg",
+       "title": "Células e medula",
+       "conteudo": "Osteoblasto constrói, osteócito mantém, osteoclasto reabsorve. Medula vermelha produz sangue (hematopoiese); medula amarela guarda gordura."
+      }
+     ]
+    },
+    {
+     "id": "a02",
+     "title": "Classificação e divisão do esqueleto",
+     "images": [
+      {
+       "img": "img/a02-1.svg",
+       "title": "Esqueleto axial x apendicular",
+       "conteudo": "Esqueleto humano com 206 ossos: axial (crânio, coluna, costelas, esterno, hioide) em uma cor e apendicular (cinturas e membros) em outra."
+      },
+      {
+       "img": "img/a02-2.svg",
+       "title": "Classificação pela forma",
+       "conteudo": "Exemplos: longo (fêmur), curto (ossos do tarso/carpo), plano (parietal, esterno, escápula), pneumático (maxila), irregular (vértebra), sesamoide (patela)."
+      }
+     ]
+    },
+    {
+     "id": "a03",
+     "title": "Crânio, face, ossículos e hioide",
+     "images": [
+      {
+       "img": "img/a03-1.svg",
+       "title": "Neurocrânio (8 ossos)",
+       "conteudo": "Crânio em vista lateral/anterior: frontal, parietais (2), temporais (2), occipital, esfenoide, etmoide."
+      },
+      {
+       "img": "img/a03-2.svg",
+       "title": "Viscerocrânio (14 ossos)",
+       "conteudo": "Face: maxilas, zigomáticos, nasais, lacrimais, conchas nasais inferiores, palatinos (2 cada), vômer e mandíbula (ímpares)."
+      },
+      {
+       "img": "img/a03-3.svg",
+       "title": "Ossículos e hioide",
+       "conteudo": "Martelo, bigorna e estribo no ouvido médio (6 no total); hioide em U no pescoço, sem articular com outro osso."
+      }
+     ]
+    },
+    {
+     "id": "a04",
+     "title": "Coluna vertebral e caixa torácica",
+     "images": [
+      {
+       "img": "img/a04-1.svg",
+       "title": "Regiões da coluna",
+       "conteudo": "Coluna lateral: 7 cervicais (C1 atlas, C2 áxis), 12 torácicas, 5 lombares, sacro (5 fundidas), cóccix; curvaturas e discos intervertebrais."
+      },
+      {
+       "img": "img/a04-2.svg",
+       "title": "Vértebras comparadas",
+       "conteudo": "Cervical (forame transverso, pequena), torácica (fóveas para costelas, processo espinhoso longo inclinado), lombar (corpo grande). Partes: corpo, arco, forame vertebral, processos."
+      },
+      {
+       "img": "img/a04-3.svg",
+       "title": "Costelas e esterno",
+       "conteudo": "Caixa torácica anterior: 7 pares verdadeiras, 3 falsas, 2 flutuantes; esterno com manúbrio, corpo e processo xifoide; cartilagens costais."
+      }
+     ]
+    },
+    {
+     "id": "a05",
+     "title": "Membro superior",
+     "images": [
+      {
+       "img": "img/a05-1.svg",
+       "title": "Cíngulo e braço",
+       "conteudo": "Clavícula e escápula (acrômio, cavidade glenoidal, espinha) e úmero (cabeça, tubérculos, epicôndilos)."
+      },
+      {
+       "img": "img/a05-2.svg",
+       "title": "Antebraço",
+       "conteudo": "Rádio (lado do polegar) e ulna (lado do dedo mínimo, olécrano no cotovelo), em posição anatômica."
+      },
+      {
+       "img": "img/a05-3.svg",
+       "title": "Mão",
+       "conteudo": "Carpo (8), metacarpo (5) e falanges (14: polegar com 2, demais com 3 — proximal, média, distal)."
+      }
+     ]
+    },
+    {
+     "id": "a06",
+     "title": "Membro inferior",
+     "images": [
+      {
+       "img": "img/a06-1.svg",
+       "title": "Pelve e osso do quadril",
+       "conteudo": "Osso do quadril (ilíaco) = ílio + ísquio + púbis fundidos no acetábulo; pelve = 2 ilíacos + sacro; sínfise púbica."
+      },
+      {
+       "img": "img/a06-2.svg",
+       "title": "Coxa e perna",
+       "conteudo": "Fêmur (cabeça, colo, trocânteres, côndilos), patela, tíbia (medial, grossa, maléolo medial) e fíbula (lateral, fina, maléolo lateral)."
+      },
+      {
+       "img": "img/a06-3.svg",
+       "title": "Pé",
+       "conteudo": "Tarso (7: tálus, calcâneo, navicular, cuboide, 3 cuneiformes), metatarso (5), falanges (14; hálux com 2)."
+      }
+     ]
+    }
    ]
+  },
+  {
+   "slug": "anat-articular",
+   "secao": "anatomia",
+   "title": "Sistema articular",
+   "topics": [
+    {
+     "id": "a07",
+     "title": "Tipos de articulação",
+     "images": [
+      {
+       "img": "img/a07-1.svg",
+       "title": "Três grupos",
+       "conteudo": "Fibrosas (sinartroses, imóveis), cartilagíneas (anfiartroses, pouco móveis), sinoviais (diartroses, muito móveis), com exemplo de cada."
+      },
+      {
+       "img": "img/a07-2.svg",
+       "title": "Fibrosas",
+       "conteudo": "Suturas do crânio (e fontanelas no bebê), sindesmose tibiofibular distal, gonfose (dente no alvéolo)."
+      },
+      {
+       "img": "img/a07-3.svg",
+       "title": "Cartilagíneas",
+       "conteudo": "Sincondrose (placa epifisária, cartilagem hialina) e sínfise (sínfise púbica, discos intervertebrais, fibrocartilagem)."
+      }
+     ]
+    },
+    {
+     "id": "a08",
+     "title": "Articulação sinovial: partes e tipos",
+     "images": [
+      {
+       "img": "img/a08-1.svg",
+       "title": "Anatomia da sinovial",
+       "conteudo": "Corte de joelho/genérico: cartilagem articular, cápsula articular, membrana sinovial, cavidade com líquido sinovial, ligamentos, meniscos."
+      },
+      {
+       "img": "img/a08-2.svg",
+       "title": "Seis tipos de sinovial",
+       "conteudo": "Gínglimo/dobradiça (cotovelo, joelho), trocóidea/pivô (atlas-áxis), elipsóidea/condilar (punho), selar (base do polegar), esferoide (ombro, quadril), plana (entre carpais)."
+      },
+      {
+       "img": "img/a08-3.svg",
+       "title": "Eixos de movimento",
+       "conteudo": "Uniaxial (dobradiça, pivô), biaxial (elipsóidea, selar), multiaxial (esferoide); flexão/extensão, abdução/adução, rotação."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "anat-muscular",
+   "secao": "anatomia",
+   "title": "Sistema muscular",
+   "topics": [
+    {
+     "id": "a09",
+     "title": "Tecido muscular e estrutura do músculo",
+     "images": [
+      {
+       "img": "img/a09-1.svg",
+       "title": "Três tecidos musculares",
+       "conteudo": "Liso (involuntário, vísceras e vasos), estriado esquelético (voluntário, preso ao osso), estriado cardíaco (involuntário, coração)."
+      },
+      {
+       "img": "img/a09-2.svg",
+       "title": "Partes do músculo",
+       "conteudo": "Ventre muscular (carnoso), tendão (fita/cordão) e aponeurose (lâmina), fáscia, bainhas e bolsas sinoviais."
+      },
+      {
+       "img": "img/a09-3.svg",
+       "title": "Do músculo ao sarcômero",
+       "conteudo": "Epimísio envolve o músculo, perimísio o fascículo, endomísio a fibra; miofibrila; sarcômero com actina (fina) e miosina (grossa)."
+      }
+     ]
+    },
+    {
+     "id": "a10",
+     "title": "Classificação dos músculos",
+     "images": [
+      {
+       "img": "img/a10-1.svg",
+       "title": "Forma e fibras",
+       "conteudo": "Longo (bíceps braquial), curto (interósseos), largo (latíssimo do dorso); fibras reta (reto abdominal), transversa (transverso do abdome), oblíqua (oblíquos)."
+      },
+      {
+       "img": "img/a10-2.svg",
+       "title": "Origem, inserção e ventres",
+       "conteudo": "Bíceps (2 cabeças), tríceps (3), quadríceps (4); bicaudado/policaudado (flexores/extensores dos dedos); digástrico (2 ventres), poligástrico (reto do abdome)."
+      },
+      {
+       "img": "img/a10-3.svg",
+       "title": "Função na prática",
+       "conteudo": "Flexão do cotovelo: bíceps agonista, tríceps antagonista; sinergistas e fixadores (deltoide/ombro) estabilizam."
+      }
+     ]
+    },
+    {
+     "id": "a11",
+     "title": "Principais músculos para identificar",
+     "images": [
+      {
+       "img": "img/a11-1.svg",
+       "title": "Vista anterior",
+       "conteudo": "Mapa: masseter, esternocleidomastóideo, platisma, peitoral maior, deltoide, bíceps braquial, reto do abdome, oblíquo externo, quadríceps (reto femoral, vastos), sartório, tibial anterior."
+      },
+      {
+       "img": "img/a11-2.svg",
+       "title": "Vista posterior",
+       "conteudo": "Mapa: trapézio, latíssimo do dorso, deltoide, tríceps braquial, glúteo máximo, isquiotibiais (bíceps femoral, semitendíneo, semimembranáceo), gastrocnêmio, sóleo, tendão do calcâneo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "anat-nervoso",
+   "secao": "anatomia",
+   "title": "Sistema nervoso",
+   "topics": [
+    {
+     "id": "a12",
+     "title": "Neurônio, glia e sinapse",
+     "images": [
+      {
+       "img": "img/a12-1.svg",
+       "title": "Partes do neurônio",
+       "conteudo": "Dendritos, corpo celular (núcleo), axônio, bainha de mielina, nódulos de Ranvier, terminais axônicos."
+      },
+      {
+       "img": "img/a12-2.svg",
+       "title": "Células da glia e sinapse",
+       "conteudo": "Astrócito, oligodendrócito, micróglia, ependimária (SNC); célula de Schwann (SNP). Sinapse: neurotransmissor na fenda sináptica."
+      }
+     ]
+    },
+    {
+     "id": "a13",
+     "title": "Encéfalo e medula espinhal",
+     "images": [
+      {
+       "img": "img/a13-1.svg",
+       "title": "Divisão do sistema nervoso",
+       "conteudo": "SNC (encéfalo + medula espinhal) x SNP (nervos cranianos, espinhais e gânglios)."
+      },
+      {
+       "img": "img/a13-2.svg",
+       "title": "Partes do encéfalo",
+       "conteudo": "Cérebro com lobos frontal, parietal, temporal, occipital (e ínsula); diencéfalo (tálamo, hipotálamo, epitálamo); tronco encefálico (mesencéfalo, ponte, bulbo); cerebelo."
+      },
+      {
+       "img": "img/a13-3.svg",
+       "title": "Meninges e líquor",
+       "conteudo": "Dura-máter, aracnoide, pia-máter; espaços epidural, subdural, subaracnóideo (LCR); ventrículos cerebrais produzem o líquor."
+      },
+      {
+       "img": "img/a13-4.svg",
+       "title": "Medula espinhal",
+       "conteudo": "Corte transversal: substância cinzenta em H/borboleta (dentro), branca (fora), raiz dorsal com gânglio, raiz ventral; intumescências cervical e lombar."
+      }
+     ]
+    },
+    {
+     "id": "a14",
+     "title": "Nervos e sistema autônomo",
+     "images": [
+      {
+       "img": "img/a14-1.svg",
+       "title": "Nervos cranianos e espinhais",
+       "conteudo": "12 pares cranianos saindo do encéfalo; 31 pares espinhais: 8 cervicais, 12 torácicos, 5 lombares, 5 sacrais, 1 coccígeo."
+      },
+      {
+       "img": "img/a14-2.svg",
+       "title": "Simpático x parassimpático",
+       "conteudo": "Simpático: luta ou fuga (pupila dilata, coração acelera, digestão freia). Parassimpático: repouso e digestão (efeitos opostos)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "anat-cardiovascular",
+   "secao": "anatomia",
+   "title": "Sistema cardiovascular",
+   "topics": [
+    {
+     "id": "a15",
+     "title": "Coração: câmaras, valvas e camadas",
+     "images": [
+      {
+       "img": "img/a15-1.svg",
+       "title": "Localização e forma",
+       "conteudo": "Coração no mediastino, entre os pulmões, ápice para baixo e à esquerda, base para cima; faces esternocostal, diafragmática, pulmonar."
+      },
+      {
+       "img": "img/a15-2.svg",
+       "title": "Câmaras e valvas",
+       "conteudo": "Corte frontal: átrio direito/esquerdo, ventrículo direito/esquerdo, septos interatrial e interventricular, valva tricúspide, mitral (bicúspide), pulmonar, aórtica; aorta, tronco pulmonar, veias cavas, veias pulmonares."
+      },
+      {
+       "img": "img/a15-3.svg",
+       "title": "Camadas e condução",
+       "conteudo": "Pericárdio (fibroso/seroso), epicárdio, miocárdio (mais espesso), endocárdio; nó sinoatrial, nó atrioventricular, feixe de His, fibras de Purkinje."
+      }
+     ]
+    },
+    {
+     "id": "a16",
+     "title": "Vasos e circulação",
+     "images": [
+      {
+       "img": "img/a16-1.svg",
+       "title": "Pequena e grande circulação",
+       "conteudo": "Circulação pulmonar (VD → artéria pulmonar → pulmões → veias pulmonares → AE) e sistêmica (VE → aorta → corpo → cavas → AD)."
+      },
+      {
+       "img": "img/a16-2.svg",
+       "title": "Artéria, veia e capilar",
+       "conteudo": "Artéria com parede grossa e elástica, veia com parede fina e válvulas, capilar com uma camada de células."
+      },
+      {
+       "img": "img/a16-3.svg",
+       "title": "Principais artérias e veias",
+       "conteudo": "Aorta, carótidas, subclávias, braquial, radial, femoral; veias cavas superior/inferior, jugulares, safena magna, porta hepática."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "anat-respiratorio",
+   "secao": "anatomia",
+   "title": "Sistema respiratório",
+   "topics": [
+    {
+     "id": "a17",
+     "title": "Vias aéreas superiores",
+     "images": [
+      {
+       "img": "img/a17-1.svg",
+       "title": "Vias superiores x inferiores",
+       "conteudo": "Nariz, cavidade nasal, faringe, laringe (superior) / traqueia, brônquios, bronquíolos, alvéolos, pulmões (inferior)."
+      },
+      {
+       "img": "img/a17-2.svg",
+       "title": "Cavidade nasal e seios",
+       "conteudo": "Septo nasal, conchas nasais superior/média/inferior; seios paranasais frontal, etmoidal, esfenoidal, maxilar."
+      },
+      {
+       "img": "img/a17-3.svg",
+       "title": "Faringe e laringe",
+       "conteudo": "Nasofaringe, orofaringe, laringofaringe; laringe com cartilagens tireóidea (pomo de adão), cricóidea, epiglote, aritenoides; pregas vocais e glote."
+      }
+     ]
+    },
+    {
+     "id": "a18",
+     "title": "Traqueia, brônquios e pulmões",
+     "images": [
+      {
+       "img": "img/a18-1.svg",
+       "title": "Árvore brônquica",
+       "conteudo": "Traqueia com anéis em C, carina, brônquios principais D (mais vertical) e E, lobares, segmentares, bronquíolos, alvéolos com capilares."
+      },
+      {
+       "img": "img/a18-2.svg",
+       "title": "Pulmões",
+       "conteudo": "Pulmão direito 3 lobos (fissuras oblíqua e horizontal), esquerdo 2 lobos (incisura cardíaca, língula); ápice, base, hilo (brônquio, artéria e veias pulmonares)."
+      },
+      {
+       "img": "img/a18-3.svg",
+       "title": "Pleura e diafragma",
+       "conteudo": "Pleura visceral e parietal com espaço pleural; diafragma sobe/desce na expiração/inspiração, nervo frênico; intercostais."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "anat-digestorio",
+   "secao": "anatomia",
+   "title": "Sistema digestório",
+   "topics": [
+    {
+     "id": "a19",
+     "title": "Tubo digestório",
+     "images": [
+      {
+       "img": "img/a19-1.svg",
+       "title": "Visão geral do trato",
+       "conteudo": "Boca, faringe, esôfago, estômago, intestino delgado, intestino grosso, reto e ânus; anexos: glândulas salivares, fígado, vesícula, pâncreas."
+      },
+      {
+       "img": "img/a19-2.svg",
+       "title": "Esôfago e estômago",
+       "conteudo": "Esôfago (cervical, torácico, abdominal) atrás da traqueia; estômago com cárdia, fundo, corpo, piloro, curvaturas maior e menor."
+      },
+      {
+       "img": "img/a19-3.svg",
+       "title": "Intestinos",
+       "conteudo": "Delgado: duodeno (em C), jejuno, íleo; grosso: ceco com apêndice, cólon ascendente, transverso, descendente, sigmoide, reto, ânus; peritônio."
+      }
+     ]
+    },
+    {
+     "id": "a20",
+     "title": "Glândulas anexas",
+     "images": [
+      {
+       "img": "img/a20-1.svg",
+       "title": "Boca e glândulas salivares",
+       "conteudo": "Parótida (frente da orelha), submandibular, sublingual; língua e dentes."
+      },
+      {
+       "img": "img/a20-2.svg",
+       "title": "Fígado, vesícula e pâncreas",
+       "conteudo": "Fígado (lobos direito e esquerdo, à direita sob o diafragma), vesícula biliar sob o fígado, ductos cístico/hepático/colédoco, pâncreas (cabeça no C do duodeno, corpo, cauda perto do baço)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "anat-urinario",
+   "secao": "anatomia",
+   "title": "Sistema urinário",
+   "topics": [
+    {
+     "id": "a21",
+     "title": "Rim e néfron",
+     "images": [
+      {
+       "img": "img/a21-1.svg",
+       "title": "Corte do rim",
+       "conteudo": "Rim em corte frontal: cápsula, córtex, medula com pirâmides, colunas renais, papilas, cálices menores e maiores, pelve renal, hilo (artéria, veia, ureter)."
+      },
+      {
+       "img": "img/a21-2.svg",
+       "title": "Néfron",
+       "conteudo": "Corpúsculo renal (glomérulo + cápsula de Bowman), túbulo contorcido proximal, alça de Henle, túbulo contorcido distal, ducto coletor."
+      }
+     ]
+    },
+    {
+     "id": "a22",
+     "title": "Vias urinárias",
+     "images": [
+      {
+       "img": "img/a22-1.svg",
+       "title": "Do rim à uretra",
+       "conteudo": "Rins (retroperitoneais, região lombar), ureteres, bexiga (atrás da sínfise púbica), uretra; posição no corpo."
+      },
+      {
+       "img": "img/a22-2.svg",
+       "title": "Bexiga e uretra",
+       "conteudo": "Bexiga com trígono, óstios dos ureteres, esfíncter interno (involuntário) e externo (voluntário); uretra masculina (~16 cm) x feminina (~4 cm)."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "secoes": [
+  {
+   "id": "fisiologia",
+   "title": "Fisiologia Humana e Biofísica",
+   "subtitle": "Revisão para a prova teórica"
+  },
+  {
+   "id": "anatomia",
+   "title": "Anatomia Humana · Prova prática",
+   "subtitle": "Segunda, 30/11, 19h às 22h · em trio, 3 sistemas sorteados, 10 minutos"
   }
  ]
 }

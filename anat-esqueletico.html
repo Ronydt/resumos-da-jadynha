@@ -1,0 +1,1971 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sistema esquelético · divando com Jadynha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tw.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen overflow-x-hidden bg-neutral-100 font-sans text-neutral-900 antialiased" data-page="anat-esqueletico">
+  <div class="mx-auto max-w-6xl bg-white sm:my-8 sm:rounded-2xl sm:border sm:border-neutral-200">
+
+    <!-- Top bar -->
+    <header class="anim-fade flex items-center justify-between gap-3 border-b border-neutral-200 px-5 py-4 sm:px-8">
+      <div class="flex min-w-0 items-center gap-3">
+        <a href="index.html#anatomia" aria-label="Voltar para o início" class="-ml-2 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-neutral-700 transition hover:bg-neutral-100 active:bg-neutral-200">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5"><path d="M15 18l-6-6 6-6"/></svg>
+        </a>
+        <a href="index.html" class="truncate text-xl font-bold tracking-tight">divando com Jadynha</a>
+      </div>
+      <span class="hidden shrink-0 rounded-full bg-rose-50 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-rose-600 sm:inline-block">Anatomia · prova prática</span>
+    </header>
+
+    <main class="px-5 pb-16 pt-6 sm:px-8">
+      <!-- Breadcrumb -->
+      <nav class="anim-up mb-4 text-xs text-neutral-500" style="--d:60ms" aria-label="breadcrumb">
+        <a href="index.html" class="hover:text-neutral-900">Início</a>
+        <span class="mx-1.5 text-neutral-300">/</span>
+        <a href="index.html#anatomia" class="hover:text-neutral-900">Anatomia</a>
+        <span class="mx-1.5 text-neutral-300">/</span>
+        <span class="text-neutral-400">Esquelético</span>
+      </nav>
+
+      <!-- Sistemas (chips) -->
+      <nav class="anim-up no-scrollbar -mx-5 mb-8 overflow-x-auto px-5 sm:-mx-8 sm:px-8" style="--d:100ms" aria-label="Sistemas">
+        <div class="flex w-max gap-2 pb-1">
+          <a href="anat-esqueletico.html" class="border-neutral-900 bg-neutral-900 text-white flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition" aria-current="page"><span>🦴</span>Esquelético</a>
+          <a href="anat-articular.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>🦵</span>Articular</a>
+          <a href="anat-muscular.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>💪</span>Muscular</a>
+          <a href="anat-nervoso.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>🧠</span>Nervoso</a>
+          <a href="anat-cardiovascular.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>🫀</span>Cardiovascular</a>
+          <a href="anat-respiratorio.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>🫁</span>Respiratório</a>
+          <a href="anat-digestorio.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>🍽️</span>Digestório</a>
+          <a href="anat-urinario.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>💧</span>Urinário</a>
+        </div>
+      </nav>
+
+      <!-- Mobile: vídeo → resumo → questões · Desktop: vídeo | questões, resumo embaixo -->
+      <div class="flex flex-col gap-10 lg:grid lg:grid-cols-5">
+
+        <!-- ================= ESQUERDA: vídeo ================= -->
+        <section class="anim-up order-1 min-w-0 lg:order-none lg:col-span-3" style="--d:140ms">
+          <div class="rounded-2xl bg-neutral-100 p-4 sm:p-6">
+            <div class="mx-auto flex aspect-[9/16] w-full max-w-[45vh] items-center justify-center overflow-hidden rounded-2xl bg-neutral-200">
+              <span class="text-sm font-medium text-neutral-500">Vídeo em produção</span>
+            </div>
+          </div>
+
+          <!-- Capítulos (barra estilo YouTube) -->
+          <div class="mt-5">
+            <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-neutral-400">Capítulos</div>
+            <div class="flex h-1.5 gap-1" id="chapter-bar">
+              <!-- CHAPTER_SEG:START -->
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Osso por dentro: estrutura e medula" aria-label="Ir para Osso por dentro: estrutura e medula"></button>
+              <!-- CHAPTER_SEG:END -->
+              <!-- CHAPTER_SEG:START -->
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Classificação e divisão do esqueleto" aria-label="Ir para Classificação e divisão do esqueleto"></button>
+              <!-- CHAPTER_SEG:END -->
+              <!-- CHAPTER_SEG:START -->
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Crânio, face, ossículos e hioide" aria-label="Ir para Crânio, face, ossículos e hioide"></button>
+              <!-- CHAPTER_SEG:END -->
+              <!-- CHAPTER_SEG:START -->
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Coluna vertebral e caixa torácica" aria-label="Ir para Coluna vertebral e caixa torácica"></button>
+              <!-- CHAPTER_SEG:END -->
+              <!-- CHAPTER_SEG:START -->
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Membro superior" aria-label="Ir para Membro superior"></button>
+              <!-- CHAPTER_SEG:END -->
+              <!-- CHAPTER_SEG:START -->
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Membro inferior" aria-label="Ir para Membro inferior"></button>
+              <!-- CHAPTER_SEG:END -->
+            </div>
+
+            <ul class="mt-3 divide-y divide-neutral-100 text-sm" id="chapter-list">
+              <!-- CHAPTER:START -->
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
+                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="chapter-title text-neutral-700">Osso por dentro: estrutura e medula</span>
+              </button></li>
+              <!-- CHAPTER:END -->
+              <!-- CHAPTER:START -->
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
+                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="chapter-title text-neutral-700">Classificação e divisão do esqueleto</span>
+              </button></li>
+              <!-- CHAPTER:END -->
+              <!-- CHAPTER:START -->
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
+                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="chapter-title text-neutral-700">Crânio, face, ossículos e hioide</span>
+              </button></li>
+              <!-- CHAPTER:END -->
+              <!-- CHAPTER:START -->
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
+                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="chapter-title text-neutral-700">Coluna vertebral e caixa torácica</span>
+              </button></li>
+              <!-- CHAPTER:END -->
+              <!-- CHAPTER:START -->
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
+                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="chapter-title text-neutral-700">Membro superior</span>
+              </button></li>
+              <!-- CHAPTER:END -->
+              <!-- CHAPTER:START -->
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
+                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="chapter-title text-neutral-700">Membro inferior</span>
+              </button></li>
+              <!-- CHAPTER:END -->
+            </ul>
+          </div>
+
+          <div class="reveal mt-8 border-t border-neutral-200 pt-8">
+            <p class="text-xs text-neutral-400">Anatomia · Prova prática · 6 tópicos · vídeo em breve</p>
+            <h1 class="mt-1 text-3xl font-normal leading-tight tracking-tight sm:text-4xl">Sistema esquelético</h1>
+            <p class="mt-4 max-w-prose text-sm leading-relaxed text-neutral-600">Os 206 ossos: como reconhecer cada um na peça, de que lado fica e quais acidentes (cabeça, colo, maléolo, olécrano) apontar. Inclui partes do osso longo, crânio, coluna, caixa torácica e membros.</p>
+          </div>
+        </section>
+
+        <!-- ================= DIREITA: questões ================= -->
+        <aside class="anim-up order-3 min-w-0 lg:order-none lg:col-span-2" style="--d:240ms">
+          <div id="painel-questoes" class="lg:sticky lg:top-6 lg:max-h-[calc(100vh-3rem)] lg:overflow-y-auto lg:pr-1 lg:pb-2">
+            <div class="mb-4 flex items-baseline justify-between">
+              <h2 class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questões</h2>
+              <span class="text-[11px] text-neutral-400">30 questões</span>
+            </div>
+
+            <div class="space-y-8">
+              <!-- QGROUP:START -->
+              <div class="space-y-4">
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-500">Tópico 01 · <span class="normal-case tracking-normal">Osso por dentro: estrutura e medula</span></div>
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q1">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 1</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Num osso longo serrado ao meio, a parte central e tubular é a…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Epífise</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Diáfise</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Metáfise</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Cartilagem articular</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> a diáfise é o corpo do osso longo; as pontas são as epífises.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q2">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 2</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">A membrana que reveste a superfície EXTERNA do osso é o…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Endósteo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Perimísio</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Periósteo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Pericárdio</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> periósteo = por fora; endósteo = reveste por dentro (cavidade medular).</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q3">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 3</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Na epífise de um osso cortado, a região com aspecto de esponja, cheia de trabéculas, é o…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Osso compacto</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Periósteo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Canal de Havers</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Osso esponjoso</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o esponjoso tem espaços intercomunicantes e fica nas epífises; o compacto é denso e forma a parede da diáfise.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q4">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 4</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Qual célula é responsável por REABSORVER (destruir) osso?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Osteoclasto</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Osteócito</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Osteoblasto</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Condrócito</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> clasto = quebrar. O osteoblasto constrói e o osteócito mantém.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q5">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 5</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">A medula óssea que produz as células do sangue é a…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Amarela</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Vermelha</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Branca</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Cinzenta</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> a medula vermelha faz hematopoiese; a amarela armazena gordura.</p>
+                </div>
+                <!-- QUESTION:END -->
+              </div>
+              <!-- QGROUP:END -->
+              <!-- QGROUP:START -->
+              <div class="space-y-4">
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-500">Tópico 02 · <span class="normal-case tracking-normal">Classificação e divisão do esqueleto</span></div>
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q6">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 6</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Quantos ossos tem o esqueleto humano adulto, oficialmente?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>186</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>212</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>206</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>226</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o número oficial é 206 ossos.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q7">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 7</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Qual destes ossos pertence ao esqueleto APENDICULAR?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Esterno</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Hioide</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Sacro</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Escápula</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> a escápula faz parte do cíngulo do membro superior; esterno, hioide e sacro são axiais.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q8">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 8</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">A patela é classificada como osso…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Sesamoide</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Plano</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Irregular</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Pneumático</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> a patela se desenvolve dentro do tendão do quadríceps: é sesamoide.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q9">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 9</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">A vértebra é exemplo de osso…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Longo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Irregular</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Curto</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Plano</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> a vértebra tem forma complexa, com corpo, arco e vários processos: irregular.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q10">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 10</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Qual osso é pneumático?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Patela</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Fêmur</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Maxila</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Parietal</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> a maxila tem o seio maxilar, cheio de ar.</p>
+                </div>
+                <!-- QUESTION:END -->
+              </div>
+              <!-- QGROUP:END -->
+              <!-- QGROUP:START -->
+              <div class="space-y-4">
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-500">Tópico 03 · <span class="normal-case tracking-normal">Crânio, face, ossículos e hioide</span></div>
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q11">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 11</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Na peça, a estrutura em forma de U abaixo da mandíbula, que não se articula com nenhum osso, é o…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q11" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Vômer</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q11" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Estribo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q11" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Atlas</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q11" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Hioide</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o hioide fica no pescoço, preso só por músculos e ligamentos.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q12">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 12</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">O osso da nuca, com o forame magno, é o…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q12" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Occipital</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q12" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Temporal</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q12" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Parietal</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q12" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Esfenoide</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o occipital forma a parte de trás e a base do crânio; pelo forame magno passa a medula.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q13">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 13</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Qual é o único osso móvel do crânio?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q13" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Maxila</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q13" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Mandíbula</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q13" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Zigomático</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q13" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Vômer</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> a mandíbula se articula com o temporal (ATM) e se movimenta na mastigação.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q14">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 14</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">O menor osso do corpo humano é o…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q14" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Lacrimal</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q14" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Martelo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q14" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Estribo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q14" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Hioide</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o estribo, na orelha média, é o menor osso do corpo.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q15">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 15</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Quantos ossos formam o neurocrânio?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q15" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>6</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q15" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>22</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q15" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>14</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q15" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>8</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> 8: frontal, 2 parietais, 2 temporais, occipital, esfenoide e etmoide.</p>
+                </div>
+                <!-- QUESTION:END -->
+              </div>
+              <!-- QGROUP:END -->
+              <!-- QGROUP:START -->
+              <div class="space-y-4">
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-500">Tópico 04 · <span class="normal-case tracking-normal">Coluna vertebral e caixa torácica</span></div>
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q16">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 16</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Na peça, a vértebra que tem um orifício em cada processo transverso (forame transverso) é…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q16" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Cervical</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q16" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Torácica</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q16" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Lombar</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q16" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Sacral</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o forame transverso é exclusivo das cervicais; por ele passa a artéria vertebral.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q17">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 17</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Qual vértebra NÃO tem corpo vertebral?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q17" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>C2 (áxis)</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q17" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>C1 (atlas)</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q17" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>C7</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q17" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>L5</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o atlas é um anel, sem corpo e sem processo espinhoso típico; o áxis tem o dente.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q18">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 18</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">As costelas 11 e 12 são chamadas…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q18" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Verdadeiras</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q18" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Falsas ligadas ao esterno</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q18" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Flutuantes</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q18" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Cervicais</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> não se ligam ao esterno nem à cartilagem: a ponta anterior fica livre.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q19">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 19</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">A parte mais inferior do esterno é o…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q19" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Manúbrio</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q19" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Acrômio</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q19" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Corpo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q19" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Processo xifoide</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o esterno tem manúbrio (em cima), corpo e processo xifoide (embaixo).</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q20">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 20</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Quantas vértebras lombares temos?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q20" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>5</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q20" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>7</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q20" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>12</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q20" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>4</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> 7 cervicais, 12 torácicas e 5 lombares.</p>
+                </div>
+                <!-- QUESTION:END -->
+              </div>
+              <!-- QGROUP:END -->
+              <!-- QGROUP:START -->
+              <div class="space-y-4">
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-500">Tópico 05 · <span class="normal-case tracking-normal">Membro superior</span></div>
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q21">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 21</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Em posição anatômica, qual osso do antebraço fica do lado do polegar?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q21" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Ulna</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q21" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Rádio</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q21" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Úmero</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q21" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Fíbula</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o rádio é lateral (polegar); a ulna é medial (dedo mínimo).</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q22">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 22</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">A ponta óssea do cotovelo que você apoia na mesa é o…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q22" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Acrômio</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q22" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Epicôndilo lateral</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q22" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Olécrano</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q22" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Processo coracoide</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o olécrano é a extremidade proximal da ulna.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q23">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 23</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">A ponta do ombro, que se articula com a clavícula, é o…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q23" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Manúbrio</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q23" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Processo coracoide</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q23" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Tubérculo maior</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q23" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Acrômio</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o acrômio é a continuação lateral da espinha da escápula.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q24">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 24</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Quantos ossos tem o carpo?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q24" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>8</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q24" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>7</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q24" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>5</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q24" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>14</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> 8 ossos em 2 fileiras de 4; o tarso (pé) é que tem 7.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q25">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 25</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Quantas falanges tem o polegar?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q25" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>1</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q25" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>2</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q25" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>3</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q25" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>4</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o polegar tem falange proximal e distal; os demais dedos têm 3.</p>
+                </div>
+                <!-- QUESTION:END -->
+              </div>
+              <!-- QGROUP:END -->
+              <!-- QGROUP:START -->
+              <div class="space-y-4">
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-500">Tópico 06 · <span class="normal-case tracking-normal">Membro inferior</span></div>
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q26">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 26</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Qual osso fica LATERAL na perna?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q26" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Tíbia</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q26" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Fêmur</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q26" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Fíbula</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q26" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Patela</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> a fíbula é lateral e fina; a tíbia é medial e grossa.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q27">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 27</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">O osso mais longo e pesado do corpo é o…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q27" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Úmero</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q27" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Tíbia</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q27" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Ilíaco</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q27" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Fêmur</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o fêmur, na coxa.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q28">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 28</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">O acetábulo é formado pela união de…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q28" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Ílio, ísquio e púbis</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q28" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Sacro e cóccix</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q28" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Fêmur e tíbia</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q28" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Ílio e sacro apenas</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> os três ossos do quadril se fundem no acetábulo.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q29">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 29</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">O maléolo medial pertence ao osso…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q29" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Fíbula</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q29" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Tíbia</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q29" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Tálus</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q29" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Calcâneo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> maléolo medial = tíbia; maléolo lateral = fíbula.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q30">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 30</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">O osso do calcanhar é o…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q30" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Tálus</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q30" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Navicular</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q30" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Calcâneo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q30" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Cuboide</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o calcâneo é o maior osso do tarso; o tálus fica em cima dele, articulado com a tíbia.</p>
+                </div>
+                <!-- QUESTION:END -->
+              </div>
+              <!-- QGROUP:END -->
+            </div>
+          </div>
+        </aside>
+
+        <!-- ================= RESUMO (largura total) ================= -->
+        <section class="reveal order-2 min-w-0 border-t border-neutral-200 pt-10 lg:order-none lg:col-span-5 lg:mt-4">
+          <div class="mb-1 text-[11px] font-medium uppercase tracking-wider text-neutral-400">Resumo</div>
+          <h2 class="mb-6 text-2xl font-normal tracking-tight">Resumo do sistema</h2>
+
+          <div class="space-y-2 rounded-2xl bg-neutral-100 p-2 sm:p-3">
+            <!-- TOPIC:START -->
+          <article id="a01" class="reveal scroll-mt-4 rounded-xl bg-white">
+            <header class="px-4 py-4 sm:px-5">
+              <div>
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Tópico 01</div>
+                <h3 class="mt-0.5 text-base font-medium">Osso por dentro: estrutura e medula</h3>
+              </div>
+            </header>
+            <div class="space-y-6 border-t border-neutral-100 px-4 pb-6 pt-5 sm:px-5">
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a01-1.svg" alt="Partes do osso longo" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Partes do osso longo.</strong> No osso longo (ex.: <strong class="font-semibold text-neutral-900">fêmur</strong>) as pontas são as <strong class="font-semibold text-neutral-900">epífises</strong> (proximal e distal), o meio é a <strong class="font-semibold text-neutral-900">diáfise</strong> e a zona de transição é a <strong class="font-semibold text-neutral-900">metáfise</strong>. Dentro da diáfise fica a <strong class="font-semibold text-neutral-900">cavidade medular</strong>. Por fora, o osso é revestido pelo <strong class="font-semibold text-neutral-900">periósteo</strong>; por dentro, pelo <strong class="font-semibold text-neutral-900">endósteo</strong>. Nas pontas que se articulam há <strong class="font-semibold text-neutral-900">cartilagem articular</strong> (lisa e brilhante). Na peça, procure a parte lisa e branca na ponta: é cartilagem, não osso.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a01-2.svg" alt="Compacto x esponjoso" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Compacto x esponjoso.</strong> O <strong class="font-semibold text-neutral-900">osso compacto</strong> é denso e liso, sem buracos visíveis, e forma a parede da diáfise. O <strong class="font-semibold text-neutral-900">osso esponjoso</strong> tem trabéculas (parece esponja) e enche as epífises. Por dentro do compacto correm os <strong class="font-semibold text-neutral-900">canais de Havers</strong> (longitudinais, ao longo do osso) ligados pelos <strong class="font-semibold text-neutral-900">canais de Volkmann</strong> (transversais), por onde passam vasos e nervos. Exemplo do dia a dia: osso de boi serrado para sopa mostra o anel compacto por fora e o miolo esponjoso por dentro.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a01-3.svg" alt="Células e medula" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Células e medula.</strong> <strong class="font-semibold text-neutral-900">Osteoblasto</strong> constrói osso (blasto = broto, jovem), <strong class="font-semibold text-neutral-900">osteócito</strong> é a célula madura que mantém o tecido, e <strong class="font-semibold text-neutral-900">osteoclasto</strong> reabsorve (clasto = quebrar). A <strong class="font-semibold text-neutral-900">medula óssea vermelha</strong> faz a <strong class="font-semibold text-neutral-900">hematopoiese</strong> (hemácias, leucócitos e plaquetas) e no adulto fica no osso esponjoso (esterno, ilíaco, vértebras, epífises). A <strong class="font-semibold text-neutral-900">medula amarela</strong> é gordura e ocupa a cavidade medular da diáfise; pode voltar a ser vermelha em grandes perdas de sangue.</p>
+              </div>
+              <!-- BLOCK:END -->
+
+              <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4">
+                <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-amber-700">Macetes</div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="font-semibold">Epífise = Extremidade</strong>; <strong class="font-semibold">Diáfise = no meio</strong> (dia = através); <strong class="font-semibold">Metáfise = Meio-caminho</strong> entre as duas.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="font-semibold">Peri</strong>ósteo = <strong class="font-semibold">peri</strong>feria (fora); <strong class="font-semibold">End</strong>ósteo = <strong class="font-semibold">dent</strong>ro.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Blasto <strong class="font-semibold">B</strong>uilda (constrói), Clasto <strong class="font-semibold">C</strong>ome (reabsorve), Cito <strong class="font-semibold">C</strong>uida (mantém).</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="font-semibold">Havers</strong> corre ao longo do osso (longitudinal); <strong class="font-semibold">Volkmann</strong> atravessa de um lado ao outro (transversal), ligando os canais de Havers.</span></li>
+                  <!-- TIP:END -->
+                </ul>
+              </div>
+
+              <div class="rounded-xl border border-teal-200 bg-teal-50/70 p-4">
+                <div class="mb-2 flex items-center gap-1.5 text-[11px] font-medium uppercase tracking-wider text-teal-700">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+                  Como estudar em casa
+                </div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Compre um osso de boi serrado (osso para sopa ou ossobuco): veja o anel de osso compacto, o miolo esponjoso e a medula amarela (gordura) no centro.</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Na coxa de frango cozida, raspe a ponta do osso: a parte lisa e brilhante é a cartilagem articular; a película fina que cobre o osso é o periósteo.</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Desenhe um fêmur numa folha e cole post-its com epífise, metáfise, diáfise, cavidade medular, periósteo e endósteo. Depois tire os post-its e tente recolocar em 30 s.</span></li>
+                </ul>
+              </div>
+
+
+              <div class="idq rounded-xl border border-neutral-200 p-4" data-idq>
+                <div class="mb-4 flex flex-wrap items-start justify-between gap-3">
+                  <div class="min-w-0">
+                    <div class="text-[11px] font-medium uppercase tracking-wider text-violet-600">Teste de identificação</div>
+                    <div class="mt-0.5 text-sm font-medium text-neutral-900">Identifique: partes do osso longo</div>
+                    <p class="mt-1 text-xs text-neutral-500">Diga o nome de cada número em voz alta e toque para conferir.</p>
+                  </div>
+                  <button type="button" class="idq-all shrink-0 rounded-full border border-neutral-300 px-3 py-1.5 text-xs font-medium text-neutral-700 transition hover:border-neutral-900 hover:text-neutral-900">Revelar todos</button>
+                </div>
+                <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                  <button type="button" class="lb-open skel block w-full shrink-0 overflow-hidden rounded-xl border border-neutral-200 bg-white sm:w-[300px] lg:w-[380px]" data-full="img/a01-q.svg" data-cap="Identifique: partes do osso longo" aria-label="Ampliar figura do teste">
+                    <img src="img/a01-q.svg" alt="Figura numerada: Identifique: partes do osso longo" loading="lazy" decoding="async" class="h-auto w-full bg-white" onerror="this.parentNode.classList.remove('skel');this.parentNode.classList.add('img-fallback','aspect-video');this.style.display='none'">
+                  </button>
+                  <ol class="grid min-w-0 flex-1 grid-cols-1 gap-1.5 min-[460px]:grid-cols-2 sm:grid-cols-1 lg:grid-cols-2">
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">1</span><span class="idq-name min-w-0">Cartilagem articular</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">2</span><span class="idq-name min-w-0">Osso esponjoso</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">3</span><span class="idq-name min-w-0">Linha epifisária</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">4</span><span class="idq-name min-w-0">Endósteo</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">5</span><span class="idq-name min-w-0">Osso compacto</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">6</span><span class="idq-name min-w-0">Periósteo</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">7</span><span class="idq-name min-w-0">Cavidade medular (medula amarela)</span></button></li>
+                  </ol>
+                </div>
+                <div class="mt-3 text-right text-[11px] text-neutral-400"><span class="idq-count">0</span>/7 revelados</div>
+              </div>
+            </div>
+          </article>
+          <!-- TOPIC:END -->
+          <!-- TOPIC:START -->
+          <article id="a02" class="reveal scroll-mt-4 rounded-xl bg-white">
+            <header class="px-4 py-4 sm:px-5">
+              <div>
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Tópico 02</div>
+                <h3 class="mt-0.5 text-base font-medium">Classificação e divisão do esqueleto</h3>
+              </div>
+            </header>
+            <div class="space-y-6 border-t border-neutral-100 px-4 pb-6 pt-5 sm:px-5">
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a02-1.svg" alt="Esqueleto axial x apendicular" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Esqueleto axial x apendicular.</strong> O esqueleto adulto tem <strong class="font-semibold text-neutral-900">206 ossos</strong>, divididos em <strong class="font-semibold text-neutral-900">axial</strong> (o eixo do corpo: <strong class="font-semibold text-neutral-900">crânio</strong>, <strong class="font-semibold text-neutral-900">face</strong>, <strong class="font-semibold text-neutral-900">ossículos da audição</strong>, <strong class="font-semibold text-neutral-900">hioide</strong>, <strong class="font-semibold text-neutral-900">coluna vertebral</strong>, <strong class="font-semibold text-neutral-900">costelas</strong> e <strong class="font-semibold text-neutral-900">esterno</strong>) e <strong class="font-semibold text-neutral-900">apendicular</strong> (o que pendura no eixo: <strong class="font-semibold text-neutral-900">cíngulo do membro superior</strong> (clavícula e escápula), <strong class="font-semibold text-neutral-900">membros superiores</strong>, <strong class="font-semibold text-neutral-900">cíngulo do membro inferior</strong> (osso do quadril) e <strong class="font-semibold text-neutral-900">membros inferiores</strong>). O sacro entra no axial, mesmo formando a pelve.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a02-2.svg" alt="Classificação pela forma" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Classificação pela forma.</strong> Pela forma: <strong class="font-semibold text-neutral-900">longo</strong> (comprimento maior que largura: <strong class="font-semibold text-neutral-900">fêmur</strong>, úmero, falanges), <strong class="font-semibold text-neutral-900">curto</strong> (cubo: ossos do <strong class="font-semibold text-neutral-900">carpo</strong> e do <strong class="font-semibold text-neutral-900">tarso</strong>), <strong class="font-semibold text-neutral-900">plano</strong> ou chato (lâmina: <strong class="font-semibold text-neutral-900">parietal</strong>, <strong class="font-semibold text-neutral-900">esterno</strong>, <strong class="font-semibold text-neutral-900">escápula</strong>, costelas), <strong class="font-semibold text-neutral-900">pneumático</strong> (tem cavidade com ar: <strong class="font-semibold text-neutral-900">maxila</strong>, frontal, esfenoide, etmoide), <strong class="font-semibold text-neutral-900">irregular</strong> (forma complexa: <strong class="font-semibold text-neutral-900">vértebra</strong>) e <strong class="font-semibold text-neutral-900">sesamoide</strong> (dentro de tendão: <strong class="font-semibold text-neutral-900">patela</strong>).</p>
+              </div>
+              <!-- BLOCK:END -->
+
+              <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4">
+                <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-amber-700">Macetes</div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Axial = <strong class="font-semibold">A</strong>xis = eixo: tudo que fica na linha do meio (cabeça, coluna, tórax). Apendicular = <strong class="font-semibold">apêndices</strong> (braços e pernas + cinturas).</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Pneumático = <strong class="font-semibold">pneu</strong> = ar: osso com seio (sinusite = inflamação dos seios da maxila e do frontal).</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Sesamoide parece semente de <strong class="font-semibold">gergelim</strong> (sésamo) dentro do tendão: patela é o maior exemplo.</span></li>
+                  <!-- TIP:END -->
+                </ul>
+              </div>
+
+              <div class="rounded-xl border border-teal-200 bg-teal-50/70 p-4">
+                <div class="mb-2 flex items-center gap-1.5 text-[11px] font-medium uppercase tracking-wider text-teal-700">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+                  Como estudar em casa
+                </div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Cole post-its azuis nos ossos axiais e amarelos nos apendiculares do próprio corpo (ou de alguém) e diga o nome de cada um em voz alta.</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Pegue objetos de casa e classifique como osso: lápis (longo), dado (curto), tábua de carne (plano), esponja com buraco (pneumático), peça de Lego (irregular), grão de feijão (sesamoide).</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Grave no celular um áudio com os 6 tipos de forma e um exemplo de cada; ouça enquanto faz outra coisa.</span></li>
+                </ul>
+              </div>
+
+
+              <div class="idq rounded-xl border border-neutral-200 p-4" data-idq>
+                <div class="mb-4 flex flex-wrap items-start justify-between gap-3">
+                  <div class="min-w-0">
+                    <div class="text-[11px] font-medium uppercase tracking-wider text-violet-600">Teste de identificação</div>
+                    <div class="mt-0.5 text-sm font-medium text-neutral-900">Identifique: ossos do esqueleto</div>
+                    <p class="mt-1 text-xs text-neutral-500">Diga o nome de cada número em voz alta e toque para conferir.</p>
+                  </div>
+                  <button type="button" class="idq-all shrink-0 rounded-full border border-neutral-300 px-3 py-1.5 text-xs font-medium text-neutral-700 transition hover:border-neutral-900 hover:text-neutral-900">Revelar todos</button>
+                </div>
+                <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                  <button type="button" class="lb-open skel block w-full shrink-0 overflow-hidden rounded-xl border border-neutral-200 bg-white sm:w-[300px] lg:w-[380px]" data-full="img/a02-q.svg" data-cap="Identifique: ossos do esqueleto" aria-label="Ampliar figura do teste">
+                    <img src="img/a02-q.svg" alt="Figura numerada: Identifique: ossos do esqueleto" loading="lazy" decoding="async" class="h-auto w-full bg-white" onerror="this.parentNode.classList.remove('skel');this.parentNode.classList.add('img-fallback','aspect-video');this.style.display='none'">
+                  </button>
+                  <ol class="grid min-w-0 flex-1 grid-cols-1 gap-1.5 min-[460px]:grid-cols-2 sm:grid-cols-1 lg:grid-cols-2">
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">1</span><span class="idq-name min-w-0">Crânio</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">2</span><span class="idq-name min-w-0">Esterno</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">3</span><span class="idq-name min-w-0">Costelas</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">4</span><span class="idq-name min-w-0">Coluna vertebral</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">5</span><span class="idq-name min-w-0">Fêmur</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">6</span><span class="idq-name min-w-0">Tíbia</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">7</span><span class="idq-name min-w-0">Fíbula</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">8</span><span class="idq-name min-w-0">Clavícula</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">9</span><span class="idq-name min-w-0">Úmero</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">10</span><span class="idq-name min-w-0">Ulna</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">11</span><span class="idq-name min-w-0">Rádio</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">12</span><span class="idq-name min-w-0">Osso do quadril</span></button></li>
+                  </ol>
+                </div>
+                <div class="mt-3 text-right text-[11px] text-neutral-400"><span class="idq-count">0</span>/12 revelados</div>
+              </div>
+            </div>
+          </article>
+          <!-- TOPIC:END -->
+          <!-- TOPIC:START -->
+          <article id="a03" class="reveal scroll-mt-4 rounded-xl bg-white">
+            <header class="px-4 py-4 sm:px-5">
+              <div>
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Tópico 03</div>
+                <h3 class="mt-0.5 text-base font-medium">Crânio, face, ossículos e hioide</h3>
+              </div>
+            </header>
+            <div class="space-y-6 border-t border-neutral-100 px-4 pb-6 pt-5 sm:px-5">
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a03-1.svg" alt="Neurocrânio (8 ossos)" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Neurocrânio (8 ossos).</strong> O <strong class="font-semibold text-neutral-900">neurocrânio</strong> (caixa que protege o encéfalo) tem <strong class="font-semibold text-neutral-900">8 ossos</strong>: <strong class="font-semibold text-neutral-900">frontal</strong> (testa), <strong class="font-semibold text-neutral-900">2 parietais</strong> (teto e laterais de cima), <strong class="font-semibold text-neutral-900">2 temporais</strong> (lateral, onde fica a orelha), <strong class="font-semibold text-neutral-900">occipital</strong> (nuca, com o <strong class="font-semibold text-neutral-900">forame magno</strong> por onde passa a medula), <strong class="font-semibold text-neutral-900">esfenoide</strong> (em forma de borboleta, na base, aparece na lateral atrás da órbita) e <strong class="font-semibold text-neutral-900">etmoide</strong> (entre as órbitas, atrás do nariz, com a lâmina crivosa). Ímpares: frontal, occipital, esfenoide, etmoide; pares: parietal e temporal.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a03-2.svg" alt="Viscerocrânio (14 ossos)" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Viscerocrânio (14 ossos).</strong> O <strong class="font-semibold text-neutral-900">viscerocrânio</strong> (face) tem <strong class="font-semibold text-neutral-900">14 ossos</strong>: pares são <strong class="font-semibold text-neutral-900">maxilas</strong> (dentes de cima), <strong class="font-semibold text-neutral-900">zigomáticos</strong> (maçã do rosto), <strong class="font-semibold text-neutral-900">nasais</strong> (ponte do nariz), <strong class="font-semibold text-neutral-900">lacrimais</strong> (parede medial da órbita, bem pequenos), <strong class="font-semibold text-neutral-900">conchas nasais inferiores</strong> e <strong class="font-semibold text-neutral-900">palatinos</strong> (parte de trás do céu da boca). Ímpares: <strong class="font-semibold text-neutral-900">vômer</strong> (parte baixa do septo nasal) e <strong class="font-semibold text-neutral-900">mandíbula</strong> (o único osso móvel do crânio, com côndilo que articula com o temporal).</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a03-3.svg" alt="Ossículos e hioide" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Ossículos e hioide.</strong> Os <strong class="font-semibold text-neutral-900">ossículos da audição</strong> ficam na orelha média, dentro do temporal: <strong class="font-semibold text-neutral-900">martelo</strong> (preso ao tímpano), <strong class="font-semibold text-neutral-900">bigorna</strong> e <strong class="font-semibold text-neutral-900">estribo</strong> (o menor osso do corpo). São 3 de cada lado, <strong class="font-semibold text-neutral-900">6 no total</strong>. O <strong class="font-semibold text-neutral-900">hioide</strong> tem forma de <strong class="font-semibold text-neutral-900">U</strong>, fica no pescoço abaixo da mandíbula, na altura de C3, e é o único osso que <strong class="font-semibold text-neutral-900">não se articula com nenhum outro</strong>: fica preso só por músculos e ligamentos e se move ao engolir.</p>
+              </div>
+              <!-- BLOCK:END -->
+
+              <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4">
+                <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-amber-700">Macetes</div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Neurocrânio: <strong class="font-semibold">PEF TOE</strong> = Parietais, Etmoide, Frontal, Temporais, Occipital, Esfenoide (8 ossos).</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Ordem dos ossículos de fora para dentro: <strong class="font-semibold">MaBiEs</strong> (Martelo, Bigorna, Estribo), igual ao som: o martelo bate, a bigorna recebe, o estribo passa adiante.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Conta: 8 (crânio) + 14 (face) + 6 (ossículos) + 1 (hioide) = <strong class="font-semibold">29 ossos da cabeça</strong>.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Vômer parece uma <strong class="font-semibold">relha de arado</strong> (lâmina fina): é a parte óssea de baixo do septo nasal.</span></li>
+                  <!-- TIP:END -->
+                </ul>
+              </div>
+
+              <div class="rounded-xl border border-teal-200 bg-teal-50/70 p-4">
+                <div class="mb-2 flex items-center gap-1.5 text-[11px] font-medium uppercase tracking-wider text-teal-700">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+                  Como estudar em casa
+                </div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Apalpe no próprio rosto: testa (frontal), maçã do rosto (zigomático), ponte do nariz (nasal), queixo e ângulo da mandíbula, atrás da orelha (processo mastoide do temporal) e a protuberância da nuca (occipital).</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Ponha o dedo no pescoço abaixo do queixo e engula: o 'U' duro que sobe é o hioide.</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Abra e feche a boca com o dedo na frente da orelha: você sente o côndilo da mandíbula deslizando no temporal (ATM).</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Imprima uma foto de crânio, cubra os nomes e peça para alguém apontar: você tem 5 s para responder cada osso.</span></li>
+                </ul>
+              </div>
+
+
+              <div class="idq rounded-xl border border-neutral-200 p-4" data-idq>
+                <div class="mb-4 flex flex-wrap items-start justify-between gap-3">
+                  <div class="min-w-0">
+                    <div class="text-[11px] font-medium uppercase tracking-wider text-violet-600">Teste de identificação</div>
+                    <div class="mt-0.5 text-sm font-medium text-neutral-900">Identifique: ossos do neurocrânio</div>
+                    <p class="mt-1 text-xs text-neutral-500">Diga o nome de cada número em voz alta e toque para conferir.</p>
+                  </div>
+                  <button type="button" class="idq-all shrink-0 rounded-full border border-neutral-300 px-3 py-1.5 text-xs font-medium text-neutral-700 transition hover:border-neutral-900 hover:text-neutral-900">Revelar todos</button>
+                </div>
+                <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                  <button type="button" class="lb-open skel block w-full shrink-0 overflow-hidden rounded-xl border border-neutral-200 bg-white sm:w-[300px] lg:w-[380px]" data-full="img/a03-q.svg" data-cap="Identifique: ossos do neurocrânio" aria-label="Ampliar figura do teste">
+                    <img src="img/a03-q.svg" alt="Figura numerada: Identifique: ossos do neurocrânio" loading="lazy" decoding="async" class="h-auto w-full bg-white" onerror="this.parentNode.classList.remove('skel');this.parentNode.classList.add('img-fallback','aspect-video');this.style.display='none'">
+                  </button>
+                  <ol class="grid min-w-0 flex-1 grid-cols-1 gap-1.5 min-[460px]:grid-cols-2 sm:grid-cols-1 lg:grid-cols-2">
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">1</span><span class="idq-name min-w-0">Frontal</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">2</span><span class="idq-name min-w-0">Etmoide (parede da órbita)</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">3</span><span class="idq-name min-w-0">Esfenoide</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">4</span><span class="idq-name min-w-0">Parietal (2)</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">5</span><span class="idq-name min-w-0">Occipital</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">6</span><span class="idq-name min-w-0">Temporal (2)</span></button></li>
+                  </ol>
+                </div>
+                <div class="mt-3 text-right text-[11px] text-neutral-400"><span class="idq-count">0</span>/6 revelados</div>
+              </div>
+            </div>
+          </article>
+          <!-- TOPIC:END -->
+          <!-- TOPIC:START -->
+          <article id="a04" class="reveal scroll-mt-4 rounded-xl bg-white">
+            <header class="px-4 py-4 sm:px-5">
+              <div>
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Tópico 04</div>
+                <h3 class="mt-0.5 text-base font-medium">Coluna vertebral e caixa torácica</h3>
+              </div>
+            </header>
+            <div class="space-y-6 border-t border-neutral-100 px-4 pb-6 pt-5 sm:px-5">
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a04-1.svg" alt="Regiões da coluna" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Regiões da coluna.</strong> A coluna tem <strong class="font-semibold text-neutral-900">7 cervicais</strong> (C1 = <strong class="font-semibold text-neutral-900">atlas</strong>, sem corpo; C2 = <strong class="font-semibold text-neutral-900">áxis</strong>, com o <strong class="font-semibold text-neutral-900">dente</strong>), <strong class="font-semibold text-neutral-900">12 torácicas</strong>, <strong class="font-semibold text-neutral-900">5 lombares</strong>, o <strong class="font-semibold text-neutral-900">sacro</strong> (5 vértebras fundidas) e o <strong class="font-semibold text-neutral-900">cóccix</strong> (4 a 5 fundidas). Entre os corpos ficam os <strong class="font-semibold text-neutral-900">discos intervertebrais</strong>. Vista de lado, tem 4 curvaturas: <strong class="font-semibold text-neutral-900">lordose cervical</strong>, <strong class="font-semibold text-neutral-900">cifose torácica</strong>, <strong class="font-semibold text-neutral-900">lordose lombar</strong> e <strong class="font-semibold text-neutral-900">cifose sacral</strong>. C7 é a <strong class="font-semibold text-neutral-900">vértebra proeminente</strong>: o caroço que você sente na base do pescoço ao abaixar a cabeça.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a04-2.svg" alt="Vértebras comparadas" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Vértebras comparadas.</strong> Partes de toda vértebra: <strong class="font-semibold text-neutral-900">corpo</strong> (frente, apoia peso), <strong class="font-semibold text-neutral-900">arco vertebral</strong>, <strong class="font-semibold text-neutral-900">forame vertebral</strong> (passa a medula), <strong class="font-semibold text-neutral-900">processo espinhoso</strong> (atrás), <strong class="font-semibold text-neutral-900">processos transversos</strong> (lados) e articulares. Para reconhecer: <strong class="font-semibold text-neutral-900">cervical</strong> é pequena, tem <strong class="font-semibold text-neutral-900">forame transverso</strong> (buraco no processo transverso) e espinhoso bífido; <strong class="font-semibold text-neutral-900">torácica</strong> tem <strong class="font-semibold text-neutral-900">fóveas costais</strong> (onde encaixa a costela) e espinhoso longo apontando para baixo; <strong class="font-semibold text-neutral-900">lombar</strong> tem <strong class="font-semibold text-neutral-900">corpo grande</strong> em forma de rim e espinhoso curto e quadrado.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a04-3.svg" alt="Costelas e esterno" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Costelas e esterno.</strong> São <strong class="font-semibold text-neutral-900">12 pares de costelas</strong>: <strong class="font-semibold text-neutral-900">7 verdadeiras</strong> (1 a 7, ligam direto ao esterno pela própria cartilagem costal), <strong class="font-semibold text-neutral-900">3 falsas</strong> (8 a 10, ligam pela cartilagem da costela de cima) e <strong class="font-semibold text-neutral-900">2 flutuantes</strong> (11 e 12, ponta anterior livre). A professora também conta como 5 falsas, sendo 2 delas flutuantes. O <strong class="font-semibold text-neutral-900">esterno</strong> é plano e tem 3 partes: <strong class="font-semibold text-neutral-900">manúbrio</strong> (em cima, com a incisura jugular), <strong class="font-semibold text-neutral-900">corpo</strong> e <strong class="font-semibold text-neutral-900">processo xifoide</strong> (pontinha de baixo).</p>
+              </div>
+              <!-- BLOCK:END -->
+
+              <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4">
+                <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-amber-700">Macetes</div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="font-semibold">Café às 7, almoço às 12, jantar às 5</strong>: 7 cervicais, 12 torácicas, 5 lombares.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="font-semibold">Atlas</strong> segura o mundo (a cabeça) como o titã; o <strong class="font-semibold">áxis</strong> é o eixo onde ela gira (dizer 'não').</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Costelas <strong class="font-semibold">7-3-2</strong>: 7 verdadeiras, 3 falsas, 2 flutuantes.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Reconhecer vértebra: tem buraco no transverso? <strong class="font-semibold">cervical</strong>. Tem fóvea de costela? <strong class="font-semibold">torácica</strong>. Corpo enorme e nada disso? <strong class="font-semibold">lombar</strong>.</span></li>
+                  <!-- TIP:END -->
+                </ul>
+              </div>
+
+              <div class="rounded-xl border border-teal-200 bg-teal-50/70 p-4">
+                <div class="mb-2 flex items-center gap-1.5 text-[11px] font-medium uppercase tracking-wider text-teal-700">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+                  Como estudar em casa
+                </div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Abaixe a cabeça e passe o dedo na nuca: o caroço mais saliente é o processo espinhoso de C7. Conte descendo para achar as torácicas.</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Passe o dedo da incisura jugular (o 'buraquinho' acima do esterno) até o xifoide (pontinha no fim do esterno) e diga manúbrio, corpo, xifoide.</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Monte uma coluna com carretéis, tampinhas ou bobes empilhados e borrachas entre eles (discos). Marque 7, 12 e 5 com cores diferentes.</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Deitado de lado, conte as costelas apertando de baixo para cima: as duas últimas (flutuantes) terminam soltas no flanco.</span></li>
+                </ul>
+              </div>
+
+
+              <div class="idq rounded-xl border border-neutral-200 p-4" data-idq>
+                <div class="mb-4 flex flex-wrap items-start justify-between gap-3">
+                  <div class="min-w-0">
+                    <div class="text-[11px] font-medium uppercase tracking-wider text-violet-600">Teste de identificação</div>
+                    <div class="mt-0.5 text-sm font-medium text-neutral-900">Identifique: partes da vértebra</div>
+                    <p class="mt-1 text-xs text-neutral-500">Diga o nome de cada número em voz alta e toque para conferir.</p>
+                  </div>
+                  <button type="button" class="idq-all shrink-0 rounded-full border border-neutral-300 px-3 py-1.5 text-xs font-medium text-neutral-700 transition hover:border-neutral-900 hover:text-neutral-900">Revelar todos</button>
+                </div>
+                <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                  <button type="button" class="lb-open skel block w-full shrink-0 overflow-hidden rounded-xl border border-neutral-200 bg-white sm:w-[300px] lg:w-[380px]" data-full="img/a04-q.svg" data-cap="Identifique: partes da vértebra" aria-label="Ampliar figura do teste">
+                    <img src="img/a04-q.svg" alt="Figura numerada: Identifique: partes da vértebra" loading="lazy" decoding="async" class="h-auto w-full bg-white" onerror="this.parentNode.classList.remove('skel');this.parentNode.classList.add('img-fallback','aspect-video');this.style.display='none'">
+                  </button>
+                  <ol class="grid min-w-0 flex-1 grid-cols-1 gap-1.5 min-[460px]:grid-cols-2 sm:grid-cols-1 lg:grid-cols-2">
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">1</span><span class="idq-name min-w-0">Corpo vertebral</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">2</span><span class="idq-name min-w-0">Pedículo</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">3</span><span class="idq-name min-w-0">Processo transverso</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">4</span><span class="idq-name min-w-0">Lâmina</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">5</span><span class="idq-name min-w-0">Forame transverso</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">6</span><span class="idq-name min-w-0">Fóvea costal (corpo)</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">7</span><span class="idq-name min-w-0">Forame vertebral</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">8</span><span class="idq-name min-w-0">Processo espinhoso</span></button></li>
+                  </ol>
+                </div>
+                <div class="mt-3 text-right text-[11px] text-neutral-400"><span class="idq-count">0</span>/8 revelados</div>
+              </div>
+            </div>
+          </article>
+          <!-- TOPIC:END -->
+          <!-- TOPIC:START -->
+          <article id="a05" class="reveal scroll-mt-4 rounded-xl bg-white">
+            <header class="px-4 py-4 sm:px-5">
+              <div>
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Tópico 05</div>
+                <h3 class="mt-0.5 text-base font-medium">Membro superior</h3>
+              </div>
+            </header>
+            <div class="space-y-6 border-t border-neutral-100 px-4 pb-6 pt-5 sm:px-5">
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a05-1.svg" alt="Cíngulo e braço" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Cíngulo e braço.</strong> O <strong class="font-semibold text-neutral-900">cíngulo do membro superior</strong> é formado pela <strong class="font-semibold text-neutral-900">clavícula</strong> (osso em S, horizontal, que você sente na frente do ombro) e pela <strong class="font-semibold text-neutral-900">escápula</strong> (osso triangular e plano nas costas). Na escápula, aponte a <strong class="font-semibold text-neutral-900">espinha da escápula</strong> (crista atrás), o <strong class="font-semibold text-neutral-900">acrômio</strong> (ponta do ombro), o <strong class="font-semibold text-neutral-900">processo coracoide</strong> (gancho na frente) e a <strong class="font-semibold text-neutral-900">cavidade glenoidal</strong> (onde encaixa o úmero). O <strong class="font-semibold text-neutral-900">úmero</strong> tem <strong class="font-semibold text-neutral-900">cabeça</strong> (redonda, em cima), <strong class="font-semibold text-neutral-900">tubérculos maior e menor</strong>, e embaixo os <strong class="font-semibold text-neutral-900">epicôndilos medial e lateral</strong>, a <strong class="font-semibold text-neutral-900">tróclea</strong> e o <strong class="font-semibold text-neutral-900">capítulo</strong>.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a05-2.svg" alt="Antebraço" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Antebraço.</strong> Em posição anatômica (palmas para frente) o <strong class="font-semibold text-neutral-900">rádio</strong> fica <strong class="font-semibold text-neutral-900">lateral</strong>, do lado do <strong class="font-semibold text-neutral-900">polegar</strong>, e a <strong class="font-semibold text-neutral-900">ulna</strong> fica <strong class="font-semibold text-neutral-900">medial</strong>, do lado do <strong class="font-semibold text-neutral-900">dedo mínimo</strong>. A ulna é maior em cima: tem o <strong class="font-semibold text-neutral-900">olécrano</strong> (a ponta do cotovelo) e a incisura troclear em forma de gancho. O rádio é maior embaixo (punho) e tem a cabeça em forma de disco no cotovelo. Ao girar a mão (pronação), o rádio cruza sobre a ulna.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a05-3.svg" alt="Mão" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Mão.</strong> A mão tem <strong class="font-semibold text-neutral-900">27 ossos</strong>: <strong class="font-semibold text-neutral-900">carpo (8)</strong> em duas fileiras, <strong class="font-semibold text-neutral-900">metacarpo (5)</strong> (palma) e <strong class="font-semibold text-neutral-900">falanges (14)</strong>. O <strong class="font-semibold text-neutral-900">polegar</strong> tem só 2 falanges (proximal e distal); os outros dedos têm 3 (proximal, média e distal). Carpo, de lateral para medial: fileira proximal <strong class="font-semibold text-neutral-900">escafoide, semilunar, piramidal, pisiforme</strong>; fileira distal <strong class="font-semibold text-neutral-900">trapézio, trapezoide, capitato, hamato</strong>.</p>
+              </div>
+              <!-- BLOCK:END -->
+
+              <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4">
+                <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-amber-700">Macetes</div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="font-semibold">Rádio</strong> = lado do <strong class="font-semibold">polegar</strong> (pense: você mede o pulso radial do lado do dedão).</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="font-semibold">Ulna</strong> = <strong class="font-semibold">U</strong>nha do mínimo; o <strong class="font-semibold">olécrano</strong> é o 'cotovelo' que bate na mesa.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Carpo: <strong class="font-semibold">'Escafandrista Sem Pé Pisa, Trapezista Trapalhão Capota no Hamaca'</strong> (escafoide, semilunar, piramidal, pisiforme / trapézio, trapezoide, capitato, hamato).</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Mão = 8 + 5 + 14 = <strong class="font-semibold">27</strong> de cada lado. Membros superiores = <strong class="font-semibold">64 ossos</strong> no total.</span></li>
+                  <!-- TIP:END -->
+                </ul>
+              </div>
+
+              <div class="rounded-xl border border-teal-200 bg-teal-50/70 p-4">
+                <div class="mb-2 flex items-center gap-1.5 text-[11px] font-medium uppercase tracking-wider text-teal-700">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+                  Como estudar em casa
+                </div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Palpe em você: clavícula inteira, acrômio (ponta do ombro), espinha da escápula nas costas (peça ajuda), olécrano e epicôndilos no cotovelo, processo estiloide do rádio no punho (lado do polegar).</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Desenhe com caneta no próprio antebraço o rádio (lado do polegar) e a ulna (lado do mínimo). Gire a palma para baixo e veja as linhas cruzarem.</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Na asa de frango, separe os dois ossos do 'antebraço' (rádio e ulna da ave) e compare: um é mais grosso que o outro.</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Conte as falanges dobrando cada dedo: as dobrinhas mostram 3 segmentos nos dedos e 2 no polegar.</span></li>
+                </ul>
+              </div>
+
+
+              <div class="idq rounded-xl border border-neutral-200 p-4" data-idq>
+                <div class="mb-4 flex flex-wrap items-start justify-between gap-3">
+                  <div class="min-w-0">
+                    <div class="text-[11px] font-medium uppercase tracking-wider text-violet-600">Teste de identificação</div>
+                    <div class="mt-0.5 text-sm font-medium text-neutral-900">Identifique: escápula e úmero</div>
+                    <p class="mt-1 text-xs text-neutral-500">Diga o nome de cada número em voz alta e toque para conferir.</p>
+                  </div>
+                  <button type="button" class="idq-all shrink-0 rounded-full border border-neutral-300 px-3 py-1.5 text-xs font-medium text-neutral-700 transition hover:border-neutral-900 hover:text-neutral-900">Revelar todos</button>
+                </div>
+                <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                  <button type="button" class="lb-open skel block w-full shrink-0 overflow-hidden rounded-xl border border-neutral-200 bg-white sm:w-[300px] lg:w-[380px]" data-full="img/a05-q.svg" data-cap="Identifique: escápula e úmero" aria-label="Ampliar figura do teste">
+                    <img src="img/a05-q.svg" alt="Figura numerada: Identifique: escápula e úmero" loading="lazy" decoding="async" class="h-auto w-full bg-white" onerror="this.parentNode.classList.remove('skel');this.parentNode.classList.add('img-fallback','aspect-video');this.style.display='none'">
+                  </button>
+                  <ol class="grid min-w-0 flex-1 grid-cols-1 gap-1.5 min-[460px]:grid-cols-2 sm:grid-cols-1 lg:grid-cols-2">
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">1</span><span class="idq-name min-w-0">Acrômio</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">2</span><span class="idq-name min-w-0">Espinha da escápula</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">3</span><span class="idq-name min-w-0">Cavidade glenoidal</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">4</span><span class="idq-name min-w-0">Ângulo inferior</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">5</span><span class="idq-name min-w-0">Tubérculo maior</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">6</span><span class="idq-name min-w-0">Cabeça do úmero</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">7</span><span class="idq-name min-w-0">Tubérculo menor</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">8</span><span class="idq-name min-w-0">Epicôndilo lateral</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">9</span><span class="idq-name min-w-0">Epicôndilo medial</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">10</span><span class="idq-name min-w-0">Tróclea</span></button></li>
+                  </ol>
+                </div>
+                <div class="mt-3 text-right text-[11px] text-neutral-400"><span class="idq-count">0</span>/10 revelados</div>
+              </div>
+            </div>
+          </article>
+          <!-- TOPIC:END -->
+          <!-- TOPIC:START -->
+          <article id="a06" class="reveal scroll-mt-4 rounded-xl bg-white">
+            <header class="px-4 py-4 sm:px-5">
+              <div>
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Tópico 06</div>
+                <h3 class="mt-0.5 text-base font-medium">Membro inferior</h3>
+              </div>
+            </header>
+            <div class="space-y-6 border-t border-neutral-100 px-4 pb-6 pt-5 sm:px-5">
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a06-1.svg" alt="Pelve e osso do quadril" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Pelve e osso do quadril.</strong> O <strong class="font-semibold text-neutral-900">osso do quadril</strong> (ilíaco) é a fusão de 3 ossos que se encontram no <strong class="font-semibold text-neutral-900">acetábulo</strong> (o soquete do fêmur): <strong class="font-semibold text-neutral-900">ílio</strong> (a asa grande de cima, com a <strong class="font-semibold text-neutral-900">crista ilíaca</strong>), <strong class="font-semibold text-neutral-900">ísquio</strong> (embaixo e atrás, o osso em que você senta: <strong class="font-semibold text-neutral-900">túber isquiático</strong>) e <strong class="font-semibold text-neutral-900">púbis</strong> (na frente). Os dois ilíacos se unem na frente pela <strong class="font-semibold text-neutral-900">sínfise púbica</strong>. A <strong class="font-semibold text-neutral-900">pelve</strong> = 2 ossos do quadril + <strong class="font-semibold text-neutral-900">sacro</strong> (+ cóccix). Pelve feminina é mais larga e com abertura mais arredondada.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a06-2.svg" alt="Coxa e perna" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Coxa e perna.</strong> O <strong class="font-semibold text-neutral-900">fêmur</strong> é o osso <strong class="font-semibold text-neutral-900">mais longo e pesado</strong> do corpo: <strong class="font-semibold text-neutral-900">cabeça</strong> (encaixa no acetábulo), <strong class="font-semibold text-neutral-900">colo</strong>, <strong class="font-semibold text-neutral-900">trocânter maior</strong> (lateral, palpável no quadril) e <strong class="font-semibold text-neutral-900">menor</strong> (medial), e embaixo os <strong class="font-semibold text-neutral-900">côndilos medial e lateral</strong>. A <strong class="font-semibold text-neutral-900">patela</strong> fica na frente do joelho, deslizando na tróclea do fêmur. Na perna, a <strong class="font-semibold text-neutral-900">tíbia</strong> é <strong class="font-semibold text-neutral-900">medial e grossa</strong> (a canela, com o <strong class="font-semibold text-neutral-900">maléolo medial</strong>) e a <strong class="font-semibold text-neutral-900">fíbula</strong> é <strong class="font-semibold text-neutral-900">lateral e fina</strong> (com o <strong class="font-semibold text-neutral-900">maléolo lateral</strong>, que desce mais).</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a06-3.svg" alt="Pé" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Pé.</strong> O pé tem <strong class="font-semibold text-neutral-900">26 ossos</strong>: <strong class="font-semibold text-neutral-900">tarso (7)</strong>: <strong class="font-semibold text-neutral-900">tálus</strong> (articula com a tíbia), <strong class="font-semibold text-neutral-900">calcâneo</strong> (o calcanhar, maior do tarso), <strong class="font-semibold text-neutral-900">navicular</strong>, <strong class="font-semibold text-neutral-900">cuboide</strong> e <strong class="font-semibold text-neutral-900">3 cuneiformes</strong> (medial, intermédio, lateral); <strong class="font-semibold text-neutral-900">metatarso (5)</strong>; <strong class="font-semibold text-neutral-900">falanges (14)</strong>. O <strong class="font-semibold text-neutral-900">hálux</strong> (dedão) tem 2 falanges; os outros dedos têm 3.</p>
+              </div>
+              <!-- BLOCK:END -->
+
+              <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4">
+                <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-amber-700">Macetes</div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Osso do quadril: <strong class="font-semibold">I-I-P</strong> = <strong class="font-semibold">Í</strong>lio em cima, <strong class="font-semibold">Í</strong>squio embaixo (senta), <strong class="font-semibold">P</strong>úbis na frente.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="font-semibold">Tíbia = Tora</strong> (grossa, medial, canela). <strong class="font-semibold">Fíbula = Fininha</strong> e <strong class="font-semibold">Fora</strong> (lateral).</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Maléolo <strong class="font-semibold">lateral</strong> (fíbula) desce mais que o medial (tíbia): é o 'tornozelo de fora' mais baixo.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Tarso: <strong class="font-semibold">'Tia Cal Na Cuba com 3 Cunhadas'</strong> = Tálus, Calcâneo, Navicular, Cuboide, 3 Cuneiformes.</span></li>
+                  <!-- TIP:END -->
+                </ul>
+              </div>
+
+              <div class="rounded-xl border border-teal-200 bg-teal-50/70 p-4">
+                <div class="mb-2 flex items-center gap-1.5 text-[11px] font-medium uppercase tracking-wider text-teal-700">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+                  Como estudar em casa
+                </div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Palpe em você: crista ilíaca (mão na cintura), trocânter maior (lado do quadril, gira quando você roda a perna), patela, tuberosidade da tíbia (abaixo da patela), canela inteira (tíbia), cabeça da fíbula (lado de fora abaixo do joelho), maléolos e calcâneo.</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Sente numa cadeira dura e balance o quadril: os dois ossos que você sente embaixo são os túberes isquiáticos.</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Na coxa de frango, ache o 'fêmur' com cabeça e côndilos; na sobrecoxa/coxa, a fíbula da ave é um palito fino colado ao osso maior, igual à nossa relação tíbia x fíbula.</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Desenhe com caneta na própria perna a tíbia (medial) e a fíbula (lateral) e escreva o nome de cada maléolo.</span></li>
+                </ul>
+              </div>
+
+
+              <div class="idq rounded-xl border border-neutral-200 p-4" data-idq>
+                <div class="mb-4 flex flex-wrap items-start justify-between gap-3">
+                  <div class="min-w-0">
+                    <div class="text-[11px] font-medium uppercase tracking-wider text-violet-600">Teste de identificação</div>
+                    <div class="mt-0.5 text-sm font-medium text-neutral-900">Identifique: ossos da coxa e da perna</div>
+                    <p class="mt-1 text-xs text-neutral-500">Diga o nome de cada número em voz alta e toque para conferir.</p>
+                  </div>
+                  <button type="button" class="idq-all shrink-0 rounded-full border border-neutral-300 px-3 py-1.5 text-xs font-medium text-neutral-700 transition hover:border-neutral-900 hover:text-neutral-900">Revelar todos</button>
+                </div>
+                <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                  <button type="button" class="lb-open skel block w-full shrink-0 overflow-hidden rounded-xl border border-neutral-200 bg-white sm:w-[300px] lg:w-[380px]" data-full="img/a06-q.svg" data-cap="Identifique: ossos da coxa e da perna" aria-label="Ampliar figura do teste">
+                    <img src="img/a06-q.svg" alt="Figura numerada: Identifique: ossos da coxa e da perna" loading="lazy" decoding="async" class="h-auto w-full bg-white" onerror="this.parentNode.classList.remove('skel');this.parentNode.classList.add('img-fallback','aspect-video');this.style.display='none'">
+                  </button>
+                  <ol class="grid min-w-0 flex-1 grid-cols-1 gap-1.5 min-[460px]:grid-cols-2 sm:grid-cols-1 lg:grid-cols-2">
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">1</span><span class="idq-name min-w-0">Trocânter maior</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">2</span><span class="idq-name min-w-0">Cabeça do fêmur</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">3</span><span class="idq-name min-w-0">Colo do fêmur</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">4</span><span class="idq-name min-w-0">Trocânter menor</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">5</span><span class="idq-name min-w-0">Patela</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">6</span><span class="idq-name min-w-0">Côndilo medial</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">7</span><span class="idq-name min-w-0">Tuberosidade da tíbia</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">8</span><span class="idq-name min-w-0">Cabeça da fíbula</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">9</span><span class="idq-name min-w-0">Tíbia</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">10</span><span class="idq-name min-w-0">Fíbula</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">11</span><span class="idq-name min-w-0">Maléolo medial</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">12</span><span class="idq-name min-w-0">Maléolo lateral</span></button></li>
+                  </ol>
+                </div>
+                <div class="mt-3 text-right text-[11px] text-neutral-400"><span class="idq-count">0</span>/12 revelados</div>
+              </div>
+            </div>
+          </article>
+          <!-- TOPIC:END -->
+          </div>
+        </section>
+      </div>
+
+      <!-- Anterior / próximo sistema -->
+      <nav class="mt-12 flex gap-3 border-t border-neutral-200 pt-8" aria-label="Outros sistemas">
+          <div class="hidden flex-1 sm:block"></div>
+          <a href="anat-articular.html" class="group flex min-w-0 flex-1 flex-col rounded-2xl border border-neutral-200 p-4 transition hover:border-neutral-400 items-end text-right">
+            <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Próximo →</span>
+            <span class="mt-1 truncate text-sm font-semibold text-neutral-900">🦵 Sistema articular</span>
+          </a>
+      </nav>
+      <div class="mt-6 text-center">
+        <a href="index.html#anatomia" class="text-xs font-medium text-neutral-500 hover:text-neutral-900">← Voltar para o início</a>
+      </div>
+    </main>
+  </div>
+
+  <!-- Lightbox (fotos reais e figuras do teste) -->
+  <div id="lb" class="lb" hidden role="dialog" aria-modal="true" aria-label="Imagem ampliada">
+    <div class="lb-top">
+      <span class="lb-hint">toque na imagem para dar zoom</span>
+      <button type="button" class="lb-close" aria-label="Fechar (Esc)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="lb-stage"><img id="lb-img" alt=""></div>
+    <div class="lb-cap"><span id="lb-cap"></span><span id="lb-credit"></span></div>
+  </div>
+
+  <script>
+    // Capítulos: clicar = seek; durante a reprodução, destaca o capítulo atual
+    (function () {
+      var v = document.getElementById('player');
+      if (!v) return; // vídeo ainda em produção
+      var segs = document.querySelectorAll('.chapter-seg');
+      var items = document.querySelectorAll('.chapter-item');
+      var starts = Array.prototype.map.call(segs, function (s) { return +s.dataset.start; });
+      function mark() {
+        var i = 0, t = v.currentTime;
+        starts.forEach(function (s, k) { if (t >= s) i = k; });
+        segs.forEach(function (s, k) { s.classList.toggle('is-active', k === i); });
+        items.forEach(function (s, k) { s.classList.toggle('is-active', k === i); });
+      }
+      document.querySelectorAll('[data-start]').forEach(function (el) {
+        el.addEventListener('click', function () { v.currentTime = +el.dataset.start; var p = v.play(); if (p) p.catch(function () {}); mark(); });
+      });
+      v.addEventListener('timeupdate', mark);
+      mark();
+    })();
+  </script>
+  <script>
+    // Desktop: a coluna de questões cabe sempre na parte visível da tela (sem cortar alternativas)
+    (function () {
+      var p = document.getElementById('painel-questoes'), mq = window.matchMedia('(min-width: 1024px)'), raf = 0;
+      function fit() {
+        raf = 0;
+        if (!mq.matches) { p.style.maxHeight = ''; return; }
+        var top = Math.max(p.getBoundingClientRect().top, 24);
+        p.style.maxHeight = Math.max(window.innerHeight - top - 24, 240) + 'px';
+      }
+      function req() { if (!raf) raf = requestAnimationFrame(fit); }
+      window.addEventListener('scroll', req, { passive: true });
+      window.addEventListener('resize', req);
+      fit();
+    })();
+  </script>
+  <script>
+    // Teste de identificação: toque revela o nome; botão revela/esconde todos
+    (function () {
+      document.querySelectorAll('[data-idq]').forEach(function (box) {
+        var items = box.querySelectorAll('.idq-item'), all = box.querySelector('.idq-all'), count = box.querySelector('.idq-count');
+        function sync() {
+          var n = box.querySelectorAll('.idq-item.is-shown').length;
+          count.textContent = n;
+          all.textContent = n === items.length ? 'Esconder todos' : 'Revelar todos';
+        }
+        function set(el, on) { el.classList.toggle('is-shown', on); el.setAttribute('aria-pressed', on ? 'true' : 'false'); }
+        items.forEach(function (el) { el.addEventListener('click', function () { set(el, !el.classList.contains('is-shown')); sync(); }); });
+        all.addEventListener('click', function () {
+          var on = box.querySelectorAll('.idq-item.is-shown').length !== items.length;
+          items.forEach(function (el) { set(el, on); }); sync();
+        });
+      });
+    })();
+  </script>
+  <script>
+    // Lightbox: abre fotos/figuras ampliadas; toque = zoom; Esc, X ou clique fora fecham
+    (function () {
+      var lb = document.getElementById('lb'), img = document.getElementById('lb-img'), stage = lb.querySelector('.lb-stage');
+      var cap = document.getElementById('lb-cap'), cred = document.getElementById('lb-credit'), last = null;
+      function close() { lb.hidden = true; img.removeAttribute('src'); document.documentElement.classList.remove('lb-lock'); if (last) last.focus(); }
+      document.querySelectorAll('.lb-open').forEach(function (b) {
+        b.addEventListener('click', function () {
+          last = b;
+          lb.classList.remove('is-zoomed');
+          img.src = b.dataset.full; img.alt = b.dataset.cap || '';
+          cap.textContent = b.dataset.cap || '';
+          cred.textContent = b.dataset.credit ? '  ·  ' + b.dataset.credit : '';
+          lb.hidden = false; document.documentElement.classList.add('lb-lock');
+          lb.querySelector('.lb-close').focus();
+        });
+      });
+      img.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var r = img.getBoundingClientRect(), fx = (e.clientX - r.left) / r.width, fy = (e.clientY - r.top) / r.height;
+        var z = lb.classList.toggle('is-zoomed');
+        if (z) { stage.scrollLeft = fx * img.offsetWidth - stage.clientWidth / 2; stage.scrollTop = fy * img.offsetHeight - stage.clientHeight / 2; }
+      });
+      lb.addEventListener('click', function (e) { if (e.target !== img) close(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !lb.hidden) close(); });
+    })();
+  </script>
+  <script src="simulado.js" defer></script>
+</body>
+</html>

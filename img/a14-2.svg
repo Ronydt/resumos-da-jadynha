@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="system-ui, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+<rect width="800" height="640" fill="#F8F6FE"/>
+<text x="400" y="54" font-size="24" font-weight="800" text-anchor="middle" fill="#1f2937">Simpático x parassimpático</text>
+<rect x="40" y="100" width="300" height="56" rx="16" fill="#FCE0C8" stroke="#1f2937" stroke-width="1.6"/>
+<rect x="460" y="100" width="300" height="56" rx="16" fill="#CFEFE0" stroke="#1f2937" stroke-width="1.6"/>
+<text x="190" y="124" font-size="18" font-weight="800" text-anchor="middle" fill="#B4582A">SIMPÁTICO</text>
+<text x="190" y="145" font-size="14" font-weight="650" text-anchor="middle" fill="#1f2937">luta ou fuga · toracolombar (T1–L2)</text>
+<text x="610" y="124" font-size="18" font-weight="800" text-anchor="middle" fill="#2E7D4F">PARASSIMPÁTICO</text>
+<text x="610" y="145" font-size="14" font-weight="650" text-anchor="middle" fill="#1f2937">repouso e digestão · craniossacral</text>
+<rect x="330" y="170" width="140" height="60" rx="14" fill="#FFFFFF" stroke="#D8D2F0" stroke-width="1.4"/>
+<text x="400" y="222" font-size="14" font-weight="800" text-anchor="middle" fill="#1f2937">Pupila</text>
+<text x="300" y="206" font-size="17" font-weight="750" text-anchor="end" fill="#B4582A" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">dilata (midríase)</text>
+<text x="500" y="206" font-size="17" font-weight="750" text-anchor="start" fill="#2E7D4F" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">contrai (miose)</text>
+<ellipse cx="400" cy="192" rx="30" ry="15" fill="#FFFFFF" stroke="#1f2937" stroke-width="1.6"/>
+<circle cx="400" cy="192" r="11" fill="#7CA8D8" stroke="#1f2937" stroke-width="1.2"/>
+<circle cx="400" cy="192" r="5" fill="#1f2937" stroke="#1f2937" stroke-width="0"/>
+<rect x="330" y="242" width="140" height="60" rx="14" fill="#FFFFFF" stroke="#D8D2F0" stroke-width="1.4"/>
+<text x="400" y="294" font-size="14" font-weight="800" text-anchor="middle" fill="#1f2937">Coração</text>
+<text x="300" y="278" font-size="17" font-weight="750" text-anchor="end" fill="#B4582A" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">acelera</text>
+<text x="500" y="278" font-size="17" font-weight="750" text-anchor="start" fill="#2E7D4F" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">desacelera</text>
+<path d="M400 280 C370 260 386 240 400 254 C414 240 430 260 400 280 Z" fill="#F4A99B" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="330" y="314" width="140" height="60" rx="14" fill="#FFFFFF" stroke="#D8D2F0" stroke-width="1.4"/>
+<text x="400" y="366" font-size="14" font-weight="800" text-anchor="middle" fill="#1f2937">Brônquios</text>
+<text x="300" y="350" font-size="17" font-weight="750" text-anchor="end" fill="#B4582A" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">dilatam</text>
+<text x="500" y="350" font-size="17" font-weight="750" text-anchor="start" fill="#2E7D4F" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">contraem</text>
+<path d="M400 318 L400 332" fill="none" stroke="#1f2937" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400 318 L400 332" fill="none" stroke="#CFE6FA" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400 332 L384 348" fill="none" stroke="#1f2937" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400 332 L384 348" fill="none" stroke="#CFE6FA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400 332 L416 348" fill="none" stroke="#1f2937" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400 332 L416 348" fill="none" stroke="#CFE6FA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="330" y="386" width="140" height="60" rx="14" fill="#FFFFFF" stroke="#D8D2F0" stroke-width="1.4"/>
+<text x="400" y="438" font-size="14" font-weight="800" text-anchor="middle" fill="#1f2937">Digestão</text>
+<text x="300" y="422" font-size="17" font-weight="750" text-anchor="end" fill="#B4582A" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">freia (inibe)</text>
+<text x="500" y="422" font-size="17" font-weight="750" text-anchor="start" fill="#2E7D4F" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">estimula</text>
+<path d="M382 394 C384 391.7 399.3 389.7 406 392 C412.7 394.3 421.3 403 422 408 C422.7 413 415.7 420.3 410 422 C404.3 423.7 390.7 420.7 388 418 C385.3 415.3 395 410 394 406 C393 402 380 396.3 382 394Z" fill="#F7C59F" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="330" y="458" width="140" height="60" rx="14" fill="#FFFFFF" stroke="#D8D2F0" stroke-width="1.4"/>
+<text x="400" y="510" font-size="14" font-weight="800" text-anchor="middle" fill="#1f2937">Bexiga</text>
+<text x="300" y="494" font-size="17" font-weight="750" text-anchor="end" fill="#B4582A" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">retém urina</text>
+<text x="500" y="494" font-size="17" font-weight="750" text-anchor="start" fill="#2E7D4F" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">esvazia</text>
+<path d="M382 472 C384.3 467.7 394 464 400 464 C406 464 415.7 467.7 418 472 C420.3 476.3 417 486 414 490 C411 494 404.7 496 400 496 C395.3 496 389 494 386 490 C383 486 379.7 476.3 382 472Z" fill="#FBE38E" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="190" y="548" font-size="14" font-weight="650" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">neurotransmissor: noradrenalina</text>
+<text x="610" y="548" font-size="14" font-weight="650" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">neurotransmissor: acetilcolina</text>
+</svg>

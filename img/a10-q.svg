@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="system-ui, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+<rect width="800" height="640" fill="#F8F6FE"/>
+<text x="400" y="54" font-size="24" font-weight="800" text-anchor="middle" fill="#1f2937">Identifique: músculos e suas funções</text>
+<path d="M210 120 C226.7 107.7 280 112.7 300 116 C320 119.3 328.3 126 330 140 C331.7 154 323.3 185 310 200 C296.7 215 268.3 231.7 250 230 C231.7 228.3 206.7 208.3 200 190 C193.3 171.7 193.3 132.3 210 120Z" fill="#E3CB95" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M312.5 148.5 C308.8 143.1 303.7 145.2 299.5 145.7 C295.3 146.2 289.8 145.4 287.5 151.5 C285.2 157.6 283 161.3 285.7 182.1 C288.5 202.9 300.6 244.6 304.1 276.3 C307.5 308 304.5 351.5 306.5 372.4 C308.5 393.3 312.1 396.3 316.1 401.7 C320.1 407.1 325.9 405.3 330.6 404.8 C335.2 404.2 341.3 404.5 343.9 398.3 C346.5 392.1 349.3 388.4 346.3 367.6 C343.3 346.8 330.1 305.3 325.9 273.7 C321.8 242.1 323.7 198.7 321.5 177.9 C319.2 157 316.2 153.9 312.5 148.5Z" fill="#F4E6C8" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M328 401.4 C325.2 406.4 329 409.2 331 412.1 C333.1 414.9 334.4 419.5 340 418.6 C345.7 417.7 349.6 417.7 364.9 406.7 C380.3 395.7 409 369.4 432.2 352.4 C455.3 335.4 488.6 315.6 504 304.6 C519.4 293.6 521.4 290.7 524.4 286.3 C527.4 282 523.6 280.6 522.2 278.5 C520.7 276.4 520.7 272.3 515.6 273.7 C510.5 275 507 275.9 491.4 286.6 C475.8 297.2 445.8 321.7 421.8 337.6 C397.9 353.5 363.4 371.5 347.7 382.1 C332.1 392.7 330.8 396.4 328 401.4Z" fill="#F4E6C8" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M512 262 C516.7 254.3 539 249 548 250 C557 251 566 260.3 566 268 C566 275.7 555.7 291.3 548 296 C540.3 300.7 526 301.7 520 296 C514 290.3 507.3 269.7 512 262Z" fill="#F4E6C8" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M262 120 C270.3 112.7 306 111 320 116 C334 121 342.7 132.7 346 150 C349.3 167.3 344.7 205.7 340 220 C335.3 234.3 324.7 239.3 318 236 C311.3 232.7 308 212.7 300 200 C292 187.3 276.3 173.3 270 160 C263.7 146.7 253.7 127.3 262 120Z" fill="#C9BFF5" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M334 260 C339 260 347.7 280 352 300 C356.3 320 356.7 361.3 360 380 C363.3 398.7 373.7 406.7 372 412 C370.3 417.3 357 420.7 350 412 C343 403.3 334.7 378.7 330 360 C325.3 341.3 321.3 316.7 322 300 C322.7 283.3 329 260 334 260Z" fill="#F6B26B" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M326 190 C331.3 185 351 211.7 362 230 C373 248.3 386.3 276.7 392 300 C397.7 323.3 397.3 353.3 396 370 C394.7 386.7 389.7 396.3 384 400 C378.3 403.7 368.3 403.7 362 392 C355.7 380.3 351.3 352 346 330 C340.7 308 333.3 283.3 330 260 C326.7 236.7 320.7 195 326 190Z" fill="#E8877A" stroke="#1f2937" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M384 398 L392 410" fill="none" stroke="#9a9480" stroke-width="8.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M384 398 L392 410" fill="none" stroke="#F3F0E6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M296 200 C299.7 208.3 299.3 236.7 300 260 C300.7 283.3 298.3 313.3 300 340 C301.7 366.7 311.7 405 310 420 C308.3 435 296.7 440 290 430 C283.3 420 273.7 386.7 270 360 C266.3 333.3 266.7 295 268 270 C269.3 245 273.3 221.7 278 210 C282.7 198.3 292.3 191.7 296 200Z" fill="#9DB8EE" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M560 330 C565 316.7 590 276.7 590 250 C590 223.3 565 183.3 560 170" fill="none" stroke="#E0644F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M560 170 L567.2 176.9 L559.1 180 Z" fill="#E0644F" stroke="#E0644F" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="600" y="160" font-size="17" font-weight="800" text-anchor="start" fill="#E0644F" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">FLEXÃO do cotovelo</text>
+<line x1="310" y1="160" x2="233" y2="130.1" stroke="#374151" stroke-width="1.6"/>
+<circle cx="310" cy="160" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="220" cy="125" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
+<text x="220" y="130.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">1</text>
+<line x1="282" y1="320" x2="232.6" y2="343.9" stroke="#374151" stroke-width="1.6"/>
+<circle cx="282" cy="320" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="220" cy="350" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
+<text x="220" y="355.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">2</text>
+<line x1="316" y1="330" x2="237.3" y2="458.1" stroke="#374151" stroke-width="1.6"/>
+<circle cx="316" cy="330" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="230" cy="470" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
+<text x="230" y="475.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">3</text>
+<line x1="470" y1="316" x2="596.6" y2="355.8" stroke="#374151" stroke-width="1.6"/>
+<circle cx="470" cy="316" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="610" cy="360" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
+<text x="610" y="365.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">4</text>
+<line x1="370" y1="300" x2="459.9" y2="385.4" stroke="#374151" stroke-width="1.6"/>
+<circle cx="370" cy="300" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="470" cy="395" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
+<text x="470" y="400.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">5</text>
+<line x1="352" y1="380" x2="459.3" y2="470.9" stroke="#374151" stroke-width="1.6"/>
+<circle cx="352" cy="380" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="470" cy="480" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
+<text x="470" y="485.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">6</text>
+</svg>

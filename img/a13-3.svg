@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="system-ui, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+<rect width="800" height="640" fill="#F8F6FE"/>
+<text x="400" y="54" font-size="24" font-weight="800" text-anchor="middle" fill="#1f2937">Meninges e líquor</text>
+<rect x="50" y="110" width="390" height="22" rx="2" fill="#F6D5C6" stroke="#1f2937" stroke-width="1.4"/>
+<rect x="50" y="132" width="390" height="46" rx="2" fill="#F4E6C8" stroke="#1f2937" stroke-width="1.4"/>
+<rect x="50" y="182" width="390" height="22" rx="2" fill="#9C8BDB" stroke="#1f2937" stroke-width="1.4"/>
+<rect x="50" y="210" width="390" height="6" rx="2" fill="#C9BFF5" stroke="#1f2937" stroke-width="1.4"/>
+<rect x="50" y="216" width="390" height="36" rx="2" fill="#CFE6FA" stroke="#1f2937" stroke-width="1.4"/>
+<rect x="50" y="178" width="390" height="4" rx="0" fill="#FFFFFF" stroke="#1f2937" stroke-width="0.8"/>
+<rect x="50" y="204" width="390" height="6" rx="0" fill="#FFFFFF" stroke="#1f2937" stroke-width="0.8"/>
+<path d="M225 182 L265 182 L245 214Z" fill="#6F7FC9" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M70 216 C71 219 75.7 228 76 234 C76.3 240 72.7 249 72 252" fill="none" stroke="#9C8BDB" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M96 216 C97 219 101.7 228 102 234 C102.3 240 98.7 249 98 252" fill="none" stroke="#9C8BDB" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M122 216 C123 219 127.7 228 128 234 C128.3 240 124.7 249 124 252" fill="none" stroke="#9C8BDB" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M148 216 C149 219 153.7 228 154 234 C154.3 240 150.7 249 150 252" fill="none" stroke="#9C8BDB" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M174 216 C175 219 179.7 228 180 234 C180.3 240 176.7 249 176 252" fill="none" stroke="#9C8BDB" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200 216 C201 219 205.7 228 206 234 C206.3 240 202.7 249 202 252" fill="none" stroke="#9C8BDB" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M226 216 C227 219 231.7 228 232 234 C232.3 240 228.7 249 228 252" fill="none" stroke="#9C8BDB" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M252 216 C253 219 257.7 228 258 234 C258.3 240 254.7 249 254 252" fill="none" stroke="#9C8BDB" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M278 216 C279 219 283.7 228 284 234 C284.3 240 280.7 249 280 252" fill="none" stroke="#9C8BDB" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M304 216 C305 219 309.7 228 310 234 C310.3 240 306.7 249 306 252" fill="none" stroke="#9C8BDB" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330 216 C331 219 335.7 228 336 234 C336.3 240 332.7 249 332 252" fill="none" stroke="#9C8BDB" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M356 216 C357 219 361.7 228 362 234 C362.3 240 358.7 249 358 252" fill="none" stroke="#9C8BDB" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M382 216 C383 219 387.7 228 388 234 C388.3 240 384.7 249 384 252" fill="none" stroke="#9C8BDB" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M408 216 C409 219 413.7 228 414 234 C414.3 240 410.7 249 410 252" fill="none" stroke="#9C8BDB" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M50 260 C53.7 259.3 61.1 251.7 72 256 C82.9 260.3 101 286 115.5 286 C130 286 144.5 256 159 256 C173.5 256 188 286 202.5 286 C217 286 231.5 256 246 256 C260.5 256 275 286 289.5 286 C304 286 318.5 256 333 256 C347.5 256 362 286 376.5 286 C391 286 409.4 260.3 420 256 C430.6 251.7 436.7 259.3 440 260 L440 330 L50 330Z" fill="#F5D5DE" stroke="#1f2937" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M50 258 C53.7 257.3 61.1 249.7 72 254 C82.9 258.3 101 284 115.5 284 C130 284 144.5 254 159 254 C173.5 254 188 284 202.5 284 C217 284 231.5 254 246 254 C260.5 254 275 284 289.5 284 C304 284 318.5 254 333 254 C347.5 254 362 284 376.5 284 C391 284 409.4 258.3 420 254 C430.6 249.7 436.7 257.3 440 258" fill="none" stroke="#E0644F" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="50" y="110" width="390" height="220" rx="4" fill="none" stroke="#1f2937" stroke-width="2"/>
+<text x="245" y="318" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280">córtex cerebral</text>
+<path d="M500 450 C494.7 435.7 498 413.3 508 400 C518 386.7 538 376.3 560 370 C582 363.7 615 358.7 640 362 C665 365.3 695 377 710 390 C725 403 731.7 425 730 440 C728.3 455 718.3 471.7 700 480 C681.7 488.3 646.7 489 620 490 C593.3 491 560 492.7 540 486 C520 479.3 505.3 464.3 500 450Z" fill="#F5D5DE" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M530 422 C533.7 415.7 551.7 401.7 570 396 C588.3 390.3 620 385.7 640 388 C660 390.3 680 401.7 690 410 C700 418.3 702.3 430.7 700 438 C697.7 445.3 681 455.3 676 454 C671 452.7 676 436.7 670 430 C664 423.3 655 416.3 640 414 C625 411.7 595.3 412.7 580 416 C564.7 419.3 556.3 433 548 434 C539.7 435 526.3 428.3 530 422Z" fill="#7FB2EE" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="606" y="430" width="14" height="30" rx="5" fill="#7FB2EE" stroke="#1f2937" stroke-width="1.6"/>
+<path d="M616 460 Q630 480 646 488" fill="none" stroke="#7FB2EE" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M642 480 L666 494 L644 506 Z" fill="#7FB2EE" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="250" y="450" font-size="15" font-weight="700" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">LCR: produzido pelos plexos</text>
+<text x="250" y="472" font-size="15" font-weight="700" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">corioides nos ventrículos e</text>
+<text x="250" y="494" font-size="15" font-weight="700" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">circula no espaço subaracnóideo</text>
+<line x1="120" y1="180" x2="140" y2="380" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="120" cy="180" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="140" y="376.8">Espaço epidural (entre</tspan><tspan x="140" y="394.7">osso e dura)</tspan></text>
+<line x1="300" y1="195" x2="465" y2="160" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="300" cy="195" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="470" y="165.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Dura-máter</text>
+<line x1="330" y1="207" x2="465" y2="200" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="330" cy="207" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="470" y="205.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Espaço subdural</text>
+<line x1="360" y1="213" x2="465" y2="235" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="360" cy="213" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="470" y="240.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Aracnoide</text>
+<line x1="390" y1="240" x2="465" y2="275" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="390" cy="240" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="470" y="271.8">Espaço subaracnóideo</tspan><tspan x="470" y="289.7">(líquor = LCR)</tspan></text>
+<line x1="420" y1="268" x2="465" y2="320" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="420" cy="268" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="470" y="316.8">Pia-máter (cola no</tspan><tspan x="470" y="334.7">córtex)</tspan></text>
+<line x1="245" y1="196" x2="300" y2="380" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="245" cy="196" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="300" y="385.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Seio venoso</text>
+<line x1="100" y1="155" x2="465" y2="120" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="100" cy="155" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="470" y="125.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Osso do crânio</text>
+<line x1="630" y1="392" x2="640" y2="340" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="630" cy="392" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="640" y="345.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Ventrículo lateral</text>
+<line x1="612" y1="446" x2="475" y2="470" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="612" cy="446" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="470" y="475.8" font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">3º ventrículo</text>
+<line x1="628" y1="474" x2="565" y2="535" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="628" cy="474" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="560" y="540.8" font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Aqueduto</text>
+<line x1="652" y1="496" x2="700" y2="530" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="652" cy="496" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="700" y="535.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">4º ventrículo</text>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="system-ui, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+<rect width="800" height="640" fill="#F8F6FE"/>
+<text x="400" y="54" font-size="24" font-weight="800" text-anchor="middle" fill="#1f2937">Partes do músculo</text>
+<path d="M214 112 C210.7 105.4 204.7 107.2 200 107.2 C195.3 107.2 189.3 105.4 186 112 C182.7 118.6 179.8 122.6 180 146.6 C180.2 170.6 187.3 219.5 187 256 C186.7 292.5 178.4 341.4 178 365.4 C177.6 389.4 180.9 393.4 184.6 400 C188.3 406.6 194.9 405.3 200 405.3 C205.1 405.3 211.7 406.6 215.4 400 C219.1 393.4 222.4 389.4 222 365.4 C221.6 341.4 213.3 292.5 213 256 C212.7 219.5 219.8 170.6 220 146.6 C220.2 122.6 217.3 118.6 214 112Z" fill="#F4E6C8" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M214.4 408.8 C211.6 405.8 207.1 406 203.6 406.4 C200.1 406.8 195.7 407.6 193.6 411.2 C191.5 414.8 189.6 416.7 191 428 C192.4 439.2 199.5 461.6 202.1 478.7 C204.6 495.7 204.6 519 206.2 530.2 C207.8 541.4 209.3 543 211.7 546 C214 548.9 217.6 548.2 220.3 547.9 C223.1 547.5 226.7 547.4 228.3 544 C230 540.6 231.1 538.7 230 527.4 C228.9 516.1 223.5 493.5 221.9 476.3 C220.4 459.2 222.1 435.7 220.8 424.4 C219.6 413.2 217.3 411.8 214.4 408.8Z" fill="#F4E6C8" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M214 160 C220 148.3 241 173.3 250 190 C259 206.7 266 236.7 268 260 C270 283.3 266.7 310 262 330 C257.3 350 247 375 240 380 C233 385 224.3 380 220 360 C215.7 340 215 293.3 214 260 C213 226.7 208 171.7 214 160Z" fill="none" stroke="#A99BE6" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<path d="M214 118 C216 123.3 222.3 139.7 226 150 C229.7 160.3 234.3 175 236 180" fill="none" stroke="#9a9480" stroke-width="10.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M214 118 C216 123.3 222.3 139.7 226 150 C229.7 160.3 234.3 175 236 180" fill="none" stroke="#F3F0E6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M232 172 C236.7 172 247 181.3 252 196 C257 210.7 261.3 237.7 262 260 C262.7 282.3 260.3 311.7 256 330 C251.7 348.3 241.3 368.3 236 370 C230.7 371.7 226.7 358.3 224 340 C221.3 321.7 220 284 220 260 C220 236 222 210.7 224 196 C226 181.3 227.3 172 232 172Z" fill="#E8877A" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M228 196 L226 340" fill="none" stroke="#C95F55" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M233 198 L232 337" fill="none" stroke="#C95F55" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M238 200 L238 334" fill="none" stroke="#C95F55" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M243 202 L244 331" fill="none" stroke="#C95F55" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M248 204 L250 328" fill="none" stroke="#C95F55" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M253 206 L256 325" fill="none" stroke="#C95F55" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M236 366 C235 371.7 232.3 389 230 400 C227.7 411 223.3 426.7 222 432" fill="none" stroke="#9a9480" stroke-width="10.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M236 366 C235 371.7 232.3 389 230 400 C227.7 411 223.3 426.7 222 432" fill="none" stroke="#F3F0E6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="216" cy="405" rx="8" ry="14" fill="#BFE3F2" stroke="#1f2937" stroke-width="1.6"/>
+<rect x="500" y="100" width="270" height="210" rx="18" fill="#FFFFFF" stroke="#D8D2F0" stroke-width="1.4"/>
+<rect x="581" y="107.8" width="108" height="24" rx="12" fill="#E9DDF7" stroke="#1f2937" stroke-width="1.6"/>
+<text x="635" y="127.2" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2937">Aponeurose</text>
+<path d="M520 160 L620 150 L640 290 L530 290Z" fill="#E8877A" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M530 160 L540 288" fill="none" stroke="#C95F55" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M544 158.6 L554 288" fill="none" stroke="#C95F55" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M558 157.2 L568 288" fill="none" stroke="#C95F55" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M572 155.8 L582 288" fill="none" stroke="#C95F55" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M586 154.4 L596 288" fill="none" stroke="#C95F55" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M600 153 L610 288" fill="none" stroke="#C95F55" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M614 151.6 L624 288" fill="none" stroke="#C95F55" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M620 150 L755 150 L755 290 L640 290Z" fill="#F3F0E6" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M640 160 L650 282" fill="none" stroke="#C9C2AA" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M662 160 L672 282" fill="none" stroke="#C9C2AA" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M684 160 L694 282" fill="none" stroke="#C9C2AA" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M706 160 L716 282" fill="none" stroke="#C9C2AA" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M728 160 L738 282" fill="none" stroke="#C9C2AA" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="700" y="222" font-size="14" font-weight="700" text-anchor="middle" fill="#6b7280">lâmina</text>
+<text x="700" y="240" font-size="14" font-weight="700" text-anchor="middle" fill="#6b7280">tendínea</text>
+<rect x="500" y="330" width="270" height="215" rx="18" fill="#FFFFFF" stroke="#D8D2F0" stroke-width="1.4"/>
+<rect x="555.8" y="337.8" width="158.4" height="24" rx="12" fill="#BFE3F2" stroke="#1f2937" stroke-width="1.6"/>
+<text x="635" y="357.2" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2937">Bainha do tendão</text>
+<rect x="520" y="430" width="230" height="34" rx="17" fill="#D9F0FB" stroke="#5B86D6" stroke-width="2"/>
+<path d="M505 447 L765 447" fill="none" stroke="#9a9480" stroke-width="14.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M505 447 L765 447" fill="none" stroke="#F3F0E6" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="520" y="476" width="230" height="26" rx="8" fill="#F4E6C8" stroke="#1f2937" stroke-width="1.8"/>
+<text x="635" y="525" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">reduz atrito (ex.: punho, dedos)</text>
+<line x1="220" y1="140" x2="325" y2="120" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="220" cy="140" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="330" y="125.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Tendão (origem)</text>
+<line x1="256" y1="250" x2="325" y2="200" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="256" cy="250" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="330" y="196.8">Ventre muscular</tspan><tspan x="330" y="214.7">(parte carnosa)</tspan></text>
+<line x1="266" y1="300" x2="325" y2="290" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="266" cy="300" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="330" y="295.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Fáscia (envoltório)</text>
+<line x1="230" y1="395" x2="325" y2="365" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="230" cy="395" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="330" y="370.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Tendão (inserção)</text>
+<line x1="212" y1="412" x2="325" y2="430" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="212" cy="412" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="330" y="435.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Bolsa sinovial</text>
+<line x1="196" y1="260" x2="125" y2="260" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="196" cy="260" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="120" y="265.8" font-size="16" font-weight="650" text-anchor="end" fill="#6b7280" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">osso</text>
+<line x1="600" y1="432" x2="560" y2="400" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="600" cy="432" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="560" y="405.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Bainha sinovial</text>
+<line x1="700" y1="447" x2="700" y2="400" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="700" cy="447" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="700" y="405.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Tendão</text>
+</svg>

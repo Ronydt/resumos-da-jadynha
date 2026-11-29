@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="system-ui, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+<rect width="800" height="640" fill="#F8F6FE"/>
+<text x="400" y="54" font-size="24" font-weight="800" text-anchor="middle" fill="#1f2937">Pequena e grande circulação</text>
+<rect x="320" y="270" width="76" height="64" rx="10" fill="#BCD0F5" stroke="#1f2937" stroke-width="2"/>
+<rect x="404" y="270" width="76" height="64" rx="10" fill="#F7B2A6" stroke="#1f2937" stroke-width="2"/>
+<rect x="320" y="340" width="76" height="80" rx="10" fill="#BCD0F5" stroke="#1f2937" stroke-width="2"/>
+<rect x="404" y="340" width="76" height="80" rx="10" fill="#F7B2A6" stroke="#1f2937" stroke-width="2"/>
+<text x="358" y="307" font-size="18" font-weight="800" text-anchor="middle" fill="#1f2937">AD</text>
+<text x="442" y="307" font-size="18" font-weight="800" text-anchor="middle" fill="#1f2937">AE</text>
+<text x="358" y="385" font-size="18" font-weight="800" text-anchor="middle" fill="#1f2937">VD</text>
+<text x="442" y="385" font-size="18" font-weight="800" text-anchor="middle" fill="#1f2937">VE</text>
+<rect x="280" y="120" width="240" height="60" rx="22" fill="#FBE3E8" stroke="#1f2937" stroke-width="2"/>
+<text x="400" y="156" font-size="16" font-weight="800" text-anchor="middle" fill="#1f2937">PULMÕES (troca: pega O₂)</text>
+<rect x="250" y="470" width="300" height="62" rx="22" fill="#FFF3D6" stroke="#1f2937" stroke-width="2"/>
+<text x="400" y="506" font-size="16" font-weight="800" text-anchor="middle" fill="#1f2937">CORPO (tecidos: entrega O₂)</text>
+<path d="M330 360 C316.7 355 263.3 351.7 250 330 C236.7 308.3 241.7 254.7 250 230 C258.3 205.3 291.7 190 300 182" fill="none" stroke="#5B86D6" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M300 182 L296.5 191.4 L290.5 185.1 Z" fill="#5B86D6" stroke="#5B86D6" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M500 182 C508.3 190 546.7 212 550 230 C553.3 248 531.3 278.3 520 290 C508.7 301.7 488.3 298.3 482 300" fill="none" stroke="#E0644F" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M482 300 L489.6 293.5 L491.8 301.9 Z" fill="#E0644F" stroke="#E0644F" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M480 395 C500 395.8 580 387.5 600 400 C620 412.5 608 453.3 600 470 C592 486.7 560 495 552 500" fill="none" stroke="#E0644F" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M552 500 L557.3 491.5 L561.9 498.9 Z" fill="#E0644F" stroke="#E0644F" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M248 500 C240 495 208 498.3 200 470 C192 441.7 180.3 358.3 200 330 C219.7 301.7 298.3 305 318 300" fill="none" stroke="#5B86D6" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M318 300 L310.3 306.4 L308.2 298 Z" fill="#5B86D6" stroke="#5B86D6" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="150" y="250" font-size="15" font-weight="800" text-anchor="middle" fill="#5B86D6" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Artéria pulmonar</text>
+<text x="150" y="270" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">(sangue venoso)</text>
+<text x="650" y="250" font-size="15" font-weight="800" text-anchor="middle" fill="#E0644F" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Veias pulmonares</text>
+<text x="650" y="270" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">(sangue arterial)</text>
+<text x="680" y="420" font-size="15" font-weight="800" text-anchor="middle" fill="#E0644F" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Aorta</text>
+<text x="680" y="440" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">(sangue arterial)</text>
+<text x="115" y="420" font-size="15" font-weight="800" text-anchor="middle" fill="#5B86D6" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Veias cavas</text>
+<text x="115" y="440" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">(sangue venoso)</text>
+<rect x="243" y="206.7" width="314.1" height="22.4" rx="11.2" fill="#FBE3E8" stroke="#1f2937" stroke-width="1.6"/>
+<text x="400" y="224.9" font-size="14" font-weight="700" text-anchor="middle" fill="#1f2937">Pequena (pulmonar): VD → pulmões → AE</text>
+<rect x="250.8" y="431.7" width="298.4" height="22.4" rx="11.2" fill="#FFF3D6" stroke="#1f2937" stroke-width="1.6"/>
+<text x="400" y="449.9" font-size="14" font-weight="700" text-anchor="middle" fill="#1f2937">Grande (sistêmica): VE → corpo → AD</text>
+</svg>

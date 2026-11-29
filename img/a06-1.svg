@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="system-ui, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+<defs><clipPath id="hpl"><path d="M595 215 C597.7 201.5 608.8 168.1 620 155 C631.2 141.9 653.5 130.6 670 128 C686.5 125.5 716.8 130.2 730 138 C743.2 145.8 754.7 168.4 758 180 C761.3 191.6 756.2 205.2 752 215 C747.8 224.8 736 236.4 730 245 C724 253.6 713.2 263.8 712 272 C710.8 280.2 719 291.3 722 300 C725 308.7 729.9 318 732 330 C734.1 342 735.7 365.8 736 380 C736.3 394.2 736.4 414.5 734 425 C731.6 435.5 725.9 445.5 720 450 C714.1 454.5 702.8 455.3 695 455 C687.2 454.7 677 449.5 668 448 C659 446.5 644 446.5 635 445 C626 443.5 613.9 442.5 608 438 C602.1 433.5 596.9 422.2 596 415 C595.1 407.8 598.1 396.4 602 390 C605.9 383.6 618.4 378 622 372 C625.6 366 627.2 360.8 626 350 C624.8 339.2 616.7 312.3 614 300 C611.3 287.7 609.8 276.2 608 268 C606.2 259.8 604 252.9 602 245 C600 237.1 592.3 228.5 595 215Z"/></clipPath></defs>
+<rect width="800" height="640" fill="#F8F6FE"/>
+<text x="400" y="54" font-size="24" font-weight="800" text-anchor="middle" fill="#1f2937">Pelve e osso do quadril</text>
+<path d="M302 176 C311.7 171.3 348.3 171.3 358 176 C367.7 180.7 369.7 199.3 360 204 C350.3 208.7 309.7 208.7 300 204 C290.3 199.3 292.3 180.7 302 176Z" fill="#D9DCE3" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M315 212 C313.1 203.6 305.5 188.9 295 182 C284.5 175.1 260 166.9 245 166 C230 165.1 207.8 169.4 195 176 C182.2 182.6 165.6 198.9 160 210 C154.4 221.1 156.2 240.4 158 250 C159.8 259.6 168.7 268 172 274 C175.3 280 177.3 283.4 180 290 C182.7 296.6 186.7 309 190 318 C193.3 327 198.1 338.4 202 350 C205.9 361.6 211.8 383.8 216 395 C220.2 406.2 224 419.1 230 425 C236 430.9 246.7 435.1 256 434 C265.3 432.9 282.1 423.1 292 418 C301.9 412.9 317.2 405.7 322 400 C326.8 394.3 323.7 386 324 380 C324.3 374 327.6 364.2 324 360 C320.4 355.8 308.7 355 300 352 C291.3 349 274.4 345.1 266 340 C257.6 334.9 244.9 325.5 244 318 C243.1 310.5 253.1 298.4 260 290 C266.9 281.6 282.8 269.8 290 262 C297.2 254.2 304.2 245.5 308 238 C311.8 230.5 316.9 220.4 315 212Z" fill="#F4E6C8" stroke="#1f2937" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M258 372 C261 365.3 273 360 280 360 C287 360 296.3 365.7 300 372 C303.7 378.3 304.7 391.3 302 398 C299.3 404.7 290.7 411.7 284 412 C277.3 412.3 266.3 406.7 262 400 C257.7 393.3 255 378.7 258 372Z" fill="#F8F6FE" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M290 220 C281.7 201 238.3 187.7 220 186 C201.7 184.3 186.7 197.7 180 210 C173.3 222.3 171.7 248.3 180 260 C188.3 271.7 215 273.3 230 280 C245 286.7 260 310 270 300 C280 290 298.3 239 290 220Z" fill="#EEDDB8" stroke="#1f2937" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="188" cy="330" rx="16" ry="22" fill="#D8C08A" stroke="#1f2937" stroke-width="2"/>
+<path d="M345 212 C346.9 203.6 354.5 188.9 365 182 C375.5 175.1 400 166.9 415 166 C430 165.1 452.2 169.4 465 176 C477.8 182.6 494.4 198.9 500 210 C505.6 221.1 503.8 240.4 502 250 C500.2 259.6 491.3 268 488 274 C484.7 280 482.7 283.4 480 290 C477.3 296.6 473.3 309 470 318 C466.7 327 461.9 338.4 458 350 C454.1 361.6 448.2 383.8 444 395 C439.8 406.2 436 419.1 430 425 C424 430.9 413.3 435.1 404 434 C394.7 432.9 377.9 423.1 368 418 C358.1 412.9 342.8 405.7 338 400 C333.2 394.3 336.3 386 336 380 C335.7 374 332.4 364.2 336 360 C339.6 355.8 351.3 355 360 352 C368.7 349 385.6 345.1 394 340 C402.4 334.9 415.1 325.5 416 318 C416.9 310.5 406.9 298.4 400 290 C393.1 281.6 377.2 269.8 370 262 C362.8 254.2 355.8 245.5 352 238 C348.2 230.5 343.1 220.4 345 212Z" fill="#F4E6C8" stroke="#1f2937" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M402 372 C399 365.3 387 360 380 360 C373 360 363.7 365.7 360 372 C356.3 378.3 355.3 391.3 358 398 C360.7 404.7 369.3 411.7 376 412 C382.7 412.3 393.7 406.7 398 400 C402.3 393.3 405 378.7 402 372Z" fill="#F8F6FE" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M370 220 C378.3 201 421.7 187.7 440 186 C458.3 184.3 473.3 197.7 480 210 C486.7 222.3 488.3 248.3 480 260 C471.7 271.7 445 273.3 430 280 C415 286.7 400 310 390 300 C380 290 361.7 239 370 220Z" fill="#EEDDB8" stroke="#1f2937" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="472" cy="330" rx="16" ry="22" fill="#D8C08A" stroke="#1f2937" stroke-width="2"/>
+<path d="M330 352 L330 396" fill="none" stroke="#1f2937" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="325" y="352" width="10" height="44" rx="4" fill="#BFE3F2" stroke="#1f2937" stroke-width="1.6"/>
+<path d="M296 206 C306.7 198.7 353.3 198.7 364 206 C374.7 213.3 363 235.7 360 250 C357 264.3 351 281.7 346 292 C341 302.3 335.3 312 330 312 C324.7 312 319 302.3 314 292 C309 281.7 303 264.3 300 250 C297 235.7 285.3 213.3 296 206Z" fill="#FBE38E" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="317" cy="226" rx="4.5" ry="3.5" fill="#C8A230" stroke="#1f2937" stroke-width="1"/>
+<ellipse cx="343" cy="226" rx="4.5" ry="3.5" fill="#C8A230" stroke="#1f2937" stroke-width="1"/>
+<ellipse cx="317" cy="246" rx="4.5" ry="3.5" fill="#C8A230" stroke="#1f2937" stroke-width="1"/>
+<ellipse cx="343" cy="246" rx="4.5" ry="3.5" fill="#C8A230" stroke="#1f2937" stroke-width="1"/>
+<ellipse cx="317" cy="266" rx="4.5" ry="3.5" fill="#C8A230" stroke="#1f2937" stroke-width="1"/>
+<ellipse cx="343" cy="266" rx="4.5" ry="3.5" fill="#C8A230" stroke="#1f2937" stroke-width="1"/>
+<ellipse cx="317" cy="286" rx="4.5" ry="3.5" fill="#C8A230" stroke="#1f2937" stroke-width="1"/>
+<ellipse cx="343" cy="286" rx="4.5" ry="3.5" fill="#C8A230" stroke="#1f2937" stroke-width="1"/>
+<path d="M324 314 C325.5 311 334.5 311 336 314 C337.5 317 334.5 329 333 332 C331.5 335 328.5 335 327 332 C325.5 329 322.5 317 324 314Z" fill="#F6B26B" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<g clip-path="url(#hpl)">
+<path d="M570 100 L790 100 L790 330 L670 335 L570 330Z" fill="#F7C59F" stroke="#1f2937" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M670 335 L790 330 L790 480 L670 480Z" fill="#BDE5CF" stroke="#1f2937" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M570 330 L670 335 L670 480 L570 480Z" fill="#B7CBF2" stroke="#1f2937" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M595 215 C597.7 201.5 608.8 168.1 620 155 C631.2 141.9 653.5 130.6 670 128 C686.5 125.5 716.8 130.2 730 138 C743.2 145.8 754.7 168.4 758 180 C761.3 191.6 756.2 205.2 752 215 C747.8 224.8 736 236.4 730 245 C724 253.6 713.2 263.8 712 272 C710.8 280.2 719 291.3 722 300 C725 308.7 729.9 318 732 330 C734.1 342 735.7 365.8 736 380 C736.3 394.2 736.4 414.5 734 425 C731.6 435.5 725.9 445.5 720 450 C714.1 454.5 702.8 455.3 695 455 C687.2 454.7 677 449.5 668 448 C659 446.5 644 446.5 635 445 C626 443.5 613.9 442.5 608 438 C602.1 433.5 596.9 422.2 596 415 C595.1 407.8 598.1 396.4 602 390 C605.9 383.6 618.4 378 622 372 C625.6 366 627.2 360.8 626 350 C624.8 339.2 616.7 312.3 614 300 C611.3 287.7 609.8 276.2 608 268 C606.2 259.8 604 252.9 602 245 C600 237.1 592.3 228.5 595 215Z" fill="none" stroke="#1f2937" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="660" cy="412" rx="22" ry="18" fill="#F8F6FE" stroke="#1f2937" stroke-width="2"/>
+<circle cx="670" cy="335" r="34" fill="none" stroke="#1f2937" stroke-width="2.4"/>
+<circle cx="670" cy="335" r="34" fill="#FFFFFF" stroke="#1f2937" stroke-width="0" opacity="0.25"/>
+<path d="M670 335 L670 301" fill="none" stroke="#1f2937" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M670 335 L640 352" fill="none" stroke="#1f2937" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M670 335 L700 352" fill="none" stroke="#1f2937" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="675" y="120" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">vista lateral</text>
+<text x="675" y="220" font-size="18" font-weight="800" text-anchor="middle" fill="#9A4A10" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Ílio</text>
+<text x="712" y="470" font-size="17" font-weight="800" text-anchor="middle" fill="#2E7D4F" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Ísquio</text>
+<text x="605" y="470" font-size="17" font-weight="800" text-anchor="middle" fill="#3F64B8" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Púbis</text>
+<text x="675" y="520" font-size="15" font-weight="700" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">fundem-se no acetábulo</text>
+<line x1="180" y1="190" x2="145" y2="150" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="180" cy="190" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="140" y="155.8" font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Crista ilíaca</text>
+<line x1="220" y1="232" x2="145" y2="200" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="220" cy="232" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="140" y="205.8" font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Ílio</text>
+<line x1="162" y1="255" x2="145" y2="255" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="162" cy="255" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="140" y="251.8">Espinha ilíaca</tspan><tspan x="140" y="269.7">ântero-sup.</tspan></text>
+<line x1="174" y1="330" x2="145" y2="330" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="174" cy="330" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="140" y="335.8" font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Acetábulo</text>
+<line x1="278" y1="400" x2="145" y2="410" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="278" cy="400" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="140" y="406.8">Forame</tspan><tspan x="140" y="424.7">obturado</tspan></text>
+<line x1="238" y1="425" x2="145" y2="465" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="238" cy="425" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="140" y="470.8" font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Ísquio (túber)</text>
+<line x1="290" y1="356" x2="205" y2="520" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="290" cy="356" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="200" y="525.8" font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Púbis</text>
+<line x1="330" y1="388" x2="330" y2="470" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="330" cy="388" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="330" y="475.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Sínfise púbica</text>
+<line x1="340" y1="250" x2="330" y2="148" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="340" cy="250" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="330" y="153.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Sacro</text>
+<line x1="333" y1="324" x2="385" y2="505" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="333" cy="324" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="390" y="510.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Cóccix</text>
+<line x1="364" y1="222" x2="425" y2="140" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="364" cy="222" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="430" y="136.8">Articulação</tspan><tspan x="430" y="154.7">sacroilíaca</tspan></text>
+</svg>

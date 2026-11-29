@@ -1,0 +1,349 @@
+{
+ "a01": {
+  "img": "img/a01-q.svg",
+  "title": "Identifique: partes do osso longo",
+  "itens": [
+   "Cartilagem articular",
+   "Osso esponjoso",
+   "Linha epifisária",
+   "Endósteo",
+   "Osso compacto",
+   "Periósteo",
+   "Cavidade medular (medula amarela)"
+  ]
+ },
+ "a02": {
+  "img": "img/a02-q.svg",
+  "title": "Identifique: ossos do esqueleto",
+  "itens": [
+   "Crânio",
+   "Esterno",
+   "Costelas",
+   "Coluna vertebral",
+   "Fêmur",
+   "Tíbia",
+   "Fíbula",
+   "Clavícula",
+   "Úmero",
+   "Ulna",
+   "Rádio",
+   "Osso do quadril"
+  ]
+ },
+ "a03": {
+  "img": "img/a03-q.svg",
+  "title": "Identifique: ossos do neurocrânio",
+  "itens": [
+   "Frontal",
+   "Etmoide (parede da órbita)",
+   "Esfenoide",
+   "Parietal (2)",
+   "Occipital",
+   "Temporal (2)"
+  ]
+ },
+ "a04": {
+  "img": "img/a04-q.svg",
+  "title": "Identifique: partes da vértebra",
+  "itens": [
+   "Corpo vertebral",
+   "Pedículo",
+   "Processo transverso",
+   "Lâmina",
+   "Forame transverso",
+   "Fóvea costal (corpo)",
+   "Forame vertebral",
+   "Processo espinhoso"
+  ]
+ },
+ "a05": {
+  "img": "img/a05-q.svg",
+  "title": "Identifique: escápula e úmero",
+  "itens": [
+   "Acrômio",
+   "Espinha da escápula",
+   "Cavidade glenoidal",
+   "Ângulo inferior",
+   "Tubérculo maior",
+   "Cabeça do úmero",
+   "Tubérculo menor",
+   "Epicôndilo lateral",
+   "Epicôndilo medial",
+   "Tróclea"
+  ]
+ },
+ "a06": {
+  "img": "img/a06-q.svg",
+  "title": "Identifique: ossos da coxa e da perna",
+  "itens": [
+   "Trocânter maior",
+   "Cabeça do fêmur",
+   "Colo do fêmur",
+   "Trocânter menor",
+   "Patela",
+   "Côndilo medial",
+   "Tuberosidade da tíbia",
+   "Cabeça da fíbula",
+   "Tíbia",
+   "Fíbula",
+   "Maléolo medial",
+   "Maléolo lateral"
+  ]
+ },
+ "a07": {
+  "img": "img/a07-q.svg",
+  "title": "Identifique: suturas e fontanelas",
+  "itens": [
+   "Sutura metópica",
+   "Fontanela anterior",
+   "Sutura coronal",
+   "Sutura sagital",
+   "Sutura lambdóidea",
+   "Fontanela posterior"
+  ]
+ },
+ "a08": {
+  "img": "img/a08-q.svg",
+  "title": "Identifique: partes da articulação sinovial",
+  "itens": [
+   "Fêmur",
+   "Cápsula articular (fibrosa)",
+   "Membrana sinovial",
+   "Cartilagem articular",
+   "Menisco",
+   "Ligamento colateral",
+   "Cavidade sinovial (líquido sinovial)",
+   "Ligamentos cruzados",
+   "Tíbia"
+  ]
+ },
+ "a09": {
+  "img": "img/a09-q.svg",
+  "title": "Identifique: organização do músculo",
+  "itens": [
+   "Epimísio",
+   "Perimísio",
+   "Actina (fina)",
+   "Linha Z",
+   "Sarcômero",
+   "Miosina (grossa)"
+  ]
+ },
+ "a10": {
+  "img": "img/a10-q.svg",
+  "title": "Identifique: músculos e suas funções",
+  "itens": [
+   "Deltoide e músculos do ombro = FIXADORES",
+   "Tríceps braquial = ANTAGONISTA (relaxa)",
+   "Úmero",
+   "Rádio e ulna",
+   "Bíceps braquial = AGONISTA (contrai)",
+   "Braquial = SINERGISTA (ajuda)"
+  ]
+ },
+ "a11": {
+  "img": "img/a11-q.svg",
+  "title": "Identifique: principais músculos",
+  "itens": [
+   "Deltoide",
+   "Peitoral maior",
+   "Bíceps braquial",
+   "Reto do abdome",
+   "Quadríceps (reto femoral)",
+   "Tibial anterior",
+   "Trapézio",
+   "Tríceps braquial",
+   "Latíssimo do dorso",
+   "Glúteo máximo",
+   "Isquiotibiais (bíceps femoral)",
+   "Gastrocnêmio"
+  ]
+ },
+ "a12": {
+  "img": "img/a12-q.svg",
+  "title": "Identifique: partes do neurônio",
+  "itens": [
+   "Dendritos",
+   "Axônio",
+   "Núcleo",
+   "Corpo celular (soma)",
+   "Terminais axônicos",
+   "Bainha de mielina",
+   "Nódulo de Ranvier"
+  ]
+ },
+ "a13": {
+  "img": "img/a13-q.svg",
+  "title": "Identifique: partes do encéfalo",
+  "itens": [
+   "Lobo parietal",
+   "Lobo occipital",
+   "Lobo frontal",
+   "Lobo temporal",
+   "Cerebelo",
+   "Corpo caloso",
+   "Tálamo",
+   "Hipotálamo",
+   "Mesencéfalo",
+   "Ponte",
+   "Bulbo"
+  ]
+ },
+ "a14": {
+  "img": "img/a14-q.svg",
+  "title": "Identifique: nervos cranianos",
+  "itens": [
+   "I – Olfatório",
+   "III – Oculomotor",
+   "V – Trigêmeo",
+   "VII – Facial",
+   "IX – Glossofaríngeo",
+   "XI – Acessório",
+   "II – Óptico",
+   "IV – Troclear",
+   "VI – Abducente",
+   "VIII – Vestibulococlear",
+   "X – Vago",
+   "XII – Hipoglosso"
+  ]
+ },
+ "a15": {
+  "img": "img/a15-q.svg",
+  "title": "Identifique: câmaras, valvas e vasos do coração",
+  "itens": [
+   "Veia cava superior",
+   "Tronco pulmonar",
+   "Átrio direito",
+   "Valva tricúspide",
+   "Ventrículo direito",
+   "Veia cava inferior",
+   "Aorta",
+   "Valva da aorta",
+   "Átrio esquerdo",
+   "Valva mitral (bicúspide)",
+   "Ventrículo esquerdo",
+   "Septo interventricular"
+  ]
+ },
+ "a16": {
+  "img": "img/a16-q.svg",
+  "title": "Identifique: principais artérias e veias",
+  "itens": [
+   "V. jugular interna",
+   "V. cava superior",
+   "V. porta (do intestino ao fígado)",
+   "V. cava inferior",
+   "V. safena magna (medial)",
+   "A. carótida comum",
+   "A. subclávia",
+   "A. braquial",
+   "Aorta",
+   "A. radial",
+   "A. femoral"
+  ]
+ },
+ "a17": {
+  "img": "img/a17-q.svg",
+  "title": "Identifique: faringe e laringe",
+  "itens": [
+   "Nasofaringe",
+   "Orofaringe",
+   "Epiglote",
+   "Laringofaringe",
+   "Pregas vocais",
+   "Traqueia",
+   "Esôfago",
+   "Hioide",
+   "Cart. tireóidea",
+   "Cart. cricóidea",
+   "Glote (rima)",
+   "Aritenoides"
+  ]
+ },
+ "a18": {
+  "img": "img/a18-q.svg",
+  "title": "Identifique: lobos e fissuras dos pulmões",
+  "itens": [
+   "Ápice",
+   "Lobo superior direito",
+   "Fissura horizontal",
+   "Fissura oblíqua",
+   "Lobo inferior direito",
+   "Lobo médio",
+   "Lobo superior esquerdo",
+   "Hilo (brônquio, artéria e veias)",
+   "Lobo inferior esquerdo",
+   "Língula",
+   "Incisura cardíaca"
+  ]
+ },
+ "a19": {
+  "img": "img/a19-q.svg",
+  "title": "Identifique: órgãos do sistema digestório",
+  "itens": [
+   "Boca",
+   "Glândula parótida",
+   "Faringe",
+   "Fígado",
+   "Vesícula biliar",
+   "Intestino grosso",
+   "Reto",
+   "Esôfago",
+   "Estômago",
+   "Pâncreas",
+   "Intestino delgado",
+   "Ânus"
+  ]
+ },
+ "a20": {
+  "img": "img/a20-q.svg",
+  "title": "Identifique: fígado, vias biliares e pâncreas",
+  "itens": [
+   "Lobo direito",
+   "Vesícula biliar",
+   "Ducto cístico",
+   "Ducto colédoco",
+   "Duodeno",
+   "Ligamento falciforme",
+   "Lobo esquerdo",
+   "Ducto hepático comum",
+   "Baço",
+   "Cauda do pâncreas",
+   "Corpo do pâncreas",
+   "Cabeça do pâncreas"
+  ]
+ },
+ "a21": {
+  "img": "img/a21-q.svg",
+  "title": "Identifique: estruturas do rim",
+  "itens": [
+   "Córtex renal",
+   "Cápsula renal",
+   "Pirâmide renal (medula)",
+   "Coluna renal",
+   "Papila renal",
+   "Cálice menor",
+   "Cálice maior",
+   "Artéria renal",
+   "Veia renal",
+   "Pelve renal",
+   "Ureter"
+  ]
+ },
+ "a22": {
+  "img": "img/a22-q.svg",
+  "title": "Identifique: órgãos do sistema urinário",
+  "itens": [
+   "Veia cava inferior",
+   "Glândula suprarrenal",
+   "Rim direito",
+   "Veia renal",
+   "Ureter",
+   "Aorta",
+   "Artéria renal",
+   "Rim esquerdo",
+   "Bexiga urinária",
+   "Uretra"
+  ]
+ }
+}

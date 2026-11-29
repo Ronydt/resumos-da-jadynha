@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="system-ui, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+<rect width="800" height="640" fill="#F8F6FE"/>
+<text x="400" y="54" font-size="24" font-weight="800" text-anchor="middle" fill="#1f2937">Artéria, veia e capilar</text>
+<rect x="32" y="100" width="236" height="445" rx="18" fill="#FFFFFF" stroke="#D8D2F0" stroke-width="1.4"/>
+<rect x="106.6" y="112.8" width="86.7" height="25.6" rx="12.8" fill="#F7B2A6" stroke="#1f2937" stroke-width="1.6"/>
+<text x="150" y="133.6" font-size="16" font-weight="700" text-anchor="middle" fill="#1f2937">Artéria</text>
+<text x="150" y="520" font-size="14" font-weight="650" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">parede grossa, elástica e muscular</text>
+<rect x="282" y="100" width="236" height="445" rx="18" fill="#FFFFFF" stroke="#D8D2F0" stroke-width="1.4"/>
+<rect x="370.1" y="112.8" width="59.8" height="25.6" rx="12.8" fill="#BCD0F5" stroke="#1f2937" stroke-width="1.6"/>
+<text x="400" y="133.6" font-size="16" font-weight="700" text-anchor="middle" fill="#1f2937">Veia</text>
+<text x="400" y="520" font-size="14" font-weight="650" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">parede fina, luz larga, com válvulas</text>
+<rect x="532" y="100" width="236" height="445" rx="18" fill="#FFFFFF" stroke="#D8D2F0" stroke-width="1.4"/>
+<rect x="606.6" y="112.8" width="86.7" height="25.6" rx="12.8" fill="#E9DDF7" stroke="#1f2937" stroke-width="1.6"/>
+<text x="650" y="133.6" font-size="16" font-weight="700" text-anchor="middle" fill="#1f2937">Capilar</text>
+<text x="650" y="520" font-size="14" font-weight="650" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">1 camada de células (endotélio)</text>
+<circle cx="150" cy="240" r="78" fill="#F3E3C3" stroke="#1f2937" stroke-width="2"/>
+<circle cx="150" cy="240" r="64" fill="#E8877A" stroke="#1f2937" stroke-width="2"/>
+<circle cx="150" cy="240" r="58" fill="none" stroke="#C95F55" stroke-width="1"/>
+<circle cx="150" cy="240" r="50" fill="none" stroke="#C95F55" stroke-width="1"/>
+<circle cx="150" cy="240" r="42" fill="none" stroke="#C95F55" stroke-width="1"/>
+<circle cx="150" cy="240" r="34" fill="#FFF4F1" stroke="#1f2937" stroke-width="2"/>
+<circle cx="150" cy="240" r="30" fill="#F7D6D0" stroke="#1f2937" stroke-width="0"/>
+<path d="M330 200 C334.7 187.7 351.7 178 370 174 C388.3 170 422.7 170 440 176 C457.3 182 470.7 197 474 210 C477.3 223 472.3 245 460 254 C447.7 263 419.7 265 400 264 C380.3 263 353.7 258.7 342 248 C330.3 237.3 325.3 212.3 330 200Z" fill="#F3E3C3" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M340 202 C343.7 192 356 185 372 182 C388 179 420.7 179 436 184 C451.3 189 461.3 201.7 464 212 C466.7 222.3 462.7 239 452 246 C441.3 253 417 254.7 400 254 C383 253.3 360 250.7 350 242 C340 233.3 336.3 212 340 202Z" fill="#BCD0F5" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M348 206 C351 198.3 360 192.3 374 190 C388 187.7 418.3 188 432 192 C445.7 196 453.7 206 456 214 C458.3 222 455.3 234.7 446 240 C436.7 245.3 415 246.7 400 246 C385 245.3 364.7 242.7 356 236 C347.3 229.3 345 213.7 348 206Z" fill="#E9EFFC" stroke="#1f2937" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="360" y="300" width="80" height="150" rx="8" fill="#BCD0F5" stroke="#1f2937" stroke-width="2"/>
+<rect x="368" y="300" width="64" height="150" rx="0" fill="#E9EFFC" stroke="#1f2937" stroke-width="0"/>
+<path d="M368 420 Q380 380 398 360 L368 420Z" fill="#5B86D6" stroke="#1f2937" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M432 420 Q420 380 402 360 L432 420Z" fill="#5B86D6" stroke="#1f2937" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M400 440 L400 316" fill="none" stroke="#5B86D6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M400 316 L404.3 325 L395.7 325 Z" fill="#5B86D6" stroke="#5B86D6" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="560" y="200" width="180" height="70" rx="30" fill="#F7E7F2" stroke="#1f2937" stroke-width="2.2"/>
+<path d="M580 202 L580 214" fill="none" stroke="#1f2937" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M580 256 L580 268" fill="none" stroke="#1f2937" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M616 202 L616 214" fill="none" stroke="#1f2937" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M616 256 L616 268" fill="none" stroke="#1f2937" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M652 202 L652 214" fill="none" stroke="#1f2937" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M652 256 L652 268" fill="none" stroke="#1f2937" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M688 202 L688 214" fill="none" stroke="#1f2937" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M688 256 L688 268" fill="none" stroke="#1f2937" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M724 202 L724 214" fill="none" stroke="#1f2937" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M724 256 L724 268" fill="none" stroke="#1f2937" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="596" cy="235" rx="12" ry="9" fill="#E0644F" stroke="#1f2937" stroke-width="1.2"/>
+<ellipse cx="632" cy="235" rx="12" ry="9" fill="#E0644F" stroke="#1f2937" stroke-width="1.2"/>
+<ellipse cx="668" cy="235" rx="12" ry="9" fill="#E0644F" stroke="#1f2937" stroke-width="1.2"/>
+<ellipse cx="704" cy="235" rx="12" ry="9" fill="#E0644F" stroke="#1f2937" stroke-width="1.2"/>
+<circle cx="650" cy="380" r="34" fill="#F7E7F2" stroke="#1f2937" stroke-width="2.2"/>
+<circle cx="650" cy="380" r="26" fill="#FFF" stroke="#1f2937" stroke-width="1.4"/>
+<ellipse cx="672" cy="380" rx="8" ry="5" fill="#7C3A8E" stroke="#1f2937" stroke-width="1"/>
+<ellipse cx="650" cy="380" rx="10" ry="7" fill="#E0644F" stroke="#1f2937" stroke-width="1"/>
+<text x="650" y="460" font-size="14" font-weight="650" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">troca de gases e</text>
+<text x="650" y="478" font-size="14" font-weight="650" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">nutrientes</text>
+<line x1="220" y1="270" x2="190" y2="350" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="220" cy="270" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="190" y="346.8">Túnica externa</tspan><tspan x="190" y="364.7">(adventícia)</tspan></text>
+<line x1="96" y1="260" x2="95" y2="420" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="96" cy="260" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="95" y="416.8">Túnica média</tspan><tspan x="95" y="434.7">(músculo liso)</tspan></text>
+<line x1="118" y1="232" x2="195" y2="478" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="118" cy="232" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="195" y="474.8">Túnica íntima</tspan><tspan x="195" y="492.7">(endotélio)</tspan></text>
+<line x1="414" y1="382" x2="509" y2="470" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="414" cy="382" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="504" y="466.8">Válvula</tspan><tspan x="504" y="484.7">(impede refluxo)</tspan></text>
+<line x1="460" y1="250" x2="505" y2="160" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="460" cy="250" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="500" y="165.8" font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Parede fina</text>
+<line x1="580" y1="210" x2="600" y2="320" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="580" cy="210" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="600" y="316.8">Endotélio</tspan><tspan x="600" y="334.7">(1 camada)</tspan></text>
+<line x1="632" y1="235" x2="710" y2="320" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="632" cy="235" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="710" y="325.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Hemácia</text>
+</svg>

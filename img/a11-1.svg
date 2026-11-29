@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="system-ui, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+<rect width="800" height="640" fill="#F8F6FE"/>
+<text x="400" y="54" font-size="24" font-weight="800" text-anchor="middle" fill="#1f2937">Principais músculos – vista anterior</text>
+<path d="M413 150 C417.1 152.7 409.9 164.4 414 168 C418.1 171.6 431.6 172.2 440 174 C448.4 175.8 462.8 177 470 180 C477.2 183 484.1 188.8 488 194 C491.9 199.2 493.9 206.6 496 215 C498.1 223.4 500.2 238.8 502 250 C503.8 261.2 506.2 278 508 290 C509.8 302 512.5 321 514 330 C515.5 339 516.5 344.6 518 350 C519.5 355.4 523.7 360.6 524 366 C524.3 371.4 522.1 382.7 520 386 C517.9 389.3 512.4 390.4 510 388 C507.6 385.6 505.5 375.4 504 370 C502.5 364.6 501.8 359.2 500 352 C498.2 344.8 494.4 331 492 322 C489.6 313 486.4 302.5 484 292 C481.6 281.5 479.3 262.5 476 252 C472.7 241.5 464.7 222.3 462 222 C459.3 221.7 459.5 239.8 458 250 C456.5 260.2 451.7 279.5 452 290 C452.3 300.5 457.6 312.2 460 320 C462.4 327.8 466.5 332.7 468 342 C469.5 351.3 470.6 368.8 470 382 C469.4 395.2 465.2 419.5 464 430 C462.8 440.5 462.3 444.5 462 452 C461.7 459.5 463.5 470.6 462 480 C460.5 489.4 452.6 507.2 452 515 C451.4 522.8 459.5 528.2 458 532 C456.5 535.8 446.2 539.4 442 540 C437.8 540.6 431.8 539.8 430 536 C428.2 532.2 430.6 523.4 430 515 C429.4 506.6 427.2 489.4 426 480 C424.8 470.6 423.2 461 422 452 C420.8 443 420.1 432 418 420 C415.9 408 410.2 382.2 408 372 C405.8 361.8 404.6 355 403 352 C401.4 349 398.6 349 397 352 C395.4 355 394.2 361.8 392 372 C389.8 382.2 384.1 408 382 420 C379.9 432 379.2 443 378 452 C376.8 461 375.2 470.6 374 480 C372.8 489.4 370.6 506.6 370 515 C369.4 523.4 371.8 532.2 370 536 C368.2 539.8 362.2 540.6 358 540 C353.8 539.4 343.5 535.8 342 532 C340.5 528.2 348.6 522.8 348 515 C347.4 507.2 339.5 489.4 338 480 C336.5 470.6 338.3 459.5 338 452 C337.7 444.5 337.2 440.5 336 430 C334.8 419.5 330.6 395.2 330 382 C329.4 368.8 330.5 351.3 332 342 C333.5 332.7 337.6 327.8 340 320 C342.4 312.2 347.7 300.5 348 290 C348.3 279.5 343.5 260.2 342 250 C340.5 239.8 340.7 221.7 338 222 C335.3 222.3 327.3 241.5 324 252 C320.7 262.5 318.4 281.5 316 292 C313.6 302.5 310.4 313 308 322 C305.6 331 301.8 344.8 300 352 C298.2 359.2 297.5 364.6 296 370 C294.5 375.4 292.4 385.6 290 388 C287.6 390.4 282.1 389.3 280 386 C277.9 382.7 275.7 371.4 276 366 C276.3 360.6 280.5 355.4 282 350 C283.5 344.6 284.5 339 286 330 C287.5 321 290.2 302 292 290 C293.8 278 296.2 261.2 298 250 C299.8 238.8 301.9 223.4 304 215 C306.1 206.6 308.1 199.2 312 194 C315.9 188.8 322.8 183 330 180 C337.2 177 351.6 175.8 360 174 C368.4 172.2 381.9 171.6 386 168 C390.1 164.4 382.9 152.7 387 150 C391.1 147.3 408.9 147.3 413 150Z" fill="#FBE9DF" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="400" cy="128" rx="22" ry="26" fill="#FBE9DF" stroke="#1f2937" stroke-width="2"/>
+<path d="M412 124 C413.2 120.2 418.5 119 420 122 C421.5 125 422.2 138.2 421 142 C419.8 145.8 414.5 148 413 145 C411.5 142 410.8 127.8 412 124Z" fill="#F09A8A" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M462 176 C465.3 173 478.3 177.3 484 182 C489.7 186.7 494.3 195.7 496 204 C497.7 212.3 496 225 494 232 C492 239 487.3 247 484 246 C480.7 245 477.3 233.7 474 226 C470.7 218.3 466 208.3 464 200 C462 191.7 458.7 179 462 176Z" fill="#E39A6E" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M404 186 C410 179.3 429.7 179.3 440 180 C450.3 180.7 459.7 184.3 466 190 C472.3 195.7 477.3 207 478 214 C478.7 221 476.3 227.3 470 232 C463.7 236.7 450.3 240.3 440 242 C429.7 243.7 414 245.7 408 242 C402 238.3 404.7 229.3 404 220 C403.3 210.7 398 192.7 404 186Z" fill="#E8877A" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M480 238 C481.3 233.3 486.7 232 490 236 C493.3 240 498.5 253.3 500 262 C501.5 270.7 500.5 283 499 288 C497.5 293 493.8 296 491 292 C488.2 288 483.8 273 482 264 C480.2 255 478.7 242.7 480 238Z" fill="#D96C62" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M488 296 C489.5 288.3 501.8 288.3 506 294 C510.2 299.7 513 321 513 330 C513 339 508.7 346.3 506 348 C503.3 349.7 500 348.7 497 340 C494 331.3 486.5 303.7 488 296Z" fill="#F09A8A" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M402 246 C406 230.7 421.7 240.7 426 248 C430.3 255.3 428.3 275.3 428 290 C427.7 304.7 428.3 327.7 424 336 C419.7 344.3 405.7 355 402 340 C398.3 325 398 261.3 402 246Z" fill="#E8877A" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M429 248 C433.2 239.7 449.2 243.3 454 250 C458.8 256.7 457.7 276.7 458 288 C458.3 299.3 459 311 456 318 C453 325 444.5 333 440 330 C435.5 327 430.8 313.7 429 300 C427.2 286.3 424.8 256.3 429 248Z" fill="#E8A080" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M404 352 C406.7 345.3 420 347 422 354 C424 361 418.7 387.3 416 394 C413.3 400.7 408 401 406 394 C404 387 401.3 358.7 404 352Z" fill="#F09A8A" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M430 352 C433 344.5 441 342 444 350 C447 358 448.3 387 448 400 C447.7 413 444.7 423.3 442 428 C439.3 432.7 434.7 433.5 432 428 C429.3 422.5 426.3 407.7 426 395 C425.7 382.3 427 359.5 430 352Z" fill="#D96C62" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M446 346 C448.3 338.8 460.7 343 464 352 C467.3 361 467.3 386.7 466 400 C464.7 413.3 459.3 427.3 456 432 C452.7 436.7 447 434.2 446 428 C445 421.8 450 408.7 450 395 C450 381.3 443.7 353.2 446 346Z" fill="#E8877A" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M412 394 C414.3 390.7 422.7 392.3 426 398 C429.3 403.7 433 421.7 432 428 C431 434.3 423.3 437.7 420 436 C416.7 434.3 413.3 425 412 418 C410.7 411 409.7 397.3 412 394Z" fill="#F09A8A" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M434 452 C436 443.5 442.5 445.2 444 454 C445.5 462.8 444.2 494.3 443 505 C441.8 515.7 438.8 518 437 518 C435.2 518 432.5 516 432 505 C431.5 494 432 460.5 434 452Z" fill="#D96C62" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M414 452 C415.8 447.7 423.5 451 425 458 C426.5 465 424.8 489.7 423 494 C421.2 498.3 415.5 491 414 484 C412.5 477 412.2 456.3 414 452Z" fill="#F09A8A" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M402 268 L427 269" fill="none" stroke="#F3E0D0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M402 290 L427 291" fill="none" stroke="#F3E0D0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M402 312 L427 313" fill="none" stroke="#F3E0D0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M405 140 C405.8 143 409.8 151.7 410 158 C410.2 164.3 406.7 174.7 406 178" fill="none" stroke="#1f2937" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M405 140 C405.8 143 409.8 151.7 410 158 C410.2 164.3 406.7 174.7 406 178" fill="none" stroke="#F09A8A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M458 328 C454.7 335 443.7 356.3 438 370 C432.3 383.7 427.3 398.3 424 410 C420.7 421.7 419 435 418 440" fill="none" stroke="#1f2937" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M458 328 C454.7 335 443.7 356.3 438 370 C432.3 383.7 427.3 398.3 424 410 C420.7 421.7 419 435 418 440" fill="none" stroke="#F2B48A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M404 156 C408.3 152.3 422.7 154.7 430 160 C437.3 165.3 450.3 182 448 188 C445.7 194 423.3 197 416 196 C408.7 195 406 188.7 404 182 C402 175.3 399.7 159.7 404 156Z" fill="#F7C9B8" stroke="#1f2937" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
+<ellipse cx="430" cy="440" rx="6" ry="7" fill="#F3E0D0" stroke="#1f2937" stroke-width="1.2"/>
+<path d="M388 124 C386.8 120.2 381.5 119 380 122 C378.5 125 377.8 138.2 379 142 C380.2 145.8 385.5 148 387 145 C388.5 142 389.2 127.8 388 124Z" fill="#F09A8A" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M338 176 C334.7 173 321.7 177.3 316 182 C310.3 186.7 305.7 195.7 304 204 C302.3 212.3 304 225 306 232 C308 239 312.7 247 316 246 C319.3 245 322.7 233.7 326 226 C329.3 218.3 334 208.3 336 200 C338 191.7 341.3 179 338 176Z" fill="#E39A6E" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M396 186 C390 179.3 370.3 179.3 360 180 C349.7 180.7 340.3 184.3 334 190 C327.7 195.7 322.7 207 322 214 C321.3 221 323.7 227.3 330 232 C336.3 236.7 349.7 240.3 360 242 C370.3 243.7 386 245.7 392 242 C398 238.3 395.3 229.3 396 220 C396.7 210.7 402 192.7 396 186Z" fill="#E8877A" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 238 C318.7 233.3 313.3 232 310 236 C306.7 240 301.5 253.3 300 262 C298.5 270.7 299.5 283 301 288 C302.5 293 306.2 296 309 292 C311.8 288 316.2 273 318 264 C319.8 255 321.3 242.7 320 238Z" fill="#D96C62" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M312 296 C310.5 288.3 298.2 288.3 294 294 C289.8 299.7 287 321 287 330 C287 339 291.3 346.3 294 348 C296.7 349.7 300 348.7 303 340 C306 331.3 313.5 303.7 312 296Z" fill="#F09A8A" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M398 246 C394 230.7 378.3 240.7 374 248 C369.7 255.3 371.7 275.3 372 290 C372.3 304.7 371.7 327.7 376 336 C380.3 344.3 394.3 355 398 340 C401.7 325 402 261.3 398 246Z" fill="#E8877A" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M371 248 C366.8 239.7 350.8 243.3 346 250 C341.2 256.7 342.3 276.7 342 288 C341.7 299.3 341 311 344 318 C347 325 355.5 333 360 330 C364.5 327 369.2 313.7 371 300 C372.8 286.3 375.2 256.3 371 248Z" fill="#E8A080" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M396 352 C393.3 345.3 380 347 378 354 C376 361 381.3 387.3 384 394 C386.7 400.7 392 401 394 394 C396 387 398.7 358.7 396 352Z" fill="#F09A8A" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M370 352 C367 344.5 359 342 356 350 C353 358 351.7 387 352 400 C352.3 413 355.3 423.3 358 428 C360.7 432.7 365.3 433.5 368 428 C370.7 422.5 373.7 407.7 374 395 C374.3 382.3 373 359.5 370 352Z" fill="#D96C62" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M354 346 C351.7 338.8 339.3 343 336 352 C332.7 361 332.7 386.7 334 400 C335.3 413.3 340.7 427.3 344 432 C347.3 436.7 353 434.2 354 428 C355 421.8 350 408.7 350 395 C350 381.3 356.3 353.2 354 346Z" fill="#E8877A" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M388 394 C385.7 390.7 377.3 392.3 374 398 C370.7 403.7 367 421.7 368 428 C369 434.3 376.7 437.7 380 436 C383.3 434.3 386.7 425 388 418 C389.3 411 390.3 397.3 388 394Z" fill="#F09A8A" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M366 452 C364 443.5 357.5 445.2 356 454 C354.5 462.8 355.8 494.3 357 505 C358.2 515.7 361.2 518 363 518 C364.8 518 367.5 516 368 505 C368.5 494 368 460.5 366 452Z" fill="#D96C62" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M386 452 C384.2 447.7 376.5 451 375 458 C373.5 465 375.2 489.7 377 494 C378.8 498.3 384.5 491 386 484 C387.5 477 387.8 456.3 386 452Z" fill="#F09A8A" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M398 268 L373 269" fill="none" stroke="#F3E0D0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M398 290 L373 291" fill="none" stroke="#F3E0D0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M398 312 L373 313" fill="none" stroke="#F3E0D0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M395 140 C394.2 143 390.2 151.7 390 158 C389.8 164.3 393.3 174.7 394 178" fill="none" stroke="#1f2937" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M395 140 C394.2 143 390.2 151.7 390 158 C389.8 164.3 393.3 174.7 394 178" fill="none" stroke="#F09A8A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M342 328 C345.3 335 356.3 356.3 362 370 C367.7 383.7 372.7 398.3 376 410 C379.3 421.7 381 435 382 440" fill="none" stroke="#1f2937" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M342 328 C345.3 335 356.3 356.3 362 370 C367.7 383.7 372.7 398.3 376 410 C379.3 421.7 381 435 382 440" fill="none" stroke="#F2B48A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M396 156 C391.7 152.3 377.3 154.7 370 160 C362.7 165.3 349.7 182 352 188 C354.3 194 376.7 197 384 196 C391.3 195 394 188.7 396 182 C398 175.3 400.3 159.7 396 156Z" fill="#F7C9B8" stroke="#1f2937" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
+<ellipse cx="370" cy="440" rx="6" ry="7" fill="#F3E0D0" stroke="#1f2937" stroke-width="1.2"/>
+<path d="M400 246 L400 340" fill="none" stroke="#F3E0D0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="560" y="520" font-size="14" font-weight="600" text-anchor="start" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Quadríceps = reto femoral + vastos</text>
+<text x="560" y="538" font-size="14" font-weight="600" text-anchor="start" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">(lateral, medial e intermédio)</text>
+<line x1="384" y1="134" x2="255" y2="130" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="384" cy="134" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="250" y="135.8" font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Masseter</text>
+<line x1="370" y1="175" x2="255" y2="175" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="370" cy="175" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="250" y="180.8" font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Platisma</text>
+<line x1="360" y1="214" x2="255" y2="215" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="360" cy="214" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="250" y="220.8" font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Peitoral maior</text>
+<line x1="386" y1="300" x2="255" y2="290" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="386" cy="300" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="250" y="295.8" font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Reto do abdome</text>
+<line x1="356" y1="290" x2="255" y2="330" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="356" cy="290" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="250" y="335.8" font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Oblíquo externo</text>
+<line x1="366" y1="380" x2="255" y2="380" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="366" cy="380" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="250" y="385.8" font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Sartório</text>
+<line x1="378" y1="418" x2="255" y2="425" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="378" cy="418" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="250" y="430.8" font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Vasto medial</text>
+<line x1="388" y1="375" x2="255" y2="470" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="388" cy="375" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="250" y="475.8" font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Adutores</text>
+<line x1="408" y1="160" x2="545" y2="145" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="408" cy="160" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="550" y="150.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Esternocleidomastóideo</text>
+<line x1="484" y1="206" x2="545" y2="195" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="484" cy="206" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="550" y="200.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Deltoide</text>
+<line x1="490" y1="262" x2="545" y2="255" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="490" cy="262" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="550" y="260.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Bíceps braquial</text>
+<line x1="443" y1="408" x2="545" y2="365" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="443" cy="408" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="550" y="370.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Reto femoral</text>
+<line x1="458" y1="400" x2="545" y2="405" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="458" cy="400" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="550" y="410.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Vasto lateral</text>
+<line x1="439" y1="485" x2="545" y2="480" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="439" cy="485" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="550" y="485.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Tibial anterior</text>
+</svg>

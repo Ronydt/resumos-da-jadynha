@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="system-ui, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+<defs><clipPath id="lrg"><path d="M570 132 L710 122 L730 172 Q650 252 580 232 Z"/></clipPath><clipPath id="cl150"><path d="M80 345h140v120h-140Z"/></clipPath><clipPath id="cl400"><path d="M330 345h140v120h-140Z"/></clipPath><clipPath id="cl650"><path d="M580 345h140v120h-140Z"/></clipPath></defs>
+<rect width="800" height="640" fill="#F8F6FE"/>
+<text x="400" y="54" font-size="24" font-weight="800" text-anchor="middle" fill="#1f2937">Classificação pela forma e pelas fibras</text>
+<rect x="35" y="104" width="230" height="210" rx="18" fill="#FFFFFF" stroke="#D8D2F0" stroke-width="1.4"/>
+<rect x="285" y="104" width="230" height="210" rx="18" fill="#FFFFFF" stroke="#D8D2F0" stroke-width="1.4"/>
+<rect x="535" y="104" width="230" height="210" rx="18" fill="#FFFFFF" stroke="#D8D2F0" stroke-width="1.4"/>
+<rect x="35" y="327" width="230" height="210" rx="18" fill="#FFFFFF" stroke="#D8D2F0" stroke-width="1.4"/>
+<rect x="285" y="327" width="230" height="210" rx="18" fill="#FFFFFF" stroke="#D8D2F0" stroke-width="1.4"/>
+<rect x="535" y="327" width="230" height="210" rx="18" fill="#FFFFFF" stroke="#D8D2F0" stroke-width="1.4"/>
+<path d="M144 120 C149.3 109.7 150.7 109.7 156 120 C161.3 130.3 175.7 161.3 176 182 C176.3 202.7 163.7 233.7 158 244 C152.3 254.3 147.7 254.3 142 244 C136.3 233.7 123.7 202.7 124 182 C124.3 161.3 138.7 130.3 144 120Z" fill="#E8877A" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150 116 L150 130" fill="none" stroke="#9a9480" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="117" y="257.8" width="66" height="24" rx="12" fill="#F9C6B8" stroke="#1f2937" stroke-width="1.6"/>
+<text x="150" y="277.2" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2937">Longo</text>
+<text x="150" y="302" font-size="15" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">bíceps braquial</text>
+<rect x="330" y="142" width="18" height="70" rx="6" fill="#F4E6C8" stroke="#1f2937" stroke-width="1.6"/>
+<rect x="380" y="142" width="18" height="70" rx="6" fill="#F4E6C8" stroke="#1f2937" stroke-width="1.6"/>
+<rect x="430" y="142" width="18" height="70" rx="6" fill="#F4E6C8" stroke="#1f2937" stroke-width="1.6"/>
+<path d="M350 156 C354 148 374 148 378 156 C382 164 378 196 374 204 C370 212 358 212 354 204 C350 196 346 164 350 156Z" fill="#E8877A" stroke="#1f2937" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M400 156 C404 148 424 148 428 156 C432 164 428 196 424 204 C420 212 408 212 404 204 C400 196 396 164 400 156Z" fill="#E8877A" stroke="#1f2937" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="367" y="257.8" width="66" height="24" rx="12" fill="#BDE5CF" stroke="#1f2937" stroke-width="1.6"/>
+<text x="400" y="277.2" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2937">Curto</text>
+<text x="400" y="302" font-size="15" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">interósseos (mão)</text>
+<path d="M570 132 L710 122 L730 172 Q650 252 580 232 Z" fill="#E8877A" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<g clip-path="url(#lrg)">
+<path d="M570 122 L600 252" fill="none" stroke="#C95F55" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M592 122 L614 252" fill="none" stroke="#C95F55" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M614 122 L628 252" fill="none" stroke="#C95F55" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M636 122 L642 252" fill="none" stroke="#C95F55" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M658 122 L656 252" fill="none" stroke="#C95F55" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M680 122 L670 252" fill="none" stroke="#C95F55" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M702 122 L684 252" fill="none" stroke="#C95F55" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M724 122 L698 252" fill="none" stroke="#C95F55" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M746 122 L712 252" fill="none" stroke="#C95F55" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<rect x="583.4" y="257.8" width="133.2" height="24" rx="12" fill="#DCD6F7" stroke="#1f2937" stroke-width="1.6"/>
+<text x="650" y="277.2" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2937">Largo (plano)</text>
+<text x="650" y="302" font-size="15" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">latíssimo do dorso</text>
+<rect x="80" y="345" width="140" height="120" rx="14" fill="#F09A8A" stroke="#1f2937" stroke-width="2"/>
+<g clip-path="url(#cl150)">
+<path d="M-18 335 L-18 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-6 335 L-6 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M6 335 L6 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M18 335 L18 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M30 335 L30 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M42 335 L42 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M54 335 L54 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M66 335 L66 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M78 335 L78 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M90 335 L90 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M102 335 L102 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M114 335 L114 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M126 335 L126 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M138 335 L138 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150 335 L150 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M162 335 L162 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M174 335 L174 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M186 335 L186 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M198 335 L198 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M210 335 L210 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M222 335 L222 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M234 335 L234 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M246 335 L246 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M258 335 L258 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M270 335 L270 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M282 335 L282 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M294 335 L294 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M306 335 L306 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M318 335 L318 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<rect x="80" y="345" width="140" height="120" rx="14" fill="none" stroke="#1f2937" stroke-width="2"/>
+<rect x="87.6" y="480.8" width="124.8" height="24" rx="12" fill="#F9C6B8" stroke="#1f2937" stroke-width="1.6"/>
+<text x="150" y="500.2" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2937">Fibras retas</text>
+<text x="150" y="525" font-size="15" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">reto do abdome</text>
+<rect x="330" y="345" width="140" height="120" rx="14" fill="#F09A8A" stroke="#1f2937" stroke-width="2"/>
+<g clip-path="url(#cl400)">
+<path d="M320 251 L480 251" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 262 L480 262" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 273 L480 273" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 284 L480 284" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 295 L480 295" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 306 L480 306" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 317 L480 317" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 328 L480 328" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 339 L480 339" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 350 L480 350" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 361 L480 361" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 372 L480 372" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 383 L480 383" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 394 L480 394" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 405 L480 405" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 416 L480 416" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 427 L480 427" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 438 L480 438" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 449 L480 449" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 460 L480 460" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 471 L480 471" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 482 L480 482" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 493 L480 493" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 504 L480 504" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 515 L480 515" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 526 L480 526" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 537 L480 537" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 548 L480 548" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 559 L480 559" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<rect x="330" y="345" width="140" height="120" rx="14" fill="none" stroke="#1f2937" stroke-width="2"/>
+<rect x="312.4" y="480.8" width="175.2" height="24" rx="12" fill="#BDE5CF" stroke="#1f2937" stroke-width="1.6"/>
+<text x="400" y="500.2" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2937">Fibras transversas</text>
+<text x="400" y="525" font-size="15" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">transverso do abdome</text>
+<rect x="580" y="345" width="140" height="120" rx="14" fill="#F09A8A" stroke="#1f2937" stroke-width="2"/>
+<g clip-path="url(#cl650)">
+<path d="M346 335 L466 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M362 335 L482 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M378 335 L498 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M394 335 L514 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M410 335 L530 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M426 335 L546 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M442 335 L562 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M458 335 L578 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M474 335 L594 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M490 335 L610 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M506 335 L626 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M522 335 L642 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M538 335 L658 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M554 335 L674 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M570 335 L690 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M586 335 L706 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M602 335 L722 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M618 335 L738 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M634 335 L754 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M650 335 L770 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M666 335 L786 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M682 335 L802 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M698 335 L818 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M714 335 L834 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M730 335 L850 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M746 335 L866 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M762 335 L882 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M778 335 L898 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M794 335 L914 475" fill="none" stroke="#C95F55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<rect x="580" y="345" width="140" height="120" rx="14" fill="none" stroke="#1f2937" stroke-width="2"/>
+<rect x="575" y="480.8" width="150" height="24" rx="12" fill="#CFE6FA" stroke="#1f2937" stroke-width="1.6"/>
+<text x="650" y="500.2" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2937">Fibras oblíquas</text>
+<text x="650" y="525" font-size="15" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">oblíquos do abdome</text>
+</svg>

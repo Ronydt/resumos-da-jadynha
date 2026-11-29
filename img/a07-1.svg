@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="system-ui, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+<rect width="800" height="640" fill="#F8F6FE"/>
+<text x="400" y="54" font-size="24" font-weight="800" text-anchor="middle" fill="#1f2937">Três grupos de articulações</text>
+<rect x="27" y="100" width="236" height="445" rx="18" fill="#FFFFFF" stroke="#D8D2F0" stroke-width="1.4"/>
+<rect x="92.7" y="112.9" width="104.6" height="28.8" rx="14.4" fill="#E9DDF7" stroke="#1f2937" stroke-width="1.6"/>
+<text x="145" y="136.3" font-size="18" font-weight="700" text-anchor="middle" fill="#1f2937">Fibrosas</text>
+<text x="145" y="470" font-size="16" font-weight="700" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">sinartroses: imóveis</text>
+<text x="145" y="500" font-size="15" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">ex.: suturas do crânio</text>
+<rect x="282" y="100" width="236" height="445" rx="18" fill="#FFFFFF" stroke="#D8D2F0" stroke-width="1.4"/>
+<rect x="322.5" y="112.9" width="155" height="28.8" rx="14.4" fill="#CFE8D8" stroke="#1f2937" stroke-width="1.6"/>
+<text x="400" y="136.3" font-size="18" font-weight="700" text-anchor="middle" fill="#1f2937">Cartilagíneas</text>
+<text x="400" y="470" font-size="16" font-weight="700" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">anfiartroses: pouco móveis</text>
+<text x="400" y="500" font-size="15" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">ex.: sínfise púbica, discos</text>
+<rect x="537" y="100" width="236" height="445" rx="18" fill="#FFFFFF" stroke="#D8D2F0" stroke-width="1.4"/>
+<rect x="597.6" y="112.9" width="114.7" height="28.8" rx="14.4" fill="#D9F0FB" stroke="#1f2937" stroke-width="1.6"/>
+<text x="655" y="136.3" font-size="18" font-weight="700" text-anchor="middle" fill="#1f2937">Sinoviais</text>
+<text x="655" y="470" font-size="16" font-weight="700" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">diartroses: muito móveis</text>
+<text x="655" y="500" font-size="15" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">ex.: joelho, ombro</text>
+<path d="M45 190 L135 190 L128 205 L142 220 L128 235 L142 250 L128 265 L142 280 L128 295 L142 310 L128 325 L135 340 L45 340Z" fill="#F4E6C8" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M245 190 L155 190 L148 205 L162 220 L148 235 L162 250 L148 265 L162 280 L148 295 L162 310 L148 325 L155 340 L245 340Z" fill="#F4E6C8" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M135 190 L128 205 L142 220 L128 235 L142 250 L128 265 L142 280 L128 295 L142 310 L128 325 L135 340 L155 340 L148 325 L162 310 L148 295 L162 280 L148 265 L162 250 L148 235 L162 220 L148 205 L155 190Z" fill="#E9DDF7" stroke="#1f2937" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="90" y="300" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280">osso</text>
+<text x="200" y="300" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280">osso</text>
+<rect x="330" y="180" width="140" height="62" rx="12" fill="#F4E6C8" stroke="#1f2937" stroke-width="2.2"/>
+<rect x="330" y="292" width="140" height="62" rx="12" fill="#F4E6C8" stroke="#1f2937" stroke-width="2.2"/>
+<path d="M330 246 Q400 236 470 246 L470 288 Q400 298 330 288Z" fill="#CFE8D8" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="400" cy="267" rx="26" ry="12" fill="#9ED3B4" stroke="#1f2937" stroke-width="1.4"/>
+<text x="400" y="216" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280">vértebra</text>
+<text x="400" y="328" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280">vértebra</text>
+<path d="M600 170 L600 245 Q600 292 655 292 Q710 292 710 245 L710 170Z" fill="#F4E6C8" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M600 400 L600 330 Q655 316 710 330 L710 400Z" fill="#F4E6C8" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M603 255 Q612 290 655 290 Q698 290 707 255 Q706 286 690 294 Q655 304 620 294 Q604 286 603 255Z" fill="#BFE3F2" stroke="#1f2937" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M602 332 Q655 318 708 332 L708 342 Q655 328 602 342Z" fill="#BFE3F2" stroke="#1f2937" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M592 236 Q578 300 592 352 L718 352 Q732 300 718 236" fill="none" stroke="#9C8BDB" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M598 248 Q590 300 600 344" fill="none" stroke="#F7B6C8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M712 248 Q720 300 710 344" fill="none" stroke="#F7B6C8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M604 300 Q655 312 706 300 L706 318 Q655 326 604 320Z" fill="#D9F0FB" stroke="#1f2937" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="145" y1="260" x2="190" y2="400" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="145" cy="260" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="190" y="396.8">Tecido fibroso</tspan><tspan x="190" y="414.7">(sutura)</tspan></text>
+<line x1="350" y1="268" x2="345" y2="400" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="350" cy="268" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="345" y="396.8">Disco</tspan><tspan x="345" y="414.7">(fibrocartilagem)</tspan></text>
+<line x1="580" y1="300" x2="600" y2="410" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="580" cy="300" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="600" y="415.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Cápsula</text>
+<line x1="655" y1="312" x2="690" y2="440" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="655" cy="312" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="690" y="445.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Cavidade sinovial</text>
+</svg>

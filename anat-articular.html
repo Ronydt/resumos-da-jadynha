@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sistema articular · divando com Jadynha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tw.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen overflow-x-hidden bg-neutral-100 font-sans text-neutral-900 antialiased" data-page="anat-articular">
+  <div class="mx-auto max-w-6xl bg-white sm:my-8 sm:rounded-2xl sm:border sm:border-neutral-200">
+
+    <!-- Top bar -->
+    <header class="anim-fade flex items-center justify-between gap-3 border-b border-neutral-200 px-5 py-4 sm:px-8">
+      <div class="flex min-w-0 items-center gap-3">
+        <a href="index.html#anatomia" aria-label="Voltar para o início" class="-ml-2 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-neutral-700 transition hover:bg-neutral-100 active:bg-neutral-200">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5"><path d="M15 18l-6-6 6-6"/></svg>
+        </a>
+        <a href="index.html" class="truncate text-xl font-bold tracking-tight">divando com Jadynha</a>
+      </div>
+      <span class="hidden shrink-0 rounded-full bg-rose-50 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-rose-600 sm:inline-block">Anatomia · prova prática</span>
+    </header>
+
+    <main class="px-5 pb-16 pt-6 sm:px-8">
+      <!-- Breadcrumb -->
+      <nav class="anim-up mb-4 text-xs text-neutral-500" style="--d:60ms" aria-label="breadcrumb">
+        <a href="index.html" class="hover:text-neutral-900">Início</a>
+        <span class="mx-1.5 text-neutral-300">/</span>
+        <a href="index.html#anatomia" class="hover:text-neutral-900">Anatomia</a>
+        <span class="mx-1.5 text-neutral-300">/</span>
+        <span class="text-neutral-400">Articular</span>
+      </nav>
+
+      <!-- Sistemas (chips) -->
+      <nav class="anim-up no-scrollbar -mx-5 mb-8 overflow-x-auto px-5 sm:-mx-8 sm:px-8" style="--d:100ms" aria-label="Sistemas">
+        <div class="flex w-max gap-2 pb-1">
+          <a href="anat-esqueletico.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>🦴</span>Esquelético</a>
+          <a href="anat-articular.html" class="border-neutral-900 bg-neutral-900 text-white flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition" aria-current="page"><span>🦵</span>Articular</a>
+          <a href="anat-muscular.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>💪</span>Muscular</a>
+          <a href="anat-nervoso.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>🧠</span>Nervoso</a>
+          <a href="anat-cardiovascular.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>🫀</span>Cardiovascular</a>
+          <a href="anat-respiratorio.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>🫁</span>Respiratório</a>
+          <a href="anat-digestorio.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>🍽️</span>Digestório</a>
+          <a href="anat-urinario.html" class="border-neutral-200 bg-white text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-medium transition"><span>💧</span>Urinário</a>
+        </div>
+      </nav>
+
+      <!-- Mobile: vídeo → resumo → questões · Desktop: vídeo | questões, resumo embaixo -->
+      <div class="flex flex-col gap-10 lg:grid lg:grid-cols-5">
+
+        <!-- ================= ESQUERDA: vídeo ================= -->
+        <section class="anim-up order-1 min-w-0 lg:order-none lg:col-span-3" style="--d:140ms">
+          <div class="rounded-2xl bg-neutral-100 p-4 sm:p-6">
+            <div class="mx-auto flex aspect-[9/16] w-full max-w-[45vh] items-center justify-center overflow-hidden rounded-2xl bg-neutral-200">
+              <span class="text-sm font-medium text-neutral-500">Vídeo em produção</span>
+            </div>
+          </div>
+
+          <!-- Capítulos (barra estilo YouTube) -->
+          <div class="mt-5">
+            <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-neutral-400">Capítulos</div>
+            <div class="flex h-1.5 gap-1" id="chapter-bar">
+              <!-- CHAPTER_SEG:START -->
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Tipos de articulação" aria-label="Ir para Tipos de articulação"></button>
+              <!-- CHAPTER_SEG:END -->
+              <!-- CHAPTER_SEG:START -->
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Articulação sinovial: partes e tipos" aria-label="Ir para Articulação sinovial: partes e tipos"></button>
+              <!-- CHAPTER_SEG:END -->
+            </div>
+
+            <ul class="mt-3 divide-y divide-neutral-100 text-sm" id="chapter-list">
+              <!-- CHAPTER:START -->
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
+                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="chapter-title text-neutral-700">Tipos de articulação</span>
+              </button></li>
+              <!-- CHAPTER:END -->
+              <!-- CHAPTER:START -->
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
+                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="chapter-title text-neutral-700">Articulação sinovial: partes e tipos</span>
+              </button></li>
+              <!-- CHAPTER:END -->
+            </ul>
+          </div>
+
+          <div class="reveal mt-8 border-t border-neutral-200 pt-8">
+            <p class="text-xs text-neutral-400">Anatomia · Prova prática · 2 tópicos · vídeo em breve</p>
+            <h1 class="mt-1 text-3xl font-normal leading-tight tracking-tight sm:text-4xl">Sistema articular</h1>
+            <p class="mt-4 max-w-prose text-sm leading-relaxed text-neutral-600">Como os ossos se unem: articulações fibrosas, cartilagíneas e sinoviais. Saiba apontar cada tipo e as partes de uma sinovial, como o joelho.</p>
+          </div>
+        </section>
+
+        <!-- ================= DIREITA: questões ================= -->
+        <aside class="anim-up order-3 min-w-0 lg:order-none lg:col-span-2" style="--d:240ms">
+          <div id="painel-questoes" class="lg:sticky lg:top-6 lg:max-h-[calc(100vh-3rem)] lg:overflow-y-auto lg:pr-1 lg:pb-2">
+            <div class="mb-4 flex items-baseline justify-between">
+              <h2 class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questões</h2>
+              <span class="text-[11px] text-neutral-400">9 questões</span>
+            </div>
+
+            <div class="space-y-8">
+              <!-- QGROUP:START -->
+              <div class="space-y-4">
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-500">Tópico 01 · <span class="normal-case tracking-normal">Tipos de articulação</span></div>
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q1">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 1</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">A articulação entre o dente e o alvéolo é uma…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Sutura</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Sindesmose</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Sínfise</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Gonfose</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> gonfose é a fibrosa do dente cravado no osso.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q2">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 2</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Os discos intervertebrais formam articulações do tipo…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Cartilagínea (sínfise)</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Fibrosa (sutura)</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Sinovial (plana)</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Cartilagínea (sincondrose)</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> sínfise: fibrocartilagem entre os corpos vertebrais, como na sínfise púbica.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q3">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 3</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">A placa epifisária de crescimento é exemplo de…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Sindesmose</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Sincondrose</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Gonfose</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Diartrose</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> sincondrose: cartilagem hialina temporária que permite o crescimento.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q4">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 4</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Articulações sinoviais também são chamadas…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Sinartroses</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Anfiartroses</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Diartroses</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Suturas</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> diartroses = muito móveis; sinartroses = imóveis; anfiartroses = pouco móveis.</p>
+                </div>
+                <!-- QUESTION:END -->
+              </div>
+              <!-- QGROUP:END -->
+              <!-- QGROUP:START -->
+              <div class="space-y-4">
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-500">Tópico 02 · <span class="normal-case tracking-normal">Articulação sinovial: partes e tipos</span></div>
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q5">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 5</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">A membrana que produz o líquido sinovial é a…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Membrana sinovial</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Cápsula fibrosa</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Cartilagem articular</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Periósteo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> a membrana sinovial forra a cápsula por dentro e secreta o líquido.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q6">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 6</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">A articulação entre atlas e áxis (dizer 'não') é do tipo…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Gínglimo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Trocóidea (pivô)</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Selar</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Plana</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> trocóidea: rotação em um eixo, como uma maçaneta.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q7">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 7</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Ombro e quadril são articulações…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Planas</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Elipsóideas</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Esferoides</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Gínglimos</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> cabeça arredondada encaixada numa cavidade: multiaxial.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q8">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 8</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">A base do polegar é exemplo de articulação…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Plana</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Sutura</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Trocóidea</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Selar</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> as superfícies se encaixam como um cavaleiro na sela: biaxial.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q9">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 9</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">As estruturas em C de fibrocartilagem dentro do joelho são os…</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Meniscos</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Ligamentos cruzados</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Bursas</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Côndilos</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> os meniscos medial e lateral distribuem a carga entre fêmur e tíbia.</p>
+                </div>
+                <!-- QUESTION:END -->
+              </div>
+              <!-- QGROUP:END -->
+            </div>
+          </div>
+        </aside>
+
+        <!-- ================= RESUMO (largura total) ================= -->
+        <section class="reveal order-2 min-w-0 border-t border-neutral-200 pt-10 lg:order-none lg:col-span-5 lg:mt-4">
+          <div class="mb-1 text-[11px] font-medium uppercase tracking-wider text-neutral-400">Resumo</div>
+          <h2 class="mb-6 text-2xl font-normal tracking-tight">Resumo do sistema</h2>
+
+          <div class="space-y-2 rounded-2xl bg-neutral-100 p-2 sm:p-3">
+            <!-- TOPIC:START -->
+          <article id="a07" class="reveal scroll-mt-4 rounded-xl bg-white">
+            <header class="px-4 py-4 sm:px-5">
+              <div>
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Tópico 01</div>
+                <h3 class="mt-0.5 text-base font-medium">Tipos de articulação</h3>
+              </div>
+            </header>
+            <div class="space-y-6 border-t border-neutral-100 px-4 pb-6 pt-5 sm:px-5">
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a07-1.svg" alt="Três grupos" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Três grupos.</strong> As articulações se dividem pelo tecido que une os ossos e pela mobilidade: <strong class="font-semibold text-neutral-900">fibrosas</strong> = <strong class="font-semibold text-neutral-900">sinartroses</strong> (tecido fibroso, <strong class="font-semibold text-neutral-900">imóveis</strong>), <strong class="font-semibold text-neutral-900">cartilagíneas</strong> = <strong class="font-semibold text-neutral-900">anfiartroses</strong> (cartilagem, <strong class="font-semibold text-neutral-900">pouco móveis</strong>) e <strong class="font-semibold text-neutral-900">sinoviais</strong> = <strong class="font-semibold text-neutral-900">diartroses</strong> (com cavidade e líquido sinovial, <strong class="font-semibold text-neutral-900">muito móveis</strong>). Exemplos: sutura do crânio (fibrosa), sínfise púbica (cartilagínea), joelho (sinovial).</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a07-2.svg" alt="Fibrosas" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Fibrosas.</strong> Tipos de fibrosas: <strong class="font-semibold text-neutral-900">suturas</strong> (só no crânio: <strong class="font-semibold text-neutral-900">coronal</strong>, <strong class="font-semibold text-neutral-900">sagital</strong>, <strong class="font-semibold text-neutral-900">lambdoide</strong>, <strong class="font-semibold text-neutral-900">escamosa</strong>), <strong class="font-semibold text-neutral-900">sindesmose</strong> (lâmina fibrosa mais longa, como a <strong class="font-semibold text-neutral-900">tibiofibular distal</strong>) e <strong class="font-semibold text-neutral-900">gonfose</strong> (o <strong class="font-semibold text-neutral-900">dente</strong> cravado no alvéolo da maxila e da mandíbula). No bebê, as suturas ainda não fecharam e deixam as <strong class="font-semibold text-neutral-900">fontanelas</strong> ('moleiras'): a <strong class="font-semibold text-neutral-900">anterior</strong> (maior, em losango) e a <strong class="font-semibold text-neutral-900">posterior</strong>.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a07-3.svg" alt="Cartilagíneas" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Cartilagíneas.</strong> Tipos de cartilagíneas: <strong class="font-semibold text-neutral-900">sincondrose</strong> (cartilagem <strong class="font-semibold text-neutral-900">hialina</strong> temporária, como a <strong class="font-semibold text-neutral-900">placa epifisária</strong> de crescimento dos ossos longos) e <strong class="font-semibold text-neutral-900">sínfise</strong> (<strong class="font-semibold text-neutral-900">fibrocartilagem</strong> resistente no meio: <strong class="font-semibold text-neutral-900">sínfise púbica</strong> e <strong class="font-semibold text-neutral-900">discos intervertebrais</strong>). Na peça, a sínfise aparece como um 'disco' entre dois ossos na linha média.</p>
+              </div>
+              <!-- BLOCK:END -->
+
+              <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4">
+                <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-amber-700">Macetes</div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="font-semibold">Sin</strong>artrose = <strong class="font-semibold">sem</strong> movimento; <strong class="font-semibold">Anfi</strong>artrose = <strong class="font-semibold">ambos</strong> (um pouco); <strong class="font-semibold">Di</strong>artrose = movimento <strong class="font-semibold">di</strong>reto, amplo.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="font-semibold">F-C-S</strong> em ordem de mobilidade crescente: <strong class="font-semibold">F</strong>ibrosa, <strong class="font-semibold">C</strong>artilagínea, <strong class="font-semibold">S</strong>inovial.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Gonfose = <strong class="font-semibold">gomo</strong> do dente no alvéolo. Sindesmose = <strong class="font-semibold">desmo</strong> = ligamento.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Sutura <strong class="font-semibold">coronal</strong> passa onde fica a <strong class="font-semibold">coroa</strong> (de orelha a orelha); <strong class="font-semibold">sagital</strong> corta como uma <strong class="font-semibold">seta</strong> (frente para trás); <strong class="font-semibold">lambdoide</strong> tem forma de <strong class="font-semibold">λ</strong> (atrás).</span></li>
+                  <!-- TIP:END -->
+                </ul>
+              </div>
+
+              <div class="rounded-xl border border-teal-200 bg-teal-50/70 p-4">
+                <div class="mb-2 flex items-center gap-1.5 text-[11px] font-medium uppercase tracking-wider text-teal-700">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+                  Como estudar em casa
+                </div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Mexa um dente com a língua: ele quase não se move (gonfose). Tente mexer a sínfise púbica: impossível sentir movimento (cartilagínea). Agora dobre o joelho: sinovial.</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Desenhe as suturas numa bola ou num ovo cozido com caneta (coronal, sagital e lambdoide) e marque onde ficam as fontanelas.</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Num pé de galinha ou osso de frango jovem, procure a faixa de cartilagem entre a epífise e a diáfise: é a placa de crescimento (sincondrose).</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Faça uma tabela de 3 colunas (fibrosa, cartilagínea, sinovial) num papel e cole na parede; leia em voz alta 3 vezes.</span></li>
+                </ul>
+              </div>
+
+
+              <div class="idq rounded-xl border border-neutral-200 p-4" data-idq>
+                <div class="mb-4 flex flex-wrap items-start justify-between gap-3">
+                  <div class="min-w-0">
+                    <div class="text-[11px] font-medium uppercase tracking-wider text-violet-600">Teste de identificação</div>
+                    <div class="mt-0.5 text-sm font-medium text-neutral-900">Identifique: suturas e fontanelas</div>
+                    <p class="mt-1 text-xs text-neutral-500">Diga o nome de cada número em voz alta e toque para conferir.</p>
+                  </div>
+                  <button type="button" class="idq-all shrink-0 rounded-full border border-neutral-300 px-3 py-1.5 text-xs font-medium text-neutral-700 transition hover:border-neutral-900 hover:text-neutral-900">Revelar todos</button>
+                </div>
+                <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                  <button type="button" class="lb-open skel block w-full shrink-0 overflow-hidden rounded-xl border border-neutral-200 bg-white sm:w-[300px] lg:w-[380px]" data-full="img/a07-q.svg" data-cap="Identifique: suturas e fontanelas" aria-label="Ampliar figura do teste">
+                    <img src="img/a07-q.svg" alt="Figura numerada: Identifique: suturas e fontanelas" loading="lazy" decoding="async" class="h-auto w-full bg-white" onerror="this.parentNode.classList.remove('skel');this.parentNode.classList.add('img-fallback','aspect-video');this.style.display='none'">
+                  </button>
+                  <ol class="grid min-w-0 flex-1 grid-cols-1 gap-1.5 min-[460px]:grid-cols-2 sm:grid-cols-1 lg:grid-cols-2">
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">1</span><span class="idq-name min-w-0">Sutura metópica</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">2</span><span class="idq-name min-w-0">Fontanela anterior</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">3</span><span class="idq-name min-w-0">Sutura coronal</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">4</span><span class="idq-name min-w-0">Sutura sagital</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">5</span><span class="idq-name min-w-0">Sutura lambdóidea</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">6</span><span class="idq-name min-w-0">Fontanela posterior</span></button></li>
+                  </ol>
+                </div>
+                <div class="mt-3 text-right text-[11px] text-neutral-400"><span class="idq-count">0</span>/6 revelados</div>
+              </div>
+            </div>
+          </article>
+          <!-- TOPIC:END -->
+          <!-- TOPIC:START -->
+          <article id="a08" class="reveal scroll-mt-4 rounded-xl bg-white">
+            <header class="px-4 py-4 sm:px-5">
+              <div>
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Tópico 02</div>
+                <h3 class="mt-0.5 text-base font-medium">Articulação sinovial: partes e tipos</h3>
+              </div>
+            </header>
+            <div class="space-y-6 border-t border-neutral-100 px-4 pb-6 pt-5 sm:px-5">
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a08-1.svg" alt="Anatomia da sinovial" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Anatomia da sinovial.</strong> Toda <strong class="font-semibold text-neutral-900">sinovial</strong> tem: <strong class="font-semibold text-neutral-900">cartilagem articular</strong> (reveste as pontas dos ossos e evita atrito), <strong class="font-semibold text-neutral-900">cápsula articular</strong> (manga fibrosa que envolve a articulação), <strong class="font-semibold text-neutral-900">membrana sinovial</strong> (forra a cápsula por dentro e produz o líquido), <strong class="font-semibold text-neutral-900">cavidade articular</strong> com <strong class="font-semibold text-neutral-900">líquido sinovial</strong> (lubrifica, viscoso como clara de ovo) e <strong class="font-semibold text-neutral-900">ligamentos</strong> (cordões que ligam osso a osso). No <strong class="font-semibold text-neutral-900">joelho</strong> há ainda os <strong class="font-semibold text-neutral-900">meniscos</strong> (medial em C e lateral quase em O), os <strong class="font-semibold text-neutral-900">ligamentos cruzados anterior e posterior</strong> e <strong class="font-semibold text-neutral-900">bursas</strong>.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a08-2.svg" alt="Seis tipos de sinovial" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Seis tipos de sinovial.</strong> São 6 tipos de sinovial: <strong class="font-semibold text-neutral-900">gínglimo/dobradiça</strong> (<strong class="font-semibold text-neutral-900">cotovelo</strong>, joelho, interfalângicas), <strong class="font-semibold text-neutral-900">trocóidea/pivô</strong> (<strong class="font-semibold text-neutral-900">atlas-áxis</strong>, rádio-ulnar proximal), <strong class="font-semibold text-neutral-900">elipsóidea/condilar</strong> (<strong class="font-semibold text-neutral-900">punho</strong>), <strong class="font-semibold text-neutral-900">selar/em sela</strong> (<strong class="font-semibold text-neutral-900">base do polegar</strong>, carpometacarpal), <strong class="font-semibold text-neutral-900">esferoide/bola e soquete</strong> (<strong class="font-semibold text-neutral-900">ombro</strong> e <strong class="font-semibold text-neutral-900">quadril</strong>) e <strong class="font-semibold text-neutral-900">plana</strong> (<strong class="font-semibold text-neutral-900">entre os ossos do carpo</strong>). Na peça, olhe o formato das superfícies: bola em cavidade = esferoide; carretel = gínglimo.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/a08-3.svg" alt="Eixos de movimento" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Eixos de movimento.</strong> Pelos eixos: <strong class="font-semibold text-neutral-900">uniaxial</strong> (1 eixo: gínglimo e trocóidea), <strong class="font-semibold text-neutral-900">biaxial</strong> (2 eixos: elipsóidea e selar) e <strong class="font-semibold text-neutral-900">multiaxial</strong> (3 eixos: esferoide). Movimentos: <strong class="font-semibold text-neutral-900">flexão/extensão</strong> (dobrar e esticar), <strong class="font-semibold text-neutral-900">abdução/adução</strong> (afastar e aproximar da linha média), <strong class="font-semibold text-neutral-900">rotação</strong> e <strong class="font-semibold text-neutral-900">circundução</strong> (desenhar um círculo, só nas biaxiais e multiaxiais).</p>
+              </div>
+              <!-- BLOCK:END -->
+
+              <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4">
+                <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-amber-700">Macetes</div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>O <strong class="font-semibold">líquido</strong> sinovial lubrifica; a <strong class="font-semibold">membrana</strong> sinovial é a fábrica que o produz; a <strong class="font-semibold">cápsula</strong> é a embalagem por fora.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Gínglimo = <strong class="font-semibold">porta</strong> (abre e fecha); trocóidea = <strong class="font-semibold">maçaneta</strong> (gira); esferoide = <strong class="font-semibold">joystick</strong> (para todo lado); selar = <strong class="font-semibold">cavaleiro na sela</strong>.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="font-semibold">Abdução</strong> = <strong class="font-semibold">abduzir</strong> (levar embora, afastar); <strong class="font-semibold">adução</strong> = <strong class="font-semibold">aduzir</strong> (trazer para perto).</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Ombro é a articulação mais móvel e a que mais luxa: cabeça grande em cavidade glenoidal rasa.</span></li>
+                  <!-- TIP:END -->
+                </ul>
+              </div>
+
+              <div class="rounded-xl border border-teal-200 bg-teal-50/70 p-4">
+                <div class="mb-2 flex items-center gap-1.5 text-[11px] font-medium uppercase tracking-wider text-teal-700">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+                  Como estudar em casa
+                </div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Na coxa de frango crua, abra a articulação do 'joelho': veja a cartilagem brilhante, a cápsula, o líquido viscoso e os ligamentos (cordões brancos que não esticam).</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Faça cada movimento em você e diga o tipo: dobrar cotovelo (gínglimo), virar a cabeça dizendo 'não' (trocóidea), girar o braço em círculo (esferoide), mexer o polegar em todas as direções (selar).</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Use uma porta, uma maçaneta, uma bola dentro de um copo e um mouse deslizando na mesa como modelos de gínglimo, pivô, esferoide e plana.</span></li>
+                  <li class="flex gap-2"><span class="text-teal-500">→</span><span>Encha uma luva de látex com um pouco de água e aperte entre as mãos: o líquido amortece e lubrifica, como o líquido sinovial dentro da cápsula.</span></li>
+                </ul>
+              </div>
+
+
+              <div class="idq rounded-xl border border-neutral-200 p-4" data-idq>
+                <div class="mb-4 flex flex-wrap items-start justify-between gap-3">
+                  <div class="min-w-0">
+                    <div class="text-[11px] font-medium uppercase tracking-wider text-violet-600">Teste de identificação</div>
+                    <div class="mt-0.5 text-sm font-medium text-neutral-900">Identifique: partes da articulação sinovial</div>
+                    <p class="mt-1 text-xs text-neutral-500">Diga o nome de cada número em voz alta e toque para conferir.</p>
+                  </div>
+                  <button type="button" class="idq-all shrink-0 rounded-full border border-neutral-300 px-3 py-1.5 text-xs font-medium text-neutral-700 transition hover:border-neutral-900 hover:text-neutral-900">Revelar todos</button>
+                </div>
+                <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                  <button type="button" class="lb-open skel block w-full shrink-0 overflow-hidden rounded-xl border border-neutral-200 bg-white sm:w-[300px] lg:w-[380px]" data-full="img/a08-q.svg" data-cap="Identifique: partes da articulação sinovial" aria-label="Ampliar figura do teste">
+                    <img src="img/a08-q.svg" alt="Figura numerada: Identifique: partes da articulação sinovial" loading="lazy" decoding="async" class="h-auto w-full bg-white" onerror="this.parentNode.classList.remove('skel');this.parentNode.classList.add('img-fallback','aspect-video');this.style.display='none'">
+                  </button>
+                  <ol class="grid min-w-0 flex-1 grid-cols-1 gap-1.5 min-[460px]:grid-cols-2 sm:grid-cols-1 lg:grid-cols-2">
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">1</span><span class="idq-name min-w-0">Fêmur</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">2</span><span class="idq-name min-w-0">Cápsula articular (fibrosa)</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">3</span><span class="idq-name min-w-0">Membrana sinovial</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">4</span><span class="idq-name min-w-0">Cartilagem articular</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">5</span><span class="idq-name min-w-0">Menisco</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">6</span><span class="idq-name min-w-0">Ligamento colateral</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">7</span><span class="idq-name min-w-0">Cavidade sinovial (líquido sinovial)</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">8</span><span class="idq-name min-w-0">Ligamentos cruzados</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">9</span><span class="idq-name min-w-0">Tíbia</span></button></li>
+                  </ol>
+                </div>
+                <div class="mt-3 text-right text-[11px] text-neutral-400"><span class="idq-count">0</span>/9 revelados</div>
+              </div>
+            </div>
+          </article>
+          <!-- TOPIC:END -->
+          </div>
+        </section>
+      </div>
+
+      <!-- Anterior / próximo sistema -->
+      <nav class="mt-12 flex gap-3 border-t border-neutral-200 pt-8" aria-label="Outros sistemas">
+          <a href="anat-esqueletico.html" class="group flex min-w-0 flex-1 flex-col rounded-2xl border border-neutral-200 p-4 transition hover:border-neutral-400 items-start text-left">
+            <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">← Anterior</span>
+            <span class="mt-1 truncate text-sm font-semibold text-neutral-900">🦴 Sistema esquelético</span>
+          </a>
+          <a href="anat-muscular.html" class="group flex min-w-0 flex-1 flex-col rounded-2xl border border-neutral-200 p-4 transition hover:border-neutral-400 items-end text-right">
+            <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Próximo →</span>
+            <span class="mt-1 truncate text-sm font-semibold text-neutral-900">💪 Sistema muscular</span>
+          </a>
+      </nav>
+      <div class="mt-6 text-center">
+        <a href="index.html#anatomia" class="text-xs font-medium text-neutral-500 hover:text-neutral-900">← Voltar para o início</a>
+      </div>
+    </main>
+  </div>
+
+  <!-- Lightbox (fotos reais e figuras do teste) -->
+  <div id="lb" class="lb" hidden role="dialog" aria-modal="true" aria-label="Imagem ampliada">
+    <div class="lb-top">
+      <span class="lb-hint">toque na imagem para dar zoom</span>
+      <button type="button" class="lb-close" aria-label="Fechar (Esc)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="lb-stage"><img id="lb-img" alt=""></div>
+    <div class="lb-cap"><span id="lb-cap"></span><span id="lb-credit"></span></div>
+  </div>
+
+  <script>
+    // Capítulos: clicar = seek; durante a reprodução, destaca o capítulo atual
+    (function () {
+      var v = document.getElementById('player');
+      if (!v) return; // vídeo ainda em produção
+      var segs = document.querySelectorAll('.chapter-seg');
+      var items = document.querySelectorAll('.chapter-item');
+      var starts = Array.prototype.map.call(segs, function (s) { return +s.dataset.start; });
+      function mark() {
+        var i = 0, t = v.currentTime;
+        starts.forEach(function (s, k) { if (t >= s) i = k; });
+        segs.forEach(function (s, k) { s.classList.toggle('is-active', k === i); });
+        items.forEach(function (s, k) { s.classList.toggle('is-active', k === i); });
+      }
+      document.querySelectorAll('[data-start]').forEach(function (el) {
+        el.addEventListener('click', function () { v.currentTime = +el.dataset.start; var p = v.play(); if (p) p.catch(function () {}); mark(); });
+      });
+      v.addEventListener('timeupdate', mark);
+      mark();
+    })();
+  </script>
+  <script>
+    // Desktop: a coluna de questões cabe sempre na parte visível da tela (sem cortar alternativas)
+    (function () {
+      var p = document.getElementById('painel-questoes'), mq = window.matchMedia('(min-width: 1024px)'), raf = 0;
+      function fit() {
+        raf = 0;
+        if (!mq.matches) { p.style.maxHeight = ''; return; }
+        var top = Math.max(p.getBoundingClientRect().top, 24);
+        p.style.maxHeight = Math.max(window.innerHeight - top - 24, 240) + 'px';
+      }
+      function req() { if (!raf) raf = requestAnimationFrame(fit); }
+      window.addEventListener('scroll', req, { passive: true });
+      window.addEventListener('resize', req);
+      fit();
+    })();
+  </script>
+  <script>
+    // Teste de identificação: toque revela o nome; botão revela/esconde todos
+    (function () {
+      document.querySelectorAll('[data-idq]').forEach(function (box) {
+        var items = box.querySelectorAll('.idq-item'), all = box.querySelector('.idq-all'), count = box.querySelector('.idq-count');
+        function sync() {
+          var n = box.querySelectorAll('.idq-item.is-shown').length;
+          count.textContent = n;
+          all.textContent = n === items.length ? 'Esconder todos' : 'Revelar todos';
+        }
+        function set(el, on) { el.classList.toggle('is-shown', on); el.setAttribute('aria-pressed', on ? 'true' : 'false'); }
+        items.forEach(function (el) { el.addEventListener('click', function () { set(el, !el.classList.contains('is-shown')); sync(); }); });
+        all.addEventListener('click', function () {
+          var on = box.querySelectorAll('.idq-item.is-shown').length !== items.length;
+          items.forEach(function (el) { set(el, on); }); sync();
+        });
+      });
+    })();
+  </script>
+  <script>
+    // Lightbox: abre fotos/figuras ampliadas; toque = zoom; Esc, X ou clique fora fecham
+    (function () {
+      var lb = document.getElementById('lb'), img = document.getElementById('lb-img'), stage = lb.querySelector('.lb-stage');
+      var cap = document.getElementById('lb-cap'), cred = document.getElementById('lb-credit'), last = null;
+      function close() { lb.hidden = true; img.removeAttribute('src'); document.documentElement.classList.remove('lb-lock'); if (last) last.focus(); }
+      document.querySelectorAll('.lb-open').forEach(function (b) {
+        b.addEventListener('click', function () {
+          last = b;
+          lb.classList.remove('is-zoomed');
+          img.src = b.dataset.full; img.alt = b.dataset.cap || '';
+          cap.textContent = b.dataset.cap || '';
+          cred.textContent = b.dataset.credit ? '  ·  ' + b.dataset.credit : '';
+          lb.hidden = false; document.documentElement.classList.add('lb-lock');
+          lb.querySelector('.lb-close').focus();
+        });
+      });
+      img.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var r = img.getBoundingClientRect(), fx = (e.clientX - r.left) / r.width, fy = (e.clientY - r.top) / r.height;
+        var z = lb.classList.toggle('is-zoomed');
+        if (z) { stage.scrollLeft = fx * img.offsetWidth - stage.clientWidth / 2; stage.scrollTop = fy * img.offsetHeight - stage.clientHeight / 2; }
+      });
+      lb.addEventListener('click', function (e) { if (e.target !== img) close(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !lb.hidden) close(); });
+    })();
+  </script>
+  <script src="simulado.js" defer></script>
+</body>
+</html>

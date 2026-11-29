@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>divando com Jadynha · Fisiologia Humana e Biofísica</title>
+  <title>divando com Jadynha · Revisão para as provas</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -19,8 +19,8 @@
 
     <main class="px-5 pb-14 pt-10 sm:px-8">
       <div class="anim-up text-center" style="--d:80ms">
-        <h1 class="text-2xl font-semibold tracking-tight sm:text-3xl">Fisiologia Humana e Biofísica</h1>
-        <p class="mt-2 text-sm text-neutral-500">Revisão para a prova</p>
+        <h1 class="text-2xl font-semibold tracking-tight sm:text-3xl">Revisão para as provas</h1>
+        <p class="mt-2 text-sm text-neutral-500">Anatomia Humana · Fisiologia Humana e Biofísica</p>
       </div>
 
       <!-- Busca -->
@@ -32,12 +32,144 @@
         </button>
       </form>
 
-      <section id="aulas" class="mt-12">
-        <div class="anim-up mb-4 flex items-baseline justify-between" style="--d:220ms">
-          <h2 class="text-lg font-semibold">Aulas</h2>
-          <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400"><span id="contagem">8</span> aulas</span>
+      <div id="aulas" class="mt-12 sm:mt-14">
+      <!-- SECAO:START anatomia -->
+      <section id="anatomia" data-secao class="secao scroll-mt-6">
+        <div class="anim-up mb-6 flex flex-wrap items-end justify-between gap-x-6 gap-y-3" style="--d:200ms">
+          <div class="min-w-0">
+            <div class="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-wider text-rose-600"><span class="h-1.5 w-1.5 rounded-full bg-rose-500"></span>Prova prática · amanhã</div>
+            <h2 class="mt-2 text-[26px] font-semibold leading-tight tracking-tight sm:text-4xl">Anatomia Humana · Prova prática</h2>
+            <p class="mt-2 text-sm leading-relaxed text-neutral-500">Segunda, 30/11, 19h às 22h · em trio, 3 sistemas sorteados, 10 minutos</p>
+          </div>
+          <span class="shrink-0 rounded-full bg-neutral-100 px-3 py-1 text-[11px] font-medium uppercase tracking-wider text-neutral-500"><span data-contagem>8</span> <span data-rotulo>aulas</span></span>
         </div>
-        <div id="grid" class="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-4">
+        <!-- Simulado da prova prática -->
+        <div id="simulado" class="sim anim-up mb-8 overflow-hidden rounded-2xl bg-neutral-900 p-5 text-white sm:p-7" style="--d:260ms">
+          <div class="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+            <div class="max-w-md">
+              <div class="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-wider text-rose-300">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="h-3.5 w-3.5"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg>
+                Simulado da prova prática
+              </div>
+              <p class="mt-2 text-lg font-semibold leading-snug sm:text-xl">Sorteie 3 sistemas e identifique tudo em 10 minutos</p>
+              <p class="mt-1.5 text-xs leading-relaxed text-neutral-400">Igual ao dia da prova: 3 dos 8 sistemas, cronômetro correndo. Abra cada sistema e faça o <span class="text-neutral-200">Teste de identificação</span> — o tempo continua contando entre as páginas.</p>
+            </div>
+            <div class="sm:w-48 sm:text-right">
+              <div id="sim-time" class="font-mono text-5xl font-semibold tabular-nums tracking-tight sm:text-6xl">10:00</div>
+              <div class="mt-3 h-1 overflow-hidden rounded-full bg-white/15"><div id="sim-bar" class="sim-bar h-full rounded-full bg-rose-400" style="width:100%"></div></div>
+              <div id="sim-status" class="mt-2 text-[11px] font-medium uppercase tracking-wider text-neutral-500">pronto para sortear</div>
+            </div>
+          </div>
+          <div id="sim-picks" class="mt-6 grid grid-cols-1 gap-2 sm:grid-cols-3">
+            <div class="sim-pick sim-pick-empty">?</div>
+            <div class="sim-pick sim-pick-empty">?</div>
+            <div class="sim-pick sim-pick-empty">?</div>
+          </div>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <button type="button" id="sim-draw" class="rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-neutral-900 transition hover:bg-neutral-200 active:scale-95">Sortear 3 sistemas</button>
+            <button type="button" id="sim-toggle" hidden class="rounded-full border border-white/25 px-4 py-2.5 text-sm font-medium transition hover:bg-white/10">Pausar</button>
+            <button type="button" id="sim-reset" hidden class="rounded-full border border-white/25 px-4 py-2.5 text-sm font-medium transition hover:bg-white/10">Reiniciar</button>
+            <button type="button" id="sim-clear" hidden class="ml-auto rounded-full px-3 py-2.5 text-xs font-medium text-neutral-400 transition hover:text-white">Encerrar</button>
+          </div>
+          <script type="application/json" id="sim-data">[{"slug": "anat-esqueletico", "title": "Sistema esquelético", "icon": "🦴", "href": "anat-esqueletico.html"}, {"slug": "anat-articular", "title": "Sistema articular", "icon": "🦵", "href": "anat-articular.html"}, {"slug": "anat-muscular", "title": "Sistema muscular", "icon": "💪", "href": "anat-muscular.html"}, {"slug": "anat-nervoso", "title": "Sistema nervoso", "icon": "🧠", "href": "anat-nervoso.html"}, {"slug": "anat-cardiovascular", "title": "Sistema cardiovascular", "icon": "🫀", "href": "anat-cardiovascular.html"}, {"slug": "anat-respiratorio", "title": "Sistema respiratório", "icon": "🫁", "href": "anat-respiratorio.html"}, {"slug": "anat-digestorio", "title": "Sistema digestório", "icon": "🍽️", "href": "anat-digestorio.html"}, {"slug": "anat-urinario", "title": "Sistema urinário", "icon": "💧", "href": "anat-urinario.html"}]</script>
+        </div>
+        <div class="card-grid grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-4">
+        <!-- CARD:START -->
+        <a href="anat-esqueletico.html" data-slug="anat-esqueletico" data-card data-search="anatomia Sistema esquelético Osso por dentro: estrutura e medula Classificação e divisão do esqueleto Crânio, face, ossículos e hioide Coluna vertebral e caixa torácica Membro superior Membro inferior Partes do osso longo Compacto x esponjoso Células e medula Esqueleto axial x apendicular Classificação pela forma Neurocrânio (8 ossos) Viscerocrânio (14 ossos) Ossículos e hioide Regiões da coluna Vértebras comparadas Costelas e esterno Cíngulo e braço Antebraço Mão Pelve e osso do quadril Coxa e perna Pé" class="card anim-up group flex flex-col rounded-2xl border border-neutral-200 bg-white p-3 transition hover:border-neutral-400">
+          <div class="card-thumb flex aspect-square items-center justify-center rounded-xl text-5xl" style="background-color:#F3E6D0">🦴</div>
+          <div class="flex flex-1 flex-col px-1 pb-1 pt-4">
+            <h3 class="text-[15px] font-semibold leading-snug text-neutral-900">Sistema esquelético</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-neutral-500">Osso por dentro: estrutura e medula; Classificação e divisão do esqueleto; Crânio, face, ossículos e hioide; Coluna vertebral e caixa torácica; Membro superior; Membro inferior</p>
+            <p class="mt-auto pt-4 text-[11px] font-medium text-neutral-400">▶ 6 tópicos · vídeo em breve · 30 questões</p>
+          </div>
+        </a>
+        <!-- CARD:END -->
+        <!-- CARD:START -->
+        <a href="anat-articular.html" data-slug="anat-articular" data-card data-search="anatomia Sistema articular Tipos de articulação Articulação sinovial: partes e tipos Três grupos Fibrosas Cartilagíneas Anatomia da sinovial Seis tipos de sinovial Eixos de movimento" class="card anim-up group flex flex-col rounded-2xl border border-neutral-200 bg-white p-3 transition hover:border-neutral-400">
+          <div class="card-thumb flex aspect-square items-center justify-center rounded-xl text-5xl" style="background-color:#D6E6F7">🦵</div>
+          <div class="flex flex-1 flex-col px-1 pb-1 pt-4">
+            <h3 class="text-[15px] font-semibold leading-snug text-neutral-900">Sistema articular</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-neutral-500">Tipos de articulação; Articulação sinovial: partes e tipos</p>
+            <p class="mt-auto pt-4 text-[11px] font-medium text-neutral-400">▶ 2 tópicos · vídeo em breve · 9 questões</p>
+          </div>
+        </a>
+        <!-- CARD:END -->
+        <!-- CARD:START -->
+        <a href="anat-muscular.html" data-slug="anat-muscular" data-card data-search="anatomia Sistema muscular Tecido muscular e estrutura do músculo Classificação dos músculos Principais músculos para identificar Três tecidos musculares Partes do músculo Do músculo ao sarcômero Forma e fibras Origem, inserção e ventres Função na prática Vista anterior Vista posterior" class="card anim-up group flex flex-col rounded-2xl border border-neutral-200 bg-white p-3 transition hover:border-neutral-400">
+          <div class="card-thumb flex aspect-square items-center justify-center rounded-xl text-5xl" style="background-color:#F9C6B8">💪</div>
+          <div class="flex flex-1 flex-col px-1 pb-1 pt-4">
+            <h3 class="text-[15px] font-semibold leading-snug text-neutral-900">Sistema muscular</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-neutral-500">Tecido muscular e estrutura do músculo; Classificação dos músculos; Principais músculos para identificar</p>
+            <p class="mt-auto pt-4 text-[11px] font-medium text-neutral-400">▶ 3 tópicos · vídeo em breve · 14 questões</p>
+          </div>
+        </a>
+        <!-- CARD:END -->
+        <!-- CARD:START -->
+        <a href="anat-nervoso.html" data-slug="anat-nervoso" data-card data-search="anatomia Sistema nervoso Neurônio, glia e sinapse Encéfalo e medula espinhal Nervos e sistema autônomo Partes do neurônio Células da glia e sinapse Divisão do sistema nervoso Partes do encéfalo Meninges e líquor Medula espinhal Nervos cranianos e espinhais Simpático x parassimpático" class="card anim-up group flex flex-col rounded-2xl border border-neutral-200 bg-white p-3 transition hover:border-neutral-400">
+          <div class="card-thumb flex aspect-square items-center justify-center rounded-xl text-5xl" style="background-color:#DCD6F7">🧠</div>
+          <div class="flex flex-1 flex-col px-1 pb-1 pt-4">
+            <h3 class="text-[15px] font-semibold leading-snug text-neutral-900">Sistema nervoso</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-neutral-500">Neurônio, glia e sinapse; Encéfalo e medula espinhal; Nervos e sistema autônomo</p>
+            <p class="mt-auto pt-4 text-[11px] font-medium text-neutral-400">▶ 3 tópicos · vídeo em breve · 14 questões</p>
+          </div>
+        </a>
+        <!-- CARD:END -->
+        <!-- CARD:START -->
+        <a href="anat-cardiovascular.html" data-slug="anat-cardiovascular" data-card data-search="anatomia Sistema cardiovascular Coração: câmaras, valvas e camadas Vasos e circulação Localização e forma Câmaras e valvas Camadas e condução Pequena e grande circulação Artéria, veia e capilar Principais artérias e veias" class="card anim-up group flex flex-col rounded-2xl border border-neutral-200 bg-white p-3 transition hover:border-neutral-400">
+          <div class="card-thumb flex aspect-square items-center justify-center rounded-xl text-5xl" style="background-color:#F7C9D0">🫀</div>
+          <div class="flex flex-1 flex-col px-1 pb-1 pt-4">
+            <h3 class="text-[15px] font-semibold leading-snug text-neutral-900">Sistema cardiovascular</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-neutral-500">Coração: câmaras, valvas e camadas; Vasos e circulação</p>
+            <p class="mt-auto pt-4 text-[11px] font-medium text-neutral-400">▶ 2 tópicos · vídeo em breve · 10 questões</p>
+          </div>
+        </a>
+        <!-- CARD:END -->
+        <!-- CARD:START -->
+        <a href="anat-respiratorio.html" data-slug="anat-respiratorio" data-card data-search="anatomia Sistema respiratório Vias aéreas superiores Traqueia, brônquios e pulmões Vias superiores x inferiores Cavidade nasal e seios Faringe e laringe Árvore brônquica Pulmões Pleura e diafragma" class="card anim-up group flex flex-col rounded-2xl border border-neutral-200 bg-white p-3 transition hover:border-neutral-400">
+          <div class="card-thumb flex aspect-square items-center justify-center rounded-xl text-5xl" style="background-color:#CDE7F0">🫁</div>
+          <div class="flex flex-1 flex-col px-1 pb-1 pt-4">
+            <h3 class="text-[15px] font-semibold leading-snug text-neutral-900">Sistema respiratório</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-neutral-500">Vias aéreas superiores; Traqueia, brônquios e pulmões</p>
+            <p class="mt-auto pt-4 text-[11px] font-medium text-neutral-400">▶ 2 tópicos · vídeo em breve · 10 questões</p>
+          </div>
+        </a>
+        <!-- CARD:END -->
+        <!-- CARD:START -->
+        <a href="anat-digestorio.html" data-slug="anat-digestorio" data-card data-search="anatomia Sistema digestório Tubo digestório Glândulas anexas Visão geral do trato Esôfago e estômago Intestinos Boca e glândulas salivares Fígado, vesícula e pâncreas" class="card anim-up group flex flex-col rounded-2xl border border-neutral-200 bg-white p-3 transition hover:border-neutral-400">
+          <div class="card-thumb flex aspect-square items-center justify-center rounded-xl text-5xl" style="background-color:#FBE3A0">🍽️</div>
+          <div class="flex flex-1 flex-col px-1 pb-1 pt-4">
+            <h3 class="text-[15px] font-semibold leading-snug text-neutral-900">Sistema digestório</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-neutral-500">Tubo digestório; Glândulas anexas</p>
+            <p class="mt-auto pt-4 text-[11px] font-medium text-neutral-400">▶ 2 tópicos · vídeo em breve · 10 questões</p>
+          </div>
+        </a>
+        <!-- CARD:END -->
+        <!-- CARD:START -->
+        <a href="anat-urinario.html" data-slug="anat-urinario" data-card data-search="anatomia Sistema urinário Rim e néfron Vias urinárias Corte do rim Néfron Do rim à uretra Bexiga e uretra" class="card anim-up group flex flex-col rounded-2xl border border-neutral-200 bg-white p-3 transition hover:border-neutral-400">
+          <div class="card-thumb flex aspect-square items-center justify-center rounded-xl text-5xl" style="background-color:#BFE8D3">💧</div>
+          <div class="flex flex-1 flex-col px-1 pb-1 pt-4">
+            <h3 class="text-[15px] font-semibold leading-snug text-neutral-900">Sistema urinário</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-neutral-500">Rim e néfron; Vias urinárias</p>
+            <p class="mt-auto pt-4 text-[11px] font-medium text-neutral-400">▶ 2 tópicos · vídeo em breve · 10 questões</p>
+          </div>
+        </a>
+        <!-- CARD:END -->
+        </div>
+      </section>
+      <!-- SECAO:END anatomia -->
+
+      <!-- SECAO:START fisiologia -->
+      <section id="fisiologia" data-secao class="secao scroll-mt-6">
+        <div class="anim-up mb-6 flex flex-wrap items-end justify-between gap-x-6 gap-y-3" style="--d:200ms">
+          <div class="min-w-0">
+            <div class="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-wider text-blue-600"><span class="h-1.5 w-1.5 rounded-full bg-blue-500"></span>Prova teórica</div>
+            <h2 class="mt-2 text-[26px] font-semibold leading-tight tracking-tight sm:text-4xl">Fisiologia Humana e Biofísica</h2>
+            <p class="mt-2 text-sm leading-relaxed text-neutral-500">Revisão para a prova teórica</p>
+          </div>
+          <span class="shrink-0 rounded-full bg-neutral-100 px-3 py-1 text-[11px] font-medium uppercase tracking-wider text-neutral-500"><span data-contagem>8</span> <span data-rotulo>aulas</span></span>
+        </div>
+
+        <div class="card-grid grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-4">
         <!-- CARD:START -->
         <a href="aula01.html" data-slug="aula01" data-card data-search="Aula 01 · Membrana e bioeletricidade Homeostase e líquidos do corpo Membrana e transporte passivo Transporte ativo e bomba Na⁺/K⁺ Potencial de ação" class="card anim-up group flex flex-col rounded-2xl border border-neutral-200 bg-white p-3 transition hover:border-neutral-400">
           <div class="card-thumb flex aspect-square items-center justify-center rounded-xl text-5xl" style="background-color:#DCD6F7">⚡</div>
@@ -119,28 +251,39 @@
         </a>
         <!-- CARD:END -->
         </div>
-        <p id="vazio" class="hidden py-16 text-center text-sm text-neutral-400">Nenhuma aula encontrada.</p>
       </section>
+      <!-- SECAO:END fisiologia -->
+        <p id="vazio" class="hidden py-16 text-center text-sm text-neutral-400">Nenhuma aula encontrada.</p>
+      </div>
     </main>
   </div>
 
   <script>
-    // Filtro de busca (título/descrição/tópicos), ignora acentos
+    // Filtro de busca (título/descrição/tópicos), ignora acentos — por seção
     (function () {
       var norm = function (s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); };
       var input = document.getElementById('busca');
-      var cards = document.querySelectorAll('[data-card]');
+      var secs = document.querySelectorAll('[data-secao]');
+      var sim = document.getElementById('simulado');
       input.addEventListener('input', function () {
-        var q = norm(input.value.trim()), n = 0;
-        cards.forEach(function (c) {
-          var ok = !q || norm(c.dataset.search + ' ' + c.textContent).indexOf(q) > -1;
-          c.style.display = ok ? '' : 'none';
-          if (ok) n++;
+        var q = norm(input.value.trim()), total = 0;
+        secs.forEach(function (sec) {
+          var n = 0;
+          sec.querySelectorAll('[data-card]').forEach(function (c) {
+            var ok = !q || norm(c.dataset.search + ' ' + c.textContent).indexOf(q) > -1;
+            c.style.display = ok ? '' : 'none';
+            if (ok) n++;
+          });
+          sec.querySelector('[data-contagem]').textContent = n;
+          sec.querySelector('[data-rotulo]').textContent = n === 1 ? 'aula' : 'aulas';
+          sec.hidden = n === 0;
+          total += n;
         });
-        document.getElementById('contagem').textContent = n;
-        document.getElementById('vazio').classList.toggle('hidden', n > 0);
+        if (sim) sim.hidden = !!q;
+        document.getElementById('vazio').classList.toggle('hidden', total > 0);
       });
     })();
   </script>
+  <script src="simulado.js" defer></script>
 </body>
 </html>
