@@ -1,0 +1,298 @@
+{
+ "a01": [
+  {
+   "src": "img/fotos/a01-1.jpg",
+   "legenda": "Osso compacto ao microscópio (lâmina de osso desgastado): repare nos ósteons — anéis concêntricos (lamelas) em volta do canal de Havers central, as lacunas dos osteócitos e um canal de Volkmann cruzando.",
+   "credito": "Athikhun.suw, CC BY-SA 4.0, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Compact_bone_histology_2014.jpg"
+  },
+  {
+   "src": "img/fotos/a01-2.jpg",
+   "legenda": "Cabeça do fêmur cortada: por fora a camada fina de osso compacto (córtex) e cartilagem; por dentro o osso esponjoso avermelhado, cheio de medula vermelha.",
+   "credito": "Stevenfruitsmaak, Public domain, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Caput_femoris_cortex_medulla.jpg"
+  }
+ ],
+ "a02": [
+  {
+   "src": "img/fotos/a02-1.jpg",
+   "legenda": "Esqueletos montados em museu de anatomia: identifique o esqueleto axial (crânio, coluna, costelas, esterno) e o apendicular (cinturas e membros).",
+   "credito": "Mikatu, CC BY-SA 3.0, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Anatomischen_Museum_Basel_2.JPG"
+  },
+  {
+   "src": "img/fotos/a02-2.jpg",
+   "legenda": "Esqueleto humano completo em posição anatômica: compare o tamanho dos ossos longos (fêmur, úmero) com os curtos do carpo e tarso.",
+   "credito": "Amada44, CC BY-SA 3.0, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Skelett_im_Anatomischen_Museum_Basel_-_4675.jpg"
+  }
+ ],
+ "a03": [
+  {
+   "src": "img/fotos/a03-1.jpg",
+   "legenda": "Crânio em vista lateral: localize frontal, parietal, temporal (com o meato acústico e o processo mastoide), occipital, asa do esfenoide, zigomático, maxila e mandíbula.",
+   "credito": "Patrick J. Lynch, medical illustrator, CC BY 2.5, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Human_skull_lateral_view.jpg"
+  },
+  {
+   "src": "img/fotos/a03-2.jpg",
+   "legenda": "Osso hioide (OpenStax, rótulos em inglês): corpo (body), cornos maiores (greater horn) e menores (lesser horn); fica entre a mandíbula e a laringe.",
+   "credito": "OpenStax College, CC BY 3.0, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:712_Hyoid_Bone.jpg"
+  }
+ ],
+ "a04": [
+  {
+   "src": "img/fotos/a04-1.jpg",
+   "legenda": "Vértebra lombar real em vista superior: corpo grande e robusto, forame vertebral triangular, processos transversos longos e espinhoso curto e largo.",
+   "credito": "MAKY.OREL, CC0, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Vertebra_-_lumbales_(superior_view).jpg"
+  },
+  {
+   "src": "img/fotos/a04-2.jpg",
+   "legenda": "Caixa torácica (Gray): 12 pares de costelas, esterno (manúbrio, corpo, processo xifoide) e as cartilagens costais; note as costelas flutuantes embaixo.",
+   "credito": "Henry Vandyke Carter (Gray's Anatomy), Public domain, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Gray112.png"
+  }
+ ],
+ "a05": [
+  {
+   "src": "img/fotos/a05-1.jpg",
+   "legenda": "Úmero direito, vista anterior (Gray): cabeça, tubérculos maior e menor, sulco intertubercular, epicôndilos, tróclea e capítulo.",
+   "credito": "Henry Vandyke Carter (Gray's Anatomy), Public domain, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Gray207.png"
+  },
+  {
+   "src": "img/fotos/a05-2.jpg",
+   "legenda": "Escápula, vista posterior (Gray): espinha, acrômio, fossas supra e infraespinal, ângulo inferior e cavidade glenoidal.",
+   "credito": "Henry Vandyke Carter (Gray's Anatomy), Public domain, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Gray203.png"
+  },
+  {
+   "src": "img/fotos/a05-3.jpg",
+   "legenda": "Radiografia antiga da mão: conte os metacarpais e as falanges (polegar com 2, demais dedos com 3).",
+   "credito": "Wellcome Collection, CC BY 4.0, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Bones_of_a_hand._Radiograph,_1900-1904._Wellcome_L0026317.jpg"
+  }
+ ],
+ "a06": [
+  {
+   "src": "img/fotos/a06-1.jpg",
+   "legenda": "Sacro real (vista anterior): 5 vértebras fundidas com os forames sacrais; articula-se com os ossos do quadril (articulação sacroilíaca).",
+   "credito": "MAKY.OREL, CC0, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Pelvis_-_os_sacrum_(anterior).jpg"
+  },
+  {
+   "src": "img/fotos/a06-2.jpg",
+   "legenda": "Radiografia do joelho (AP): côndilos do fêmur, platô da tíbia, cabeça da fíbula (lateral) e a patela sobreposta ao fêmur.",
+   "credito": "Mikael Häggström, M.D., CC0, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_knee_by_anteroposterior_projection.jpg"
+  },
+  {
+   "src": "img/fotos/a06-3.jpg",
+   "legenda": "Ossos do pé, vista dorsal (Gray): tálus, calcâneo, navicular, cuboide, 3 cuneiformes, 5 metatarsais e falanges.",
+   "credito": "Henry Vandyke Carter (Gray's Anatomy), Public domain, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Gray268.png"
+  }
+ ],
+ "a07": [
+  {
+   "src": "img/fotos/a07-1.jpg",
+   "legenda": "Calota craniana vista de cima: procure as suturas sagital, coronal e lambdóidea (articulações fibrosas, imóveis).",
+   "credito": "MAKY.OREL, CC0, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Cranium_-_neurocranium_superior_view.jpg"
+  },
+  {
+   "src": "img/fotos/a07-2.jpg",
+   "legenda": "Crânio do recém-nascido (OpenStax, rótulos em inglês): fontanelas anterior e posterior entre os ossos ainda não fundidos.",
+   "credito": "OpenStax College, CC BY 3.0, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:905_The_Newborn_Skull.jpg"
+  }
+ ],
+ "a08": [
+  {
+   "src": "img/fotos/a08-1.jpg",
+   "legenda": "Joelho aberto (Gray): côndilos do fêmur, meniscos medial e lateral, ligamentos cruzados e colaterais.",
+   "credito": "Henry Vandyke Carter (Gray's Anatomy), Public domain, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Gray348.png"
+  },
+  {
+   "src": "img/fotos/a08-2.jpg",
+   "legenda": "Corte sagital do joelho (Gray): cartilagem articular, cavidade sinovial, patela, coxins de gordura e bolsas.",
+   "credito": "Henry Vandyke Carter (Gray's Anatomy), Public domain, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Gray350.png"
+  }
+ ],
+ "a09": [
+  {
+   "src": "img/fotos/a09-1.jpg",
+   "legenda": "Músculo estriado esquelético ao microscópio: fibras longas, estrias transversais e núcleos na periferia.",
+   "credito": "Nephron, CC BY-SA 3.0, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Skeletal_striated_muscle.jpg"
+  },
+  {
+   "src": "img/fotos/a09-2.jpg",
+   "legenda": "Músculo liso (H&E): células fusiformes, sem estrias, com núcleo central alongado.",
+   "credito": "Juan Carlos Fonseca Mata, CC BY-SA 4.0, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Smooth_muscle_tissue.jpg"
+  },
+  {
+   "src": "img/fotos/a09-3.jpg",
+   "legenda": "Músculo estriado cardíaco: células ramificadas, núcleo central e discos intercalares unindo as células.",
+   "credito": "Alexander G. Cheroske, CC BY-SA 4.0, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Cardiac_muscle_histology_400x.jpg"
+  }
+ ],
+ "a10": [
+  {
+   "src": "img/fotos/a10-1.jpg",
+   "legenda": "Parede do abdome (Gray): reto do abdome com fibras retas, transverso com fibras horizontais e oblíquo interno com fibras oblíquas.",
+   "credito": "Henry Vandyke Carter (Gray's Anatomy), Public domain, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Gray398.png"
+  }
+ ],
+ "a11": [
+  {
+   "src": "img/fotos/a11-1.jpg",
+   "legenda": "Músculos da coxa, vista anterior (Gray): sartório cruzando em diagonal, quadríceps (reto femoral e vastos) e adutores.",
+   "credito": "Henry Vandyke Carter (Gray's Anatomy), Public domain, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Thigh_muscles_front.png"
+  },
+  {
+   "src": "img/fotos/a11-2.jpg",
+   "legenda": "Músculos do dorso (Gray): trapézio e latíssimo do dorso, os maiores músculos superficiais das costas.",
+   "credito": "Henry Vandyke Carter (Gray's Anatomy), Public domain, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Back_Muscles.jpg"
+  }
+ ],
+ "a12": [
+  {
+   "src": "img/fotos/a12-1.jpg",
+   "legenda": "Neurônios multipolares da medula espinhal ao microscópio: corpos celulares grandes com núcleo claro e prolongamentos (dendritos).",
+   "credito": "Falty14, CC BY-SA 4.0, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Multipol%C3%A1rne_neur%C3%B3ny,_Multipolar_neurons_-_medulla_spinalis.jpg"
+  }
+ ],
+ "a13": [
+  {
+   "src": "img/fotos/a13-1.jpg",
+   "legenda": "Encéfalo real em corte sagital mediano: corpo caloso, tálamo, tronco encefálico (mesencéfalo, ponte, bulbo) e cerebelo com a árvore da vida.",
+   "credito": "John A Beal, PhD, CC BY 2.5, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Human_brain_midsagittal_cut.JPG"
+  },
+  {
+   "src": "img/fotos/a13-2.jpg",
+   "legenda": "Medula espinhal em corte transversal (OpenStax): substância cinzenta em H por dentro, branca por fora, cornos anterior e posterior e canal central.",
+   "credito": "OpenStax, CC BY 4.0, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:1313_Spinal_Cord_Cross_Section.jpg"
+  }
+ ],
+ "a14": [
+  {
+   "src": "img/fotos/a14-1.jpg",
+   "legenda": "Base do encéfalo (Gray): nervos cranianos em amarelo saindo do encéfalo e do tronco; ache o quiasma óptico e o trigêmeo na ponte.",
+   "credito": "Henry Vandyke Carter (Gray's Anatomy), Public domain, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Gray724.png"
+  },
+  {
+   "src": "img/fotos/a14-2.jpg",
+   "legenda": "Tronco simpático (Gray): cadeia de gânglios ao lado da coluna torácica, parte do sistema nervoso autônomo simpático.",
+   "credito": "Henry Vandyke Carter (Gray's Anatomy), Public domain, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Gray846.png"
+  }
+ ],
+ "a15": [
+  {
+   "src": "img/fotos/a15-1.jpg",
+   "legenda": "Modelo de coração aberto: veja a parede grossa do ventrículo esquerdo, os septos e as valvas com cordas tendíneas.",
+   "credito": "Dguendel, CC BY 4.0, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Dresden,_Deutsches_Hygiene-Museum,_anatomisches_Modell,_Herz.jpg"
+  },
+  {
+   "src": "img/fotos/a15-2.jpg",
+   "legenda": "Modelo de coração (frente e verso): aorta, tronco pulmonar, veias cavas, átrios, ventrículos e artérias coronárias.",
+   "credito": "RWhitwam, CC BY-SA 4.0, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Heart_model_front_back_views.png"
+  }
+ ],
+ "a16": [
+  {
+   "src": "img/fotos/a16-1.jpg",
+   "legenda": "Artéria x veia (OpenStax): a artéria tem túnica média muscular grossa e luz redonda; a veia tem parede fina e luz larga e achatada.",
+   "credito": "OpenStax College, CC BY 3.0, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:2102_Comparison_of_Artery_and_Vein.jpg"
+  }
+ ],
+ "a17": [
+  {
+   "src": "img/fotos/a17-1.jpg",
+   "legenda": "Parede lateral da cavidade nasal (Gray): conchas superior, média e inferior, seio frontal e seio esfenoidal.",
+   "credito": "Henry Vandyke Carter (Gray's Anatomy), Public domain, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Gray170.png"
+  },
+  {
+   "src": "img/fotos/a17-2.jpg",
+   "legenda": "Radiografia dos seios paranasais: seios maxilares (grandes, abaixo das órbitas) e frontais aparecem escuros (cheios de ar).",
+   "credito": "Ptrump16, CC BY-SA 4.0, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Paranasal_sinuses_radiograph_occipitomental.jpg"
+  }
+ ],
+ "a18": [
+  {
+   "src": "img/fotos/a18-1.jpg",
+   "legenda": "Radiografia de tórax normal (PA): pulmões escuros (ar), traqueia, silhueta do coração à esquerda e cúpulas do diafragma embaixo.",
+   "credito": "Mikael Häggström, M.D., CC0, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Normal_posteroanterior_(PA)_chest_radiograph_(X-ray).jpg"
+  }
+ ],
+ "a19": [
+  {
+   "src": "img/fotos/a19-1.jpg",
+   "legenda": "Estômago aberto (Gray): fundo, corpo, curvaturas menor e maior, antro e piloro (válvula pilórica) chegando ao duodeno.",
+   "credito": "Henry Vandyke Carter (Gray's Anatomy), Public domain, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Gray1050-stomach.png"
+  },
+  {
+   "src": "img/fotos/a19-2.jpg",
+   "legenda": "Projeção das vísceras no abdome (Gray): fígado, estômago e o intestino grosso (ceco, cólons ascendente, transverso, descendente e sigmoide).",
+   "credito": "Henry Vandyke Carter (Gray's Anatomy), Public domain, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Gray1223.png"
+  }
+ ],
+ "a20": [
+  {
+   "src": "img/fotos/a20-1.jpg",
+   "legenda": "Fígado em vista inferior (Gray): lobos direito e esquerdo, vesícula biliar e o hilo com veia porta, artéria hepática e ducto colédoco.",
+   "credito": "Henry Vandyke Carter (Gray's Anatomy), Public domain, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Gray1086-liver.PNG"
+  },
+  {
+   "src": "img/fotos/a20-2.jpg",
+   "legenda": "Pâncreas e duodeno (Gray): cabeça no C do duodeno, corpo e cauda; ducto pancreático e colédoco desembocam juntos no duodeno.",
+   "credito": "Henry Vandyke Carter (Gray's Anatomy), Public domain, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Gray_1100_Pancreatic_duct.png"
+  }
+ ],
+ "a21": [
+  {
+   "src": "img/fotos/a21-1.jpg",
+   "legenda": "Modelo didático de rim em corte com a glândula suprarrenal: córtex, pirâmides da medula, cálices, pelve renal e vasos no hilo.",
+   "credito": "Wagner Souza e Silva, CC BY-SA 4.0, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Didactic_model_of_a_mammal_Kidney_and_adrenal_gland.jpg"
+  }
+ ],
+ "a22": [
+  {
+   "src": "img/fotos/a22-1.jpg",
+   "legenda": "Urografia excretora: contraste mostrando pelves renais, ureteres descendo ao lado da coluna e a bexiga na pelve.",
+   "credito": "Glitzy queen00 (Wikipedia em inglês), Public domain, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Ivu_1.jpg"
+  },
+  {
+   "src": "img/fotos/a22-2.jpg",
+   "legenda": "Bexiga aberta (Gray): trígono vesical entre os óstios dos ureteres e o óstio interno da uretra.",
+   "credito": "Henry Vandyke Carter (Gray's Anatomy), Public domain, via Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Gray1140.png"
+  }
+ ]
+}
