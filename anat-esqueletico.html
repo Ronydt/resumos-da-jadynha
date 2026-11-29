@@ -54,8 +54,9 @@
         <!-- ================= ESQUERDA: vídeo ================= -->
         <section class="anim-up order-1 min-w-0 lg:order-none lg:col-span-3" style="--d:140ms">
           <div class="rounded-2xl bg-neutral-100 p-4 sm:p-6">
-            <div class="mx-auto flex aspect-[9/16] w-full max-w-[45vh] items-center justify-center overflow-hidden rounded-2xl bg-neutral-200">
-              <span class="text-sm font-medium text-neutral-500">Vídeo em produção</span>
+            <div class="skel skel-dark mx-auto aspect-[9/16] w-full max-w-[45vh] overflow-hidden rounded-2xl">
+              <video id="player" class="h-full w-full object-contain" controls preload="none" playsinline
+                poster="img/poster-anat-esqueletico.jpg" src="videos/anat-esqueletico.mp4"></video>
             </div>
           </div>
 
@@ -64,59 +65,59 @@
             <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-neutral-400">Capítulos</div>
             <div class="flex h-1.5 gap-1" id="chapter-bar">
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Osso por dentro: estrutura e medula" aria-label="Ir para Osso por dentro: estrutura e medula"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 131.2" data-start="0" title="Osso por dentro: estrutura e medula" aria-label="Ir para Osso por dentro: estrutura e medula"></button>
               <!-- CHAPTER_SEG:END -->
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Classificação e divisão do esqueleto" aria-label="Ir para Classificação e divisão do esqueleto"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 97.8" data-start="131.2" title="Classificação e divisão do esqueleto" aria-label="Ir para Classificação e divisão do esqueleto"></button>
               <!-- CHAPTER_SEG:END -->
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Crânio, face, ossículos e hioide" aria-label="Ir para Crânio, face, ossículos e hioide"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 148.3" data-start="229" title="Crânio, face, ossículos e hioide" aria-label="Ir para Crânio, face, ossículos e hioide"></button>
               <!-- CHAPTER_SEG:END -->
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Coluna vertebral e caixa torácica" aria-label="Ir para Coluna vertebral e caixa torácica"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 148.6" data-start="377.3" title="Coluna vertebral e caixa torácica" aria-label="Ir para Coluna vertebral e caixa torácica"></button>
               <!-- CHAPTER_SEG:END -->
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Membro superior" aria-label="Ir para Membro superior"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 107.6" data-start="525.9" title="Membro superior" aria-label="Ir para Membro superior"></button>
               <!-- CHAPTER_SEG:END -->
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Membro inferior" aria-label="Ir para Membro inferior"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 96.5" data-start="633.5" title="Membro inferior" aria-label="Ir para Membro inferior"></button>
               <!-- CHAPTER_SEG:END -->
             </div>
 
             <ul class="mt-3 divide-y divide-neutral-100 text-sm" id="chapter-list">
               <!-- CHAPTER:START -->
               <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
                 <span class="chapter-title text-neutral-700">Osso por dentro: estrutura e medula</span>
               </button></li>
               <!-- CHAPTER:END -->
               <!-- CHAPTER:START -->
-              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="131.2">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">02:11</span>
                 <span class="chapter-title text-neutral-700">Classificação e divisão do esqueleto</span>
               </button></li>
               <!-- CHAPTER:END -->
               <!-- CHAPTER:START -->
-              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="229">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">03:49</span>
                 <span class="chapter-title text-neutral-700">Crânio, face, ossículos e hioide</span>
               </button></li>
               <!-- CHAPTER:END -->
               <!-- CHAPTER:START -->
-              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="377.3">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">06:17</span>
                 <span class="chapter-title text-neutral-700">Coluna vertebral e caixa torácica</span>
               </button></li>
               <!-- CHAPTER:END -->
               <!-- CHAPTER:START -->
-              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="525.9">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">08:46</span>
                 <span class="chapter-title text-neutral-700">Membro superior</span>
               </button></li>
               <!-- CHAPTER:END -->
               <!-- CHAPTER:START -->
-              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="633.5">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">10:33</span>
                 <span class="chapter-title text-neutral-700">Membro inferior</span>
               </button></li>
               <!-- CHAPTER:END -->
@@ -124,7 +125,7 @@
           </div>
 
           <div class="reveal mt-8 border-t border-neutral-200 pt-8">
-            <p class="text-xs text-neutral-400">Anatomia · Prova prática · 6 tópicos · vídeo em breve</p>
+            <p class="text-xs text-neutral-400">Anatomia · Prova prática · 6 tópicos · 13 min</p>
             <h1 class="mt-1 text-3xl font-normal leading-tight tracking-tight sm:text-4xl">Sistema esquelético</h1>
             <p class="mt-4 max-w-prose text-sm leading-relaxed text-neutral-600">Os 206 ossos: como reconhecer cada um na peça, de que lado fica e quais acidentes (cabeça, colo, maléolo, olécrano) apontar. Inclui partes do osso longo, crânio, coluna, caixa torácica e membros.</p>
           </div>
@@ -1499,8 +1500,8 @@
                     <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">7</span><span class="idq-name min-w-0">Fíbula</span></button></li>
                     <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">8</span><span class="idq-name min-w-0">Clavícula</span></button></li>
                     <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">9</span><span class="idq-name min-w-0">Úmero</span></button></li>
-                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">10</span><span class="idq-name min-w-0">Ulna</span></button></li>
-                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">11</span><span class="idq-name min-w-0">Rádio</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">10</span><span class="idq-name min-w-0">Rádio</span></button></li>
+                    <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">11</span><span class="idq-name min-w-0">Ulna</span></button></li>
                     <li><button type="button" class="idq-item flex w-full items-center gap-3 rounded-lg border border-neutral-200 px-3 py-2 text-left text-sm transition hover:border-neutral-400" aria-pressed="false"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[11px] font-semibold text-white">12</span><span class="idq-name min-w-0">Osso do quadril</span></button></li>
                   </ol>
                 </div>
