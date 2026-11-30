@@ -41,16 +41,16 @@
 <text x="645" y="210" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280">corpo vertebral</text>
 <text x="645" y="485" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">fibrocartilagem</text>
 <text x="645" y="508" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">(amortece)</text>
-<line x1="205" y1="242" x2="225" y2="290" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="205" y1="242" x2="225" y2="272.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="205" cy="242" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="225" y="286.8">Placa</tspan><tspan x="225" y="304.7">epifisária</tspan></text>
-<line x1="400" y1="290" x2="400" y2="400" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="400" y1="290" x2="400" y2="382.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="400" cy="290" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="400" y="396.8">Disco</tspan><tspan x="400" y="414.7">fibrocartilagíneo</tspan></text>
-<line x1="645" y1="285" x2="690" y2="445" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="645" y1="285" x2="690" y2="436.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="645" cy="285" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="690" y="450.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Núcleo pulposo</text>
-<line x1="580" y1="300" x2="600" y2="420" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="580" y1="300" x2="600" y2="411.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="580" cy="300" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="600" y="425.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Anel fibroso</text>
 </svg>

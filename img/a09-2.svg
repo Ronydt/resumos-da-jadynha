@@ -61,10 +61,10 @@
 <line x1="196" y1="260" x2="125" y2="260" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="196" cy="260" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="120" y="265.8" font-size="16" font-weight="650" text-anchor="end" fill="#6b7280" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">osso</text>
-<line x1="600" y1="432" x2="560" y2="400" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="600" y1="432" x2="560" y2="411.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="600" cy="432" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="560" y="405.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Bainha sinovial</text>
-<line x1="700" y1="447" x2="700" y2="400" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="700" y1="447" x2="700" y2="411.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="700" cy="447" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="700" y="405.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Tendão</text>
 </svg>

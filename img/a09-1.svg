@@ -245,16 +245,16 @@
 <ellipse cx="680" cy="356" rx="10" ry="5" fill="#7C3A8E" stroke="#1f2937" stroke-width="1"/>
 <ellipse cx="590" cy="208" rx="10" ry="5" fill="#7C3A8E" stroke="#1f2937" stroke-width="1"/>
 </g>
-<line x1="102" y1="180" x2="145" y2="420" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="102" y1="180" x2="145" y2="411.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="102" cy="180" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="145" y="425.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Núcleo central (1)</text>
-<line x1="338" y1="182" x2="400" y2="425" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="338" y1="182" x2="400" y2="416.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="338" cy="182" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="400" y="430.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Vários núcleos na periferia</text>
-<line x1="690" y1="215" x2="655" y2="425" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="690" y1="215" x2="655" y2="416.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="690" cy="215" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="655" y="430.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Disco intercalar</text>
-<line x1="650" y1="278" x2="605" y2="440" stroke="#4b5563" stroke-width="1.4"/>
-<circle cx="650" cy="278" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
-<text x="600" y="445.8" font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"></text>
+<line x1="602" y1="281" x2="625" y2="412" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="602" cy="281" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="630" y="417.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"></text>
 </svg>

@@ -88,7 +88,7 @@
 <line x1="330" y1="322.9" x2="395" y2="260" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="330" cy="322.9" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="400" y="265.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Canal central</text>
-<line x1="463.2" y1="245.1" x2="330" y2="150" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="463.2" y1="245.1" x2="330" y2="161.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="463.2" cy="245.1" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="330" y="155.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Gânglio da raiz dorsal</text>
 <line x1="243.6" y1="236.5" x2="205" y2="130" stroke="#4b5563" stroke-width="1.4"/>
@@ -97,10 +97,10 @@
 <line x1="229.2" y1="386.2" x2="205" y2="500" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="229.2" cy="386.2" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="200" y="505.8" font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Raiz ventral</text>
-<line x1="497" y1="360.3" x2="470" y2="470" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="497" y1="360.3" x2="470" y2="461.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="497" cy="360.3" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="470" y="475.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Nervo espinhal</text>
-<line x1="330" y1="377.6" x2="330" y2="510" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="330" y1="377.6" x2="330" y2="501.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="330" cy="377.6" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="330" y="515.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Fissura mediana anterior</text>
 <line x1="670" y1="182" x2="655" y2="230" stroke="#4b5563" stroke-width="1.4"/>

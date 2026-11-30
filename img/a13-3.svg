@@ -35,7 +35,7 @@
 <text x="250" y="450" font-size="15" font-weight="700" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">LCR: produzido pelos plexos</text>
 <text x="250" y="472" font-size="15" font-weight="700" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">corioides nos ventrículos e</text>
 <text x="250" y="494" font-size="15" font-weight="700" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">circula no espaço subaracnóideo</text>
-<line x1="120" y1="180" x2="140" y2="380" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="120" y1="180" x2="140" y2="362.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="120" cy="180" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="140" y="376.8">Espaço epidural (entre</tspan><tspan x="140" y="394.7">osso e dura)</tspan></text>
 <line x1="300" y1="195" x2="465" y2="160" stroke="#4b5563" stroke-width="1.4"/>
@@ -53,13 +53,13 @@
 <line x1="420" y1="268" x2="465" y2="320" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="420" cy="268" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="470" y="316.8">Pia-máter (cola no</tspan><tspan x="470" y="334.7">córtex)</tspan></text>
-<line x1="245" y1="196" x2="300" y2="380" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="245" y1="196" x2="300" y2="371.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="245" cy="196" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="300" y="385.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Seio venoso</text>
 <line x1="100" y1="155" x2="465" y2="120" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="100" cy="155" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="470" y="125.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Osso do crânio</text>
-<line x1="630" y1="392" x2="640" y2="340" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="630" y1="392" x2="640" y2="351.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="630" cy="392" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="640" y="345.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Ventrículo lateral</text>
 <line x1="612" y1="446" x2="475" y2="470" stroke="#4b5563" stroke-width="1.4"/>
@@ -68,7 +68,7 @@
 <line x1="628" y1="474" x2="565" y2="535" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="628" cy="474" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="560" y="540.8" font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Aqueduto</text>
-<line x1="652" y1="496" x2="700" y2="530" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="652" y1="496" x2="700" y2="521.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="652" cy="496" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="700" y="535.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">4º ventrículo</text>
 </svg>

@@ -12,7 +12,7 @@
 <ellipse cx="560" cy="205" rx="12" ry="9" fill="#E3B080" stroke="#1f2937" stroke-width="1.6"/>
 <path d="M470 178 C471.2 173.5 478.1 168.3 482 168 C485.9 167.7 494.2 171.8 496 176 C497.8 180.2 494.9 189.4 494 196 C493.1 202.6 490.3 189.4 490 220 C489.7 250.6 490.5 362.5 492 400 C493.5 437.5 497.9 455 500 470 C502.1 485 506 490.2 506 500 C506 509.8 502.7 529.3 500 535 C497.3 540.7 491.3 540.2 488 538 C484.7 535.8 479.8 528.7 478 520 C476.2 511.3 475.4 498 476 480 C476.6 462 481.1 439 482 400 C482.9 361 483.2 250.3 482 220 C480.8 189.7 475.8 204.3 474 198 C472.2 191.7 468.8 182.5 470 178Z" fill="#BDE5CF" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="230" y="560" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">fêmur direito (anterior)</text>
-<text x="560" y="560" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">tíbia (medial) · fíbula (lateral)</text>
+<text x="560" y="560" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">perna direita (anterior)</text>
 <line x1="300" y1="142" x2="325" y2="125" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="300" cy="142" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="330" y="130.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Cabeça do fêmur</text>
@@ -34,7 +34,7 @@
 <line x1="268" y1="500" x2="295" y2="470" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="268" cy="500" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="300" y="475.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Côndilo medial</text>
-<line x1="380" y1="322" x2="380" y2="390" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="380" y1="322" x2="380" y2="381.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="380" cy="322" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="380" y="395.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Patela</text>
 <line x1="612" y1="152" x2="635" y2="150" stroke="#4b5563" stroke-width="1.4"/>

@@ -57,7 +57,7 @@
 <line x1="470" y1="430" x2="635" y2="450" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="470" cy="430" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="640" y="455.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Ventrículo esquerdo</text>
-<line x1="410" y1="380" x2="400" y2="540" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="410" y1="380" x2="400" y2="531.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="410" cy="380" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="400" y="545.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Septo interventricular</text>
 <line x1="325" y1="330" x2="185" y2="340" stroke="#4b5563" stroke-width="1.4"/>

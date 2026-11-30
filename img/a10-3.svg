@@ -23,9 +23,9 @@
 <line x1="352" y1="380" x2="465" y2="480" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="352" cy="380" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="470" y="476.8">Braquial</tspan><tspan x="470" y="494.7">= SINERGISTA (ajuda)</tspan></text>
-<line x1="310" y1="160" x2="225" y2="125" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="310" y1="160" x2="237" y2="84" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="310" cy="160" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
-<text font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="220" y="121.8">Deltoide e músculos</tspan><tspan x="220" y="139.7">do ombro = FIXADORES</tspan></text>
+<text font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="232" y="80.8">Deltoide e músculos</tspan><tspan x="232" y="98.7">do ombro = FIXADORES</tspan></text>
 <line x1="316" y1="330" x2="235" y2="470" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="316" cy="330" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="230" y="475.8" font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Úmero</text>

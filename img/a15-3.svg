@@ -68,7 +68,7 @@
 <line x1="560" y1="430" x2="445" y2="515" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="560" cy="430" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="440" y="520.8" font-size="16" font-weight="650" text-anchor="end" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Ramos direito e esquerdo</text>
-<line x1="660" y1="412" x2="660" y2="520" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="660" y1="412" x2="660" y2="511.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="660" cy="412" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="660" y="525.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Fibras de Purkinje</text>
 </svg>

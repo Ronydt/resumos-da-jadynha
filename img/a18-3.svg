@@ -43,13 +43,13 @@
 <text x="650" y="498" font-size="14" font-weight="650" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">diafragma sobe (relaxa)</text>
 <path d="M750 450 L750 420" fill="none" stroke="#B4582A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M750 420 L754.3 429 L745.7 429 Z" fill="#B4582A" stroke="#B4582A" stroke-width="1.5" stroke-linejoin="round"/>
-<line x1="94" y1="250" x2="90" y2="520" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="94" y1="250" x2="90" y2="502.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="94" cy="250" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="90" y="516.8">Pleura parietal</tspan><tspan x="90" y="534.7">(na parede)</tspan></text>
-<line x1="110" y1="330" x2="230" y2="540" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="110" y1="330" x2="230" y2="522.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="110" cy="330" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="230" y="536.8">Pleura visceral</tspan><tspan x="230" y="554.7">(no pulmão)</tspan></text>
-<line x1="420" y1="300" x2="400" y2="520" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="420" y1="300" x2="400" y2="502.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="420" cy="300" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="400" y="516.8">Cavidade pleural</tspan><tspan x="400" y="534.7">(líquido)</tspan></text>
 <line x1="360" y1="430" x2="465" y2="470" stroke="#4b5563" stroke-width="1.4"/>

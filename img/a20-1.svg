@@ -31,13 +31,13 @@
 <line x1="360" y1="440" x2="595" y2="450" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="360" cy="440" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="600" y="446.8">Glândula</tspan><tspan x="600" y="464.7">submandibular</tspan></text>
-<line x1="230" y1="374" x2="200" y2="520" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="230" y1="374" x2="200" y2="511.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="230" cy="374" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="200" y="525.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Glândula sublingual</text>
-<line x1="240" y1="334" x2="90" y2="150" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="240" y1="334" x2="90" y2="161.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="240" cy="334" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="90" y="155.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Língua</text>
-<line x1="180" y1="318" x2="100" y2="430" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="180" y1="318" x2="100" y2="421.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="180" cy="318" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="100" y="435.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Dentes</text>
 </svg>

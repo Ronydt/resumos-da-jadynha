@@ -142,8 +142,8 @@
 <line x1="234" y1="330" x2="205" y2="345" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="234" cy="330" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="200" y="350.8" font-size="16" font-weight="650" text-anchor="end" fill="#5B48B8" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Falsas (8ª–10ª)</text>
-<line x1="262" y1="444" x2="205" y2="460" stroke="#4b5563" stroke-width="1.4"/>
-<circle cx="262" cy="444" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<line x1="250" y1="384" x2="205" y2="460" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="250" cy="384" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text font-size="16" font-weight="650" text-anchor="end" fill="#2E8B57" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="200" y="456.8">Flutuantes</tspan><tspan x="200" y="474.7">(11ª–12ª)</tspan></text>
 <line x1="400" y1="420" x2="465" y2="520" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="400" cy="420" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>

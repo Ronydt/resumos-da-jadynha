@@ -21,18 +21,18 @@
 <text x="700" y="124" font-size="15" font-weight="800" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Uretra</text>
 <rect x="645" y="150" width="22" height="360" rx="8" fill="#7FA6EE" stroke="#1f2937" stroke-width="1.6"/>
 <rect x="720" y="150" width="22" height="90" rx="8" fill="#F49AB6" stroke="#1f2937" stroke-width="1.6"/>
-<text x="656" y="530" font-size="14" font-weight="750" text-anchor="middle" fill="#2F4F9E" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">♂ ~16–20 cm</text>
-<text x="731" y="260" font-size="14" font-weight="750" text-anchor="middle" fill="#B03A6A" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">♀ ~4 cm</text>
+<text x="656" y="530" font-size="14" font-weight="750" text-anchor="middle" fill="#2F4F9E" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">♂ ~16 cm</text>
+<text x="731" y="260" font-size="14" font-weight="750" text-anchor="middle" fill="#B03A6A" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">♀ ~4–5 cm</text>
 <text x="731" y="300" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">mais curta:</text>
 <text x="731" y="318" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">mais infecções</text>
 <text x="731" y="336" font-size="14" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">urinárias</text>
-<line x1="110" y1="280" x2="100" y2="380" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="110" y1="280" x2="100" y2="362.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="110" cy="280" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="100" y="376.8">Parede muscular</tspan><tspan x="100" y="394.7">(detrusor)</tspan></text>
-<line x1="78" y1="236" x2="60" y2="140" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="78" y1="236" x2="60" y2="151.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="78" cy="236" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="60" y="145.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Ureter</text>
-<line x1="190" y1="300" x2="120" y2="470" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="190" y1="300" x2="120" y2="461.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="190" cy="300" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="120" y="475.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Óstio do ureter</text>
 <line x1="290" y1="360" x2="435" y2="360" stroke="#4b5563" stroke-width="1.4"/>

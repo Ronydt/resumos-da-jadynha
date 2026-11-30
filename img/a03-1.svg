@@ -75,8 +75,8 @@
 <line x1="476" y1="350" x2="635" y2="346" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="476" cy="350" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text font-size="16" font-weight="650" text-anchor="start" fill="#6b7280" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="640" y="342.8">Meato acústico</tspan><tspan x="640" y="360.7">externo</tspan></text>
-<line x1="494" y1="388" x2="555" y2="520" stroke="#4b5563" stroke-width="1.4"/>
-<circle cx="494" cy="388" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
-<text font-size="16" font-weight="650" text-anchor="start" fill="#6b7280" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="560" y="516.8">Processo mastoide</tspan><tspan x="560" y="534.7">/estiloide</tspan></text>
+<line x1="488" y1="410" x2="555" y2="520" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="488" cy="410" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="560" y="525.8" font-size="16" font-weight="650" text-anchor="start" fill="#6b7280" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Processo estiloide</text>
 <text x="400" y="590" font-size="15" font-weight="600" text-anchor="middle" fill="#6b7280">Ímpares: frontal, occipital, esfenoide, etmoide · Pares: parietais, temporais</text>
 </svg>

@@ -247,7 +247,7 @@
 <text x="620" y="545" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Linha Z</text>
 <path d="M180 352 L180 344 L620 344 L620 352" fill="none" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="400" y="338" font-size="15" font-weight="700" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">1 sarcômero (de uma linha Z à outra)</text>
-<line x1="155" y1="160" x2="110" y2="120" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="155" y1="160" x2="110" y2="131.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="155" cy="160" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="110" y="125.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Epimísio</text>
 <line x1="128" y1="250" x2="195" y2="280" stroke="#4b5563" stroke-width="1.4"/>
@@ -256,22 +256,22 @@
 <line x1="300" y1="214" x2="295" y2="120" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="300" cy="214" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="300" y="125.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"></text>
-<line x1="300" y1="214" x2="300" y2="120" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="300" y1="214" x2="300" y2="140.3" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="300" cy="214" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="300" y="116.8">Endomísio (em volta</tspan><tspan x="300" y="134.7">de cada fibra)</tspan></text>
-<line x1="680" y1="196" x2="680" y2="150" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="680" y1="196" x2="680" y2="161.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="680" cy="196" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="680" y="155.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Sarcômero</text>
-<line x1="180" y1="510" x2="180" y2="545" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="180" y1="510" x2="180" y2="536.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="180" cy="510" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="180" y="550.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Linha Z</text>
-<line x1="250" y1="400" x2="100" y2="420" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="250" y1="400" x2="130.4" y2="420" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="250" cy="400" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="100" y="416.8">Actina</tspan><tspan x="100" y="434.7">(fina)</tspan></text>
-<line x1="500" y1="411" x2="720" y2="430" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="500" y1="411" x2="680.8" y2="430" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="500" cy="411" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="720" y="426.8">Miosina</tspan><tspan x="720" y="444.7">(grossa)</tspan></text>
-<line x1="400" y1="506" x2="400" y2="545" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="400" y1="506" x2="400" y2="536.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="400" cy="506" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="400" y="550.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Linha M</text>
 </svg>

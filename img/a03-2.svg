@@ -36,8 +36,8 @@
 <rect x="344.5" y="422" width="11" height="14" rx="3" fill="#FFFFFF" stroke="#1f2937" stroke-width="1.1"/>
 <rect x="357.5" y="422" width="11" height="14" rx="3" fill="#FFFFFF" stroke="#1f2937" stroke-width="1.1"/>
 <rect x="370.5" y="422" width="11" height="14" rx="3" fill="#FFFFFF" stroke="#1f2937" stroke-width="1.1"/>
-<text x="140" y="132" font-size="15" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Palatino: atrás, no</text>
-<text x="140" y="150" font-size="15" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">palato duro (abaixo →)</text>
+<text x="140" y="132" font-size="15" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Palatino: fica atrás,</text>
+<text x="140" y="150" font-size="15" font-weight="600" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">no palato duro (↓)</text>
 <rect x="60" y="330" width="170" height="150" rx="14" fill="#FFFFFF" stroke="#D8D2F0" stroke-width="1.4"/>
 <text x="145" y="352" font-size="14" font-weight="700" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">palato duro (de baixo)</text>
 <path d="M85 372 Q145 358 205 372 L205 420 Q145 412 85 420Z" fill="#F9C6B8" stroke="#1f2937" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
@@ -59,13 +59,13 @@
 <line x1="350" y1="348" x2="515" y2="345" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="350" cy="348" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="520" y="350.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Concha nasal inferior (2)</text>
-<line x1="330" y1="360" x2="330" y2="545" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="330" y1="360" x2="330" y2="536.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="330" cy="360" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="330" y="550.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Vômer</text>
 <line x1="360" y1="490" x2="515" y2="480" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="360" cy="490" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="520" y="485.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Mandíbula</text>
-<line x1="180" y1="436" x2="170" y2="520" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="180" y1="436" x2="170" y2="511.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="180" cy="436" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="170" y="525.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Palatino (2)</text>
 <line x1="115" y1="395" x2="75" y2="520" stroke="#4b5563" stroke-width="1.4"/>

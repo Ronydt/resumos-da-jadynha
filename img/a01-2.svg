@@ -306,10 +306,10 @@
 <line x1="110" y1="420" x2="340" y2="410" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="110" cy="420" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="345" y="415.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Vasos sanguíneos</text>
-<line x1="625.7" y1="309.2" x2="620" y2="512" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="625.7" y1="309.2" x2="620" y2="503.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="625.7" cy="309.2" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="620" y="517.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Trabéculas</text>
-<line x1="560" y1="222" x2="620" y2="536" stroke="#4b5563" stroke-width="1.4"/>
-<circle cx="560" cy="222" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
-<text x="620" y="541.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"></text>
+<line x1="666" y1="440" x2="690" y2="528" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="666" cy="440" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<text x="690" y="533.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"></text>
 </svg>

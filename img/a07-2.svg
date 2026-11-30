@@ -62,7 +62,7 @@
 <line x1="184" y1="440" x2="313" y2="455" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="184" cy="440" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="318" y="460.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Fontanela posterior</text>
-<line x1="603" y1="300" x2="640" y2="392" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="603" y1="300" x2="640" y2="383.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="603" cy="300" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="640" y="397.8" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">ligamento interósseo</text>
 <line x1="594" y1="515" x2="657" y2="520" stroke="#4b5563" stroke-width="1.4"/>

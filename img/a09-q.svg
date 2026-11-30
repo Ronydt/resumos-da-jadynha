@@ -244,9 +244,7 @@
 <path d="M492 472 L497 468" fill="none" stroke="#B4362A" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M492 482 L497 486" fill="none" stroke="#B4362A" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M400 384 L400 506" fill="none" stroke="#7C5CD6" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
-<text x="620" y="545" font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Linha Z</text>
 <path d="M180 352 L180 344 L620 344 L620 352" fill="none" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="400" y="338" font-size="15" font-weight="700" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">1 sarcômero (de uma linha Z à outra)</text>
 <line x1="155" y1="160" x2="120.5" y2="129.3" stroke="#374151" stroke-width="1.6"/>
 <circle cx="155" cy="160" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
 <circle cx="110" cy="120" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>

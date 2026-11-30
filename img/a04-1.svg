@@ -149,8 +149,8 @@
 <line x1="390.3" y1="116.5" x2="535" y2="140" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="390.3" cy="116.5" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="540" y="145.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">C2 – áxis (dente)</text>
-<line x1="438.4" y1="185.5" x2="535" y2="175" stroke="#4b5563" stroke-width="1.4"/>
-<circle cx="438.4" cy="185.5" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
+<line x1="442.9" y1="168.8" x2="535" y2="175" stroke="#4b5563" stroke-width="1.4"/>
+<circle cx="442.9" cy="168.8" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="540" y="180.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">C7 – proeminente</text>
 <line x1="473.4" y1="283.5" x2="535" y2="290" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="473.4" cy="283.5" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>

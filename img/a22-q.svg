@@ -42,7 +42,6 @@
 <path d="M356 460 C363.7 452.3 385.3 448 400 448 C414.7 448 436.3 452.3 444 460 C451.7 467.7 450.7 485.3 446 494 C441.3 502.7 426.3 509 416 512 C405.7 515 394.3 515 384 512 C373.7 509 358.7 502.7 354 494 C349.3 485.3 348.3 467.7 356 460Z" fill="#F9D96A" stroke="#1f2937" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M400 512 L400 545" fill="none" stroke="#1f2937" stroke-width="8.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M400 512 L400 545" fill="none" stroke="#F2D27A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="400" y="570" font-size="14" font-weight="650" text-anchor="middle" fill="#6b7280" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">rins: retroperitoneais, na região lombar (o direito fica mais baixo)</text>
 <line x1="386" y1="180" x2="213.8" y2="152.2" stroke="#374151" stroke-width="1.6"/>
 <circle cx="386" cy="180" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
 <circle cx="200" cy="150" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>

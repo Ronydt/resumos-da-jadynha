@@ -124,24 +124,24 @@
 <path d="M300 400 L620 400" fill="none" stroke="#4338CA" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M620 400 L611 404.3 L611 395.7 Z" fill="#4338CA" stroke="#4338CA" stroke-width="1.5" stroke-linejoin="round"/>
 <text x="460" y="426" font-size="15" font-weight="700" text-anchor="middle" fill="#4338CA" stroke="#F8F6FE" stroke-width="4" stroke-linejoin="round" paint-order="stroke">sentido do impulso nervoso</text>
-<line x1="110" y1="250" x2="92.5" y2="153.8" stroke="#374151" stroke-width="1.6"/>
-<circle cx="110" cy="250" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="150" y1="230" x2="97.8" y2="151.6" stroke="#374151" stroke-width="1.6"/>
+<circle cx="150" cy="230" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
 <circle cx="90" cy="140" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
 <text x="90" y="145.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">1</text>
-<line x1="320" y1="320" x2="374.5" y2="192.9" stroke="#374151" stroke-width="1.6"/>
-<circle cx="320" cy="320" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="279" y1="320" x2="371.8" y2="191.4" stroke="#374151" stroke-width="1.6"/>
+<circle cx="279" cy="320" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
 <circle cx="380" cy="180" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
 <text x="380" y="185.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">2</text>
 <line x1="186" y1="328" x2="71.3" y2="411.7" stroke="#374151" stroke-width="1.6"/>
 <circle cx="186" cy="328" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
 <circle cx="60" cy="420" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
 <text x="60" y="425.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">3</text>
-<line x1="220" y1="350" x2="184.4" y2="456.7" stroke="#374151" stroke-width="1.6"/>
-<circle cx="220" cy="350" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="202" y1="348" x2="182.5" y2="456.2" stroke="#374151" stroke-width="1.6"/>
+<circle cx="202" cy="348" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
 <circle cx="180" cy="470" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
 <text x="180" y="475.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">4</text>
-<line x1="740" y1="250" x2="714" y2="163.4" stroke="#374151" stroke-width="1.6"/>
-<circle cx="740" cy="250" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="730" y1="250" x2="712.7" y2="163.7" stroke="#374151" stroke-width="1.6"/>
+<circle cx="730" cy="250" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
 <circle cx="710" cy="150" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
 <text x="710" y="155.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">5</text>
 <line x1="440" y1="312" x2="465.2" y2="243.1" stroke="#374151" stroke-width="1.6"/>
