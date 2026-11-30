@@ -54,8 +54,9 @@
         <!-- ================= ESQUERDA: vídeo ================= -->
         <section class="anim-up order-1 min-w-0 lg:order-none lg:col-span-3" style="--d:140ms">
           <div class="rounded-2xl bg-neutral-100 p-4 sm:p-6">
-            <div class="mx-auto flex aspect-[9/16] w-full max-w-[45vh] items-center justify-center overflow-hidden rounded-2xl bg-neutral-200">
-              <span class="text-sm font-medium text-neutral-500">Vídeo em produção</span>
+            <div class="skel skel-dark mx-auto aspect-[9/16] w-full max-w-[45vh] overflow-hidden rounded-2xl">
+              <video id="player" class="h-full w-full object-contain" controls preload="none" playsinline
+                poster="img/poster-anat-muscular.jpg" src="videos/anat-muscular.mp4"></video>
             </div>
           </div>
 
@@ -64,32 +65,32 @@
             <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-neutral-400">Capítulos</div>
             <div class="flex h-1.5 gap-1" id="chapter-bar">
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Tecido muscular e estrutura do músculo" aria-label="Ir para Tecido muscular e estrutura do músculo"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 105" data-start="0" title="Tecido muscular e estrutura do músculo" aria-label="Ir para Tecido muscular e estrutura do músculo"></button>
               <!-- CHAPTER_SEG:END -->
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Classificação dos músculos" aria-label="Ir para Classificação dos músculos"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 91.7" data-start="105" title="Classificação dos músculos" aria-label="Ir para Classificação dos músculos"></button>
               <!-- CHAPTER_SEG:END -->
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Principais músculos para identificar" aria-label="Ir para Principais músculos para identificar"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 88.2" data-start="196.7" title="Principais músculos para identificar" aria-label="Ir para Principais músculos para identificar"></button>
               <!-- CHAPTER_SEG:END -->
             </div>
 
             <ul class="mt-3 divide-y divide-neutral-100 text-sm" id="chapter-list">
               <!-- CHAPTER:START -->
               <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
                 <span class="chapter-title text-neutral-700">Tecido muscular e estrutura do músculo</span>
               </button></li>
               <!-- CHAPTER:END -->
               <!-- CHAPTER:START -->
-              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="105">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">01:45</span>
                 <span class="chapter-title text-neutral-700">Classificação dos músculos</span>
               </button></li>
               <!-- CHAPTER:END -->
               <!-- CHAPTER:START -->
-              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="196.7">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">03:17</span>
                 <span class="chapter-title text-neutral-700">Principais músculos para identificar</span>
               </button></li>
               <!-- CHAPTER:END -->
@@ -97,7 +98,7 @@
           </div>
 
           <div class="reveal mt-8 border-t border-neutral-200 pt-8">
-            <p class="text-xs text-neutral-400">Anatomia · Prova prática · 3 tópicos · vídeo em breve</p>
+            <p class="text-xs text-neutral-400">Anatomia · Prova prática · 3 tópicos · 5 min</p>
             <h1 class="mt-1 text-3xl font-normal leading-tight tracking-tight sm:text-4xl">Sistema muscular</h1>
             <p class="mt-4 max-w-prose text-sm leading-relaxed text-neutral-600">Tipos de músculo, partes (ventre, tendão, aponeurose), classificações e o mapa dos principais músculos para apontar no boneco, de frente e de costas.</p>
           </div>
