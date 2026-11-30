@@ -414,12 +414,12 @@
       {
        "img": "img/t16-2.svg",
        "title": "Transporte de O₂",
-       "conteudo": "~98% ligado à hemoglobina (oxi-hemoglobina), ~2% dissolvido no plasma."
+       "conteudo": "~97% ligado à hemoglobina (oxi-hemoglobina), ~3% dissolvido no plasma."
       },
       {
        "img": "img/t16-3.svg",
        "title": "Transporte de CO₂",
-       "conteudo": "~70% como bicarbonato (anidrase carbônica na hemácia), ~20–23% ligado à hemoglobina (carbaminoemoglobina), ~7–10% dissolvido."
+       "conteudo": "~60–70% como bicarbonato (anidrase carbônica na hemácia), ~20–30% ligado à hemoglobina (carbaminoemoglobina), ~7–10% dissolvido."
       }
      ]
     },
