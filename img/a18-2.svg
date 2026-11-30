@@ -67,9 +67,9 @@
 <line x1="400" y1="160" x2="465" y2="112" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="400" cy="160" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text x="470" y="117.8" font-size="16" font-weight="650" text-anchor="start" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">Traqueia</text>
-<line x1="462" y1="262" x2="630.6" y2="300" stroke="#4b5563" stroke-width="1.4"/>
+<line x1="462" y1="262" x2="647.6" y2="300" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="462" cy="262" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
-<text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="705" y="296.8">Hilo (brônquio,</tspan><tspan x="705" y="314.7">artéria e veias)</tspan></text>
+<text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="722" y="296.8">Hilo (brônquio,</tspan><tspan x="722" y="314.7">artéria e veias)</tspan></text>
 <line x1="600" y1="466" x2="705" y2="522.4" stroke="#4b5563" stroke-width="1.4"/>
 <circle cx="600" cy="466" r="3.2" fill="#374151" stroke="#FFFFFF" stroke-width="1"/>
 <text font-size="16" font-weight="650" text-anchor="middle" fill="#1f2937" stroke="#F8F6FE" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke"><tspan x="705" y="536.8">Base (sobre o</tspan><tspan x="705" y="554.7">diafragma)</tspan></text>

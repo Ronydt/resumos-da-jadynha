@@ -62,10 +62,10 @@
 <circle cx="570" cy="230" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
 <circle cx="705" cy="200" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
 <text x="705" y="205.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">7</text>
-<line x1="462" y1="262" x2="691.2" y2="297.8" stroke="#374151" stroke-width="1.6"/>
+<line x1="462" y1="262" x2="708.1" y2="298" stroke="#374151" stroke-width="1.6"/>
 <circle cx="462" cy="262" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="705" cy="300" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
-<text x="705" y="305.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">8</text>
+<circle cx="722" cy="300" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>
+<text x="722" y="305.6" font-size="16" font-weight="800" text-anchor="middle" fill="#FFFFFF">8</text>
 <line x1="610" y1="420" x2="692.6" y2="463.5" stroke="#374151" stroke-width="1.6"/>
 <circle cx="610" cy="420" r="3.6" fill="#374151" stroke="#FFFFFF" stroke-width="1.2"/>
 <circle cx="705" cy="470" r="14" fill="#4338CA" stroke="#FFFFFF" stroke-width="2"/>

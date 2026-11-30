@@ -2504,7 +2504,7 @@
      "casa": [
       "Palpe em você: crista ilíaca (mão na cintura), trocânter maior (lado do quadril, gira quando você roda a perna), patela, tuberosidade da tíbia (abaixo da patela), canela inteira (tíbia), cabeça da fíbula (lado de fora abaixo do joelho), maléolos e calcâneo.",
       "Sente numa cadeira dura e balance o quadril: os dois ossos que você sente embaixo são os túberes isquiáticos.",
-      "Na coxa de frango, ache o 'fêmur' com cabeça e côndilos; na sobrecoxa/coxa, a fíbula da ave é um palito fino colado ao osso maior, igual à nossa relação tíbia x fíbula.",
+      "Na sobrecoxa de frango, ache o 'fêmur' com cabeça e côndilos; na coxa (a parte de baixo, a 'perna' da ave), a fíbula é um palito fino colado ao osso maior, igual à nossa relação tíbia x fíbula.",
       "Desenhe com caneta na própria perna a tíbia (medial) e a fíbula (lateral) e escreva o nome de cada maléolo."
      ],
      "questions": [
@@ -2588,7 +2588,7 @@
       {
        "img": "img/a07-2.svg",
        "title": "Fibrosas",
-       "texto": "Tipos de fibrosas: **suturas** (só no crânio: **coronal**, **sagital**, **lambdoide**, **escamosa**), **sindesmose** (lâmina fibrosa mais longa, como a **tibiofibular distal**) e **gonfose** (o **dente** cravado no alvéolo da maxila e da mandíbula). No bebê, as suturas ainda não fecharam e deixam as **fontanelas** ('moleiras'): a **anterior** (maior, em losango) e a **posterior**."
+       "texto": "Tipos de fibrosas: **suturas** (só no crânio: **coronal**, **sagital**, **lambdoide**, **escamosa**), **sindesmose** (lâmina fibrosa mais longa, como a **tibiofibular distal**) e **gonfose** (o **dente** cravado no alvéolo da maxila e da mandíbula). Pela forma das bordas, a professora classifica as suturas em **planas**, **escamosas** e **serráteis**. No bebê, as suturas ainda não fecharam e deixam as **fontanelas** ('moleiras'): a **anterior** (maior, em losango) e a **posterior**."
       },
       {
        "img": "img/a07-3.svg",
@@ -2954,7 +2954,7 @@
      ],
      "questions": [
       {
-       "q": "Na vista posterior, o músculo em forma de losango que cobre o pescoço e a parte alta das costas é o…",
+       "q": "Na vista posterior, o músculo superficial que cobre a nuca e a parte alta das costas (os dois lados juntos formam um grande trapézio) é o…",
        "opts": [
         "Latíssimo do dorso",
         "Romboide",
@@ -3205,7 +3205,7 @@
       }
      ],
      "tips": [
-      "Nervos cranianos: **'Oh, Oh, Oh, Tia Tereza, Abra a Fonte Verde, Gaste o Vale A Hora'** = Olfatório, Óptico, Oculomotor, Troclear, Trigêmeo, Abducente, Facial, Vestibulococlear, Glossofaríngeo, Vago, Acessório, Hipoglosso.",
+      "Nervos cranianos: **'Oh, Oh, Oh, Tia Tereza, Abra a Fonte Verde, Gaste o Vale A Hora'** (conte só as palavras com inicial maiúscula) = Olfatório, Óptico, Oculomotor, Troclear, Trigêmeo, Abducente, Facial, Vestibulococlear, Glossofaríngeo, Vago, Acessório, Hipoglosso.",
       "Espinhais = **8-12-5-5-1** = 31. Cervical tem 8 nervos e só 7 vértebras (o C8 sai abaixo de C7).",
       "Simpático = **S**usto; **Para**ssimpático = **Para** e descansa.",
       "Só sensitivos: **I, II e VIII** (cheirar, ver, ouvir)."
@@ -3391,7 +3391,7 @@
       {
        "img": "img/a16-3.svg",
        "title": "Principais artérias e veias",
-       "texto": "Do **arco da aorta** saem 3 ramos: **tronco braquiocefálico** (que se divide em **subclávia direita** e **carótida comum direita**), **carótida comum esquerda** e **subclávia esquerda**. A subclávia continua como **axilar** → **braquial** (no braço) → **radial** (lado do polegar, onde se mede o pulso) e **ulnar**. A aorta desce (torácica e abdominal), dá o **tronco celíaco**, as **mesentéricas** e as **renais**, e se divide nas **ilíacas comuns** → **femoral** (coxa) → **poplítea** (atrás do joelho). Veias: **cava superior** (cabeça e braços, recebe as **jugulares** interna e externa e as subclávias), **cava inferior** (pernas e abdome), **safena magna** (a maior veia do corpo, superficial, na face medial da perna e coxa), safena parva e a **veia porta hepática** (leva o sangue do intestino ao fígado)."
+       "texto": "Do **arco da aorta** saem 3 ramos: **tronco braquiocefálico** (que se divide em **subclávia direita** e **carótida comum direita**), **carótida comum esquerda** e **subclávia esquerda**. A subclávia continua como **axilar** → **braquial** (no braço) → **radial** (lado do polegar, onde se mede o pulso) e **ulnar**. A aorta desce (torácica e abdominal), dá o **tronco celíaco**, as **mesentéricas** e as **renais**, e se divide nas **ilíacas comuns** → **femoral** (coxa) → **poplítea** (atrás do joelho). Veias: **cava superior** (cabeça e braços, recebe as **jugulares** interna e externa e as subclávias), **cava inferior** (pernas e abdome), **safena magna** (a veia mais longa do corpo, superficial, na face medial da perna e coxa), safena parva e a **veia porta hepática** (leva o sangue do intestino ao fígado)."
       }
      ],
      "tips": [
