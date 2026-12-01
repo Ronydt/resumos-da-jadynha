@@ -7,7 +7,7 @@ Lê:
   data/capitulos.json   (opcional) {"<slug>": [{"id": "t01", "start": 0, "dur": 68.7}, ...]}
   data/fotos.json       (opcional) {"aNN": [{"src","legenda","credito","fonte"}]}  fotos reais (anatomia)
   data/identifique.json (opcional) {"aNN": {"img","title","itens":[...]}}       teste de identificação
-  templates/*.tpl.html  esqueleto das páginas (mesma marcação de index.html / aula-exemplo.html)
+  templates/*.tpl.html  esqueleto das páginas (mesma marcação de index.html / <slug>.html)
 
 Escreve:
   index.html e <slug>.html para cada aula do manifesto.
