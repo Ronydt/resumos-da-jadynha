@@ -4855,7 +4855,7 @@
       {
        "img": "img/b09-2.svg",
        "title": "Glicogênio e glicose",
-       "texto": "Complemento importante (cai na prova): **glicogênese** = síntese de **glicogênio** a partir de glicose no fígado e músculo, estimulada pela **insulina** após as refeições. **Glicogenólise** = **quebra do glicogênio** liberando glicose; no fígado é estimulada pelo **glucagon** entre as refeições e no sono. **Gliconeogênese** = produção de **glicose nova** a partir de **lactato, glicerol e aminoácidos glicogênicos**, principalmente no **fígado**; torna-se a principal fonte de glicose quando o glicogênio hepático se esgota (jejum de **18–24 h** ou mais). Ácidos graxos de cadeia par **não** viram glicose."
+       "texto": "Complemento importante (cai na prova): **glicogênese** = síntese de **glicogênio** a partir de glicose no fígado e músculo, estimulada pela **insulina** após as refeições. **Glicogenólise** = **quebra do glicogênio** liberando glicose; no fígado é estimulada pelo **glucagon** entre as refeições e no sono. **Gliconeogênese** = produção de **glicose nova** a partir de **lactato, glicerol e aminoácidos glicogênicos**, principalmente no **fígado**; começa já após algumas horas de jejum e torna-se a principal fonte de glicose quando o glicogênio hepático se esgota (jejum de **18–24 h** ou mais). Ácidos graxos de cadeia par **não** viram glicose."
       },
       {
        "img": "img/b09-3.svg",
@@ -4979,7 +4979,7 @@
       {
        "img": "img/b10-1.svg",
        "title": "Digestão do amido",
-       "texto": "A digestão do **amido** (e do glicogênio) começa com a **α-amilase salivar** e continua com a **α-amilase pancreática**, gerando fragmentos menores — **maltose, maltotriose e dextrinas**. Enzimas da borda em escova do intestino os convertem em **monossacarídeos**: **glicose, galactose e frutose**, as únicas formas absorvidas. Exemplo: depois de comer pão, o amido vira glicose, que chega ao sangue."
+       "texto": "A digestão do **amido** (e do glicogênio) começa com a **α-amilase salivar** e continua com a **α-amilase pancreática**, gerando fragmentos menores — **maltose, maltotriose e dextrinas**. Enzimas da borda em escova do intestino (maltase, isomaltase) terminam o serviço: o amido vira **só glicose**. A **galactose** e a **frutose** vêm de outros açúcares da dieta: **lactose → glicose + galactose** (lactase) e **sacarose → glicose + frutose** (sacarase). Só **monossacarídeos** são absorvidos. Exemplo: depois de comer pão, o amido vira glicose, que chega ao sangue."
       },
       {
        "img": "img/b10-2.svg",
@@ -5003,7 +5003,7 @@
         "Lactato desidrogenase e piruvato quinase"
        ],
        "a": 2,
-       "why": "a α-amilase (salivar e pancreática) quebra o amido em maltose, maltotriose e dextrinas, depois convertidas em monossacarídeos."
+       "why": "a α-amilase (salivar e pancreática) quebra o amido em maltose, maltotriose e dextrinas, depois convertidas em glicose pelas enzimas da borda em escova."
       },
       {
        "q": "Qual transportador do enterócito absorve glicose e galactose acoplado ao sódio (Na⁺)?",

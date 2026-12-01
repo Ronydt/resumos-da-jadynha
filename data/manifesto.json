@@ -1205,7 +1205,7 @@
       {
        "img": "img/b09-2.svg",
        "title": "Glicogênio e glicose",
-       "conteudo": "Três setas em torno de um fígado. 'GLICOGÊNESE: glicose → glicogênio (insulina, após refeição; fígado e músculo)' em verde. 'GLICOGENÓLISE: glicogênio → glicose (glucagon, entre refeições/sono)' em laranja. 'GLICONEOGÊNESE: lactato, glicerol e aminoácidos → glicose NOVA (jejum > 18–24 h; fígado)' em vermelho. Uma linha do tempo embaixo: 'refeição → poucas horas de jejum → jejum prolongado' marcando qual via predomina."
+       "conteudo": "Três setas em torno de um fígado. 'GLICOGÊNESE: glicose → glicogênio (insulina, após refeição; fígado e músculo)' em verde. 'GLICOGENÓLISE: glicogênio → glicose (glucagon, entre refeições/sono)' em laranja. 'GLICONEOGÊNESE: lactato, glicerol e aminoácidos → glicose NOVA (começa em horas de jejum; domina > 18–24 h; fígado)' em vermelho. Uma linha do tempo embaixo: 'refeição → poucas horas de jejum → jejum prolongado' marcando qual via predomina."
       },
       {
        "img": "img/b09-3.svg",
@@ -1228,7 +1228,7 @@
       {
        "img": "img/b10-1.svg",
        "title": "Digestão do amido",
-       "conteudo": "Fluxo da boca ao intestino: cadeia longa de bolinhas (glicoses) rotulada 'AMIDO / GLICOGÊNIO' → tesoura 'α-AMILASE SALIVAR (boca)' e 'α-AMILASE PANCREÁTICA (intestino)' → fragmentos 'maltose (2)', 'maltotriose (3)', 'dextrinas' → enzimas da borda em escova → monossacarídeos 'GLICOSE', 'GALACTOSE', 'FRUTOSE' (três hexágonos/pentágonos de cores diferentes)."
+       "conteudo": "Fluxo da boca ao intestino: cadeia longa de bolinhas (glicoses) rotulada 'AMIDO / GLICOGÊNIO' → tesoura 'α-AMILASE SALIVAR (boca)' e 'α-AMILASE PANCREÁTICA (intestino)' → fragmentos 'maltose (2)', 'maltotriose (3)', 'dextrinas' → enzimas da borda em escova → 'GLICOSE' ('único produto do amido'). Caixa ao lado 'outros açúcares da dieta': 'lactose → glicose + galactose (lactase)' e 'sacarose → glicose + frutose (sacarase)'."
       },
       {
        "img": "img/b10-2.svg",
