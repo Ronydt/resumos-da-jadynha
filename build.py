@@ -14,10 +14,12 @@ Escreve:
 
 Uso:  python site/build.py   (de qualquer pasta)
 
-Seções: o manifesto tem "secoes" e cada aula tem "secao". Fisiologia usa
-templates/aula.tpl.html (inalterado); anatomia usa templates/anatomia.tpl.html.
-Aulas de anatomia sem entrada em conteudo.json viram página "em produção"
-(textos do manifesto), nunca quebram o build.
+Seções: o manifesto tem "secoes" e cada aula tem "secao". Fisiologia e
+bioquímica usam templates/aula.tpl.html; anatomia usa templates/anatomia.tpl.html.
+Ordem na página inicial: SECTION_ORDER (bioquímica primeiro).
+Aulas de anatomia ou bioquímica sem entrada em conteudo.json (ou com tópicos
+faltando) viram página "em produção" (textos do manifesto), nunca quebram o build.
+Fisiologia continua exigindo conteudo.json completo.
 
 Teste com dados alternativos:  DIVA_DATA=/pasta/com/jsons python build.py
 (arquivos data/*.json presentes nessa pasta têm prioridade sobre site/data/).
@@ -31,8 +33,8 @@ import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE_TITLE = "Revisão para as provas"
-SITE_SUBTITLE = "Anatomia Humana · Fisiologia Humana e Biofísica"
-SECTION_ORDER = ["anatomia", "fisiologia"]   # anatomia primeiro: prova prática de amanhã
+SITE_SUBTITLE = "Bioquímica · Anatomia Humana · Fisiologia Humana e Biofísica"
+SECTION_ORDER = ["bioquimica", "anatomia", "fisiologia"]   # bioquímica primeiro: próxima prova
 
 
 def load(rel, default=None):
@@ -201,9 +203,23 @@ def chapters_for(slug, topics, caps):
     return out
 
 
-def build_lesson(ma, ca, caps, tpl):
+def build_lesson(ma, ca, caps, tpl, secao="fisiologia"):
+    """Página no template de fisiologia. Em bioquímica, ca pode ser None ou incompleto
+    (página/tópicos "em produção"); em fisiologia o comportamento é o original."""
     slug = ma["slug"]
     topics = ma["topics"]
+    bioq = secao == "bioquimica"
+    em_producao = False
+    if bioq:
+        fb_icon, fb_color = BIOQ_FALLBACK.get(slug, ("🧪", "#E3F0D8"))
+        num = re.sub(r"\D", "", slug)
+        base = {"short": "Aula %s" % num if num else ma["title"], "kicker": "Bioquímica",
+                "title": ma["title"], "icon": fb_icon, "color": fb_color,
+                "description": "Conteúdo completo em produção — por enquanto, os esquemas e o resumo de cada tópico.",
+                "topics": []}
+        base.update({k: v for k, v in (ca or {}).items() if v})
+        ca = base
+        em_producao = not any(t.get("blocks") or t.get("questions") for t in ca["topics"])
     ctopics = {t["id"]: t for t in ca["topics"]}
 
     # vídeo: verificação no momento do build
@@ -227,23 +243,27 @@ def build_lesson(ma, ca, caps, tpl):
     groups, topic_html = [], []
     qn = 0
     for i, t in enumerate(topics):
-        ct = ctopics[t["id"]]
+        ct = ctopics.get(t["id"], {}) if bioq else ctopics[t["id"]]
         label = "Tópico %02d" % (i + 1)
         qs = []
-        for q in ct["questions"]:
+        for q in (ct.get("questions", []) if bioq else ct["questions"]):
             qn += 1
             qid = "q%d" % qn
             opts = "\n".join(
                 fill(OPTION_CORRECT if k == q["a"] else OPTION, q_id=qid, opt_text=esc(o))
                 for k, o in enumerate(q["opts"]))
             qs.append(fill(QUESTION, q_id=qid, q_number=qn, q_text=esc(q["q"]), options=opts,
-                           q_explanation=esc(q["why"])))
-        groups.append(fill(QUESTION_GROUP, topic_label=label, topic_title=esc(t["title"]), questions="\n".join(qs)))
+                           q_explanation=esc(q.get("why", "") if bioq else q["why"])))
+        if qs or not bioq:
+            groups.append(fill(QUESTION_GROUP, topic_label=label, topic_title=esc(t["title"]), questions="\n".join(qs)))
 
         cblocks = ct.get("blocks", [])
         blocks = []
-        for k, im in enumerate(t["images"]):
-            texto = cblocks[k]["texto"] if k < len(cblocks) else im["conteudo"]
+        for k, im in enumerate(t.get("images", [])):
+            if bioq:
+                texto = cblocks[k]["texto"] if k < len(cblocks) and cblocks[k].get("texto") else im.get("conteudo", "")
+            else:
+                texto = cblocks[k]["texto"] if k < len(cblocks) else im["conteudo"]
             para = '<strong class="font-semibold text-neutral-900">%s.</strong> %s' % (esc(im["title"]), rich(texto))
             blocks.append(fill(BLOCK, img_src=attr(im["img"]), img_alt=attr(im["title"]), paragraph_html=para))
         tips = ct.get("tips", [])
@@ -260,6 +280,8 @@ def build_lesson(ma, ca, caps, tpl):
     else:
         vid_meta = "vídeo em breve"
     kicker_parts = [ca["kicker"], plural(n_top, "tópico", "tópicos")] + ([vid_meta] if vid_meta else [])
+    if em_producao:
+        kicker_parts.append("conteúdo em produção")
 
     page = fill(tpl,
                 page_title=attr("%s · divando com Jadynha" % ma["title"]),
@@ -271,22 +293,36 @@ def build_lesson(ma, ca, caps, tpl):
                 lesson_title=esc(ca["title"]),
                 lesson_description=esc(ca["description"]),
                 question_count=qn,
-                question_groups="\n".join(groups),
+                question_groups="\n".join(groups) if groups else NO_QUESTIONS,
                 topics_html="\n".join(topic_html))
     with open(os.path.join(ROOT, "%s.html" % slug), "w", encoding="utf-8", newline="\n") as f:
         f.write(page)
 
     card_meta = " · ".join([plural(n_top, "tópico", "tópicos")] + ([vid_meta] if vid_meta else []) +
-                           [plural(qn, "questão", "questões")])
+                           ["em produção" if em_producao else plural(qn, "questão", "questões")])
+    search = [ma["title"]] + [t["title"] for t in topics]
+    if bioq:
+        search = ["bioquímica"] + search + [im["title"] for t in topics for im in t.get("images", [])]
     card = fill(CARD,
                 href="%s.html" % slug, slug=slug,
-                search_text=attr(" ".join([ma["title"]] + [t["title"] for t in topics])),
+                search_text=attr(" ".join(search)),
                 color=ca["color"], icon=ca["icon"], title=esc(ma["title"]),
                 description=esc("; ".join(t["title"] for t in topics)),
                 meta=card_meta)
     if not has_video and os.path.exists(os.path.join(ROOT, "..", "videos", "%s.mp4" % slug)):
         print("  nota: %s.mp4 existe em ../videos, mas a página procura em site/videos/" % slug)
     return card, qn, has_video, bool(chaps)
+
+
+# ---------------------------------------------------------------- bioquímica
+# Ícone/cor de reserva enquanto conteudo.json ainda não tem a aula (conteudo.json tem prioridade)
+BIOQ_FALLBACK = {
+    "bioq05": ("🧈", "#FBE3A0"),   # lipídeos — amarelo
+    "bioq06": ("🍊", "#F9C6B8"),   # vitaminas — salmão
+    "bioq07": ("🔄", "#DCD6F7"),   # introdução ao metabolismo — lilás
+    "bioq08": ("🍬", "#F8D7DE"),   # glicólise — rosa
+    "bioq09": ("⚡", "#BFE8D3"),   # Krebs e cadeia respiratória — menta
+}
 
 
 # ---------------------------------------------------------------- anatomia
@@ -322,7 +358,9 @@ SECTION = """      <!-- SECAO:START {{sec_id}} -->
 SEC_STYLE = {
     "anatomia": ("text-rose-600", "bg-rose-500", "Prova prática · amanhã"),
     "fisiologia": ("text-blue-600", "bg-blue-500", "Prova teórica"),
+    "bioquimica": ("text-emerald-600", "bg-emerald-500", "Prova teórica · próxima"),
 }
+SECAO_PADRAO = {"bioquimica": {"id": "bioquimica", "title": "Bioquímica", "subtitle": "Revisão para a prova teórica"}}
 
 SIMULADO = """        <!-- Simulado da prova prática -->
         <div id="simulado" class="sim anim-up mb-8 overflow-hidden rounded-2xl bg-neutral-900 p-5 text-white sm:p-7" style="--d:260ms">
@@ -603,6 +641,12 @@ def main():
 
     # seções na ordem de exibição (anatomia primeiro), mesmo que o manifesto liste diferente
     secoes = mani.get("secoes") or [{"id": "fisiologia", "title": "Fisiologia Humana e Biofísica", "subtitle": ""}]
+    known = {s["id"] for s in secoes}
+    for ma in mani["aulas"]:   # aula de uma seção que ainda não está em "secoes": cria a seção
+        sid = ma.get("secao", "fisiologia")
+        if sid not in known:
+            known.add(sid)
+            secoes.append(SECAO_PADRAO.get(sid, {"id": sid, "title": sid.capitalize(), "subtitle": ""}))
     secoes = sorted(secoes, key=lambda s: SECTION_ORDER.index(s["id"]) if s["id"] in SECTION_ORDER else 99)
     by_sec = {s["id"]: [] for s in secoes}
     for ma in mani["aulas"]:
@@ -620,6 +664,12 @@ def main():
                 card, qn, has_video, has_caps, nf, ni = build_anat(ma, ca, caps, tpl_anat, fotos, ident, siblings)
                 print("%-20s %2d questões  vídeo: %-3s capítulos: %-3s fotos: %2d  identificação: %d%s" % (
                     ma["slug"], qn, "sim" if has_video else "não", "sim" if has_caps else "não", nf, ni,
+                    "" if ca else "  (sem conteudo.json: página em produção)"))
+            elif sec["id"] == "bioquimica":
+                ca = caulas.get(ma["slug"])
+                card, qn, has_video, has_caps = build_lesson(ma, ca, caps, tpl_aula, "bioquimica")
+                print("%-20s %2d questões  vídeo: %-3s capítulos: %-3s%s" % (
+                    ma["slug"], qn, "sim" if has_video else "não", "sim" if has_caps else "não",
                     "" if ca else "  (sem conteudo.json: página em produção)"))
             else:
                 if ma["slug"] not in caulas:
