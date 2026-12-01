@@ -356,7 +356,7 @@ SECTION = """      <!-- SECAO:START {{sec_id}} -->
       <!-- SECAO:END {{sec_id}} -->"""
 
 SEC_STYLE = {
-    "anatomia": ("text-rose-600", "bg-rose-500", "Prova prática · amanhã"),
+    "anatomia": ("text-rose-600", "bg-rose-500", "Prova prática · feita"),
     "fisiologia": ("text-blue-600", "bg-blue-500", "Prova teórica"),
     "bioquimica": ("text-emerald-600", "bg-emerald-500", "Prova teórica · próxima"),
 }
