@@ -1,0 +1,1046 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aula 08 · Glicólise · divando com Jadynha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tw.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen bg-neutral-100 font-sans text-neutral-900 antialiased">
+  <div class="mx-auto max-w-6xl bg-white sm:my-8 sm:rounded-2xl sm:border sm:border-neutral-200">
+
+    <!-- Top bar -->
+    <header class="anim-fade flex items-center justify-between border-b border-neutral-200 px-5 py-4 sm:px-8">
+      <div class="flex items-center gap-3">
+        <a href="index.html" aria-label="Voltar para as aulas" class="-ml-2 flex h-9 w-9 items-center justify-center rounded-full text-neutral-700 transition hover:bg-neutral-100 active:bg-neutral-200 lg:hidden">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5"><path d="M15 18l-6-6 6-6"/></svg>
+        </a>
+        <a href="index.html" class="text-xl font-bold tracking-tight">divando com Jadynha</a>
+      </div>
+    </header>
+
+    <main class="px-5 pb-16 pt-6 sm:px-8">
+      <!-- Breadcrumb -->
+      <nav class="anim-up mb-6 text-xs text-neutral-500" style="--d:60ms" aria-label="breadcrumb">
+        <a href="index.html" class="hover:text-neutral-900">Início</a>
+        <span class="mx-1.5 text-neutral-300">/</span>
+        <a href="index.html#aulas" class="hover:text-neutral-900">Aulas</a>
+        <span class="mx-1.5 text-neutral-300">/</span>
+        <span class="text-neutral-400">Aula 08</span>
+      </nav>
+
+      <!-- Mobile: vídeo → resumo → questões · Desktop: vídeo | questões, resumo embaixo -->
+      <div class="flex flex-col gap-10 lg:grid lg:grid-cols-5">
+
+        <!-- ================= ESQUERDA: vídeo ================= -->
+        <section class="anim-up order-1 min-w-0 lg:order-none lg:col-span-3" style="--d:140ms">
+          <div class="rounded-2xl bg-neutral-100 p-4 sm:p-6">
+            <div class="mx-auto flex aspect-[9/16] w-full max-w-[45vh] items-center justify-center overflow-hidden rounded-2xl bg-neutral-200">
+              <span class="text-sm font-medium text-neutral-500">Vídeo em produção</span>
+            </div>
+          </div>
+
+          <!-- Capítulos (barra estilo YouTube) -->
+          <div class="mt-5">
+            <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-neutral-400">Capítulos</div>
+            <div class="flex h-1.5 gap-1" id="chapter-bar">
+              <!-- CHAPTER_SEG:START -->
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Digestão e absorção dos carboidratos" aria-label="Ir para Digestão e absorção dos carboidratos"></button>
+              <!-- CHAPTER_SEG:END -->
+              <!-- CHAPTER_SEG:START -->
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="As duas fases da glicólise e o saldo" aria-label="Ir para As duas fases da glicólise e o saldo"></button>
+              <!-- CHAPTER_SEG:END -->
+              <!-- CHAPTER_SEG:START -->
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Destino do piruvato, regulação e clínica" aria-label="Ir para Destino do piruvato, regulação e clínica"></button>
+              <!-- CHAPTER_SEG:END -->
+            </div>
+
+            <ul class="mt-3 divide-y divide-neutral-100 text-sm" id="chapter-list">
+              <!-- CHAPTER:START -->
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
+                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="chapter-title text-neutral-700">Digestão e absorção dos carboidratos</span>
+              </button></li>
+              <!-- CHAPTER:END -->
+              <!-- CHAPTER:START -->
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
+                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="chapter-title text-neutral-700">As duas fases da glicólise e o saldo</span>
+              </button></li>
+              <!-- CHAPTER:END -->
+              <!-- CHAPTER:START -->
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
+                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="chapter-title text-neutral-700">Destino do piruvato, regulação e clínica</span>
+              </button></li>
+              <!-- CHAPTER:END -->
+            </ul>
+          </div>
+
+          <div class="reveal mt-8 border-t border-neutral-200 pt-8">
+            <p class="text-xs text-neutral-400">Bioquímica · Aula 08 · 3 tópicos · vídeo em breve</p>
+            <h1 class="mt-1 text-3xl font-normal leading-tight tracking-tight sm:text-4xl">Glicólise</h1>
+            <p class="mt-4 max-w-prose text-sm leading-relaxed text-neutral-600">Da digestão do amido à glicose no sangue, as duas fases da glicólise no citosol, o saldo de 2 ATP e 2 NADH, os destinos do piruvato, hexoquinase x glicoquinase e a importância clínica.</p>
+          </div>
+        </section>
+
+        <!-- ================= DIREITA: questões ================= -->
+        <aside class="anim-up order-3 min-w-0 lg:order-none lg:col-span-2" style="--d:240ms">
+          <div id="painel-questoes" class="lg:sticky lg:top-6 lg:max-h-[calc(100vh-3rem)] lg:overflow-y-auto lg:pr-1 lg:pb-2">
+            <div class="mb-4 flex items-baseline justify-between">
+              <h2 class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questões</h2>
+              <span class="text-[11px] text-neutral-400">17 questões</span>
+            </div>
+
+            <div class="space-y-8">
+              <!-- QGROUP:START -->
+              <div class="space-y-4">
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-500">Tópico 01 · <span class="normal-case tracking-normal">Digestão e absorção dos carboidratos</span></div>
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q1">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 1</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Após comer pão, o amido começa a ser digerido na boca e continua no intestino. As enzimas responsáveis por essa quebra inicial são:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Lipase e colipase</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Pepsina e tripsina</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>α-amilase salivar e α-amilase pancreática</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Hexoquinase e glicoquinase</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Lactato desidrogenase e piruvato quinase</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> a α-amilase (salivar e pancreática) quebra o amido em maltose, maltotriose e dextrinas, depois convertidas em monossacarídeos.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q2">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 2</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Qual transportador do enterócito absorve glicose e galactose acoplado ao sódio (Na⁺)?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>GLUT2</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>GLUT5</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>GLUT4</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>SGLT1</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Bomba de prótons</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> SGLT1 = cotransportador sódio-glicose, na membrana apical. GLUT5 leva frutose; GLUT2 faz a saída para o sangue.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q3">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 3</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Uma pessoa ingere suco de frutas rico em frutose. Na membrana apical do enterócito, a frutose entra principalmente pelo:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>GLUT5</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>SGLT1</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>GLUT2 apical exclusivamente</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Fator intrínseco</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Carnitina</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> GLUT5 é o transportador específico da frutose na borda apical.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q4">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 4</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Depois de entrar no enterócito, os monossacarídeos passam para o sangue através de qual transportador basolateral?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>SGLT1</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>GLUT5</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Bomba Na⁺/K⁺ ATPase carregando glicose</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Aquaporina</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>GLUT2</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o GLUT2, na membrana basolateral, permite a saída de glicose, galactose e frutose para o sangue.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q5">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 5</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Os principais monossacarídeos absorvidos no intestino após a digestão dos carboidratos da dieta são:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Maltose, sacarose e lactose</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Glicose, galactose e frutose</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Amido, glicogênio e celulose</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Piruvato, lactato e acetil-CoA</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Glicerol, colesterol e ácidos graxos</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> só monossacarídeos são absorvidos: glicose, galactose e frutose. Maltose, sacarose e lactose são dissacarídeos que ainda precisam ser quebrados.</p>
+                </div>
+                <!-- QUESTION:END -->
+              </div>
+              <!-- QGROUP:END -->
+              <!-- QGROUP:START -->
+              <div class="space-y-4">
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-500">Tópico 02 · <span class="normal-case tracking-normal">As duas fases da glicólise e o saldo</span></div>
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q6">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 6</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Assim que a glicose entra nas células através dos transportadores GLUT, ela é fosforilada e quebrada em uma sequência de reações enzimáticas no citosol, gerando duas moléculas de piruvato, saldo de 2 ATP e 2 NADH. Essa via metabólica inicial ocorre em praticamente todas as células humanas e chama-se:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Beta-oxidação</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Gliconeogênese</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Glicólise</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Cadeia transportadora de elétrons</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Ciclo de Krebs</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> glicólise = glicose → 2 piruvatos no citosol, com saldo de 2 ATP e 2 NADH.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q7">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 7</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Quantos ATP são consumidos e produzidos na glicólise de uma molécula de glicose, e qual o saldo líquido?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Consome 4, produz 2, saldo −2</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Consome 2, produz 4, saldo +2</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Consome 0, produz 2, saldo +2</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Consome 2, produz 38, saldo +36</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Consome 1, produz 4, saldo +3</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> a fase de investimento gasta 2 ATP e a fase de retorno produz 4 ATP (2 por triose): saldo de 2 ATP.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q8">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 8</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Em qual compartimento celular ocorre a glicólise?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Matriz mitocondrial</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Membrana interna da mitocôndria</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Núcleo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Citosol (citoplasma)</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Retículo endoplasmático rugoso</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> a glicólise é citosólica; o ciclo de Krebs é na matriz e a cadeia respiratória na membrana interna.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q9">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 9</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Na fase de investimento da glicólise, a frutose-1,6-bisfosfato é dividida em duas trioses. Quais são elas?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Gliceraldeído-3-fosfato e di-hidroxiacetona-fosfato</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Piruvato e lactato</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Glicose-6-fosfato e frutose-6-fosfato</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Acetil-CoA e oxaloacetato</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Fosfoenolpiruvato e 2-fosfoglicerato</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> a aldolase quebra a frutose-1,6-bisfosfato em gliceraldeído-3-fosfato e di-hidroxiacetona-fosfato; esta é convertida em gliceraldeído-3-fosfato.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q10">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 10</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Uma molécula de glicose (6 carbonos) ao final da glicólise origina:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>1 piruvato de 6 carbonos</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>3 piruvatos de 2 carbonos</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>2 acetil-CoA e 2 CO₂</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>6 moléculas de CO₂</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>2 piruvatos de 3 carbonos</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> a glicólise divide a glicose em duas moléculas de piruvato, cada uma com 3 carbonos. A conversão em acetil-CoA já acontece na mitocôndria.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q11">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 11</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Qual enzima é considerada o principal ponto de controle da glicólise, catalisando a fosforilação da frutose-6-fosfato com gasto de ATP?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q11" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Aldolase</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q11" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Fosfofrutoquinase-1 (PFK-1)</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q11" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Lactato desidrogenase</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q11" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Citrato sintase</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q11" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>ATP sintase</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> a PFK-1 catalisa o passo irreversível frutose-6-fosfato → frutose-1,6-bisfosfato; é inibida por ATP e citrato e ativada por AMP (sinal de pouca energia).</p>
+                </div>
+                <!-- QUESTION:END -->
+              </div>
+              <!-- QGROUP:END -->
+              <!-- QGROUP:START -->
+              <div class="space-y-4">
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-500">Tópico 03 · <span class="normal-case tracking-normal">Destino do piruvato, regulação e clínica</span></div>
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q12">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 12</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Um velocista sente queimação muscular nos últimos metros de uma corrida intensa. Nessa situação, com pouco oxigênio disponível, o piruvato é convertido principalmente em:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q12" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Acetil-CoA na matriz mitocondrial</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q12" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Lactato, regenerando NAD⁺</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q12" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Etanol e CO₂</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q12" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Glicogênio</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q12" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Ureia</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> sem O₂ suficiente, a lactato desidrogenase converte piruvato em lactato e regenera NAD⁺, permitindo que a glicólise continue.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q13">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 13</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Na fabricação de pães e bebidas, as leveduras convertem o piruvato em:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q13" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Lactato</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q13" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Acetil-CoA e ureia</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q13" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Glicose-6-fosfato</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q13" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Etanol e CO₂</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q13" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Oxaloacetato</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> leveduras fazem fermentação alcoólica: piruvato → etanol + CO₂ (o CO₂ faz a massa crescer).</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q14">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 14</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Comparando hexoquinase e glicoquinase, assinale a alternativa correta:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q14" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A glicoquinase tem alta afinidade e atua no cérebro</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q14" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Ambas têm a mesma afinidade e a mesma localização</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q14" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A hexoquinase atua apenas no fígado após as refeições</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q14" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A glicoquinase só atua em jejum prolongado</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q14" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A hexoquinase tem alta afinidade pela glicose e atua mesmo com pouca glicose; a glicoquinase, no fígado, tem menor afinidade e atua quando há mais glicose</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> hexoquinase (cérebro, músculo) garante captação com glicemia baixa; glicoquinase (fígado) trabalha no pós-refeição, favorecendo armazenamento.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q15">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 15</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Um exame de PET-CT usa glicose marcada para localizar tumores. Isso funciona porque muitas células tumorais:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q15" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Apresentam alta atividade glicolítica e produzem lactato mesmo com oxigênio disponível (efeito Warburg)</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q15" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Não usam glicose como combustível</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q15" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Fazem apenas β-oxidação</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q15" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Não possuem citosol</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q15" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Produzem insulina em excesso</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o efeito Warburg é a glicólise acelerada com produção de lactato mesmo na presença de O₂; o tumor capta muita glicose e "brilha" no PET.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q16">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 16</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Qual célula depende exclusivamente da glicólise anaeróbia para obter energia, pois não possui mitocôndrias?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q16" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Hepatócito</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q16" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Neurônio</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q16" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Hemácia</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q16" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Fibra muscular cardíaca</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q16" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Adipócito</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> hemácias maduras não têm mitocôndrias; usam só glicose e terminam em lactato. Por isso o corpo protege a glicemia.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q17">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 17</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">No diabetes mellitus tipo 1, a falta de insulina prejudica principalmente:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q17" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A digestão do amido pela amilase salivar</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q17" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A captação e o uso da glicose por tecidos dependentes de insulina, como músculo e tecido adiposo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q17" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A atividade da hexoquinase no cérebro</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q17" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A produção de lactato nas hemácias</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q17" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A absorção de frutose pelo GLUT5</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> sem insulina, músculo e tecido adiposo captam pouca glicose; a glicemia sobe e o corpo passa a queimar gordura e proteína em excesso.</p>
+                </div>
+                <!-- QUESTION:END -->
+              </div>
+              <!-- QGROUP:END -->
+            </div>
+          </div>
+        </aside>
+
+        <!-- ================= RESUMO (largura total) ================= -->
+        <section class="reveal order-2 min-w-0 border-t border-neutral-200 pt-10 lg:order-none lg:col-span-5 lg:mt-4">
+          <div class="mb-1 text-[11px] font-medium uppercase tracking-wider text-neutral-400">Resumo</div>
+          <h2 class="mb-6 text-2xl font-normal tracking-tight">Resumo da aula</h2>
+
+          <div class="space-y-2 rounded-2xl bg-neutral-100 p-2 sm:p-3">
+            <!-- TOPIC:START -->
+          <article class="reveal rounded-xl bg-white">
+            <header class="px-4 py-4 sm:px-5">
+              <div>
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Tópico 01</div>
+                <h3 class="mt-0.5 text-base font-medium">Digestão e absorção dos carboidratos</h3>
+              </div>
+            </header>
+            <div class="space-y-6 border-t border-neutral-100 px-4 pb-6 pt-5 sm:px-5">
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/b10-1.svg" alt="Digestão do amido" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Digestão do amido.</strong> A digestão do <strong class="font-semibold text-neutral-900">amido</strong> (e do glicogênio) começa com a <strong class="font-semibold text-neutral-900">α-amilase salivar</strong> e continua com a <strong class="font-semibold text-neutral-900">α-amilase pancreática</strong>, gerando fragmentos menores — <strong class="font-semibold text-neutral-900">maltose, maltotriose e dextrinas</strong>. Enzimas da borda em escova do intestino os convertem em <strong class="font-semibold text-neutral-900">monossacarídeos</strong>: <strong class="font-semibold text-neutral-900">glicose, galactose e frutose</strong>, as únicas formas absorvidas. Exemplo: depois de comer pão, o amido vira glicose, que chega ao sangue.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/b10-2.svg" alt="Transportadores do enterócito" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Transportadores do enterócito.</strong> No enterócito, o <strong class="font-semibold text-neutral-900">SGLT1</strong> (membrana apical) leva <strong class="font-semibold text-neutral-900">glicose e galactose junto com Na⁺</strong> (cotransporte com sódio); o <strong class="font-semibold text-neutral-900">GLUT5</strong> transporta a <strong class="font-semibold text-neutral-900">frutose</strong> por difusão facilitada; o <strong class="font-semibold text-neutral-900">GLUT2</strong> (membrana basolateral) permite a <strong class="font-semibold text-neutral-900">saída dos açúcares para o sangue</strong>. Daí a glicose segue pela veia porta e entra nas células pelos transportadores <strong class="font-semibold text-neutral-900">GLUT</strong>.</p>
+              </div>
+              <!-- BLOCK:END -->
+
+              <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4">
+                <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-amber-700">Macetes</div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="font-semibold">S</strong>GLT1 = <strong class="font-semibold">S</strong>ódio junto (glicose e galactose). GLUT<strong class="font-semibold">5</strong> = <strong class="font-semibold">f</strong>rutose ("<strong class="font-semibold">5</strong>ruta").</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>GLUT<strong class="font-semibold">2</strong> = porta de <strong class="font-semibold">saída</strong> para o sangue (basolateral).</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Amilase corta o amido em pedaços; a borda em escova termina o serviço.</span></li>
+                  <!-- TIP:END -->
+                </ul>
+              </div>
+            </div>
+          </article>
+          <!-- TOPIC:END -->
+          <!-- TOPIC:START -->
+          <article class="reveal rounded-xl bg-white">
+            <header class="px-4 py-4 sm:px-5">
+              <div>
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Tópico 02</div>
+                <h3 class="mt-0.5 text-base font-medium">As duas fases da glicólise e o saldo</h3>
+              </div>
+            </header>
+            <div class="space-y-6 border-t border-neutral-100 px-4 pb-6 pt-5 sm:px-5">
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/b11-1.svg" alt="Fase 1: investimento" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Fase 1: investimento.</strong> A <strong class="font-semibold text-neutral-900">glicólise</strong> ocorre no <strong class="font-semibold text-neutral-900">citosol (citoplasma)</strong> e quebra <strong class="font-semibold text-neutral-900">1 glicose (6 C)</strong> em <strong class="font-semibold text-neutral-900">2 piruvatos (3 C)</strong>. <strong class="font-semibold text-neutral-900">Fase 1 — investimento</strong>: a célula <strong class="font-semibold text-neutral-900">gasta 2 ATP</strong> para fosforilar e desestabilizar a glicose: glicose → <strong class="font-semibold text-neutral-900">glicose-6-fosfato</strong> (hexoquinase, −1 ATP) → <strong class="font-semibold text-neutral-900">frutose-6-fosfato</strong> → <strong class="font-semibold text-neutral-900">frutose-1,6-bisfosfato</strong> (<strong class="font-semibold text-neutral-900">fosfofrutoquinase-1, PFK-1</strong>, −1 ATP; principal enzima reguladora da via) → divisão em duas trioses: <strong class="font-semibold text-neutral-900">gliceraldeído-3-fosfato</strong> e <strong class="font-semibold text-neutral-900">di-hidroxiacetona-fosfato</strong>, que é convertida em gliceraldeído-3-fosfato.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/b11-2.svg" alt="Fase 2: retorno (x2)" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Fase 2: retorno (x2).</strong> <strong class="font-semibold text-neutral-900">Fase 2 — retorno/compensação</strong>: cada <strong class="font-semibold text-neutral-900">gliceraldeído-3-fosfato</strong> é oxidado → <strong class="font-semibold text-neutral-900">1,3-bisfosfoglicerato</strong> (forma <strong class="font-semibold text-neutral-900">NADH</strong>) → <strong class="font-semibold text-neutral-900">3-fosfoglicerato</strong> (forma <strong class="font-semibold text-neutral-900">ATP</strong>) → <strong class="font-semibold text-neutral-900">2-fosfoglicerato</strong> → <strong class="font-semibold text-neutral-900">fosfoenolpiruvato</strong> → <strong class="font-semibold text-neutral-900">piruvato</strong> (forma <strong class="font-semibold text-neutral-900">ATP</strong>, pela <strong class="font-semibold text-neutral-900">piruvato quinase</strong>). Como há <strong class="font-semibold text-neutral-900">duas trioses</strong>, tudo acontece <strong class="font-semibold text-neutral-900">duas vezes</strong>: <strong class="font-semibold text-neutral-900">4 ATP e 2 NADH</strong> por glicose. As enzimas reguladoras (passos irreversíveis) são <strong class="font-semibold text-neutral-900">hexoquinase, PFK-1 e piruvato quinase</strong>.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/b11-3.svg" alt="Saldo energético" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Saldo energético.</strong> Saldo por glicose: gasta <strong class="font-semibold text-neutral-900">2 ATP</strong>, produz <strong class="font-semibold text-neutral-900">4 ATP</strong> → <strong class="font-semibold text-neutral-900">saldo líquido de 2 ATP</strong>, além de <strong class="font-semibold text-neutral-900">2 NADH</strong> e <strong class="font-semibold text-neutral-900">2 piruvatos</strong>. Analogia: investe 2 moedas, recebe 4, lucra 2 — na prova, lembre do <strong class="font-semibold text-neutral-900">saldo</strong>, não do total produzido. A glicólise <strong class="font-semibold text-neutral-900">não usa O₂</strong> e ocorre em praticamente todas as células. O <strong class="font-semibold text-neutral-900">NAD⁺</strong> (oxidado) recebe elétrons e vira <strong class="font-semibold text-neutral-900">NADH</strong> (reduzido, carregando elétrons).</p>
+              </div>
+              <!-- BLOCK:END -->
+
+              <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4">
+                <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-amber-700">Macetes</div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Glicólise: <strong class="font-semibold">citosol</strong>, <strong class="font-semibold">2 ATP</strong> líquidos, <strong class="font-semibold">2 NADH</strong>, <strong class="font-semibold">2 piruvatos</strong> — "<strong class="font-semibold">2-2-2</strong>".</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Gasta 2, ganha 4, <strong class="font-semibold">sobra 2</strong>.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Enzimas que mandam (irreversíveis): <strong class="font-semibold">H</strong>exoquinase, <strong class="font-semibold">P</strong>FK-1, <strong class="font-semibold">P</strong>iruvato quinase — "<strong class="font-semibold">HPP</strong>". A chefe é a <strong class="font-semibold">PFK-1</strong>.</span></li>
+                  <!-- TIP:END -->
+                </ul>
+              </div>
+            </div>
+          </article>
+          <!-- TOPIC:END -->
+          <!-- TOPIC:START -->
+          <article class="reveal rounded-xl bg-white">
+            <header class="px-4 py-4 sm:px-5">
+              <div>
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Tópico 03</div>
+                <h3 class="mt-0.5 text-base font-medium">Destino do piruvato, regulação e clínica</h3>
+              </div>
+            </header>
+            <div class="space-y-6 border-t border-neutral-100 px-4 pb-6 pt-5 sm:px-5">
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/b12-1.svg" alt="Os destinos do piruvato" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Os destinos do piruvato.</strong> O <strong class="font-semibold text-neutral-900">piruvato</strong> é o produto final da glicólise; seu destino depende do <strong class="font-semibold text-neutral-900">oxigênio</strong> e do tecido. <strong class="font-semibold text-neutral-900">Pouco O₂</strong> (músculo em contração intensa): <strong class="font-semibold text-neutral-900">fermentação lática</strong> → <strong class="font-semibold text-neutral-900">lactato</strong> (lactato desidrogenase), que <strong class="font-semibold text-neutral-900">regenera NAD⁺</strong> para a glicólise continuar. <strong class="font-semibold text-neutral-900">Leveduras</strong>: <strong class="font-semibold text-neutral-900">fermentação alcoólica</strong> → <strong class="font-semibold text-neutral-900">etanol + CO₂</strong>. <strong class="font-semibold text-neutral-900">Com O₂</strong>: entra na <strong class="font-semibold text-neutral-900">mitocôndria</strong>, vira <strong class="font-semibold text-neutral-900">acetil-CoA</strong> e segue para o <strong class="font-semibold text-neutral-900">ciclo de Krebs</strong>.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/b12-2.svg" alt="Hexoquinase x glicoquinase" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Hexoquinase x glicoquinase.</strong> Duas enzimas fazem o 1º passo (glicose → glicose-6-fosfato). <strong class="font-semibold text-neutral-900">Hexoquinase</strong>: em muitos tecidos (<strong class="font-semibold text-neutral-900">cérebro e músculo</strong>), <strong class="font-semibold text-neutral-900">alta afinidade</strong> pela glicose — funciona mesmo com glicemia baixa (garante combustível ao cérebro); é inibida pelo produto, a glicose-6-fosfato. <strong class="font-semibold text-neutral-900">Glicoquinase</strong>: no <strong class="font-semibold text-neutral-900">fígado</strong> (e células β do pâncreas), <strong class="font-semibold text-neutral-900">menor afinidade</strong> — atua quando há <strong class="font-semibold text-neutral-900">muita glicose</strong> (após as refeições), favorecendo captação e armazenamento como glicogênio.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/b12-3.svg" alt="Importância clínica" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Importância clínica.</strong> <strong class="font-semibold text-neutral-900">Efeito Warburg</strong>: células <strong class="font-semibold text-neutral-900">tumorais</strong> fazem glicólise intensa e produzem <strong class="font-semibold text-neutral-900">lactato mesmo com oxigênio disponível</strong>; esse "apetite" por glicose é a base do <strong class="font-semibold text-neutral-900">PET-CT</strong>, que usa glicose marcada. <strong class="font-semibold text-neutral-900">Diabetes tipo 1</strong>: sem <strong class="font-semibold text-neutral-900">insulina</strong>, a glicose não entra bem no músculo e no tecido adiposo; o corpo passa a queimar gordura em excesso, com complicações. <strong class="font-semibold text-neutral-900">Prioridades</strong>: <strong class="font-semibold text-neutral-900">hemácias</strong> (sem mitocôndrias) dependem <strong class="font-semibold text-neutral-900">só de glicose</strong> e o <strong class="font-semibold text-neutral-900">cérebro</strong> depende fortemente dela — por isso o corpo protege a glicemia; fígado e músculo usam também ácidos graxos.</p>
+              </div>
+              <!-- BLOCK:END -->
+
+              <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4">
+                <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-amber-700">Macetes</div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Sem O₂ → <strong class="font-semibold">lactato</strong> (músculo) ou <strong class="font-semibold">etanol</strong> (levedura). Com O₂ → <strong class="font-semibold">acetil-CoA</strong>.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="font-semibold">H</strong>exoquinase = <strong class="font-semibold">H</strong>igh afinidade (cérebro). <strong class="font-semibold">G</strong>licoquinase = <strong class="font-semibold">G</strong>uarda a glicose no fígado.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Warburg = tumor <strong class="font-semibold">viciado em açúcar</strong>, mesmo com O₂.</span></li>
+                  <!-- TIP:END -->
+                </ul>
+              </div>
+            </div>
+          </article>
+          <!-- TOPIC:END -->
+          </div>
+        </section>
+      </div>
+
+    </main>
+  </div>
+
+  <script>
+    // Capítulos: clicar = seek; durante a reprodução, destaca o capítulo atual
+    (function () {
+      var v = document.getElementById('player');
+      if (!v) return; // vídeo ainda em produção
+      var segs = document.querySelectorAll('.chapter-seg');
+      var items = document.querySelectorAll('.chapter-item');
+      var starts = Array.prototype.map.call(segs, function (s) { return +s.dataset.start; });
+      function mark() {
+        var i = 0, t = v.currentTime;
+        starts.forEach(function (s, k) { if (t >= s) i = k; });
+        segs.forEach(function (s, k) { s.classList.toggle('is-active', k === i); });
+        items.forEach(function (s, k) { s.classList.toggle('is-active', k === i); });
+      }
+      document.querySelectorAll('[data-start]').forEach(function (el) {
+        el.addEventListener('click', function () { v.currentTime = +el.dataset.start; var p = v.play(); if (p) p.catch(function () {}); mark(); });
+      });
+      v.addEventListener('timeupdate', mark);
+      mark();
+    })();
+  </script>
+  <script>
+    // Desktop: a coluna de questões cabe sempre na parte visível da tela (sem cortar alternativas)
+    (function () {
+      var p = document.getElementById('painel-questoes'), mq = window.matchMedia('(min-width: 1024px)'), raf = 0;
+      function fit() {
+        raf = 0;
+        if (!mq.matches) { p.style.maxHeight = ''; return; }
+        var top = Math.max(p.getBoundingClientRect().top, 24);
+        p.style.maxHeight = Math.max(window.innerHeight - top - 24, 240) + 'px';
+      }
+      function req() { if (!raf) raf = requestAnimationFrame(fit); }
+      window.addEventListener('scroll', req, { passive: true });
+      window.addEventListener('resize', req);
+      fit();
+    })();
+  </script>
+</body>
+</html>

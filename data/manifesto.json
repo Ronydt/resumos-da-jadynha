@@ -1006,6 +1006,351 @@
      ]
     }
    ]
+  },
+  {
+   "slug": "bioq05",
+   "title": "Aula 05 · Lipídeos",
+   "topics": [
+    {
+     "id": "b01",
+     "title": "Lipídeos e ácidos graxos",
+     "images": [
+      {
+       "img": "img/b01-1.svg",
+       "title": "Funções dos lipídeos",
+       "conteudo": "Mapa central com o rótulo 'LIPÍDEOS' (subtítulo: 'pouco solúveis em água, solúveis em solventes orgânicos'), ligado a 5 caixas: 'Reserva de energia — triacilgliceróis (tecido adiposo)', 'Estrutural — fosfolipídeos e colesterol (membranas)', 'Proteção — ceras (impermeabilização)', 'Hormonal — hormônios esteroides', 'Vitaminas — A, D, E, K'. Num canto, um copo com óleo flutuando sobre a água, rótulo 'óleo e água não se misturam'."
+      },
+      {
+       "img": "img/b01-2.svg",
+       "title": "Saturado x insaturado",
+       "conteudo": "Duas cadeias de ácido graxo lado a lado, com o grupo '—COOH' na ponta esquerda. Esquerda: cadeia reta em zigue-zague, rótulo 'SATURADO — sem ligação dupla (C–C)'. Direita: cadeia com uma dobra marcada 'C=C (cis)', rótulo 'INSATURADO — 1 ou mais ligações duplas'. Abaixo, três etiquetas: 'Saturado = 0 duplas', 'Monoinsaturado = 1 dupla', 'Poli-insaturado = 2 ou mais'. Embaixo de cada cadeia, várias cadeias iguais empilhadas: retas bem juntas ('empacotam bem → sólido, ex.: manteiga') e dobradas espaçadas ('empacotam mal → líquido, ex.: azeite')."
+      },
+      {
+       "img": "img/b01-3.svg",
+       "title": "Nomenclatura e propriedades",
+       "conteudo": "Etiqueta grande '18:1 (Δ9)' com setas explicando: '18 = nº de carbonos', '1 = nº de ligações duplas', 'Δ9 = dupla começa no carbono 9, contando a partir do C1 da carboxila (–COOH)'. Uma cadeia de 18 carbonos numerada a partir do COOH com a dupla entre C9 e C10. Ao lado, segundo exemplo '20:5 (Δ5,8,11,14,17) = 20 C e 5 duplas'. Abaixo, duas setas-regra: 'Cadeia mais longa → MENOS solúvel em água' e 'Mais duplas cis → MENOR ponto de fusão'."
+      }
+     ]
+    },
+    {
+     "id": "b02",
+     "title": "Triacilgliceróis, reações e ceras",
+     "images": [
+      {
+       "img": "img/b02-1.svg",
+       "title": "Triacilglicerol",
+       "conteudo": "Molécula em forma de 'E': à esquerda, coluna vertical com 3 carbonos rotulada 'GLICEROL'; dela saem 3 caudas horizontais rotuladas 'ácido graxo 1', 'ácido graxo 2', 'ácido graxo 3', ligadas por 'ligação éster'. Título 'Triacilglicerol = glicerol + 3 ácidos graxos'. Abaixo, dois mini-exemplos: 'SIMPLES — 3 ácidos graxos iguais' (3 caudas da mesma cor) e 'MISTO — ácidos graxos diferentes' (3 caudas de cores diferentes). Um adipócito ao lado com gota de gordura: 'reserva no tecido adiposo · 9 kcal/g'."
+      },
+      {
+       "img": "img/b02-2.svg",
+       "title": "Rancificação e hidrogenação",
+       "conteudo": "Dois painéis. Painel 1 'RANCIFICAÇÃO': frasco de óleo velho com ondinhas de cheiro, setas 'oxidação' e 'hidrólise', rótulo 'deterioração → cheiro e sabor ruins'. Painel 2 'HIDROGENAÇÃO': cadeia com 'C=C' + 'H₂' → cadeia com 'C–C' (rótulo 'adiciona H₂ às duplas → gordura mais sólida', ex.: 'óleo → margarina'). Embaixo, um ramo 'hidrogenação PARCIAL' → cadeia reta com dupla 'trans' em destaque vermelho: 'pode formar gordura TRANS'."
+      },
+      {
+       "img": "img/b02-3.svg",
+       "title": "Ceras",
+       "conteudo": "Três ícones lado a lado com rótulos: 'Cera de abelha — construção dos favos' (favo hexagonal), 'Espermacete — cera da baleia cachalote' (cachalote), 'Ceras vegetais — superfície de folhas e frutos' (folha com gotinhas de água escorrendo). Faixa no topo: 'CERAS = proteção + impermeabilização'."
+      }
+     ]
+    },
+    {
+     "id": "b03",
+     "title": "Membranas, colesterol e lipoproteínas",
+     "images": [
+      {
+       "img": "img/b03-1.svg",
+       "title": "Fosfolipídeo e bicamada",
+       "conteudo": "À esquerda, um fosfolipídeo: bolinha 'CABEÇA POLAR (fosfato) — hidrofílica, interage com a água' e duas caudas onduladas 'CAUDAS APOLARES (ácidos graxos) — hidrofóbicas, evitam a água'; rótulo 'ANFIPÁTICO'. À direita, uma bicamada: fileira superior de cabeças voltadas para cima ('meio aquoso extracelular'), fileira inferior de cabeças voltadas para baixo ('meio aquoso intracelular'), caudas se encontrando no meio ('interior hidrofóbico'). Algumas moléculas pequenas de colesterol encaixadas entre as caudas, rótulo 'colesterol — controla a fluidez'."
+      },
+      {
+       "img": "img/b03-2.svg",
+       "title": "Colesterol e seus derivados",
+       "conteudo": "No centro, a estrutura de 4 anéis fundidos (esteroide) rotulada 'COLESTEROL', com a frase 'controla a fluidez da membrana'. Três setas saindo: 'Hormônios esteroides (cortisol, aldosterona, testosterona, estrogênio)', 'Ácidos/sais biliares → digestão e absorção de gorduras' e 'Vitamina D (na pele, com luz UV)' com um solzinho."
+      },
+      {
+       "img": "img/b03-3.svg",
+       "title": "HDL x LDL",
+       "conteudo": "Duas partículas esféricas (lipoproteínas) com casca de fosfolipídeos e proteínas e núcleo de colesterol. Esquerda 'LDL — baixa densidade' (partícula maior, muito colesterol) com seta 'fígado → tecidos/artérias' e um vaso com placa: 'em excesso deposita colesterol nas artérias ('mau')'. Direita 'HDL — alta densidade' (partícula menor, mais proteína) com seta 'tecidos → fígado' rotulada 'transporte reverso do colesterol ('bom')'. Faixa inferior: 'Vitaminas lipossolúveis: A · D · E · K'."
+      }
+     ]
+    }
+   ],
+   "secao": "bioquimica"
+  },
+  {
+   "slug": "bioq06",
+   "title": "Aula 06 · Vitaminas",
+   "topics": [
+    {
+     "id": "b04",
+     "title": "Classificação e vitaminas lipossolúveis",
+     "images": [
+      {
+       "img": "img/b04-1.svg",
+       "title": "Lipossolúveis x hidrossolúveis",
+       "conteudo": "Duas colunas. Esquerda, gota de óleo amarela: 'LIPOSSOLÚVEIS — A · D · E · K' com itens 'absorvidas junto com as gorduras', 'armazenadas no fígado/tecido adiposo', 'eliminação lenta', 'excesso → toxicidade (hipervitaminose)'. Direita, gota d'água azul: 'HIDROSSOLÚVEIS — Complexo B · C' com itens 'circulam em meio aquoso', 'pouco armazenamento (exceção: B12)', 'excesso sai na urina'. Abaixo, fluxo numerado: '1 Alimento + gordura → 2 Absorção intestinal → 3 Transporte (ex.: RBP) → 4 Fígado/tecidos'."
+      },
+      {
+       "img": "img/b04-2.svg",
+       "title": "Vitamina A (retinol)",
+       "conteudo": "Um olho estilizado no centro. Setas: 'retinol → retinal → pigmentos visuais (visão)' e 'retinol → ácido retinoico → diferenciação celular'. Caixa vermelha 'DEFICIÊNCIA': três itens em ordem de gravidade — '1. cegueira noturna (não enxerga no escuro)', '2. xeroftalmia (olho ressecado)', '3. manchas de Bitot (placas brancas na conjuntiva)'."
+      },
+      {
+       "img": "img/b04-3.svg",
+       "title": "Ativação da vitamina D",
+       "conteudo": "Fluxo horizontal com 4 estações e ícones: '1 PELE + luz UV → colecalciferol (D3)' (sol), '2 FÍGADO → calcidiol (25-OH-D) — 1ª hidroxilação' (fígado), '3 RIM → calcitriol (1,25-(OH)₂-D) — FORMA ATIVA — 2ª hidroxilação' (rim), '4 AÇÃO → intestino absorve Ca²⁺ e fósforo; osso mineraliza'. Abaixo, duas caixas: 'Deficiência: raquitismo (criança) · osteomalácia (adulto)' e 'Excesso: hipercalcemia · cálculo renal · calcificação de vasos'."
+      },
+      {
+       "img": "img/b04-4.svg",
+       "title": "Vitaminas E e K",
+       "conteudo": "Dois cartões. Cartão 'VITAMINA E (tocoferol) — ANTIOXIDANTE': um escudo protegendo uma membrana (bicamada) de radicais livres em forma de faísca, rótulo 'protege os lipídeos insaturados das membranas'. Cartão 'VITAMINA K (filoquinona) — COAGULAÇÃO': gota de sangue formando coágulo, fígado com rótulo 'ativa fatores da coagulação (II, VII, IX, X)', bactérias do intestino com rótulo 'microbiota também produz (menaquinona)', e um comprimido riscado 'VARFARINA = antagonista da vitamina K'."
+      }
+     ]
+    },
+    {
+     "id": "b05",
+     "title": "Complexo B: coenzimas, B9 e B12",
+     "images": [
+      {
+       "img": "img/b05-1.svg",
+       "title": "Coenzimas do complexo B",
+       "conteudo": "Tabela/grade com 8 cartões coloridos, cada um com a vitamina, o nome e a coenzima/função: 'B1 Tiamina → TPP (piruvato desidrogenase)', 'B2 Riboflavina → FAD (transporte de elétrons)', 'B3 Niacina → NAD (reações redox)', 'B5 Ác. pantotênico → Coenzima A (acetil-CoA)', 'B6 Piridoxina → transaminação, neurotransmissores, histamina', 'B7 Biotina → carboxilases', 'B9 Ácido fólico → THF, síntese de DNA', 'B12 Cobalamina → metionina, recicla folato, hemácias'. Os 4 primeiros (B1, B2, B3, B5) agrupados por uma chave com o rótulo 'metabolismo energético'."
+      },
+      {
+       "img": "img/b05-2.svg",
+       "title": "B9 e B12: DNA e sangue",
+       "conteudo": "Dois blocos. Bloco 'B9 — ÁCIDO FÓLICO': seta 'folato → THF → unidades de carbono → nucleotídeos → DNA'; ícone de gestante com rótulo 'gestação: falta → defeitos do tubo neural (espinha bífida/mielomeningocele) · profilaxia 0,4 mg/dia'. Bloco 'B12 — COBALAMINA': 'homocisteína → metionina' e 'recicla o folato'. Embaixo, comparação de hemácias: normal pequena vs 'megaloblasto' grande, rótulo 'ANEMIA MEGALOBLÁSTICA · VCM > 100 fL (macrocitose)'."
+      },
+      {
+       "img": "img/b05-3.svg",
+       "title": "Absorção da B12 e fator intrínseco",
+       "conteudo": "Caminho vertical: 'Dieta (fontes ANIMAIS: carne, ovos, leite)' → estômago com 'células parietais liberam FATOR INTRÍNSECO (FI)' → 'B12 + FI = complexo' → íleo/intestino com 'absorção por endocitose'. Ao lado, caixa vermelha 'CAUSAS DE DEFICIÊNCIA': 'dieta vegana sem suplemento', 'gastrite autoimune → anemia perniciosa', 'gastrectomia', 'idosos (menos acidez)', 'uso crônico de omeprazol (IBP)'."
+      }
+     ]
+    },
+    {
+     "id": "b06",
+     "title": "Vitamina C, carnitina e colina",
+     "images": [
+      {
+       "img": "img/b06-1.svg",
+       "title": "Vitamina C e colágeno",
+       "conteudo": "Fibra de colágeno em tripla hélice com pequenos '–OH' sendo adicionados em 'prolina' e 'lisina', rótulo 'HIDROXILAÇÃO (precisa de vitamina C)'. Ao lado, um neutrófilo englobando uma bactéria, rótulo 'neutrófilos concentram vitamina C → explosão oxidativa'. Caixa vermelha 'DEFICIÊNCIA = ESCORBUTO': gengiva sangrando, pontinhos na pele 'petéquias', 'cicatrização ruim'. Nota: 'humanos não sintetizam (falta L-gulonolactona oxidase) → precisa vir da dieta (frutas cítricas)'."
+      },
+      {
+       "img": "img/b06-2.svg",
+       "title": "Carnitina e colina",
+       "conteudo": "Esquerda: cena de 'balsa' — um ácido graxo de cadeia longa sentado num barco rotulado 'CARNITINA' atravessando a 'membrana mitocondrial interna' para dentro da 'matriz', onde há o rótulo 'β-oxidação → energia'. Pequena nota 'microbiota: carnitina → TMAO (pró-aterogênico)'. Direita: molécula 'COLINA' com duas setas: 'fosfatidilcolina (membranas)' e 'acetilcolina (neurotransmissor)'."
+      }
+     ]
+    }
+   ],
+   "secao": "bioquimica"
+  },
+  {
+   "slug": "bioq07",
+   "title": "Aula 07 · Introdução ao metabolismo",
+   "topics": [
+    {
+     "id": "b07",
+     "title": "Metabolismo, energia e carregadores",
+     "images": [
+      {
+       "img": "img/b07-1.svg",
+       "title": "Metabolismo = rede de vias",
+       "conteudo": "Linha de produção horizontal: 'Nutrientes' → três engrenagens/estações rotuladas 'enzima 1', 'enzima 2', 'enzima 3' → 'Produtos', com o título 'METABOLISMO = vias metabólicas catalisadas por enzimas'. Abaixo, 4 cartões numerados: '1 Capturar energia química', '2 Converter nutrientes em moléculas da célula', '3 Polimerizar precursores (monômeros → proteínas, ácidos nucleicos, polissacarídeos)', '4 Sintetizar e degradar biomoléculas'."
+      },
+      {
+       "img": "img/b07-2.svg",
+       "title": "Fonte de energia x fonte de carbono",
+       "conteudo": "Matriz 2x2. Colunas: 'Carbono: CO₂ (AUTO)' e 'Carbono: orgânico (HETERO)'. Linhas: 'Energia: LUZ (FOTO)' e 'Energia: QUÍMICA (QUIMIO)'. Células: 'Fotoautotróficos — plantas' (ícone de planta), 'Fotoheterotróficos', 'Quimioautotróficos', 'Quimioheterotróficos — humanos e muitos patógenos' (ícone de pessoa, célula destacada). Legenda: 'foto/quimio = energia · auto/hetero = carbono'."
+      },
+      {
+       "img": "img/b07-3.svg",
+       "title": "NAD⁺, FAD e ATP",
+       "conteudo": "Esquerda: 'caminhão' de elétrons — 'NAD⁺ (oxidado, vazio)' + '2e⁻ + H⁺' → 'NADH (reduzido, carregado)'; idem 'FAD → FADH₂' e 'NADP⁺ → NADPH'; seta final 'entrega elétrons à cadeia respiratória → O₂ (aceptor final)'. Direita: ciclo circular 'ATP ⇄ ADP + Pi' com 'catabolismo recarrega (forma ATP)' na seta de subida e 'trabalho celular / anabolismo gasta (libera energia)' na seta de descida; ATP desenhado como bateria cheia e ADP como bateria pela metade."
+      }
+     ]
+    },
+    {
+     "id": "b08",
+     "title": "Catabolismo, anabolismo e controle hormonal",
+     "images": [
+      {
+       "img": "img/b08-1.svg",
+       "title": "Catabolismo x anabolismo",
+       "conteudo": "Esquema em 'V' ou duas setas opostas. Seta descendente à esquerda 'CATABOLISMO — degrada moléculas grandes (glicose, gorduras, proteínas) em pequenas (CO₂, H₂O, NH₃) — LIBERA energia'. Seta ascendente à direita 'ANABOLISMO — constrói moléculas grandes (proteínas, glicogênio, lipídios) a partir de pequenas — CONSOME energia'. No meio, ciclo 'ATP / NADH' ligando as duas: catabolismo produz, anabolismo usa."
+      },
+      {
+       "img": "img/b08-2.svg",
+       "title": "Alimentado x jejum",
+       "conteudo": "Balança/gangorra dividida. Lado 'ESTADO ALIMENTADO' (prato de comida): 'glicemia ↑', 'INSULINA ↑ (pâncreas)', 'captação de glicose', 'síntese: glicogênio, gordura, proteína'. Lado 'JEJUM / ESTRESSE' (relógio): 'glicemia ↓', 'GLUCAGON ↑ + cortisol + adrenalina', 'quebra de glicogênio e gorduras', 'mantém a glicemia'."
+      },
+      {
+       "img": "img/b08-3.svg",
+       "title": "Porta de entrada: veia porta x linfa",
+       "conteudo": "Intestino delgado no centro. Duas rotas: (1) 'glicose e aminoácidos' → 'VEIA PORTA' → 'FÍGADO' (primeira parada) → circulação; (2) 'lipídios' → 'reempacotados como triacilgliceróis em quilomícrons' → 'SISTEMA LINFÁTICO' → 'circulação sistêmica'. Cores diferentes para cada rota."
+      }
+     ]
+    },
+    {
+     "id": "b09",
+     "title": "Vias do alimentado, do jejum e convergência",
+     "images": [
+      {
+       "img": "img/b09-1.svg",
+       "title": "A grande convergência",
+       "conteudo": "Funil de 3 entradas no topo: 'CARBOIDRATOS → glicose → (glicólise) → piruvato', 'LIPÍDIOS → ácidos graxos → (β-oxidação)', 'PROTEÍNAS → aminoácidos (NH₃ sai → ureia)'. As três setas convergem em 'ACETIL-CoA' (destacado). Abaixo: 'Ciclo de Krebs' (círculo) → 'NADH / FADH₂' → 'Cadeia respiratória' → 'gradiente de H⁺' → 'ATP sintase' → 'ATP'."
+      },
+      {
+       "img": "img/b09-2.svg",
+       "title": "Glicogênio e glicose",
+       "conteudo": "Três setas em torno de um fígado. 'GLICOGÊNESE: glicose → glicogênio (insulina, após refeição; fígado e músculo)' em verde. 'GLICOGENÓLISE: glicogênio → glicose (glucagon, entre refeições/sono)' em laranja. 'GLICONEOGÊNESE: lactato, glicerol e aminoácidos → glicose NOVA (jejum > 18–24 h; fígado)' em vermelho. Uma linha do tempo embaixo: 'refeição → poucas horas de jejum → jejum prolongado' marcando qual via predomina."
+      },
+      {
+       "img": "img/b09-3.svg",
+       "title": "Gorduras e nitrogênio",
+       "conteudo": "Dois painéis. Painel 'GORDURAS': 'LIPOGÊNESE: excesso de acetil-CoA → ácidos graxos → triglicerídeos (fígado/adiposo; insulina; dieta rica em açúcar)' e, no sentido contrário, 'LIPÓLISE: triglicerídeo → glicerol + ácidos graxos (adiposo; glucagon/adrenalina)' → 'β-OXIDAÇÃO: ácido graxo → acetil-CoA (matriz mitocondrial, entra pela carnitina)'. Painel 'NITROGÊNIO': 'aminoácido → desaminação → NH₃ (tóxica)' → 'FÍGADO: ciclo da ureia' → 'UREIA (pouco tóxica, hidrossolúvel)' → 'rim/urina'; alerta vermelho: 'cirrose → amônia acumula → encefalopatia hepática'."
+      }
+     ]
+    }
+   ],
+   "secao": "bioquimica"
+  },
+  {
+   "slug": "bioq08",
+   "title": "Aula 08 · Glicólise",
+   "topics": [
+    {
+     "id": "b10",
+     "title": "Digestão e absorção dos carboidratos",
+     "images": [
+      {
+       "img": "img/b10-1.svg",
+       "title": "Digestão do amido",
+       "conteudo": "Fluxo da boca ao intestino: cadeia longa de bolinhas (glicoses) rotulada 'AMIDO / GLICOGÊNIO' → tesoura 'α-AMILASE SALIVAR (boca)' e 'α-AMILASE PANCREÁTICA (intestino)' → fragmentos 'maltose (2)', 'maltotriose (3)', 'dextrinas' → enzimas da borda em escova → monossacarídeos 'GLICOSE', 'GALACTOSE', 'FRUTOSE' (três hexágonos/pentágonos de cores diferentes)."
+      },
+      {
+       "img": "img/b10-2.svg",
+       "title": "Transportadores do enterócito",
+       "conteudo": "Um enterócito (célula intestinal) com lado apical (luz do intestino, microvilosidades) e lado basolateral (sangue). Apical: 'SGLT1' transportando 'glicose/galactose + Na⁺' (cotransporte com sódio) e 'GLUT5' transportando 'frutose'. Basolateral: 'GLUT2' levando 'glicose, galactose e frutose → SANGUE'. Rótulos 'LUZ INTESTINAL' em cima e 'CAPILAR / SANGUE' embaixo."
+      }
+     ]
+    },
+    {
+     "id": "b11",
+     "title": "As duas fases da glicólise e o saldo",
+     "images": [
+      {
+       "img": "img/b11-1.svg",
+       "title": "Fase 1: investimento",
+       "conteudo": "Coluna vertical de caixas ligadas por setas: 'Glicose (6C)' → [−1 ATP, enzima 'hexoquinase'] → 'Glicose-6-fosfato' → [enzima 'isomerase'] → 'Frutose-6-fosfato' → [−1 ATP, enzima 'PFK-1 (principal ponto de controle)'] → 'Frutose-1,6-bisfosfato' → [enzima 'aldolase'] → divide em duas: 'Gliceraldeído-3-fosfato (3C)' ⇄ 'Di-hidroxiacetona-fosfato (3C)' (seta dupla 'isomerase'). Sinais vermelhos '−1 ATP' nas duas fosforilações. Título 'FASE 1 — INVESTIMENTO: gasta 2 ATP'. Rótulo de local 'CITOSOL'."
+      },
+      {
+       "img": "img/b11-2.svg",
+       "title": "Fase 2: retorno (x2)",
+       "conteudo": "Coluna vertical com '×2' grande ao fundo: 'Gliceraldeído-3-fosfato' → [+NADH] → '1,3-bisfosfoglicerato' → [+ATP] → '3-fosfoglicerato' → '2-fosfoglicerato' → 'Fosfoenolpiruvato' → [+ATP, enzima 'piruvato quinase'] → 'PIRUVATO' (destacado). Etiquetas verdes '+NADH', '+ATP', '+ATP'. Quadro lateral: 'acontece 2 vezes por glicose = 4 ATP + 2 NADH'."
+      },
+      {
+       "img": "img/b11-3.svg",
+       "title": "Saldo energético",
+       "conteudo": "Tabela/placar em 3 linhas: 'Investimento: −2 ATP' (vermelho), 'Retorno: +4 ATP' (verde), 'SALDO LÍQUIDO: +2 ATP + 2 NADH + 2 piruvatos' (destaque). Ao lado, analogia com moedas: 'investe 2 moedas, recebe 4, lucro de 2'. Rodapé: '1 glicose (6C) → 2 piruvatos (3C) · citosol · não precisa de O₂'."
+      }
+     ]
+    },
+    {
+     "id": "b12",
+     "title": "Destino do piruvato, regulação e clínica",
+     "images": [
+      {
+       "img": "img/b12-1.svg",
+       "title": "Os destinos do piruvato",
+       "conteudo": "'PIRUVATO' no centro com três ramos. Ramo 1 (pouco O₂, músculo em exercício intenso): 'lactato desidrogenase → LACTATO + NAD⁺ (fermentação lática)'. Ramo 2 (leveduras, ícone de pão/cerveja): 'ETANOL + CO₂ + NAD⁺ (fermentação alcoólica)'. Ramo 3 (com O₂): 'entra na mitocôndria → ACETIL-CoA → CICLO DE KREBS'."
+      },
+      {
+       "img": "img/b12-2.svg",
+       "title": "Hexoquinase x glicoquinase",
+       "conteudo": "Tabela comparativa com dois ícones (cérebro/músculo x fígado). Linhas: 'Onde: cérebro e músculo (muitos tecidos) | fígado (e pâncreas)', 'Afinidade pela glicose: ALTA (Km baixo) | MENOR (Km alto)', 'Quando trabalha: mesmo com pouca glicose | quando a glicose está alta (após refeição)', 'Inibida pela glicose-6-fosfato: SIM | NÃO'. Gráfico pequeno de velocidade x [glicose]: curva da hexoquinase satura cedo, glicoquinase sobe devagar."
+      },
+      {
+       "img": "img/b12-3.svg",
+       "title": "Importância clínica",
+       "conteudo": "Três cartões. 'EFEITO WARBURG': célula tumoral com muitas setas de glicose entrando e lactato saindo, mesmo com O₂ presente; ícone de PET-CT com tumor brilhando ('PET usa glicose marcada'). 'DIABETES TIPO 1': pâncreas com X, 'sem insulina → glicose não entra no músculo e tecido adiposo → corpo queima gordura'. 'PRIORIDADES': tabela pequena tecido x combustível — 'Cérebro: glicose (corpos cetônicos no jejum prolongado)', 'Hemácias: SÓ glicose', 'Fígado: glicose e ácidos graxos', 'Músculo: glicose, ácidos graxos, corpos cetônicos'."
+      }
+     ]
+    }
+   ],
+   "secao": "bioquimica"
+  },
+  {
+   "slug": "bioq09",
+   "title": "Aula 09 · Krebs e cadeia respiratória",
+   "topics": [
+    {
+     "id": "b13",
+     "title": "Respiração celular e piruvato → acetil-CoA",
+     "images": [
+      {
+       "img": "img/b13-1.svg",
+       "title": "Os três estágios",
+       "conteudo": "Faixa com 3 estágios numerados e o local de cada um: '1 GLICÓLISE — glicose → 2 piruvatos — CITOSOL', '2 PIRUVATO → ACETIL-CoA + CICLO DE KREBS — MATRIZ MITOCONDRIAL', '3 CADEIA RESPIRATÓRIA + FOSFORILAÇÃO OXIDATIVA — MEMBRANA INTERNA'. Acima, dois balões comparando: 'Respiração FISIOLÓGICA = trocas gasosas nos pulmões (entra O₂, sai CO₂)' e 'Respiração BIOQUÍMICA (celular) = reações que consomem O₂ e formam CO₂, transferindo energia para ATP'."
+      },
+      {
+       "img": "img/b13-2.svg",
+       "title": "Onde cada etapa acontece",
+       "conteudo": "Corte de uma mitocôndria dentro de uma célula. Rótulos com setas: 'CITOSOL — glicólise' (fora da mitocôndria), 'MEMBRANA EXTERNA', 'ESPAÇO INTERMEMBRANAR — acúmulo de H⁺ (gradiente)', 'MEMBRANA INTERNA (cristas) — cadeia transportadora de elétrons + ATP sintase', 'MATRIZ — piruvato desidrogenase + ciclo de Krebs (+ β-oxidação)'."
+      },
+      {
+       "img": "img/b13-3.svg",
+       "title": "Piruvato desidrogenase",
+       "conteudo": "Seta horizontal: 'PIRUVATO (3C)' entrando na mitocôndria → caixa grande 'COMPLEXO PIRUVATO DESIDROGENASE (E1 · E2 · E3)' → 'ACETIL-CoA (2C)'. Saindo da caixa para cima: 'CO₂' e 'NAD⁺ → NADH'. Na caixa, os 5 cofatores em pílulas: 'TPP (vit. B1)', 'lipoato', 'FAD (vit. B2)', 'NAD⁺ (vit. B3)', 'CoA (vit. B5)'. Rodapé: 'por glicose: ×2 → 2 acetil-CoA + 2 CO₂ + 2 NADH'."
+      }
+     ]
+    },
+    {
+     "id": "b14",
+     "title": "Ciclo de Krebs",
+     "images": [
+      {
+       "img": "img/b14-1.svg",
+       "title": "O ciclo do ácido cítrico",
+       "conteudo": "Ciclo circular no sentido horário com 8 intermediários: 'Acetil-CoA (2C)' entrando no topo + 'Oxaloacetato (4C)' → 'Citrato (6C)' → 'Isocitrato' → [saem 'CO₂' e 'NADH'] → 'α-Cetoglutarato (5C)' → [saem 'CO₂' e 'NADH'] → 'Succinil-CoA (4C)' → [sai 'GTP (≈ATP)'] → 'Succinato' → [sai 'FADH₂'] → 'Fumarato' → 'Malato' → [sai 'NADH'] → 'Oxaloacetato' (regenerado). Centro do círculo: 'CICLO DE KREBS — MATRIZ MITOCONDRIAL'. Moléculas de saída em etiquetas coloridas: NADH amarelo, FADH₂ laranja, GTP verde, CO₂ cinza."
+      },
+      {
+       "img": "img/b14-2.svg",
+       "title": "Saldo por volta e por glicose",
+       "conteudo": "Dois placares lado a lado. 'POR 1 VOLTA (1 acetil-CoA)': '3 NADH', '1 FADH₂', '1 GTP (=1 ATP)', '2 CO₂'. 'POR GLICOSE (2 voltas)': '6 NADH', '2 FADH₂', '2 GTP', '4 CO₂'. Seta grande dos NADH/FADH₂ para 'cadeia respiratória' com o texto 'o ATP grande vem daqui'."
+      },
+      {
+       "img": "img/b14-3.svg",
+       "title": "Anfibólico e regulação",
+       "conteudo": "O ciclo no centro com setas saindo (anabolismo) e entrando (catabolismo). Saídas: 'citrato → ácidos graxos e esteróis', 'α-cetoglutarato → glutamato, glutamina, prolina, arginina, purinas', 'succinil-CoA → porfirinas/heme', 'oxaloacetato → aspartato, asparagina, pirimidinas, glicose (gliconeogênese)'. Entrada: 'piruvato → oxaloacetato (piruvato carboxilase) = reação ANAPLERÓTICA (repõe)'. Painel de controle no canto: 'freiam: ATP, NADH' (vermelho) e 'aceleram: ADP, Ca²⁺' (verde)."
+      }
+     ]
+    },
+    {
+     "id": "b15",
+     "title": "Cadeia respiratória e fosforilação oxidativa",
+     "images": [
+      {
+       "img": "img/b15-1.svg",
+       "title": "Cadeia transportadora de elétrons",
+       "conteudo": "Membrana interna mitocondrial horizontal; acima 'ESPAÇO INTERMEMBRANAR (muito H⁺)', abaixo 'MATRIZ'. Da esquerda para a direita, embutidos na membrana: 'Complexo I — NADH desidrogenase' (recebe 'NADH → NAD⁺'), 'Complexo II — succinato desidrogenase' (recebe 'FADH₂', SEM bombear H⁺), 'CoQ (ubiquinona)' pequena e móvel, 'Complexo III', 'Cit c' pequeno e móvel do lado de fora, 'Complexo IV — citocromo c oxidase' com '½O₂ + 2H⁺ → H₂O'. Linha tracejada mostrando o caminho dos elétrons I/II → CoQ → III → cit c → IV → O₂. Setas de H⁺ subindo através dos complexos I, III e IV."
+      },
+      {
+       "img": "img/b15-2.svg",
+       "title": "ATP sintase: a turbina",
+       "conteudo": "Esquerda: barragem com água acumulada ('gradiente de H⁺') passando por uma turbina ('ATP sintase') que acende uma lâmpada ('ATP'). Direita: a ATP sintase (Complexo V) desenhada na membrana interna — parte F₀ na membrana (rotor) e F₁ na matriz (cabeça) — com H⁺ descendo do 'espaço intermembranar' para a 'matriz' e a reação 'ADP + Pi → ATP' na cabeça. Rótulo 'FOSFORILAÇÃO OXIDATIVA'."
+      },
+      {
+       "img": "img/b15-3.svg",
+       "title": "Saldo final: 32 ATP",
+       "conteudo": "Tabela com 4 linhas e uma barra empilhada colorida ao lado: 'Glicólise (citosol): 2 ATP + 2 NADH → 7 ATP', 'Piruvato → acetil-CoA: 2 NADH → 5 ATP', 'Krebs (2 voltas): 6 NADH + 2 FADH₂ + 2 GTP → 15 + 3 + 2 = 20 ATP', 'TOTAL = 32 ATP por glicose'. Legenda de conversão no topo: '1 NADH ≈ 2,5 ATP (10 H⁺)' e '1 FADH₂ ≈ 1,5 ATP (6 H⁺)'. Nota pequena: 'outros livros: 30–38 ATP'."
+      }
+     ]
+    }
+   ],
+   "secao": "bioquimica"
   }
  ],
  "secoes": [
@@ -1018,6 +1363,11 @@
    "id": "anatomia",
    "title": "Anatomia Humana · Prova prática",
    "subtitle": "Segunda, 30/11, 19h às 22h · em trio, 3 sistemas sorteados, 10 minutos"
+  },
+  {
+   "id": "bioquimica",
+   "title": "Bioquímica",
+   "subtitle": "Revisão para a prova teórica"
   }
  ]
 }

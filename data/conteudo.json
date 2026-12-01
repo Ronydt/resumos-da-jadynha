@@ -4023,6 +4023,1557 @@
      ]
     }
    ]
+  },
+  {
+   "slug": "bioq05",
+   "short": "Aula 05",
+   "kicker": "Bioquímica · Aula 05",
+   "title": "Lipídeos",
+   "icon": "🧈",
+   "color": "#FBE3A0",
+   "description": "O que são os lipídeos, como os ácidos graxos se classificam, como se formam triacilgliceróis, ceras e fosfolipídeos, e o papel do colesterol, do HDL/LDL e das vitaminas lipossolúveis.",
+   "topics": [
+    {
+     "id": "b01",
+     "title": "Lipídeos e ácidos graxos",
+     "blocks": [
+      {
+       "img": "img/b01-1.svg",
+       "title": "Funções dos lipídeos",
+       "texto": "**Lipídeos** são compostos **pouco solúveis ou insolúveis em água** e **solúveis em solventes orgânicos**, porque têm grandes regiões **apolares** (é por isso que óleo e água não se misturam). Funções: **reserva de energia** (triacilgliceróis do tecido adiposo), **estrutural** (fosfolipídeos e colesterol nas membranas), **proteção/impermeabilização** (ceras), **hormonal** (hormônios esteroides) e **vitaminas lipossolúveis** (A, D, E e K)."
+      },
+      {
+       "img": "img/b01-2.svg",
+       "title": "Saturado x insaturado",
+       "texto": "**Ácidos graxos** são **ácidos carboxílicos** (grupo –COOH) com cadeias de **4 a 36 carbonos**. **Saturado**: nenhuma ligação dupla, cadeia reta. **Insaturado**: uma ou mais ligações duplas — **monoinsaturado** (1 dupla) ou **poli-insaturado** (2 ou mais). A dupla **cis** cria uma **dobra** na cadeia. Pelo tamanho (segundo os slides): **curta** 4–7 C, **média** 8–12 C, **longa** mais de 12 C."
+      },
+      {
+       "img": "img/b01-3.svg",
+       "title": "Nomenclatura e propriedades",
+       "texto": "Na notação **18:1 (Δ9)**: 18 carbonos, 1 ligação dupla, começando no **carbono 9** contado a partir da **carboxila** (C1). **20:5 (Δ5,8,11,14,17)** = 20 carbonos e 5 duplas. Propriedades: **saturados** têm **ponto de fusão mais alto** (cadeias retas se empacotam bem → gorduras sólidas); **insaturados cis** têm **ponto de fusão mais baixo** (a dobra atrapalha o empacotamento → óleos líquidos). Quanto **maior a cadeia, menor a solubilidade** em água."
+      }
+     ],
+     "tips": [
+      "**Satura**do = **sem** dupla (todas as ligações \"cheias\" de H). Mono = 1 dupla; poli = 2+.",
+      "Dobra **cis** = cadeias não se encaixam = **líquido** (azeite). Reta = encaixa = **sólido** (manteiga).",
+      "Em **18:1 (Δ9)** conte sempre a partir do **COOH**."
+     ],
+     "questions": [
+      {
+       "q": "Na orientação nutricional para prevenção de doenças cardiovasculares, recomenda-se substituir gorduras de origem animal (ricas em ácidos graxos saturados) por azeite de oliva e óleos de peixes de águas frias (ricos em ácidos graxos insaturados). Estruturalmente, o que garante que os ácidos graxos insaturados sejam líquidos à temperatura ambiente e apresentem menor empacotamento molecular é:",
+       "opts": [
+        "A presença de uma ou mais ligações duplas entre carbonos na cadeia hidrocarbônica",
+        "O empacotamento linear e totalmente rígido de cadeias sem nenhuma ligação dupla",
+        "A presença de átomos de cálcio e ferro intercalados entre os carbonos",
+        "A ligação covalente de múltiplas moléculas de glicose ao grupo carboxila",
+        "A ausência completa de átomos de carbono e hidrogênio na cauda apolar"
+       ],
+       "a": 0,
+       "why": "as ligações duplas (cis) criam dobras na cadeia, que impedem o empacotamento compacto; por isso o ponto de fusão cai e o óleo fica líquido. Cadeias retas sem duplas são as dos saturados.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Um rótulo descreve o ácido oleico como 18:1 (Δ9). Essa notação indica:",
+       "opts": [
+        "18 ligações duplas e 1 carbono na posição 9",
+        "18 carbonos, 1 ligação dupla, que começa no carbono 9 contado a partir da carboxila",
+        "18 carbonos saturados e 9 ligações duplas",
+        "Um triacilglicerol com 18 glicerois e 9 ácidos graxos",
+        "18 carbonos e 1 ligação dupla localizada sempre no último carbono da cadeia"
+       ],
+       "a": 1,
+       "why": "o primeiro número é o total de carbonos, o segundo é o número de duplas, e Δ indica a posição da dupla contando a partir do C1 (carboxila). Logo, é um monoinsaturado de 18 C."
+      },
+      {
+       "q": "Um estudante compara manteiga (sólida em temperatura ambiente) com óleo de girassol (líquido). A explicação bioquímica mais adequada é que a manteiga é:",
+       "opts": [
+        "Rica em ácidos graxos insaturados cis, que se empacotam melhor",
+        "Formada por proteínas e não por lipídeos",
+        "Rica em ácidos graxos saturados, cujas cadeias retas se empacotam melhor e elevam o ponto de fusão",
+        "Totalmente solúvel em água, por isso endurece",
+        "Formada por ácidos graxos de cadeia curta, que sempre são sólidos"
+       ],
+       "a": 2,
+       "why": "cadeias saturadas são retas e se aproximam bastante, aumentando as interações e o ponto de fusão. As duplas cis do óleo criam dobras e deixam a gordura líquida."
+      },
+      {
+       "q": "Um ácido graxo que apresenta duas ou mais ligações duplas entre carbonos é classificado como:",
+       "opts": [
+        "Saturado",
+        "Monoinsaturado",
+        "Trans obrigatoriamente",
+        "Poli-insaturado",
+        "Anfipático de cadeia curta"
+       ],
+       "a": 3,
+       "why": "saturado = nenhuma dupla; monoinsaturado = uma; poli-insaturado = duas ou mais (ex.: 20:5, com 5 duplas)."
+      },
+      {
+       "q": "Sobre a solubilidade dos ácidos graxos em água, é correto afirmar que:",
+       "opts": [
+        "Aumenta à medida que a cadeia carbônica fica maior",
+        "Não depende do tamanho da cadeia",
+        "É máxima nos ácidos graxos de cadeia longa saturados",
+        "Depende apenas do número de átomos de oxigênio da cauda",
+        "Diminui com o aumento da cadeia, porque a parte apolar fica proporcionalmente maior"
+       ],
+       "a": 4,
+       "why": "o único trecho polar é a carboxila; quanto mais longa a cauda apolar, menor a solubilidade em água."
+      },
+      {
+       "q": "Qual das alternativas NÃO corresponde a uma função dos lipídeos?",
+       "opts": [
+        "Reserva de energia no tecido adiposo",
+        "Composição das membranas celulares",
+        "Catalisar reações como enzimas, função típica dos triacilgliceróis",
+        "Origem de hormônios esteroides",
+        "Formação das vitaminas lipossolúveis A, D, E e K"
+       ],
+       "a": 2,
+       "why": "quem catalisa reações são as enzimas (proteínas). Os lipídeos atuam como reserva, estrutura de membrana, proteção, hormônios e vitaminas lipossolúveis."
+      }
+     ]
+    },
+    {
+     "id": "b02",
+     "title": "Triacilgliceróis, reações e ceras",
+     "blocks": [
+      {
+       "img": "img/b02-1.svg",
+       "title": "Triacilglicerol",
+       "texto": "O **triacilglicerol** (triglicerídeo; óleos e gorduras) é formado por **1 glicerol + 3 ácidos graxos** ligados por ligações éster. É a principal **forma de reserva energética**, estocada nos **adipócitos** (rende cerca de **9 kcal/g**, mais que carboidratos e proteínas, ~4 kcal/g). **Simples**: os três ácidos graxos são iguais. **Misto**: há dois ou mais ácidos graxos diferentes."
+      },
+      {
+       "img": "img/b02-2.svg",
+       "title": "Rancificação e hidrogenação",
+       "texto": "**Rancificação** é a deterioração de óleos e gorduras por **oxidação** ou **hidrólise**, alterando cheiro e sabor (ex.: óleo mal armazenado). **Hidrogenação** é a **adição de H₂ às ligações duplas** dos insaturados: reduz as insaturações e deixa a gordura **mais sólida** (como na fabricação de margarina). Na **hidrogenação parcial**, parte das duplas muda de configuração cis → **trans**, formando **gordura trans** — por isso vale ler a lista de ingredientes."
+      },
+      {
+       "img": "img/b02-3.svg",
+       "title": "Ceras",
+       "texto": "As **ceras** são lipídeos com função **protetora e impermeabilizante**: reduzem a perda de água. Exemplos da aula: **cera de abelha** (construção dos favos), **espermacete** (cera da baleia cachalote) e **ceras vegetais** na superfície de folhas e frutos."
+      }
+     ],
+     "tips": [
+      "TAG = **T**rês ácidos graxos + glicerol (**tri**acil).",
+      "Hidrogenação **parcial** → **trans**. Hidro**gen**ação = **gan**ha H₂.",
+      "Cera = **capa de chuva** da folha."
+     ],
+     "questions": [
+      {
+       "q": "Em períodos de superávit calórico, o organismo humano converte o excesso de nutrientes energéticos em lipídios de reserva que ficam estocados no interior dos adipócitos, fornecendo isolamento térmico e alta densidade calórica (9 kcal/g). Qual é a forma química predominante desse estoque lipídico?",
+       "opts": [
+        "Glicogênio subcutâneo",
+        "Colesterol esterificado livre no sangue",
+        "Triacilgliceróis (Triglicerídeos)",
+        "Ácidos nucleicos ramificados",
+        "Fosfolipídios anfipáticos"
+       ],
+       "a": 2,
+       "why": "os triacilgliceróis (glicerol + 3 ácidos graxos) são a reserva energética do tecido adiposo. Glicogênio é carboidrato e fica no fígado e músculo; fosfolipídios são estruturais.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Um triacilglicerol formado por glicerol ligado a um ácido palmítico, um ácido oleico e um ácido esteárico é classificado como:",
+       "opts": [
+        "Simples",
+        "Misto",
+        "Fosfolipídeo",
+        "Cera",
+        "Esteroide"
+       ],
+       "a": 1,
+       "why": "misto = possui dois ou mais tipos diferentes de ácidos graxos. Simples teria os três ácidos graxos iguais."
+      },
+      {
+       "q": "A indústria transforma óleos vegetais líquidos em gorduras semissólidas (como algumas margarinas) por um processo que pode gerar gordura trans quando é parcial. Esse processo é a:",
+       "opts": [
+        "Rancificação oxidativa",
+        "Saponificação",
+        "Hidrólise do glicerol",
+        "Hidrogenação",
+        "Esterificação do colesterol"
+       ],
+       "a": 3,
+       "why": "hidrogenação adiciona H₂ às ligações duplas, reduzindo insaturações e endurecendo a gordura; na hidrogenação parcial, duplas cis podem virar trans."
+      },
+      {
+       "q": "Um pacote de biscoito aberto há meses passa a ter cheiro e sabor desagradáveis. O fenômeno que explica essa alteração da gordura é a:",
+       "opts": [
+        "Rancificação, por oxidação ou hidrólise dos lipídeos",
+        "Hidrogenação total",
+        "Glicólise anaeróbia",
+        "Formação de ligação peptídica",
+        "Desnaturação do glicerol pelo frio"
+       ],
+       "a": 0,
+       "why": "rancificação é a deterioração de óleos e gorduras por oxidação ou hidrólise, que altera cheiro e sabor."
+      },
+      {
+       "q": "A camada brilhante que cobre folhas e frutos, reduzindo a perda de água, é formada principalmente por:",
+       "opts": [
+        "Fosfolipídeos de membrana",
+        "Colesterol",
+        "Triacilgliceróis de reserva",
+        "Glicogênio",
+        "Ceras"
+       ],
+       "a": 4,
+       "why": "ceras têm função protetora e impermeabilizante; exemplos: cera de abelha, espermacete e ceras vegetais."
+      }
+     ]
+    },
+    {
+     "id": "b03",
+     "title": "Membranas, colesterol e lipoproteínas",
+     "blocks": [
+      {
+       "img": "img/b03-1.svg",
+       "title": "Fosfolipídeo e bicamada",
+       "texto": "Os **glicerofosfolipídeos** (fosfoglicerídeos) têm **cabeça polar** (com fosfato, **hidrofílica**) e **duas caudas apolares** (ácidos graxos, **hidrofóbicas**): são **anfipáticos**. Em água eles se organizam espontaneamente em **bicamada** — cabeças voltadas para os meios aquosos (dentro e fora da célula) e caudas para o interior da membrana. Essa organização é a base da **permeabilidade seletiva**."
+      },
+      {
+       "img": "img/b03-2.svg",
+       "title": "Colesterol e seus derivados",
+       "texto": "O **colesterol** participa das membranas celulares animais e ajuda a **controlar sua fluidez**. É precursor de **hormônios esteroides** (cortisol, aldosterona, hormônios sexuais), de **ácidos biliares** (ajudam a digerir e absorver gorduras) e da **vitamina D**, produzida na **pele** com a ação da **luz UV**."
+      },
+      {
+       "img": "img/b03-3.svg",
+       "title": "HDL x LDL",
+       "texto": "**HDL** e **LDL** são **lipoproteínas**: partículas que transportam colesterol e outros lipídeos no sangue (o nome indica a densidade). **LDL** (baixa densidade) leva colesterol **do fígado para os tecidos**; em excesso favorece depósito nas artérias (\"mau colesterol\"). **HDL** (alta densidade) faz o **transporte reverso**, levando colesterol **dos tecidos de volta ao fígado** (\"bom colesterol\"). \"Bom\" e \"mau\" são simplificações: o risco depende do perfil lipídico inteiro. As **vitaminas lipossolúveis** são **A** (visão, pele, imunidade), **D** (absorção de cálcio e fósforo), **E** (antioxidante) e **K** (coagulação)."
+      }
+     ],
+     "tips": [
+      "Fosfolipídeo = **cabeça que ama água, cauda que foge** dela (anfipático).",
+      "Colesterol vira **H**ormônio, **B**ile e vitamina **D**: \"**HBD**\".",
+      "**H**DL = **H**appy, leva o colesterol para **casa** (fígado). **L**DL = **L**arga nas artérias.",
+      "Lipossolúveis: **ADEK** (\"A DEKa\")."
+     ],
+     "questions": [
+      {
+       "q": "A permeabilidade seletiva das células humanas depende da organização espontânea da bicamada lipídica em meio aquoso. Essa estrutura é formada principalmente por lipídios anfipáticos que orientam suas cabeças polares (com grupo fosfato) para a água e suas caudas apolares (ácidos graxos) para o interior da membrana. Esses lipídios são os:",
+       "opts": [
+        "Ceras apolares simples",
+        "Monossacarídeos cíclicos",
+        "Fosfolipídios",
+        "Triglicerídeos neutros",
+        "Peptídeos globulares"
+       ],
+       "a": 2,
+       "why": "fosfolipídios têm cabeça polar com fosfato e duas caudas de ácidos graxos (anfipáticos), formando a bicamada. Triglicerídeos são totalmente apolares e servem de reserva.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Na prática clínica e farmacêutica, o controle das dislipidemias visa reduzir o risco aterosclerótico sem comprometer as funções fisiológicas do colesterol no organismo. Além de compor e modular a fluidez das membranas celulares animais, o colesterol é o precursor bioquímico indispensável para a síntese de:",
+       "opts": [
+        "Hormônios esteroides (como cortisol, aldosterona e hormônios sexuais) e sais biliares",
+        "Aminoácidos essenciais e neurotransmissores peptídicos",
+        "Hemoglobina e mioglobina",
+        "Enzimas digestivas pancreáticas e imunoglobulinas",
+        "Glicogênio muscular e amido vegetal"
+       ],
+       "a": 0,
+       "why": "o colesterol é precursor de hormônios esteroides, ácidos/sais biliares e vitamina D. As outras opções são proteínas ou carboidratos.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Um paciente recebe o resultado do perfil lipídico e pergunta por que o HDL é chamado de \"bom colesterol\". A melhor explicação é que o HDL:",
+       "opts": [
+        "É uma gordura sem colesterol",
+        "Leva colesterol do fígado para as artérias",
+        "É uma vitamina lipossolúvel",
+        "Participa do transporte reverso, levando colesterol dos tecidos de volta ao fígado",
+        "Transforma colesterol em glicose"
+       ],
+       "a": 3,
+       "why": "HDL (alta densidade) remove colesterol dos tecidos e o leva ao fígado. O LDL faz o caminho fígado → tecidos e, em excesso, favorece placas nas artérias."
+      },
+      {
+       "q": "Em uma molécula de fosfolipídeo, a região que interage com a água e fica voltada para os meios intra e extracelular é:",
+       "opts": [
+        "As caudas de ácidos graxos",
+        "A cabeça polar com grupo fosfato",
+        "O núcleo esteroide",
+        "A ligação dupla cis",
+        "O interior da bicamada"
+       ],
+       "a": 1,
+       "why": "a cabeça polar é hidrofílica e fica voltada para a água; as caudas apolares são hidrofóbicas e ficam no interior da membrana."
+      },
+      {
+       "q": "Qual alternativa lista corretamente as vitaminas lipossolúveis citadas na aula de lipídeos?",
+       "opts": [
+        "B1, B2, B3 e C",
+        "A, C, D e K",
+        "A, D, E e K",
+        "B12, D, E e K",
+        "C, E, K e ácido fólico"
+       ],
+       "a": 2,
+       "why": "lipossolúveis = A, D, E e K (ADEK). Complexo B e vitamina C são hidrossolúveis."
+      },
+      {
+       "q": "A exposição da pele à luz solar é importante porque, nesse local, um derivado do colesterol é convertido no precursor de qual vitamina?",
+       "opts": [
+        "Vitamina C",
+        "Vitamina B12",
+        "Vitamina K",
+        "Vitamina A",
+        "Vitamina D"
+       ],
+       "a": 4,
+       "why": "a pele produz vitamina D3 (colecalciferol) a partir de um derivado do colesterol, com a ação da radiação UV."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bioq06",
+   "short": "Aula 06",
+   "kicker": "Bioquímica · Aula 06",
+   "title": "Vitaminas",
+   "icon": "💊",
+   "color": "#BFE8D3",
+   "description": "Vitaminas lipossolúveis (A, D, E, K) e hidrossolúveis (complexo B e C): funções, coenzimas, deficiências clássicas e os casos clínicos que mais caem na prova.",
+   "topics": [
+    {
+     "id": "b04",
+     "title": "Classificação e vitaminas lipossolúveis",
+     "blocks": [
+      {
+       "img": "img/b04-1.svg",
+       "title": "Lipossolúveis x hidrossolúveis",
+       "texto": "**Vitaminas** são micronutrientes necessários em pequenas quantidades, muitas atuando como **coenzimas**. **Lipossolúveis (A, D, E, K)**: absorvidas **junto com as gorduras** da dieta, transportadas por partículas/proteínas (ex.: **RBP**, proteína ligadora de retinol), **armazenadas** no fígado e tecido adiposo, eliminação lenta → maior risco de **toxicidade**. **Hidrossolúveis (complexo B e C)**: o excesso geralmente sai na **urina** e há pouco estoque — **exceção: B12**, que fica armazenada no fígado. **Hipovitaminose** = deficiência; **hipervitaminose** = excesso. Má absorção de gordura prejudica A, D, E e K."
+      },
+      {
+       "img": "img/b04-2.svg",
+       "title": "Vitamina A (retinol)",
+       "texto": "A **vitamina A (retinol)** participa da **visão** e da **diferenciação celular**. **Retinol → retinal**: forma os pigmentos visuais. **Retinol → ácido retinoico**: diferenciação celular (pele, mucosas, imunidade). **Deficiência**: começa com **cegueira noturna** e pode evoluir para **xeroftalmia** (ressecamento ocular) e **manchas de Bitot** (placas esbranquiçadas na conjuntiva)."
+      },
+      {
+       "img": "img/b04-3.svg",
+       "title": "Ativação da vitamina D",
+       "texto": "A **vitamina D (colecalciferol, D3)** regula o **cálcio**. Ativação em etapas: **pele + UV** forma o colecalciferol → **fígado** (1ª hidroxilação) forma o **calcidiol** → **rim** (2ª hidroxilação) forma o **calcitriol**, a **forma ativa**, que aumenta a **absorção intestinal de cálcio e fósforo** e a mineralização óssea. **Deficiência**: **raquitismo** (crianças) e **osteomalácia** (adultos), com ossos fracos e fraturas. **Excesso**: hipercalcemia, **cálculos renais** e calcificação de vasos."
+      },
+      {
+       "img": "img/b04-4.svg",
+       "title": "Vitaminas E e K",
+       "texto": "**Vitamina E (tocoferol)**: **antioxidante**, protege os **lipídeos insaturados das membranas** contra danos oxidativos (funciona como um escudo). **Vitamina K (filoquinona)**: essencial para as **enzimas hepáticas da coagulação** (ativa os fatores II, VII, IX e X); também é produzida pela **microbiota intestinal** (menaquinona). A **varfarina** é um **antagonista da vitamina K** e por isso funciona como anticoagulante. Falta de vitamina K → sangramentos e **tempo de protrombina (TAP) alargado**."
+      }
+     ],
+     "tips": [
+      "**ADEK** = gordura. Resto (B e C) = água, sai no xixi — menos a **B12**, que fica guardada.",
+      "**A** = **A**olho (visão, cegueira noturna). **D** = **D**ente/osso (cálcio). **E** = **E**scudo (antioxidante). **K** = **K**oagulação.",
+      "Vitamina D: **Pele → Fígado → Rim** (\"PFR\"). Calci**TRI**ol é o que trabalha (ativo).",
+      "Antibiótico por muito tempo mata a microbiota → falta vitamina **K** → sangra."
+     ],
+     "questions": [
+      {
+       "q": "Uma paciente de 68 anos, com pouca exposição solar e dieta pobre em laticínios, apresenta quadro de osteomalácia e histórico recente de fratura de fêmur após queda leve. Os exames apontam deficiência grave da vitamina lipossolúvel responsável por estimular a absorção intestinal de cálcio e fósforo. Qual vitamina deve ser reposta nesse caso?",
+       "opts": [
+        "Vitamina D (Calciferol)",
+        "Vitamina B12 (Cobalamina)",
+        "Vitamina K (Filoquinona)",
+        "Vitamina B1 (Tiamina)",
+        "Vitamina C (Ácido ascórbico)"
+       ],
+       "a": 0,
+       "why": "a vitamina D (forma ativa: calcitriol) aumenta a absorção intestinal de cálcio e fósforo. Sua falta causa osteomalácia no adulto e raquitismo na criança.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Um paciente internado na clínica médica em uso prolongado de antibióticos de amplo espectro (que eliminaram parte da microbiota intestinal) passa a apresentar sangramentos nasais espontâneos e alargamento do tempo de protrombina (TAP). A alteração na coagulação sanguínea ocorre porque a microbiota intestinal auxilia na oferta de qual vitamina essencial para a ativação hepática dos fatores de coagulação?",
+       "opts": [
+        "Vitamina B2",
+        "Vitamina K",
+        "Vitamina C",
+        "Vitamina E",
+        "Vitamina B1"
+       ],
+       "a": 1,
+       "why": "a vitamina K é necessária para ativar fatores da coagulação no fígado, e parte dela é produzida pela microbiota intestinal. Sem ela, o TAP alarga e surgem sangramentos.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Uma criança com alimentação muito pobre relata dificuldade para enxergar ao anoitecer. No exame, há ressecamento ocular e placas esbranquiçadas na conjuntiva. A deficiência mais provável é de:",
+       "opts": [
+        "Vitamina K",
+        "Vitamina D",
+        "Vitamina E",
+        "Vitamina A",
+        "Vitamina B9"
+       ],
+       "a": 3,
+       "why": "cegueira noturna, xeroftalmia e manchas de Bitot são sinais clássicos da deficiência de vitamina A, que forma os pigmentos visuais (retinal)."
+      },
+      {
+       "q": "Sobre a ativação da vitamina D, assinale a sequência correta:",
+       "opts": [
+        "Rim (calcidiol) → fígado (calcitriol) → pele",
+        "Fígado (colecalciferol) → pele (calcidiol) → rim",
+        "Pele (colecalciferol, com UV) → fígado (calcidiol) → rim (calcitriol, forma ativa)",
+        "Intestino (calcitriol) → rim (colecalciferol) → osso",
+        "Pele (calcitriol) → rim (calcidiol) → fígado (colecalciferol)"
+       ],
+       "a": 2,
+       "why": "a pele forma colecalciferol com luz UV; o fígado faz a 1ª hidroxilação (calcidiol) e o rim a 2ª, gerando o calcitriol, forma ativa."
+      },
+      {
+       "q": "Um paciente que usa varfarina pergunta como o remédio \"afina o sangue\". A explicação bioquímica é que a varfarina:",
+       "opts": [
+        "Antagoniza a vitamina K, reduzindo a ativação dos fatores da coagulação",
+        "Aumenta a absorção de vitamina K",
+        "Funciona como vitamina E, destruindo plaquetas",
+        "Bloqueia a absorção de cálcio pela vitamina D",
+        "Aumenta a produção de colágeno pela vitamina C"
+       ],
+       "a": 0,
+       "why": "a varfarina é antagonista da vitamina K; sem a ação da vitamina K, o fígado não ativa adequadamente os fatores de coagulação."
+      },
+      {
+       "q": "Qual afirmação compara corretamente vitaminas lipossolúveis e hidrossolúveis?",
+       "opts": [
+        "Hidrossolúveis se acumulam mais e causam mais toxicidade",
+        "Lipossolúveis são eliminadas rapidamente pela urina",
+        "A vitamina C é lipossolúvel e armazenada no tecido adiposo",
+        "Nenhuma vitamina hidrossolúvel pode ser armazenada",
+        "Lipossolúveis dependem da absorção de gorduras e podem se acumular, com maior risco de toxicidade"
+       ],
+       "a": 4,
+       "why": "A, D, E e K são absorvidas com as gorduras e armazenadas (fígado/tecido adiposo), por isso o excesso é mais perigoso. Hidrossolúveis saem na urina, com a exceção importante da B12, que é armazenada."
+      },
+      {
+       "q": "A vitamina que atua como antioxidante, protegendo os lipídeos insaturados das membranas celulares contra danos oxidativos, é a:",
+       "opts": [
+        "Vitamina D",
+        "Vitamina K",
+        "Vitamina E (tocoferol)",
+        "Vitamina B12",
+        "Vitamina B5"
+       ],
+       "a": 2,
+       "why": "vitamina E = escudo antioxidante das membranas."
+      }
+     ]
+    },
+    {
+     "id": "b05",
+     "title": "Complexo B: coenzimas, B9 e B12",
+     "blocks": [
+      {
+       "img": "img/b05-1.svg",
+       "title": "Coenzimas do complexo B",
+       "texto": "As vitaminas do **complexo B** são hidrossolúveis e atuam como **coenzimas**. No **metabolismo energético**: **B1 (tiamina) → TPP**, cofator da **piruvato desidrogenase**; **B2 (riboflavina) → FAD**; **B3 (niacina) → NAD**, ambos em reações **redox** e no transporte de elétrons; **B5 (ácido pantotênico) → coenzima A**, que forma o acetil-CoA. **B6 (piridoxina)**: **transaminação** de aminoácidos e síntese de histamina e neurotransmissores. **B7 (biotina)**: cofator das carboxilases. **B9 (ácido fólico)**: síntese de DNA. **B12 (cobalamina)**: síntese de metionina, reciclagem do folato e maturação das hemácias."
+      },
+      {
+       "img": "img/b05-2.svg",
+       "title": "B9 e B12: DNA e sangue",
+       "texto": "**B9 (folato)** fornece unidades de carbono via **THF** para a síntese de **nucleotídeos/DNA**. Na **gestação**, a deficiência aumenta o risco de **defeitos do tubo neural** (espinha bífida, mielomeningocele) — a aula destaca **suplementação de 0,4 mg/dia**. **B12 (cobalamina)** participa da síntese de **metionina** e da **reciclagem do folato**. A falta de B9 ou B12 prejudica a síntese de DNA e a maturação das hemácias → **anemia megaloblástica**: hemácias grandes e imaturas, **VCM > 100 fL**. Na falta de **B12** também surgem sintomas **neurológicos** (parestesias) e **glossite**."
+      },
+      {
+       "img": "img/b05-3.svg",
+       "title": "Absorção da B12 e fator intrínseco",
+       "texto": "A **B12** vem da dieta, principalmente de **fontes animais**. No estômago, as **células parietais** liberam o **fator intrínseco (FI)**; a B12 se liga a ele e o complexo é absorvido no intestino por **endocitose**. Sem fator intrínseco (gastrite autoimune) → **anemia perniciosa**. Outras causas: **gastrectomia**, menor acidez gástrica em **idosos**, uso crônico de **inibidores da bomba de prótons** (omeprazol) e **dieta vegana estrita sem suplementação**. Como a B12 é **armazenada** no fígado, a deficiência pode levar **anos** para aparecer."
+      }
+     ],
+     "tips": [
+      "**1-2-3-5 = T-F-N-A**: B1 **T**PP, B2 **F**AD, B3 **N**AD, B5 co**A**.",
+      "B**9** = **9** meses de gestação → tubo neural.",
+      "B12 precisa de \"**FI**\" (fator intrínseco) do estômago: sem FI, sem B12.",
+      "Vegano + parestesia + glossite + VCM alto = **B12**."
+     ],
+     "questions": [
+      {
+       "q": "Um paciente vegano estrito há cinco anos, sem acompanhamento nutricional ou suplementação, procura atendimento relatando fraqueza progressiva, parestesia nas extremidades e glossite. O hemograma evidencia volume corpuscular médio (VCM) elevado, caracterizando anemia megaloblástica por falha na maturação dos eritrócitos. Esse quadro decorre da carência de:",
+       "opts": [
+        "Vitamina D (Colecalciferol)",
+        "Vitamina A (Retinol)",
+        "Vitamina E (Tocoferol)",
+        "Vitamina B12 (Cobalamina)",
+        "Vitamina K (Menaquinona)"
+       ],
+       "a": 3,
+       "why": "a B12 vem de fontes animais; sua falta prejudica a síntese de DNA (anemia megaloblástica, VCM > 100 fL) e causa sintomas neurológicos como parestesia.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Uma mulher planejando engravidar é orientada a usar 0,4 mg/dia de uma vitamina para reduzir o risco de defeitos do tubo neural no bebê. Essa vitamina é:",
+       "opts": [
+        "Ácido fólico (B9)",
+        "Tiamina (B1)",
+        "Vitamina K",
+        "Vitamina C",
+        "Riboflavina (B2)"
+       ],
+       "a": 0,
+       "why": "o folato (B9) fornece unidades de carbono para a síntese de DNA; sua deficiência na gestação aumenta o risco de espinha bífida/mielomeningocele."
+      },
+      {
+       "q": "Uma paciente com gastrite autoimune desenvolve anemia perniciosa. O mecanismo bioquímico é a:",
+       "opts": [
+        "Falta de vitamina K produzida pela microbiota",
+        "Destruição da vitamina D no rim",
+        "Falta de fator intrínseco, impedindo a absorção intestinal da vitamina B12",
+        "Excesso de ácido fólico na dieta",
+        "Perda de vitamina C pela urina"
+       ],
+       "a": 2,
+       "why": "as células parietais do estômago produzem o fator intrínseco, que se liga à B12 e permite sua absorção. Gastrite autoimune, gastrectomia e uso crônico de omeprazol prejudicam esse processo."
+      },
+      {
+       "q": "A coenzima A (CoA), necessária para formar o acetil-CoA, tem como componente qual vitamina?",
+       "opts": [
+        "B1 (tiamina)",
+        "B2 (riboflavina)",
+        "B3 (niacina)",
+        "B6 (piridoxina)",
+        "B5 (ácido pantotênico)"
+       ],
+       "a": 4,
+       "why": "B5 = coenzima A. B1 forma TPP, B2 forma FAD e B3 forma NAD."
+      },
+      {
+       "q": "Um alcoolista desnutrido tem prejuízo na conversão de piruvato em acetil-CoA, porque falta o cofator TPP do complexo piruvato desidrogenase. Esse cofator deriva da vitamina:",
+       "opts": [
+        "B12",
+        "B1 (tiamina)",
+        "B9",
+        "C",
+        "K"
+       ],
+       "a": 1,
+       "why": "TPP (pirofosfato de tiamina) vem da B1 e é cofator da piruvato desidrogenase (e da α-cetoglutarato desidrogenase). A deficiência clássica é o beribéri/Wernicke."
+      },
+      {
+       "q": "Qual vitamina está diretamente associada às reações de transaminação de aminoácidos e à síntese de neurotransmissores e histamina?",
+       "opts": [
+        "B2 (riboflavina)",
+        "B9 (ácido fólico)",
+        "B6 (piridoxina)",
+        "Vitamina E",
+        "Vitamina A"
+       ],
+       "a": 2,
+       "why": "a B6 (como piridoxal-fosfato) é a coenzima das transaminases e da síntese de neurotransmissores e histamina."
+      }
+     ]
+    },
+    {
+     "id": "b06",
+     "title": "Vitamina C, carnitina e colina",
+     "blocks": [
+      {
+       "img": "img/b06-1.svg",
+       "title": "Vitamina C e colágeno",
+       "texto": "A **vitamina C (ácido ascórbico)** é hidrossolúvel e **não é sintetizada pelos humanos** (falta a enzima **L-gulonolactona oxidase**), então precisa vir da dieta (frutas cítricas, vegetais frescos). É necessária para a **hidroxilação de prolina e lisina** do **colágeno**, deixando-o estável e resistente. Os **neutrófilos** concentram vitamina C e a usam na **explosão oxidativa** contra microrganismos. **Deficiência = escorbuto**: gengivas edemaciadas e sangrantes, **petéquias**, fragilidade do tecido conjuntivo e **má cicatrização**."
+      },
+      {
+       "img": "img/b06-2.svg",
+       "title": "Carnitina e colina",
+       "texto": "**Carnitina**: funciona como uma **\"balsa\"** que transporta **ácidos graxos de cadeia longa** através da **membrana mitocondrial interna** para a **β-oxidação** na matriz. A microbiota pode converter carnitina em **TMAO**, associado a efeito pró-aterogênico. **Colina**: precursora da **fosfatidilcolina** (membranas) e da **acetilcolina** (neurotransmissor)."
+      }
+     ],
+     "tips": [
+      "**C** = **C**olágeno + **C**ombate (neutrófilos). Falta = es**C**orbuto.",
+      "Gengiva sangrando + petéquias + ferida que não fecha = **vitamina C**.",
+      "**Carni**tina **carrega** a gordura para a mitocôndria. **Coli**na → a**c**etil**colina**."
+     ],
+     "questions": [
+      {
+       "q": "Durante uma avaliação odontológica e clínica, um paciente adulto com dieta extremamente restrita em frutas cítricas e vegetais frescos apresenta petéquias perifoliculares, gengivas edemaciadas e sangrantes, além de dificuldade na cicatrização de feridas cirúrgicas. Bioquimicamente, a deficiência de Vitamina C compromete diretamente a hidroxilação e a estabilidade estrutural de qual proteína?",
+       "opts": [
+        "Miosina",
+        "Hemoglobina",
+        "Colágeno",
+        "Albumina sérica",
+        "Insulina"
+       ],
+       "a": 2,
+       "why": "a vitamina C é cofator da hidroxilação de prolina e lisina do colágeno. Sem ela o colágeno fica instável: é o escorbuto, com gengivas sangrantes, petéquias e má cicatrização.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Por que os seres humanos precisam obter vitamina C pela alimentação?",
+       "opts": [
+        "Porque ela é destruída no fígado",
+        "Porque não possuem a enzima L-gulonolactona oxidase, necessária para sintetizá-la",
+        "Porque ela só é absorvida junto com gordura",
+        "Porque é produzida apenas pela microbiota intestinal",
+        "Porque é armazenada em grande quantidade no tecido adiposo"
+       ],
+       "a": 1,
+       "why": "humanos não têm a L-gulonolactona oxidase, última enzima da síntese de ácido ascórbico; por isso a vitamina C é essencial na dieta."
+      },
+      {
+       "q": "Um atleta toma suplemento de carnitina. A função bioquímica da carnitina é:",
+       "opts": [
+        "Ativar fatores da coagulação no fígado",
+        "Formar o fator intrínseco no estômago",
+        "Servir de coenzima da glicólise",
+        "Transportar ácidos graxos de cadeia longa através da membrana mitocondrial interna para a β-oxidação",
+        "Converter retinol em retinal"
+       ],
+       "a": 3,
+       "why": "a carnitina leva os ácidos graxos de cadeia longa para dentro da matriz mitocondrial, onde ocorre a β-oxidação."
+      },
+      {
+       "q": "A colina é precursora de duas moléculas importantes. Assinale a alternativa correta:",
+       "opts": [
+        "Fosfatidilcolina (membranas) e acetilcolina (neurotransmissor)",
+        "Colágeno e queratina",
+        "Glicogênio e amido",
+        "Calcitriol e calcidiol",
+        "Hemoglobina e mioglobina"
+       ],
+       "a": 0,
+       "why": "colina forma a fosfatidilcolina, fosfolipídeo de membrana, e a acetilcolina, neurotransmissor."
+      },
+      {
+       "q": "Os neutrófilos concentram vitamina C. Isso se relaciona com qual função dessa vitamina?",
+       "opts": [
+        "Absorção de cálcio no intestino",
+        "Formação de pigmentos visuais",
+        "Síntese de coenzima A",
+        "Coagulação sanguínea",
+        "Defesa imunológica, incluindo a explosão oxidativa que destrói microrganismos fagocitados"
+       ],
+       "a": 4,
+       "why": "a vitamina C participa da defesa: os neutrófilos a usam na explosão oxidativa (respiratory burst)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bioq07",
+   "short": "Aula 07",
+   "kicker": "Bioquímica · Aula 07",
+   "title": "Introdução ao metabolismo",
+   "icon": "⚙️",
+   "color": "#DCD6F7",
+   "description": "O que é metabolismo, como os organismos obtêm energia e carbono, catabolismo x anabolismo, ATP e NADH, insulina x glucagon e as vias que mantêm o corpo no estado alimentado e no jejum.",
+   "topics": [
+    {
+     "id": "b07",
+     "title": "Metabolismo, energia e carregadores",
+     "blocks": [
+      {
+       "img": "img/b07-1.svg",
+       "title": "Metabolismo = rede de vias",
+       "texto": "**Metabolismo** é o conjunto de **todas as transformações químicas** de uma célula ou organismo. As reações ocorrem em sequência, formando **vias metabólicas**, e cada etapa é catalisada por uma **enzima** específica — como uma linha de produção. Os quatro objetivos da célula: **capturar energia química**, **converter nutrientes** em moléculas próprias, **polimerizar precursores** (monômeros → proteínas, ácidos nucleicos, polissacarídeos) e **sintetizar e degradar** biomoléculas conforme a necessidade."
+      },
+      {
+       "img": "img/b07-2.svg",
+       "title": "Fonte de energia x fonte de carbono",
+       "texto": "A aula classifica os organismos por duas perguntas: **de onde vem a energia** e **de onde vem o carbono**. **Foto-** = energia da **luz**; **quimio-** = energia de **reações químicas**. **Auto-** = carbono **inorgânico (CO₂)**; **hetero-** = carbono **orgânico**. Plantas são **fotoautotróficas**; **humanos** e muitos patógenos são **quimioheterotróficos** (energia e carbono vêm das moléculas orgânicas dos alimentos)."
+      },
+      {
+       "img": "img/b07-3.svg",
+       "title": "NAD⁺, FAD e ATP",
+       "texto": "Na degradação dos nutrientes, elétrons passam entre moléculas. Os carregadores **NAD⁺, FAD e NADP⁺** recebem elétrons e ficam **reduzidos**: **NADH, FADH₂ e NADPH**. Eles levam esses elétrons para outras reações; na respiração aeróbica, o destino final é o **O₂**, o **aceptor final** de elétrons. O **ATP** é a **moeda energética**: **ATP → ADP + Pi** libera energia para o trabalho celular; o catabolismo \"recarrega\" o sistema formando ATP."
+      }
+     ],
+     "tips": [
+      "**Foto/quimio** = de onde vem a **energia**; **auto/hetero** = de onde vem o **carbono**.",
+      "Humano = **quimio-hetero**: come comida pronta.",
+      "NAD⁺ **ganha** elétrons = **redução** → NADH (\"**OIL RIG**\": Oxidação Is Loss, Reduction Is Gain)."
+     ],
+     "questions": [
+      {
+       "q": "Os seres humanos obtêm energia da oxidação de moléculas orgânicas dos alimentos e usam essas mesmas moléculas como fonte de carbono. Por isso, são classificados como:",
+       "opts": [
+        "Fotoautotróficos",
+        "Fotoheterotróficos",
+        "Quimioautotróficos",
+        "Quimioheterotróficos",
+        "Litotróficos fotossintetizantes"
+       ],
+       "a": 3,
+       "why": "quimio = energia de reações químicas; hetero = carbono orgânico. Plantas são fotoautotróficas."
+      },
+      {
+       "q": "Durante a degradação da glicose, o NAD⁺ recebe elétrons e hidrogênio. O que acontece com ele?",
+       "opts": [
+        "É oxidado a NADP⁺",
+        "É reduzido a NADH, que carrega os elétrons para outras etapas",
+        "É convertido em ATP diretamente",
+        "É destruído e eliminado na urina",
+        "Transforma-se em FAD"
+       ],
+       "a": 1,
+       "why": "receber elétrons = redução. O NADH leva esses elétrons, por exemplo, à cadeia transportadora."
+      },
+      {
+       "q": "Qual afirmação define corretamente o metabolismo?",
+       "opts": [
+        "Uma única reação química que ocorre no fígado",
+        "O conjunto de reações que ocorrem apenas durante a digestão",
+        "A soma das transformações químicas da célula, organizadas em vias metabólicas catalisadas por enzimas",
+        "A produção de ATP exclusivamente pelas mitocôndrias",
+        "A absorção de nutrientes pelo intestino"
+       ],
+       "a": 2,
+       "why": "metabolismo é uma rede integrada de vias enzimáticas, não uma reação isolada."
+      },
+      {
+       "q": "Sobre o ATP, é correto afirmar:",
+       "opts": [
+        "A conversão de ATP em ADP + Pi libera energia usada no trabalho celular",
+        "É uma reserva de energia de longo prazo, como o triacilglicerol",
+        "É formado apenas no anabolismo",
+        "Sua quebra consome energia",
+        "É sintetizado somente na digestão"
+       ],
+       "a": 0,
+       "why": "ATP é a moeda energética imediata: ATP → ADP + Pi libera energia. O catabolismo regenera ATP; reservas de longo prazo são glicogênio e gordura."
+      },
+      {
+       "q": "Na respiração aeróbica, a molécula que recebe os elétrons ao final da cadeia transportadora é:",
+       "opts": [
+        "NAD⁺",
+        "CO₂",
+        "Glicose",
+        "FAD",
+        "O₂"
+       ],
+       "a": 4,
+       "why": "o oxigênio é o aceptor final de elétrons e, com prótons, forma água."
+      }
+     ]
+    },
+    {
+     "id": "b08",
+     "title": "Catabolismo, anabolismo e controle hormonal",
+     "blocks": [
+      {
+       "img": "img/b08-1.svg",
+       "title": "Catabolismo x anabolismo",
+       "texto": "**Catabolismo**: **degrada** moléculas complexas em menores e, em geral, **libera energia** (quebra de glicose e gorduras), formando ATP e carregadores reduzidos (NADH, FADH₂). **Anabolismo**: **constrói** moléculas complexas (proteínas, glicogênio, lipídios) e, em geral, **consome energia**. As duas direções funcionam **integradas**: o ATP do catabolismo abastece o anabolismo."
+      },
+      {
+       "img": "img/b08-2.svg",
+       "title": "Alimentado x jejum",
+       "texto": "Após uma refeição, a glicemia sobe e predomina a **insulina**, principal hormônio **anabólico**: favorece a **captação de glicose** e a **síntese de glicogênio, gorduras e proteínas**. No **jejum ou estresse** predominam **glucagon**, **glicocorticoides (cortisol)** e **catecolaminas (adrenalina)**, que sinalizam escassez e **mobilizam reservas** (quebra de glicogênio e gorduras) para **manter a glicemia**."
+      },
+      {
+       "img": "img/b08-3.svg",
+       "title": "Porta de entrada: veia porta x linfa",
+       "texto": "Após a digestão, **glicose e aminoácidos** são absorvidos e seguem pela **veia porta** direto para o **fígado**. Os **lipídios** são reprocessados em **triacilgliceróis** no enterócito, empacotados em **quilomícrons** e seguem primeiro pelo **sistema linfático** antes de chegar à circulação sistêmica."
+      }
+     ],
+     "tips": [
+      "**Cata** = **cai** (quebra, libera). **Ana** = **anda para cima** (constrói, gasta).",
+      "**Insulina** = \"**guarda** a comida\". **Glucagon** = \"**gasta** a reserva\" e devolve glicose ao sangue.",
+      "Gordura vai pela **linfa**; açúcar e aminoácido vão pela **porta** ao fígado."
+     ],
+     "questions": [
+      {
+       "q": "Para manter a homeostase, as células equilibram rotas de construção molecular (que consomem ATP) e rotas de degradação oxidativa de nutrientes como glicose, ácidos graxos e aminoácidos (que geram ATP e coenzimas reduzidas). O conjunto de vias metabólicas degradativas e produtoras de energia é denominado:",
+       "opts": [
+        "Pinocitose celular",
+        "Osmose reversa",
+        "Fotossíntese",
+        "Catabolismo",
+        "Anabolismo"
+       ],
+       "a": 3,
+       "why": "catabolismo = degradar e liberar energia (ATP, NADH, FADH₂). Anabolismo é o oposto: construir e consumir energia.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Após um almoço rico em carboidratos, qual hormônio predomina e qual é seu efeito metabólico geral?",
+       "opts": [
+        "Glucagon; quebra de glicogênio hepático",
+        "Insulina; captação de glicose e síntese de glicogênio, gorduras e proteínas",
+        "Cortisol; mobilização de proteínas musculares",
+        "Adrenalina; lipólise intensa",
+        "Insulina; quebra de gordura no tecido adiposo"
+       ],
+       "a": 1,
+       "why": "no estado alimentado predomina a insulina, hormônio anabólico que favorece captação e armazenamento."
+      },
+      {
+       "q": "Um estudante sintetiza uma proteína a partir de aminoácidos em uma célula. Esse processo é um exemplo de:",
+       "opts": [
+        "Anabolismo, pois constrói molécula complexa e consome energia",
+        "Catabolismo, pois libera energia",
+        "Glicólise",
+        "Respiração celular",
+        "Fermentação"
+       ],
+       "a": 0,
+       "why": "unir aminoácidos para formar proteína é construir molécula complexa com gasto de ATP: anabolismo."
+      },
+      {
+       "q": "Após a digestão de uma refeição, os lipídios absorvidos seguem inicialmente por qual via?",
+       "opts": [
+        "Veia porta, direto para o fígado",
+        "Artéria renal",
+        "Sistema linfático, empacotados em quilomícrons",
+        "Ducto colédoco",
+        "Veia cava inferior, sem passar pela linfa"
+       ],
+       "a": 2,
+       "why": "lipídios viram triacilgliceróis em quilomícrons e entram na linfa; glicose e aminoácidos vão pela veia porta ao fígado."
+      },
+      {
+       "q": "Uma pessoa está há 12 horas sem comer. Quais hormônios predominam para manter a glicemia?",
+       "opts": [
+        "Insulina e glucagon em níveis iguais",
+        "Apenas insulina",
+        "Hormônios tireoidianos, exclusivamente",
+        "Insulina e GH, que estimulam síntese de glicogênio",
+        "Glucagon, glicocorticoides e catecolaminas, que mobilizam reservas"
+       ],
+       "a": 4,
+       "why": "no jejum/estresse, glucagon, cortisol e adrenalina sinalizam escassez e promovem quebra de glicogênio e gorduras."
+      },
+      {
+       "q": "O ATP produzido no catabolismo é utilizado principalmente para:",
+       "opts": [
+        "Ser armazenado no tecido adiposo como reserva de longo prazo",
+        "Fornecer energia para o anabolismo e outros trabalhos celulares",
+        "Formar ureia no fígado",
+        "Substituir o oxigênio na cadeia respiratória",
+        "Ser excretado pelos rins"
+       ],
+       "a": 1,
+       "why": "catabolismo e anabolismo são integrados: o ATP gerado na degradação abastece as sínteses, o transporte ativo e a contração."
+      }
+     ]
+    },
+    {
+     "id": "b09",
+     "title": "Vias do alimentado, do jejum e convergência",
+     "blocks": [
+      {
+       "img": "img/b09-1.svg",
+       "title": "A grande convergência",
+       "texto": "Carboidratos, lipídios e proteínas começam a degradação por vias diferentes, mas **convergem no acetil-CoA**: glicose → piruvato → acetil-CoA; ácidos graxos → **β-oxidação** → acetil-CoA; muitos aminoácidos também. O **ciclo de Krebs** oxida o acetil-CoA, os elétrons vão em **NADH/FADH₂** para a **cadeia respiratória**, que forma o **gradiente de H⁺** usado pela **ATP sintase**. A glicólise também fornece matéria-prima para sínteses, e o piruvato vira **lactato** (sem O₂, regenerando NAD⁺) ou **acetil-CoA** (com O₂)."
+      },
+      {
+       "img": "img/b09-2.svg",
+       "title": "Glicogênio e glicose",
+       "texto": "Complemento importante (cai na prova): **glicogênese** = síntese de **glicogênio** a partir de glicose no fígado e músculo, estimulada pela **insulina** após as refeições. **Glicogenólise** = **quebra do glicogênio** liberando glicose; no fígado é estimulada pelo **glucagon** entre as refeições e no sono. **Gliconeogênese** = produção de **glicose nova** a partir de **lactato, glicerol e aminoácidos glicogênicos**, principalmente no **fígado**, quando o glicogênio se esgota (jejum de **18–24 h** ou mais). Ácidos graxos de cadeia par **não** viram glicose."
+      },
+      {
+       "img": "img/b09-3.svg",
+       "title": "Gorduras e nitrogênio",
+       "texto": "**Lipogênese**: síntese de **ácidos graxos e triglicerídeos** a partir do excesso de **acetil-CoA** (dieta rica em açúcar + sedentarismo → gordura hepática e visceral). **Lipólise**: quebra do triglicerídeo do adipócito em **glicerol + ácidos graxos** (glucagon, adrenalina). **β-oxidação**: degradação dos ácidos graxos em **acetil-CoA** na **matriz mitocondrial**. A degradação de aminoácidos (**desaminação**) libera **amônia (NH₃)**, tóxica; o **fígado** a converte em **ureia** (ciclo da ureia), eliminada pelos rins. Na **cirrose**, a amônia acumula e causa **encefalopatia hepática**."
+      }
+     ],
+     "tips": [
+      "-**gênese** = **gera/constrói**; -**lise** = **quebra**. Glicogê**nese** guarda, glicogenó**lise** libera.",
+      "Gliconeo**gênese** = glicose **neo** (nova) a partir do que **não é** carboidrato: lactato, glicerol, aminoácidos.",
+      "Amônia (tóxica) → **ureia** no **fígado** → xixi.",
+      "Tudo vira **acetil-CoA** → Krebs → cadeia → ATP."
+     ],
+     "questions": [
+      {
+       "q": "O consumo crônico e excessivo de açúcares simples e carboidratos refinados, associado ao sedentarismo, faz com que o excedente de Acetil-CoA no fígado seja redirecionado para a síntese de novos ácidos graxos e triglicerídeos, contribuindo para o acúmulo de gordura hepática e visceral. Essa via metabólica é a:",
+       "opts": [
+        "Glicogenólise",
+        "Lipogênese",
+        "Proteólise",
+        "Lipólise",
+        "Beta-oxidação"
+       ],
+       "a": 1,
+       "why": "lipogênese = síntese de ácidos graxos/triglicerídeos a partir de acetil-CoA. Lipólise e β-oxidação fazem o caminho inverso (quebram gordura).",
+       "fonte": "prova"
+      },
+      {
+       "q": "No intervalo entre as refeições ou durante o sono noturno, a queda discreta da glicemia estimula a secreção de glucagon. Esse hormônio ativa enzimas hepáticas que promovem a quebra do glicogênio armazenado, liberando glicose livre na corrente sanguínea para manter a normoglicemia. Essa via é a:",
+       "opts": [
+        "Glicogênese",
+        "Glicogenólise",
+        "Fermentação lática",
+        "Síntese proteica",
+        "Lipogênese"
+       ],
+       "a": 1,
+       "why": "glicogenólise = quebra (lise) do glicogênio. Glicogênese é a síntese de glicogênio, estimulada pela insulina.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Após uma refeição rica em carboidratos, a elevação da glicemia estimula o pâncreas a liberar insulina, hormônio que sinaliza aos hepatócitos e miócitos para captarem glicose e polimerizá-la em reservas intracelulares de glicogênio. Essa via anabólica de armazenamento é denominada:",
+       "opts": [
+        "Glicogenólise",
+        "Gliconeogênese",
+        "Lipólise",
+        "Cetogênese",
+        "Glicogênese"
+       ],
+       "a": 4,
+       "why": "glicogênese = formação de glicogênio a partir de glicose, estimulada pela insulina no fígado e músculo.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Quando um paciente permanece em jejum por mais de 18 a 24 horas, o glicogênio hepático se esgota completamente. Para impedir a hipoglicemia grave e garantir o suprimento energético do sistema nervoso central e das hemácias, o fígado passa a produzir glicose nova a partir de lactato, glicerol e aminoácidos glicogênicos por meio da:",
+       "opts": [
+        "Glicólise citosólica",
+        "Hidrólise do amido",
+        "Fosforilação oxidativa",
+        "Glicogênese muscular",
+        "Gliconeogênese"
+       ],
+       "a": 4,
+       "why": "gliconeogênese = síntese de glicose nova a partir de precursores não glicídicos (lactato, glicerol, aminoácidos), principalmente no fígado.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Em pacientes com insuficiência hepática grave (como cirrose avançada), o acúmulo de amônia (NH3) no sangue provoca encefalopatia hepática devido à neurotoxicidade desse metabólito derivado da desaminação dos aminoácidos. Em um fígado saudável, a amônia é convertida em um composto muito menos tóxico e hidrossolúvel para excreção renal, denominado:",
+       "opts": [
+        "Bilirrubina indireta",
+        "Albumina",
+        "Creatinina",
+        "Ureia",
+        "Ácido lático"
+       ],
+       "a": 3,
+       "why": "o fígado converte a amônia em ureia pelo ciclo da ureia; a ureia é eliminada na urina.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Carboidratos, lipídios e proteínas são degradados por vias diferentes, mas convergem para um intermediário comum que entra no ciclo de Krebs. Esse intermediário é o:",
+       "opts": [
+        "Acetil-CoA",
+        "Lactato",
+        "Glicogênio",
+        "Ureia",
+        "Glicerol-3-fosfato"
+       ],
+       "a": 0,
+       "why": "glicose (via piruvato), ácidos graxos (β-oxidação) e vários aminoácidos geram acetil-CoA, que é oxidado no ciclo de Krebs."
+      },
+      {
+       "q": "Em um músculo em exercício intenso, com pouco oxigênio, o piruvato é convertido em lactato pela lactato desidrogenase. A principal finalidade dessa conversão é:",
+       "opts": [
+        "Produzir mais FADH₂ para o ciclo de Krebs",
+        "Regenerar NAD⁺ para que a glicólise continue",
+        "Formar glicogênio no músculo",
+        "Produzir ureia",
+        "Gerar acetil-CoA no citosol"
+       ],
+       "a": 1,
+       "why": "sem O₂, o NADH não é reoxidado na cadeia; converter piruvato em lactato devolve o NAD⁺ que a glicólise precisa para continuar produzindo ATP."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bioq08",
+   "short": "Aula 08",
+   "kicker": "Bioquímica · Aula 08",
+   "title": "Glicólise",
+   "icon": "🍞",
+   "color": "#F9C6B8",
+   "description": "Da digestão do amido à glicose no sangue, as duas fases da glicólise no citosol, o saldo de 2 ATP e 2 NADH, os destinos do piruvato, hexoquinase x glicoquinase e a importância clínica.",
+   "topics": [
+    {
+     "id": "b10",
+     "title": "Digestão e absorção dos carboidratos",
+     "blocks": [
+      {
+       "img": "img/b10-1.svg",
+       "title": "Digestão do amido",
+       "texto": "A digestão do **amido** (e do glicogênio) começa com a **α-amilase salivar** e continua com a **α-amilase pancreática**, gerando fragmentos menores — **maltose, maltotriose e dextrinas**. Enzimas da borda em escova do intestino os convertem em **monossacarídeos**: **glicose, galactose e frutose**, as únicas formas absorvidas. Exemplo: depois de comer pão, o amido vira glicose, que chega ao sangue."
+      },
+      {
+       "img": "img/b10-2.svg",
+       "title": "Transportadores do enterócito",
+       "texto": "No enterócito, o **SGLT1** (membrana apical) leva **glicose e galactose junto com Na⁺** (cotransporte com sódio); o **GLUT5** transporta a **frutose** por difusão facilitada; o **GLUT2** (membrana basolateral) permite a **saída dos açúcares para o sangue**. Daí a glicose segue pela veia porta e entra nas células pelos transportadores **GLUT**."
+      }
+     ],
+     "tips": [
+      "**S**GLT1 = **S**ódio junto (glicose e galactose). GLUT**5** = **f**rutose (\"**5**ruta\").",
+      "GLUT**2** = porta de **saída** para o sangue (basolateral).",
+      "Amilase corta o amido em pedaços; a borda em escova termina o serviço."
+     ],
+     "questions": [
+      {
+       "q": "Após comer pão, o amido começa a ser digerido na boca e continua no intestino. As enzimas responsáveis por essa quebra inicial são:",
+       "opts": [
+        "Lipase e colipase",
+        "Pepsina e tripsina",
+        "α-amilase salivar e α-amilase pancreática",
+        "Hexoquinase e glicoquinase",
+        "Lactato desidrogenase e piruvato quinase"
+       ],
+       "a": 2,
+       "why": "a α-amilase (salivar e pancreática) quebra o amido em maltose, maltotriose e dextrinas, depois convertidas em monossacarídeos."
+      },
+      {
+       "q": "Qual transportador do enterócito absorve glicose e galactose acoplado ao sódio (Na⁺)?",
+       "opts": [
+        "GLUT2",
+        "GLUT5",
+        "GLUT4",
+        "SGLT1",
+        "Bomba de prótons"
+       ],
+       "a": 3,
+       "why": "SGLT1 = cotransportador sódio-glicose, na membrana apical. GLUT5 leva frutose; GLUT2 faz a saída para o sangue."
+      },
+      {
+       "q": "Uma pessoa ingere suco de frutas rico em frutose. Na membrana apical do enterócito, a frutose entra principalmente pelo:",
+       "opts": [
+        "GLUT5",
+        "SGLT1",
+        "GLUT2 apical exclusivamente",
+        "Fator intrínseco",
+        "Carnitina"
+       ],
+       "a": 0,
+       "why": "GLUT5 é o transportador específico da frutose na borda apical."
+      },
+      {
+       "q": "Depois de entrar no enterócito, os monossacarídeos passam para o sangue através de qual transportador basolateral?",
+       "opts": [
+        "SGLT1",
+        "GLUT5",
+        "Bomba Na⁺/K⁺ ATPase carregando glicose",
+        "Aquaporina",
+        "GLUT2"
+       ],
+       "a": 4,
+       "why": "o GLUT2, na membrana basolateral, permite a saída de glicose, galactose e frutose para o sangue."
+      },
+      {
+       "q": "Os principais monossacarídeos absorvidos no intestino após a digestão dos carboidratos da dieta são:",
+       "opts": [
+        "Maltose, sacarose e lactose",
+        "Glicose, galactose e frutose",
+        "Amido, glicogênio e celulose",
+        "Piruvato, lactato e acetil-CoA",
+        "Glicerol, colesterol e ácidos graxos"
+       ],
+       "a": 1,
+       "why": "só monossacarídeos são absorvidos: glicose, galactose e frutose. Maltose, sacarose e lactose são dissacarídeos que ainda precisam ser quebrados."
+      }
+     ]
+    },
+    {
+     "id": "b11",
+     "title": "As duas fases da glicólise e o saldo",
+     "blocks": [
+      {
+       "img": "img/b11-1.svg",
+       "title": "Fase 1: investimento",
+       "texto": "A **glicólise** ocorre no **citosol (citoplasma)** e quebra **1 glicose (6 C)** em **2 piruvatos (3 C)**. **Fase 1 — investimento**: a célula **gasta 2 ATP** para fosforilar e desestabilizar a glicose: glicose → **glicose-6-fosfato** (hexoquinase, −1 ATP) → **frutose-6-fosfato** → **frutose-1,6-bisfosfato** (**fosfofrutoquinase-1, PFK-1**, −1 ATP; principal enzima reguladora da via) → divisão em duas trioses: **gliceraldeído-3-fosfato** e **di-hidroxiacetona-fosfato**, que é convertida em gliceraldeído-3-fosfato."
+      },
+      {
+       "img": "img/b11-2.svg",
+       "title": "Fase 2: retorno (x2)",
+       "texto": "**Fase 2 — retorno/compensação**: cada **gliceraldeído-3-fosfato** é oxidado → **1,3-bisfosfoglicerato** (forma **NADH**) → **3-fosfoglicerato** (forma **ATP**) → **2-fosfoglicerato** → **fosfoenolpiruvato** → **piruvato** (forma **ATP**, pela **piruvato quinase**). Como há **duas trioses**, tudo acontece **duas vezes**: **4 ATP e 2 NADH** por glicose. As enzimas reguladoras (passos irreversíveis) são **hexoquinase, PFK-1 e piruvato quinase**."
+      },
+      {
+       "img": "img/b11-3.svg",
+       "title": "Saldo energético",
+       "texto": "Saldo por glicose: gasta **2 ATP**, produz **4 ATP** → **saldo líquido de 2 ATP**, além de **2 NADH** e **2 piruvatos**. Analogia: investe 2 moedas, recebe 4, lucra 2 — na prova, lembre do **saldo**, não do total produzido. A glicólise **não usa O₂** e ocorre em praticamente todas as células. O **NAD⁺** (oxidado) recebe elétrons e vira **NADH** (reduzido, carregando elétrons)."
+      }
+     ],
+     "tips": [
+      "Glicólise: **citosol**, **2 ATP** líquidos, **2 NADH**, **2 piruvatos** — \"**2-2-2**\".",
+      "Gasta 2, ganha 4, **sobra 2**.",
+      "Enzimas que mandam (irreversíveis): **H**exoquinase, **P**FK-1, **P**iruvato quinase — \"**HPP**\". A chefe é a **PFK-1**."
+     ],
+     "questions": [
+      {
+       "q": "Assim que a glicose entra nas células através dos transportadores GLUT, ela é fosforilada e quebrada em uma sequência de reações enzimáticas no citosol, gerando duas moléculas de piruvato, saldo de 2 ATP e 2 NADH. Essa via metabólica inicial ocorre em praticamente todas as células humanas e chama-se:",
+       "opts": [
+        "Beta-oxidação",
+        "Gliconeogênese",
+        "Glicólise",
+        "Cadeia transportadora de elétrons",
+        "Ciclo de Krebs"
+       ],
+       "a": 2,
+       "why": "glicólise = glicose → 2 piruvatos no citosol, com saldo de 2 ATP e 2 NADH.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Quantos ATP são consumidos e produzidos na glicólise de uma molécula de glicose, e qual o saldo líquido?",
+       "opts": [
+        "Consome 4, produz 2, saldo −2",
+        "Consome 2, produz 4, saldo +2",
+        "Consome 0, produz 2, saldo +2",
+        "Consome 2, produz 38, saldo +36",
+        "Consome 1, produz 4, saldo +3"
+       ],
+       "a": 1,
+       "why": "a fase de investimento gasta 2 ATP e a fase de retorno produz 4 ATP (2 por triose): saldo de 2 ATP."
+      },
+      {
+       "q": "Em qual compartimento celular ocorre a glicólise?",
+       "opts": [
+        "Matriz mitocondrial",
+        "Membrana interna da mitocôndria",
+        "Núcleo",
+        "Citosol (citoplasma)",
+        "Retículo endoplasmático rugoso"
+       ],
+       "a": 3,
+       "why": "a glicólise é citosólica; o ciclo de Krebs é na matriz e a cadeia respiratória na membrana interna."
+      },
+      {
+       "q": "Na fase de investimento da glicólise, a frutose-1,6-bisfosfato é dividida em duas trioses. Quais são elas?",
+       "opts": [
+        "Gliceraldeído-3-fosfato e di-hidroxiacetona-fosfato",
+        "Piruvato e lactato",
+        "Glicose-6-fosfato e frutose-6-fosfato",
+        "Acetil-CoA e oxaloacetato",
+        "Fosfoenolpiruvato e 2-fosfoglicerato"
+       ],
+       "a": 0,
+       "why": "a aldolase quebra a frutose-1,6-bisfosfato em gliceraldeído-3-fosfato e di-hidroxiacetona-fosfato; esta é convertida em gliceraldeído-3-fosfato."
+      },
+      {
+       "q": "Uma molécula de glicose (6 carbonos) ao final da glicólise origina:",
+       "opts": [
+        "1 piruvato de 6 carbonos",
+        "3 piruvatos de 2 carbonos",
+        "2 acetil-CoA e 2 CO₂",
+        "6 moléculas de CO₂",
+        "2 piruvatos de 3 carbonos"
+       ],
+       "a": 4,
+       "why": "a glicólise divide a glicose em duas moléculas de piruvato, cada uma com 3 carbonos. A conversão em acetil-CoA já acontece na mitocôndria."
+      },
+      {
+       "q": "Qual enzima é considerada o principal ponto de controle da glicólise, catalisando a fosforilação da frutose-6-fosfato com gasto de ATP?",
+       "opts": [
+        "Aldolase",
+        "Fosfofrutoquinase-1 (PFK-1)",
+        "Lactato desidrogenase",
+        "Citrato sintase",
+        "ATP sintase"
+       ],
+       "a": 1,
+       "why": "a PFK-1 catalisa o passo irreversível frutose-6-fosfato → frutose-1,6-bisfosfato; é inibida por ATP e citrato e ativada por AMP (sinal de pouca energia)."
+      }
+     ]
+    },
+    {
+     "id": "b12",
+     "title": "Destino do piruvato, regulação e clínica",
+     "blocks": [
+      {
+       "img": "img/b12-1.svg",
+       "title": "Os destinos do piruvato",
+       "texto": "O **piruvato** é o produto final da glicólise; seu destino depende do **oxigênio** e do tecido. **Pouco O₂** (músculo em contração intensa): **fermentação lática** → **lactato** (lactato desidrogenase), que **regenera NAD⁺** para a glicólise continuar. **Leveduras**: **fermentação alcoólica** → **etanol + CO₂**. **Com O₂**: entra na **mitocôndria**, vira **acetil-CoA** e segue para o **ciclo de Krebs**."
+      },
+      {
+       "img": "img/b12-2.svg",
+       "title": "Hexoquinase x glicoquinase",
+       "texto": "Duas enzimas fazem o 1º passo (glicose → glicose-6-fosfato). **Hexoquinase**: em muitos tecidos (**cérebro e músculo**), **alta afinidade** pela glicose — funciona mesmo com glicemia baixa (garante combustível ao cérebro); é inibida pelo produto, a glicose-6-fosfato. **Glicoquinase**: no **fígado** (e células β do pâncreas), **menor afinidade** — atua quando há **muita glicose** (após as refeições), favorecendo captação e armazenamento como glicogênio."
+      },
+      {
+       "img": "img/b12-3.svg",
+       "title": "Importância clínica",
+       "texto": "**Efeito Warburg**: células **tumorais** fazem glicólise intensa e produzem **lactato mesmo com oxigênio disponível**; esse \"apetite\" por glicose é a base do **PET-CT**, que usa glicose marcada. **Diabetes tipo 1**: sem **insulina**, a glicose não entra bem no músculo e no tecido adiposo; o corpo passa a queimar gordura em excesso, com complicações. **Prioridades**: **hemácias** (sem mitocôndrias) dependem **só de glicose** e o **cérebro** depende fortemente dela — por isso o corpo protege a glicemia; fígado e músculo usam também ácidos graxos."
+      }
+     ],
+     "tips": [
+      "Sem O₂ → **lactato** (músculo) ou **etanol** (levedura). Com O₂ → **acetil-CoA**.",
+      "**H**exoquinase = **H**igh afinidade (cérebro). **G**licoquinase = **G**uarda a glicose no fígado.",
+      "Warburg = tumor **viciado em açúcar**, mesmo com O₂."
+     ],
+     "questions": [
+      {
+       "q": "Um velocista sente queimação muscular nos últimos metros de uma corrida intensa. Nessa situação, com pouco oxigênio disponível, o piruvato é convertido principalmente em:",
+       "opts": [
+        "Acetil-CoA na matriz mitocondrial",
+        "Lactato, regenerando NAD⁺",
+        "Etanol e CO₂",
+        "Glicogênio",
+        "Ureia"
+       ],
+       "a": 1,
+       "why": "sem O₂ suficiente, a lactato desidrogenase converte piruvato em lactato e regenera NAD⁺, permitindo que a glicólise continue."
+      },
+      {
+       "q": "Na fabricação de pães e bebidas, as leveduras convertem o piruvato em:",
+       "opts": [
+        "Lactato",
+        "Acetil-CoA e ureia",
+        "Glicose-6-fosfato",
+        "Etanol e CO₂",
+        "Oxaloacetato"
+       ],
+       "a": 3,
+       "why": "leveduras fazem fermentação alcoólica: piruvato → etanol + CO₂ (o CO₂ faz a massa crescer)."
+      },
+      {
+       "q": "Comparando hexoquinase e glicoquinase, assinale a alternativa correta:",
+       "opts": [
+        "A glicoquinase tem alta afinidade e atua no cérebro",
+        "Ambas têm a mesma afinidade e a mesma localização",
+        "A hexoquinase atua apenas no fígado após as refeições",
+        "A glicoquinase só atua em jejum prolongado",
+        "A hexoquinase tem alta afinidade pela glicose e atua mesmo com pouca glicose; a glicoquinase, no fígado, tem menor afinidade e atua quando há mais glicose"
+       ],
+       "a": 4,
+       "why": "hexoquinase (cérebro, músculo) garante captação com glicemia baixa; glicoquinase (fígado) trabalha no pós-refeição, favorecendo armazenamento."
+      },
+      {
+       "q": "Um exame de PET-CT usa glicose marcada para localizar tumores. Isso funciona porque muitas células tumorais:",
+       "opts": [
+        "Apresentam alta atividade glicolítica e produzem lactato mesmo com oxigênio disponível (efeito Warburg)",
+        "Não usam glicose como combustível",
+        "Fazem apenas β-oxidação",
+        "Não possuem citosol",
+        "Produzem insulina em excesso"
+       ],
+       "a": 0,
+       "why": "o efeito Warburg é a glicólise acelerada com produção de lactato mesmo na presença de O₂; o tumor capta muita glicose e \"brilha\" no PET."
+      },
+      {
+       "q": "Qual célula depende exclusivamente da glicólise anaeróbia para obter energia, pois não possui mitocôndrias?",
+       "opts": [
+        "Hepatócito",
+        "Neurônio",
+        "Hemácia",
+        "Fibra muscular cardíaca",
+        "Adipócito"
+       ],
+       "a": 2,
+       "why": "hemácias maduras não têm mitocôndrias; usam só glicose e terminam em lactato. Por isso o corpo protege a glicemia."
+      },
+      {
+       "q": "No diabetes mellitus tipo 1, a falta de insulina prejudica principalmente:",
+       "opts": [
+        "A digestão do amido pela amilase salivar",
+        "A captação e o uso da glicose por tecidos dependentes de insulina, como músculo e tecido adiposo",
+        "A atividade da hexoquinase no cérebro",
+        "A produção de lactato nas hemácias",
+        "A absorção de frutose pelo GLUT5"
+       ],
+       "a": 1,
+       "why": "sem insulina, músculo e tecido adiposo captam pouca glicose; a glicemia sobe e o corpo passa a queimar gordura e proteína em excesso."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bioq09",
+   "short": "Aula 09",
+   "kicker": "Bioquímica · Aula 09",
+   "title": "Ciclo de Krebs e cadeia respiratória",
+   "icon": "🔋",
+   "color": "#FBE3A0",
+   "description": "Respiração celular passo a passo: piruvato → acetil-CoA, as voltas do ciclo de Krebs na matriz, a cadeia transportadora de elétrons, a ATP sintase e o saldo final de 32 ATP por glicose.",
+   "topics": [
+    {
+     "id": "b13",
+     "title": "Respiração celular e piruvato → acetil-CoA",
+     "blocks": [
+      {
+       "img": "img/b13-1.svg",
+       "title": "Os três estágios",
+       "texto": "**Respiração fisiológica** = trocas gasosas (captar O₂, eliminar CO₂). **Respiração bioquímica (celular)** = reações que **consomem O₂ e formam CO₂**, transferindo a energia dos nutrientes para o **ATP**. Três estágios: (1) **glicólise** (glicose → piruvato); (2) **piruvato → acetil-CoA** e oxidação do acetil-CoA no **ciclo de Krebs**; (3) **cadeia respiratória e fosforilação oxidativa**, que usam os elétrons de NADH e FADH₂ para produzir a maior parte do ATP."
+      },
+      {
+       "img": "img/b13-2.svg",
+       "title": "Onde cada etapa acontece",
+       "texto": "**Glicólise** → **citosol**. **Piruvato → acetil-CoA** e **ciclo de Krebs** → **matriz mitocondrial**. **Cadeia transportadora de elétrons** e **ATP sintase** → **membrana interna** (cristas). O bombeamento de prótons acumula **H⁺ no espaço intermembranar**, criando o gradiente."
+      },
+      {
+       "img": "img/b13-3.svg",
+       "title": "Piruvato desidrogenase",
+       "texto": "Na **reação de ligação** (descarboxilação oxidativa), cada **piruvato (3 C)** entra na mitocôndria e é convertido em **acetil-CoA (2 C)**: um carbono sai como **CO₂** e o **NAD⁺ é reduzido a NADH**. Por glicose: **2 acetil-CoA, 2 CO₂ e 2 NADH**. Quem faz isso é o **complexo piruvato desidrogenase** (enzimas **E1, E2, E3**), com os cofatores **TPP (B1), lipoato, FAD (B2), NAD⁺ (B3) e coenzima A (B5)**."
+      }
+     ],
+     "tips": [
+      "Piruvato **perde 1 C** (CO₂) e **ganha CoA** → acetil-CoA + NADH.",
+      "Cofatores da PDH: \"**T**odos **L**evam **F**é **N**a **C**oA\" = TPP, Lipoato, FAD, NAD⁺, CoA.",
+      "Endereços: glicólise **fora** (citosol); Krebs **dentro** (matriz); cadeia **na parede** (membrana interna)."
+     ],
+     "questions": [
+      {
+       "q": "Após a glicólise no citoplasma, o piruvato entra na mitocôndria em condições aeróbicas e sofre descarboxilação oxidativa antes de iniciar o Ciclo de Krebs (ciclo do ácido cítrico). Nessa etapa de transição, catalisada pelo complexo piruvato desidrogenase, cada molécula de piruvato é convertida em:",
+       "opts": [
+        "Glicose-6-fosfato e ribose-5-fosfato, no interior do núcleo celular",
+        "Lactato e amônia, com interrupção do metabolismo aeróbico",
+        "Glicogênio hepático, com consumo direto de moléculas de ureia",
+        "Ácido graxo saturado de cadeia longa e colesterol livre",
+        "Acetil-CoA, com liberação de CO2 e redução de NAD+ a NADH + H+"
+       ],
+       "a": 4,
+       "why": "a piruvato desidrogenase remove um carbono (CO₂), liga o restante à coenzima A (acetil-CoA) e reduz NAD⁺ a NADH.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Qual das alternativas diferencia corretamente respiração fisiológica e respiração bioquímica?",
+       "opts": [
+        "São sinônimos: ambas ocorrem apenas nos pulmões",
+        "A fisiológica forma ATP na mitocôndria; a bioquímica é a troca gasosa",
+        "A fisiológica corresponde às trocas gasosas; a bioquímica são reações celulares que consomem O₂, formam CO₂ e transferem energia para ATP",
+        "A bioquímica não usa oxigênio",
+        "A fisiológica ocorre no citosol e a bioquímica no núcleo"
+       ],
+       "a": 2,
+       "why": "pulmões fazem a troca gasosa; dentro da célula, a respiração celular usa esse O₂ para produzir ATP e libera CO₂."
+      },
+      {
+       "q": "O complexo piruvato desidrogenase depende de vários cofatores derivados de vitaminas. Qual alternativa relaciona corretamente cofator e vitamina?",
+       "opts": [
+        "TPP – vitamina B1",
+        "FAD – vitamina C",
+        "NAD⁺ – vitamina K",
+        "Coenzima A – vitamina B12",
+        "Lipoato – vitamina D"
+       ],
+       "a": 0,
+       "why": "TPP vem da tiamina (B1); FAD da riboflavina (B2); NAD⁺ da niacina (B3); CoA do ácido pantotênico (B5)."
+      },
+      {
+       "q": "Para cada molécula de glicose, a conversão dos piruvatos em acetil-CoA produz:",
+       "opts": [
+        "1 acetil-CoA, 1 CO₂ e 1 FADH₂",
+        "2 acetil-CoA, 2 CO₂ e 2 NADH",
+        "2 lactatos e 2 NAD⁺",
+        "4 acetil-CoA e 4 ATP",
+        "2 acetil-CoA, 6 NADH e 2 GTP"
+       ],
+       "a": 1,
+       "why": "uma glicose gera 2 piruvatos; cada um libera 1 CO₂ e forma 1 NADH ao virar acetil-CoA."
+      },
+      {
+       "q": "Em qual local da célula eucariótica estão a cadeia transportadora de elétrons e a ATP sintase?",
+       "opts": [
+        "Citosol",
+        "Matriz mitocondrial",
+        "Membrana externa da mitocôndria",
+        "Membrana interna da mitocôndria",
+        "Núcleo"
+       ],
+       "a": 3,
+       "why": "a cadeia e a ATP sintase ficam na membrana interna; o ciclo de Krebs fica na matriz e a glicólise no citosol."
+      }
+     ]
+    },
+    {
+     "id": "b14",
+     "title": "Ciclo de Krebs",
+     "blocks": [
+      {
+       "img": "img/b14-1.svg",
+       "title": "O ciclo do ácido cítrico",
+       "texto": "O **acetil-CoA (2 C)** se une ao **oxaloacetato (4 C)** formando **citrato (6 C)** (citrato sintase). Sequência: **citrato → isocitrato → α-cetoglutarato → succinil-CoA → succinato → fumarato → malato → oxaloacetato**, que é **regenerado** e recomeça o ciclo. Saem **2 CO₂** (isocitrato e α-cetoglutarato), **3 NADH** (isocitrato, α-cetoglutarato e malato), **1 GTP** (succinil-CoA) e **1 FADH₂** (succinato → fumarato, pela **succinato desidrogenase**, que também é o complexo II da cadeia). Tudo na **matriz mitocondrial**."
+      },
+      {
+       "img": "img/b14-2.svg",
+       "title": "Saldo por volta e por glicose",
+       "texto": "**Por volta (1 acetil-CoA)**: **3 NADH + 1 FADH₂ + 1 GTP (≈ 1 ATP) + 2 CO₂**. Como **1 glicose gera 2 acetil-CoA**, o ciclo dá **2 voltas**: **6 NADH, 2 FADH₂, 2 GTP e 4 CO₂**. O ciclo produz pouco ATP direto; sua grande importância é gerar **coenzimas reduzidas (NADH e FADH₂)** que alimentam a cadeia transportadora de elétrons."
+      },
+      {
+       "img": "img/b14-3.svg",
+       "title": "Anfibólico e regulação",
+       "texto": "O ciclo é **anfibólico**: participa do **catabolismo** (oxidação final de carboidratos, gorduras e aminoácidos) e do **anabolismo**, pois seus intermediários servem para sintetizar **ácidos graxos, aminoácidos, heme (porfirinas), nucleotídeos e glicose**. As reações que **repõem** intermediários retirados chamam-se **anapleróticas** (ex.: piruvato → oxaloacetato). **Regulação**: sinais de **alta energia (ATP, NADH)** **inibem** o ciclo; sinais de **baixa energia (ADP)** e **Ca²⁺** **estimulam** (enzimas-chave: citrato sintase, isocitrato desidrogenase e α-cetoglutarato desidrogenase)."
+      }
+     ],
+     "tips": [
+      "Ordem dos intermediários: \"**C**itrato **I**so **C**eto **S**uccinil **S**uccinato **F**umarato **M**alato **O**xaloacetato\" → \"**C**omo **I**ndo **C**om **S**ono, **S**empre **F**ico **M**uito **O**cioso\".",
+      "Por volta: **3-1-1-2** (3 NADH, 1 FADH₂, 1 GTP, 2 CO₂). Por glicose: **dobra**.",
+      "**Anfi**bólico = **anfí**bio: vive nos dois mundos (cata e ana)."
+     ],
+     "questions": [
+      {
+       "q": "O piruvato proveniente da glicólise e os ácidos graxos vindos da beta-oxidação convergem para a formação de Acetil-CoA, que ingressa no Ciclo de Krebs (ciclo do ácido cítrico) para oxidação completa. Em qual local específico da célula eucariótica humana ocorrem os processos do Ciclo de Krebs?",
+       "opts": [
+        "Na matriz mitocondrial",
+        "No interior do núcleo celular",
+        "Na membrana plasmática externa",
+        "No citosol (hialoplasma)",
+        "No complexo de Golgi"
+       ],
+       "a": 0,
+       "why": "o ciclo de Krebs acontece na matriz mitocondrial; a glicólise é no citosol e a cadeia respiratória na membrana interna.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Embora o Ciclo de Krebs produza diretamente apenas uma molécula de GTP (equivalente a 1 ATP) por volta, ele é o grande motor da respiração aeróbica porque a oxidação do Acetil-CoA transfere elétrons de alta energia para formar grandes quantidades de:",
+       "opts": [
+        "Ácidos graxos saturados de cadeia longa",
+        "Moléculas intactas de glicose e glicogênio",
+        "Enzimas digestivas extracelulares",
+        "Coenzimas reduzidas (NADH e FADH2) que alimentarão a cadeia transportadora de elétrons",
+        "Amônia livre e bilirrubina direta"
+       ],
+       "a": 3,
+       "why": "cada volta gera 3 NADH e 1 FADH₂; esses elétrons vão para a cadeia respiratória, onde se forma a maior parte do ATP.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Qual é o saldo de UMA volta do ciclo de Krebs (por 1 acetil-CoA)?",
+       "opts": [
+        "2 NADH, 2 FADH₂, 2 ATP e 1 CO₂",
+        "1 NADH, 1 FADH₂, 3 GTP e 4 CO₂",
+        "3 NADH, 1 FADH₂, 1 GTP e 2 CO₂",
+        "6 NADH, 2 FADH₂, 2 GTP e 4 CO₂",
+        "2 ATP e 2 NADH"
+       ],
+       "a": 2,
+       "why": "por volta: 3 NADH, 1 FADH₂, 1 GTP e 2 CO₂. O valor 6-2-2-4 é por glicose (duas voltas)."
+      },
+      {
+       "q": "No início do ciclo de Krebs, o acetil-CoA se combina com qual molécula para formar citrato?",
+       "opts": [
+        "Piruvato",
+        "Succinato",
+        "Malato",
+        "Fumarato",
+        "Oxaloacetato"
+       ],
+       "a": 4,
+       "why": "acetil-CoA (2 C) + oxaloacetato (4 C) → citrato (6 C), pela citrato sintase. O oxaloacetato é regenerado ao final de cada volta."
+      },
+      {
+       "q": "O ciclo de Krebs é chamado de anfibólico porque:",
+       "opts": [
+        "Ocorre tanto no citosol quanto no núcleo",
+        "Participa do catabolismo e do anabolismo, fornecendo intermediários para a síntese de outras moléculas",
+        "Funciona com e sem oxigênio da mesma forma",
+        "Produz apenas ATP e nenhum NADH",
+        "Degrada exclusivamente proteínas"
+       ],
+       "a": 1,
+       "why": "anfibólico = via dupla: oxida combustíveis e também fornece precursores (aminoácidos, heme, ácidos graxos, glicose); reações anapleróticas repõem os intermediários."
+      },
+      {
+       "q": "Uma célula com muito ATP e NADH acumulados tende a:",
+       "opts": [
+        "Acelerar o ciclo de Krebs",
+        "Inibir o ciclo de Krebs",
+        "Converter todo o acetil-CoA em glicose",
+        "Parar a síntese de ácidos graxos",
+        "Aumentar o consumo de O₂ ao máximo"
+       ],
+       "a": 1,
+       "why": "ATP e NADH são sinais de alta energia e inibem o ciclo; ADP e Ca²⁺ (baixa energia, contração muscular) estimulam."
+      }
+     ]
+    },
+    {
+     "id": "b15",
+     "title": "Cadeia respiratória e fosforilação oxidativa",
+     "blocks": [
+      {
+       "img": "img/b15-1.svg",
+       "title": "Cadeia transportadora de elétrons",
+       "texto": "**NADH** e **FADH₂** entregam elétrons à cadeia na **membrana interna**. Caminho: **Complexo I (NADH desidrogenase)** recebe do NADH; **Complexo II (succinato desidrogenase)** recebe os elétrons do FADH₂ e **não bombeia prótons**; a **coenzima Q (ubiquinona)**, móvel, leva os elétrons ao **Complexo III**; o **citocromo c**, móvel, leva ao **Complexo IV (citocromo c oxidase)**, que entrega os elétrons ao **O₂**, o **aceptor final**, formando **água**. Ordem: **I/II → CoQ → III → cit c → IV → O₂**. Os complexos **I, III e IV bombeiam H⁺** da matriz para o espaço intermembranar."
+      },
+      {
+       "img": "img/b15-2.svg",
+       "title": "ATP sintase: a turbina",
+       "texto": "O bombeamento de H⁺ cria um **gradiente eletroquímico** (muito H⁺ no espaço intermembranar). Os prótons **voltam para a matriz pela ATP sintase (Complexo V)**, e a energia desse fluxo forma **ATP a partir de ADP + Pi** — é a **fosforilação oxidativa**. Analogia: o gradiente é a água acumulada atrás da **barragem** e a ATP sintase é a **turbina**. Sem **O₂** para receber os elétrons, a cadeia para, o gradiente não se forma e a produção de ATP despenca."
+      },
+      {
+       "img": "img/b15-3.svg",
+       "title": "Saldo final: 32 ATP",
+       "texto": "Conversões da aula: **1 NADH ≈ 2,5 ATP** (entra pelo complexo I, ~10 H⁺) e **1 FADH₂ ≈ 1,5 ATP** (entra pelo complexo II, pula o complexo I, ~6 H⁺). Somando por glicose: **glicólise** 2 ATP + 2 NADH = **7**; **piruvato → acetil-CoA** 2 NADH = **5**; **Krebs** 6 NADH + 2 FADH₂ + 2 GTP = 15 + 3 + 2 = **20**. **Total = 32 ATP**. Livros antigos citam 36–38 e alguns 30, porque o valor depende de como o NADH da glicólise entra na mitocôndria — para a prova, use **32**."
+      }
+     ],
+     "tips": [
+      "Ordem da cadeia: **I/II → Q → III → c → IV → O₂** (\"**Q**uero **C**afé\").",
+      "Complexo **II** é o **preguiçoso**: **não bombeia** H⁺ (por isso FADH₂ rende menos).",
+      "NADH = **2,5**; FADH₂ = **1,5**. Total por glicose = **32 ATP** (7 + 5 + 20).",
+      "O₂ é o **último da fila**: recebe os elétrons e vira **água**."
+     ],
+     "questions": [
+      {
+       "q": "Na etapa final da respiração celular, a passagem de elétrons pelos complexos da cadeia respiratória promove o bombeamento de prótons (H+) da matriz para o espaço intermembranas da mitocôndria. O retorno desses prótons para a matriz mitocondrial impulsiona diretamente a síntese de ATP por meio de qual complexo enzimático?",
+       "opts": [
+        "Lipase lipoproteica",
+        "Amilase pancreática",
+        "Hexoquinase citosólica",
+        "ATP sintase (Complexo V)",
+        "Glicogênio sintase"
+       ],
+       "a": 3,
+       "why": "a ATP sintase usa o fluxo de H⁺ a favor do gradiente (espaço intermembranar → matriz) para formar ATP a partir de ADP + Pi.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Na membrana interna da mitocôndria, os elétrons transportados pelo NADH e FADH2 percorrem os complexos proteicos da cadeia respiratória, bombeando prótons (H+) que acionam a ATP sintase. Para que todo esse fluxo eletrônico não pare, qual molécula atua como aceptor final de elétrons, formando água metabólica (H2O)?",
+       "opts": [
+        "O gás nitrogênio (N2)",
+        "O gás oxigênio (O2)",
+        "O íon cloreto (Cl-)",
+        "O gás carbônico (CO2)",
+        "A molécula de ureia"
+       ],
+       "a": 1,
+       "why": "o O₂ recebe os elétrons no complexo IV e, com prótons, forma água. CO₂ é produto do ciclo de Krebs, não aceptor.",
+       "fonte": "prova"
+      },
+      {
+       "q": "Qual complexo da cadeia respiratória recebe elétrons do FADH₂ e NÃO bombeia prótons?",
+       "opts": [
+        "Complexo I",
+        "Complexo III",
+        "Complexo IV",
+        "ATP sintase",
+        "Complexo II (succinato desidrogenase)"
+       ],
+       "a": 4,
+       "why": "complexos I, III e IV bombeiam H⁺; o complexo II não. Por isso o FADH₂ rende menos ATP (~1,5) que o NADH (~2,5)."
+      },
+      {
+       "q": "Assinale a ordem correta do fluxo de elétrons na cadeia respiratória:",
+       "opts": [
+        "O₂ → IV → citocromo c → III → coenzima Q → I",
+        "I/II → coenzima Q → III → citocromo c → IV → O₂",
+        "I → III → II → IV → coenzima Q → O₂",
+        "Citocromo c → I → II → coenzima Q → O₂",
+        "II → I → IV → III → O₂"
+       ],
+       "a": 1,
+       "why": "elétrons entram pelos complexos I (NADH) ou II (FADH₂), passam pela CoQ, complexo III, citocromo c e complexo IV, que os entrega ao O₂."
+      },
+      {
+       "q": "Segundo o modelo apresentado em aula (1 NADH ≈ 2,5 ATP; 1 FADH₂ ≈ 1,5 ATP), qual o rendimento total da oxidação completa de uma glicose?",
+       "opts": [
+        "2 ATP",
+        "4 ATP",
+        "20 ATP",
+        "32 ATP",
+        "100 ATP"
+       ],
+       "a": 3,
+       "why": "glicólise (7) + piruvato → acetil-CoA (5) + Krebs (20) = 32 ATP por glicose."
+      },
+      {
+       "q": "Por que o NADH rende mais ATP que o FADH₂ na cadeia respiratória?",
+       "opts": [
+        "Porque o NADH entrega elétrons no complexo I, permitindo bombear mais prótons; o FADH₂ entra pelo complexo II e pula o complexo I",
+        "Porque o FADH₂ não tem elétrons",
+        "Porque o NADH é produzido no núcleo",
+        "Porque o FADH₂ é o aceptor final de elétrons",
+        "Porque o NADH entra diretamente na ATP sintase"
+       ],
+       "a": 0,
+       "why": "pelo modelo da aula, NADH → ~10 H⁺ (2,5 ATP); FADH₂ → ~6 H⁺ (1,5 ATP), pois contorna o complexo I."
+      },
+      {
+       "q": "Um paciente intoxicado por cianeto, que bloqueia o complexo IV (citocromo c oxidase), apresenta queda grave na produção de ATP. Isso ocorre porque:",
+       "opts": [
+        "O cianeto aumenta o gradiente de H⁺",
+        "A glicólise passa a produzir 32 ATP",
+        "Os elétrons não conseguem chegar ao O₂, a cadeia para e o gradiente de H⁺ que aciona a ATP sintase deixa de ser formado",
+        "O ciclo de Krebs passa a ocorrer no citosol",
+        "O O₂ passa a ser produzido em excesso"
+       ],
+       "a": 2,
+       "why": "sem passagem de elétrons para o O₂, a cadeia trava, cessa o bombeamento de H⁺ e a ATP sintase não tem força para formar ATP."
+      }
+     ]
+    }
+   ]
   }
  ]
 }
