@@ -4923,7 +4923,7 @@
        "fonte": "prova"
       },
       {
-       "q": "Em pacientes com insuficiência hepática grave (como cirrose avançada), o acúmulo de amônia (NH3) no sangue provoca encefalopatia hepática devido à neurotoxicidade desse metabólito derivado da desaminação dos aminoácidos. Em um fígado saudável, a amônia é convertida em um composto muito menos tóxico e hidrossolúvel para excreção renal, denominado:",
+       "q": "Em pacientes com insuficiência hepática grave (como cirrose avançada), o acúmulo de amônia (NH₃) no sangue provoca encefalopatia hepática devido à neurotoxicidade desse metabólito derivado da desaminação dos aminoácidos. Em um fígado saudável, a amônia é convertida em um composto muito menos tóxico e hidrossolúvel para excreção renal, denominado:",
        "opts": [
         "Bilirrubina indireta",
         "Albumina",
@@ -5300,7 +5300,7 @@
         "Lactato e amônia, com interrupção do metabolismo aeróbico",
         "Glicogênio hepático, com consumo direto de moléculas de ureia",
         "Ácido graxo saturado de cadeia longa e colesterol livre",
-        "Acetil-CoA, com liberação de CO2 e redução de NAD+ a NADH + H+"
+        "Acetil-CoA, com liberação de CO₂ e redução de NAD⁺ a NADH + H⁺"
        ],
        "a": 4,
        "why": "a piruvato desidrogenase remove um carbono (CO₂), liga o restante à coenzima A (acetil-CoA) e reduz NAD⁺ a NADH.",
@@ -5401,7 +5401,7 @@
         "Ácidos graxos saturados de cadeia longa",
         "Moléculas intactas de glicose e glicogênio",
         "Enzimas digestivas extracelulares",
-        "Coenzimas reduzidas (NADH e FADH2) que alimentarão a cadeia transportadora de elétrons",
+        "Coenzimas reduzidas (NADH e FADH₂) que alimentarão a cadeia transportadora de elétrons",
         "Amônia livre e bilirrubina direta"
        ],
        "a": 3,
@@ -5486,7 +5486,7 @@
      ],
      "questions": [
       {
-       "q": "Na etapa final da respiração celular, a passagem de elétrons pelos complexos da cadeia respiratória promove o bombeamento de prótons (H+) da matriz para o espaço intermembranas da mitocôndria. O retorno desses prótons para a matriz mitocondrial impulsiona diretamente a síntese de ATP por meio de qual complexo enzimático?",
+       "q": "Na etapa final da respiração celular, a passagem de elétrons pelos complexos da cadeia respiratória promove o bombeamento de prótons (H⁺) da matriz para o espaço intermembranar da mitocôndria. O retorno desses prótons para a matriz mitocondrial impulsiona diretamente a síntese de ATP por meio de qual complexo enzimático?",
        "opts": [
         "Lipase lipoproteica",
         "Amilase pancreática",
@@ -5499,12 +5499,12 @@
        "fonte": "prova"
       },
       {
-       "q": "Na membrana interna da mitocôndria, os elétrons transportados pelo NADH e FADH2 percorrem os complexos proteicos da cadeia respiratória, bombeando prótons (H+) que acionam a ATP sintase. Para que todo esse fluxo eletrônico não pare, qual molécula atua como aceptor final de elétrons, formando água metabólica (H2O)?",
+       "q": "Na membrana interna da mitocôndria, os elétrons transportados pelo NADH e FADH₂ percorrem os complexos proteicos da cadeia respiratória, bombeando prótons (H⁺) que acionam a ATP sintase. Para que todo esse fluxo eletrônico não pare, qual molécula atua como aceptor final de elétrons, formando água metabólica (H₂O)?",
        "opts": [
-        "O gás nitrogênio (N2)",
-        "O gás oxigênio (O2)",
-        "O íon cloreto (Cl-)",
-        "O gás carbônico (CO2)",
+        "O gás nitrogênio (N₂)",
+        "O gás oxigênio (O₂)",
+        "O íon cloreto (Cl⁻)",
+        "O gás carbônico (CO₂)",
         "A molécula de ureia"
        ],
        "a": 1,
