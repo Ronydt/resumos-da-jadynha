@@ -1335,7 +1335,7 @@
       {
        "img": "img/b15-1.svg",
        "title": "Cadeia transportadora de elétrons",
-       "conteudo": "Membrana interna mitocondrial horizontal; acima 'ESPAÇO INTERMEMBRANAR (muito H⁺)', abaixo 'MATRIZ'. Da esquerda para a direita, embutidos na membrana: 'Complexo I — NADH desidrogenase' (recebe 'NADH → NAD⁺'), 'Complexo II — succinato desidrogenase' (recebe 'FADH₂', SEM bombear H⁺), 'CoQ (ubiquinona)' pequena e móvel, 'Complexo III', 'Cit c' pequeno e móvel do lado de fora, 'Complexo IV — citocromo c oxidase' com '½O₂ + 2H⁺ → H₂O'. Linha tracejada mostrando o caminho dos elétrons I/II → CoQ → III → cit c → IV → O₂. Setas de H⁺ subindo através dos complexos I, III e IV."
+       "conteudo": "Membrana interna mitocondrial horizontal; acima 'ESPAÇO INTERMEMBRANAR (muito H⁺)', abaixo 'MATRIZ'. Da esquerda para a direita, embutidos na membrana: 'Complexo I — NADH desidrogenase' (recebe 'NADH → NAD⁺'), 'Complexo II — succinato desidrogenase' (recebe 'FADH₂', SEM bombear H⁺), 'CoQ (ubiquinona)' pequena e móvel, 'Complexo III', 'Cit c' pequeno e móvel do lado de fora, 'Complexo IV — citocromo c oxidase' com '½O₂ + 2H⁺ + 2e⁻ → H₂O'. Linha tracejada mostrando o caminho dos elétrons I/II → CoQ → III → cit c → IV → O₂. Setas de H⁺ subindo através dos complexos I, III e IV."
       },
       {
        "img": "img/b15-2.svg",

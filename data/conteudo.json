@@ -4078,7 +4078,7 @@
         "18 ligações duplas e 1 carbono na posição 9",
         "18 carbonos, 1 ligação dupla, que começa no carbono 9 contado a partir da carboxila",
         "18 carbonos saturados e 9 ligações duplas",
-        "Um triacilglicerol com 18 glicerois e 9 ácidos graxos",
+        "Um triacilglicerol com 18 gliceróis e 9 ácidos graxos",
         "18 carbonos e 1 ligação dupla localizada sempre no último carbono da cadeia"
        ],
        "a": 1,
@@ -4156,7 +4156,7 @@
      ],
      "tips": [
       "TAG = **T**rês ácidos graxos + glicerol (**tri**acil).",
-      "Hidrogenação **parcial** → **trans**. Hidro**gen**ação = **gan**ha H₂.",
+      "Hidrogenação **parcial** → **trans**. Hidrogenação = **ganha H₂** nas duplas.",
       "Cera = **capa de chuva** da folha."
      ],
      "questions": [
@@ -4364,7 +4364,7 @@
      ],
      "tips": [
       "**ADEK** = gordura. Resto (B e C) = água, sai no xixi — menos a **B12**, que fica guardada.",
-      "**A** = **A**olho (visão, cegueira noturna). **D** = **D**ente/osso (cálcio). **E** = **E**scudo (antioxidante). **K** = **K**oagulação.",
+      "**A** = **A**noitecer (visão; falta → cegueira noturna). **D** = **D**ente/osso (cálcio). **E** = **E**scudo (antioxidante). **K** = **K**oagulação.",
       "Vitamina D: **Pele → Fígado → Rim** (\"PFR\"). Calci**TRI**ol é o que trabalha (ativo).",
       "Antibiótico por muito tempo mata a microbiota → falta vitamina **K** → sangra."
      ],
@@ -4677,7 +4677,7 @@
      "tips": [
       "**Foto/quimio** = de onde vem a **energia**; **auto/hetero** = de onde vem o **carbono**.",
       "Humano = **quimio-hetero**: come comida pronta.",
-      "NAD⁺ **ganha** elétrons = **redução** → NADH (\"**OIL RIG**\": Oxidação Is Loss, Reduction Is Gain)."
+      "NAD⁺ **ganha** elétrons = **redução** → NADH (\"**OIL RIG**\": Oxidation Is Loss, Reduction Is Gain: oxidação perde, redução ganha)."
      ],
      "questions": [
       {
@@ -4855,7 +4855,7 @@
       {
        "img": "img/b09-2.svg",
        "title": "Glicogênio e glicose",
-       "texto": "Complemento importante (cai na prova): **glicogênese** = síntese de **glicogênio** a partir de glicose no fígado e músculo, estimulada pela **insulina** após as refeições. **Glicogenólise** = **quebra do glicogênio** liberando glicose; no fígado é estimulada pelo **glucagon** entre as refeições e no sono. **Gliconeogênese** = produção de **glicose nova** a partir de **lactato, glicerol e aminoácidos glicogênicos**, principalmente no **fígado**, quando o glicogênio se esgota (jejum de **18–24 h** ou mais). Ácidos graxos de cadeia par **não** viram glicose."
+       "texto": "Complemento importante (cai na prova): **glicogênese** = síntese de **glicogênio** a partir de glicose no fígado e músculo, estimulada pela **insulina** após as refeições. **Glicogenólise** = **quebra do glicogênio** liberando glicose; no fígado é estimulada pelo **glucagon** entre as refeições e no sono. **Gliconeogênese** = produção de **glicose nova** a partir de **lactato, glicerol e aminoácidos glicogênicos**, principalmente no **fígado**; torna-se a principal fonte de glicose quando o glicogênio hepático se esgota (jejum de **18–24 h** ou mais). Ácidos graxos de cadeia par **não** viram glicose."
       },
       {
        "img": "img/b09-3.svg",
@@ -5475,7 +5475,7 @@
       {
        "img": "img/b15-3.svg",
        "title": "Saldo final: 32 ATP",
-       "texto": "Conversões da aula: **1 NADH ≈ 2,5 ATP** (entra pelo complexo I, ~10 H⁺) e **1 FADH₂ ≈ 1,5 ATP** (entra pelo complexo II, pula o complexo I, ~6 H⁺). Somando por glicose: **glicólise** 2 ATP + 2 NADH = **7**; **piruvato → acetil-CoA** 2 NADH = **5**; **Krebs** 6 NADH + 2 FADH₂ + 2 GTP = 15 + 3 + 2 = **20**. **Total = 32 ATP**. Livros antigos citam 36–38 e alguns 30, porque o valor depende de como o NADH da glicólise entra na mitocôndria — para a prova, use **32**."
+       "texto": "Conversões da aula: **1 NADH ≈ 2,5 ATP** (entra pelo complexo I, ~10 H⁺) e **1 FADH₂ ≈ 1,5 ATP** (entra pelo complexo II, pula o complexo I, ~6 H⁺). Somando por glicose: **glicólise** 2 ATP + 2 NADH = **7**; **piruvato → acetil-CoA** 2 NADH = **5**; **Krebs** 6 NADH + 2 FADH₂ + 2 GTP = 15 + 3 + 2 = **20**. **Total = 32 ATP**. Livros antigos citam **36–38** (usavam NADH = 3 e FADH₂ = 2 ATP); hoje se fala em **30–32**, porque o valor depende da lançadeira que leva o NADH da glicólise para dentro da mitocôndria — para a prova, use **32**."
       }
      ],
      "tips": [
