@@ -39,8 +39,9 @@
         <!-- ================= ESQUERDA: vídeo ================= -->
         <section class="anim-up order-1 min-w-0 lg:order-none lg:col-span-3" style="--d:140ms">
           <div class="rounded-2xl bg-neutral-100 p-4 sm:p-6">
-            <div class="mx-auto flex aspect-[9/16] w-full max-w-[45vh] items-center justify-center overflow-hidden rounded-2xl bg-neutral-200">
-              <span class="text-sm font-medium text-neutral-500">Vídeo em produção</span>
+            <div class="skel skel-dark mx-auto aspect-[9/16] w-full max-w-[45vh] overflow-hidden rounded-2xl">
+              <video id="player" class="h-full w-full object-contain" controls preload="none" playsinline
+                poster="img/poster-cito02.jpg" src="videos/cito02.mp4"></video>
             </div>
           </div>
 
@@ -49,41 +50,41 @@
             <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-neutral-400">Capítulos</div>
             <div class="flex h-1.5 gap-1" id="chapter-bar">
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Núcleo, ribossomos e sistema de endomembranas" aria-label="Ir para Núcleo, ribossomos e sistema de endomembranas"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 264.9" data-start="0" title="Núcleo, ribossomos e sistema de endomembranas" aria-label="Ir para Núcleo, ribossomos e sistema de endomembranas"></button>
               <!-- CHAPTER_SEG:END -->
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Mitocôndria, lisossomos e peroxissomos" aria-label="Ir para Mitocôndria, lisossomos e peroxissomos"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 247.6" data-start="264.9" title="Mitocôndria, lisossomos e peroxissomos" aria-label="Ir para Mitocôndria, lisossomos e peroxissomos"></button>
               <!-- CHAPTER_SEG:END -->
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Citoesqueleto, centrossomo, cílios e flagelos" aria-label="Ir para Citoesqueleto, centrossomo, cílios e flagelos"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 221.4" data-start="512.5" title="Citoesqueleto, centrossomo, cílios e flagelos" aria-label="Ir para Citoesqueleto, centrossomo, cílios e flagelos"></button>
               <!-- CHAPTER_SEG:END -->
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Célula vegetal e integração das organelas" aria-label="Ir para Célula vegetal e integração das organelas"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 189.3" data-start="733.9" title="Célula vegetal e integração das organelas" aria-label="Ir para Célula vegetal e integração das organelas"></button>
               <!-- CHAPTER_SEG:END -->
             </div>
 
             <ul class="mt-3 divide-y divide-neutral-100 text-sm" id="chapter-list">
               <!-- CHAPTER:START -->
               <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
                 <span class="chapter-title text-neutral-700">Núcleo, ribossomos e sistema de endomembranas</span>
               </button></li>
               <!-- CHAPTER:END -->
               <!-- CHAPTER:START -->
-              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="264.9">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">04:25</span>
                 <span class="chapter-title text-neutral-700">Mitocôndria, lisossomos e peroxissomos</span>
               </button></li>
               <!-- CHAPTER:END -->
               <!-- CHAPTER:START -->
-              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="512.5">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">08:32</span>
                 <span class="chapter-title text-neutral-700">Citoesqueleto, centrossomo, cílios e flagelos</span>
               </button></li>
               <!-- CHAPTER:END -->
               <!-- CHAPTER:START -->
-              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="733.9">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">12:14</span>
                 <span class="chapter-title text-neutral-700">Célula vegetal e integração das organelas</span>
               </button></li>
               <!-- CHAPTER:END -->
@@ -91,7 +92,7 @@
           </div>
 
           <div class="reveal mt-8 border-t border-neutral-200 pt-8">
-            <p class="text-xs text-neutral-400">Citologia · Aula 02 · 4 tópicos · vídeo em breve</p>
+            <p class="text-xs text-neutral-400">Citologia · Aula 02 · 4 tópicos · 16 min</p>
             <h1 class="mt-1 text-3xl font-normal leading-tight tracking-tight sm:text-4xl">Organelas e suas funções</h1>
             <p class="mt-4 max-w-prose text-sm leading-relaxed text-neutral-600">Núcleo, ribossomos, retículo endoplasmático, Golgi, mitocôndria, lisossomos, peroxissomos, citoesqueleto, centrossomo, cílios e flagelos, estruturas da célula vegetal e como as organelas trabalham juntas.</p>
           </div>
