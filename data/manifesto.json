@@ -1351,6 +1351,580 @@
     }
    ],
    "secao": "bioquimica"
+  },
+  {
+   "slug": "cito01",
+   "title": "Aula 01 · Estrutura geral das células",
+   "topics": [
+    {
+     "id": "c01",
+     "title": "Procariontes x eucariontes",
+     "images": [
+      {
+       "img": "img/c01-1.svg",
+       "title": "Teoria celular e os dois tipos de célula",
+       "conteudo": "Topo: faixa 'TEORIA CELULAR' com 3 cartões numerados: '1 Todo ser vivo é formado por células', '2 A célula é a unidade da vida', '3 Toda célula vem de outra célula'. Abaixo, duas células lado a lado. Esquerda 'PROCARIÓTICA (pro = antes · karyon = núcleo)': célula pequena em bastonete com DNA enovelado solto rotulado 'nucleoide (sem membrana)', exemplos 'bactérias e arqueas'. Direita 'EUCARIÓTICA (eu = verdadeiro · karyon = núcleo)': célula maior com núcleo redondo de contorno duplo rotulado 'núcleo com envelope nuclear' e organelas internas rotuladas 'organelas membranosas', exemplos 'animais, plantas, fungos, protozoários'. Régua comparativa embaixo: '1–10 µm' x '10–100 µm'."
+      },
+      {
+       "img": "img/c01-2.svg",
+       "title": "Anatomia da célula procariótica",
+       "conteudo": "Bactéria em bastonete grande, em corte, com camadas de fora para dentro rotuladas: 'PAREDE CELULAR (peptidoglicano) — forma e proteção osmótica', 'MEMBRANA PLASMÁTICA (bicamada fosfolipídica) — regula o transporte'. Dentro: novelo de DNA rotulado 'DNA circular único — nucleoide', pequenos anéis soltos rotulados 'plasmídeos (genes de resistência)', muitos pontinhos rotulados 'ribossomos 70S (30S + 50S) — alvo de antibióticos'. Um flagelo saindo de um polo rotulado 'flagelo bacteriano (estrutura diferente do eucarioto)'. Selo de alerta: 'sem núcleo · sem organelas membranosas'."
+      },
+      {
+       "img": "img/c01-3.svg",
+       "title": "Gram-positiva x Gram-negativa",
+       "conteudo": "Dois recortes de envoltório bacteriano lado a lado. Esquerda 'GRAM-POSITIVA (cora ROXO)': 'grossa camada de peptidoglicano' (bloco espesso) sobre 'membrana plasmática'; sem membrana externa. Direita 'GRAM-NEGATIVA (cora ROSA/VERMELHO)': de fora para dentro 'membrana externa com lipopolissacarídeo (LPS = endotoxina)' com cadeias saindo para fora, 'fina camada de peptidoglicano', 'membrana plasmática'. Rodapé: 'Coloração de Gram = diagnóstico rápido → orienta a escolha do antibiótico' e na Gram-negativa um cadeado: 'membrana externa dificulta a entrada de antibióticos'."
+      },
+      {
+       "img": "img/c01-4.svg",
+       "title": "Comparação e o porquê dos antibióticos",
+       "conteudo": "Tabela de 3 colunas 'Característica | Procariótica | Eucariótica' com linhas: 'Núcleo | ausente (nucleoide) | presente, com envelope nuclear'; 'DNA | circular, no citoplasma | linear, em cromossomos no núcleo'; 'Ribossomos | 70S (30S + 50S) | 80S (40S + 60S)'; 'Organelas membranosas | ausentes | mitocôndrias, Golgi, RE...'; 'Tamanho | 1–10 µm | 10–100 µm'; 'Parede | peptidoglicano (bactérias) | ausente nos animais; celulose nas plantas; quitina nos fungos'; 'Reprodução | fissão binária | mitose / meiose'. Embaixo, um balão: 'Penicilina bloqueia a síntese de peptidoglicano → célula humana não tem parede → não é atingida'."
+      }
+     ]
+    },
+    {
+     "id": "c02",
+     "title": "Membrana plasmática: mosaico fluido",
+     "images": [
+      {
+       "img": "img/c02-1.svg",
+       "title": "A bicamada fosfolipídica",
+       "conteudo": "Recorte em 3D de membrana. Destaque à esquerda: um fosfolipídio ampliado com 'cabeça polar (hidrofílica)' em bolinha e 'duas caudas apolares (hidrofóbicas)' em zigue-zague. Na membrana: duas fileiras de fosfolipídios com cabeças para fora ('meio extracelular — água' em cima, 'citoplasma — água' embaixo) e caudas voltadas para o centro ('interior hidrofóbico'). Moléculas pequenas de 'colesterol' encaixadas entre os fosfolipídios com rótulo 'regula a fluidez'. Setas laterais curvas indicando 'lipídios e proteínas se deslocam lateralmente = FLUIDO'. Título: 'MOSAICO FLUIDO'."
+      },
+      {
+       "img": "img/c02-2.svg",
+       "title": "Proteínas: quem faz o trabalho",
+       "conteudo": "Mesma bicamada horizontal. Proteínas desenhadas e rotuladas: 'proteína integral (transmembrana)' atravessando a bicamada; 'proteína canal' com poro deixando passar íons ('Na⁺', 'K⁺'); 'proteína transportadora (carreadora)' segurando uma glicose; 'receptor' com um hormônio encaixado em cima; 'proteína periférica' apenas encostada na face interna; 'filamentos do citoesqueleto' presos por baixo (ancoragem). Legenda: 'fosfolipídio = estrutura · proteína = função'."
+      },
+      {
+       "img": "img/c02-3.svg",
+       "title": "Carboidratos e funções da membrana",
+       "conteudo": "Face externa da membrana com cadeias de açúcar ramificadas: algumas presas a proteínas rotuladas 'glicoproteínas' e outras presas a lipídios rotuladas 'glicolipídios'; o conjunto em halo rotulado 'GLICOCÁLICE (crachá da célula)'. À direita, 5 ícones em coluna com as funções: 'Seletividade (controla entrada e saída)', 'Comunicação (receptores)', 'Reconhecimento celular (glicoproteínas e glicolipídios)', 'Adesão (outras células e matriz)', 'Transporte (passivo, ativo, endocitose, exocitose)'. Rodapé com os 3 componentes: 'fosfolipídios = estrutura · proteínas = função · carboidratos = reconhecimento'."
+      }
+     ]
+    },
+    {
+     "id": "c03",
+     "title": "Transporte pela membrana",
+     "images": [
+      {
+       "img": "img/c03-1.svg",
+       "title": "Transporte passivo: a favor do gradiente",
+       "conteudo": "Membrana horizontal no meio; em cima 'MAIS CONCENTRADO', embaixo 'MENOS CONCENTRADO', seta grande lateral 'a favor do gradiente · SEM ATP'. Três estações: (1) 'DIFUSÃO SIMPLES' — bolinhas 'O₂', 'CO₂', 'etanol', 'anestésicos' passando direto pela bicamada; (2) 'DIFUSÃO FACILITADA por CANAL' — íons 'Na⁺, K⁺, Cl⁻' passando por proteína com poro; (3) 'DIFUSÃO FACILITADA por CARREADOR' — 'glicose' entrando por proteína 'GLUT' que muda de forma. Rodapé: 'lipossolúvel e pequeno atravessa a bicamada; polar e íon precisam de proteína'."
+      },
+      {
+       "img": "img/c03-2.svg",
+       "title": "Osmose e tonicidade",
+       "conteudo": "Título 'OSMOSE: a água vai para onde há MAIS soluto'. Três hemácias em béqueres lado a lado. 'HIPOTÔNICA (menos soluto fora)': setas de água entrando, hemácia inchada e estourando, rótulo 'incha → HEMÓLISE'. 'ISOTÔNICA (soro fisiológico NaCl 0,9%)': setas iguais nos dois sentidos, hemácia bicôncava normal, rótulo 'equilíbrio'. 'HIPERTÔNICA (mais soluto fora)': setas de água saindo, hemácia murcha e enrugada, rótulo 'murcha (crenação)'. Detalhe na membrana: 'aquaporinas' como canais de água."
+      },
+      {
+       "img": "img/c03-3.svg",
+       "title": "Transporte ativo: bombas com ATP",
+       "conteudo": "Membrana horizontal com setas 'CONTRA o gradiente · GASTA ATP'. Esquerda: 'BOMBA Na⁺/K⁺-ATPase' — 3 bolinhas 'Na⁺' saindo para o meio extracelular e 2 bolinhas 'K⁺' entrando, molécula 'ATP → ADP + Pi' presa à bomba, legenda 'potencial de repouso · impulso nervoso · contração muscular'. Direita: célula do estômago com 'BOMBA DE PRÓTONS (H⁺/K⁺-ATPase)' jogando 'H⁺' para a luz gástrica ('ácido') e um comprimido rotulado 'omeprazol / pantoprazol bloqueiam' com X sobre a bomba."
+      },
+      {
+       "img": "img/c03-4.svg",
+       "title": "Transporte em massa: endocitose e exocitose",
+       "conteudo": "Quatro painéis com uma célula cada. 'FAGOCITOSE (comer)': macrófago estendendo pseudópodes em volta de uma bactéria, vesícula 'fagossomo'. 'PINOCITOSE (beber)': membrana dobrando para dentro e formando vesículas pequenas com gotinhas de líquido. 'ENDOCITOSE MEDIADA POR RECEPTOR': partículas 'LDL' encaixadas em 'receptores' numa região que afunda e forma vesícula; nota 'receptor defeituoso → hipercolesterolemia familiar'. 'EXOCITOSE': vesícula fundindo-se com a membrana e liberando 'hormônios · neurotransmissores · proteínas' para fora."
+      }
+     ]
+    },
+    {
+     "id": "c04",
+     "title": "Sinalização celular e doenças de base celular",
+     "images": [
+      {
+       "img": "img/c04-1.svg",
+       "title": "Quatro formas de comunicação celular",
+       "conteudo": "Quatro quadros numerados. '1 ENDÓCRINA': glândula soltando hormônio (triângulos) num vaso sanguíneo que leva a uma célula-alvo distante; rótulo 'longas distâncias, pelo sangue'. '2 PARÁCRINA e AUTÓCRINA': célula soltando sinal para vizinhas (parácrina) e para si mesma (autócrina, seta curva voltando); rótulo 'inflamação e regeneração tecidual'. '3 NEURONAL (SINÁPTICA)': neurônio com axônio longo chegando a uma célula-alvo, neurotransmissor na fenda; rótulo 'longa distância, rápida e específica'. '4 DEPENDENTE DE CONTATO': duas células encostadas, molécula de membrana de uma encaixada em receptor da outra; rótulo 'sinal preso à membrana'."
+      },
+      {
+       "img": "img/c04-2.svg",
+       "title": "Quando a célula falha: doenças",
+       "conteudo": "Quatro cartões com ícone. 'CÂNCER': célula se dividindo sem parar; 'mutações em proto-oncogenes (acelerador) e genes supressores de tumor (freio) → perda do controle do ciclo'; 'quimioterápicos atacam DNA, mitose e organelas'. 'DIABETES': 'Tipo 1 — destruição autoimune das células β do pâncreas → falta insulina'; 'Tipo 2 — resistência à insulina → menos GLUT-4 na membrana → menos glicose entra'. 'DOENÇAS MITOCONDRIAIS': mitocôndria com raio; 'mutação no DNA mitocondrial → miopatias, encefalopatias (ex.: MELAS)'; 'herança materna'. 'RESISTÊNCIA BACTERIANA': duas bactérias trocando um anel 'plasmídeo com gene de resistência'; Gram-negativa com 'membrana externa alterada barra o antibiótico'."
+      }
+     ]
+    }
+   ],
+   "secao": "citologia"
+  },
+  {
+   "slug": "cito02",
+   "title": "Aula 02 · Organelas e suas funções",
+   "topics": [
+    {
+     "id": "c05",
+     "title": "Núcleo, ribossomos e sistema de endomembranas",
+     "images": [
+      {
+       "img": "img/c05-1.svg",
+       "title": "Núcleo: o centro de comando",
+       "conteudo": "Núcleo grande no centro, em corte. Rótulos: 'ENVELOPE NUCLEAR (membrana dupla)' no contorno duplo, 'poros nucleares' como furinhos no envelope, 'cromatina (DNA + proteínas)' em fios dentro, 'nucléolo (produz rRNA e monta ribossomos)' como bola escura. À direita, três cartões ligados ao núcleo por setas: 'ARMAZENAMENTO GENÉTICO — DNA organizado em cromossomos', 'CONTROLE DO CICLO — dividir, crescer ou entrar em apoptose', 'TRANSCRIÇÃO — produz mRNA, rRNA e tRNA'. Um RNA saindo por um poro com rótulo 'mRNA vai ao citoplasma'."
+      },
+      {
+       "img": "img/c05-2.svg",
+       "title": "Ribossomos: fábricas de proteínas",
+       "conteudo": "Ribossomo grande desenhado como duas peças: 'subunidade maior' em cima e 'subunidade menor' embaixo, com fita 'mRNA' passando entre elas e cadeia de bolinhas saindo ('proteína em formação'). Selo: 'rRNA + proteínas · SEM membrana'. Abaixo, duas cenas: esquerda 'LIVRES NO CITOSOL → proteínas de uso interno' (ribossomos soltos); direita 'LIGADOS AO RER → proteínas de exportação, de membrana e de lisossomos' (ribossomos grudados numa membrana). Nota: 'eucarioto 80S · bactéria 70S'."
+      },
+      {
+       "img": "img/c05-3.svg",
+       "title": "Retículo endoplasmático rugoso e liso",
+       "conteudo": "Núcleo à esquerda com membranas saindo dele. Parte próxima: sacos achatados empilhados cheios de pontinhos, rótulo 'RER (rugoso) — com ribossomos', lista 'síntese e modificação de proteínas · muito em células secretoras (pâncreas, plasmócitos)'. Parte distal: tubos lisos ramificados, rótulo 'REL (liso) — sem ribossomos', lista com ícones 'síntese de lipídios', 'detoxificação de drogas (fígado)', 'reserva de Ca²⁺ (contração muscular)'. Seta do RER para a direita com 'vesícula → Golgi'."
+      },
+      {
+       "img": "img/c05-4.svg",
+       "title": "Complexo de Golgi e a rota secretória",
+       "conteudo": "Pilha de 5 cisternas curvas no centro. Esquerda 'FACE CIS (entrada)' recebendo vesículas vindas de um RER desenhado à esquerda. Meio 'REGIÃO MEDIAL — glicosilação, sulfatação, fosforilação (linha de montagem)'. Direita 'FACE TRANS (saída) — triagem e empacotamento', de onde saem 3 vesículas com setas para: 'membrana plasmática', 'secreção (exocitose)', 'lisossomo'. Faixa inferior com a rota completa: 'DNA (núcleo) → mRNA → ribossomo no RER → Golgi → vesícula → destino final'."
+      }
+     ]
+    },
+    {
+     "id": "c06",
+     "title": "Mitocôndria, lisossomos e peroxissomos",
+     "images": [
+      {
+       "img": "img/c06-1.svg",
+       "title": "Mitocôndria: a usina de energia",
+       "conteudo": "Mitocôndria grande em corte longitudinal. Rótulos: 'membrana externa (lisa)', 'membrana interna com CRISTAS — cadeia respiratória e ATP sintase', 'matriz — ciclo de Krebs', 'DNA mitocondrial circular + ribossomos próprios (origem endossimbiótica)'. À direita, dois anéis tipo gráfico de rosca: '≈90% do ATP vem da fosforilação oxidativa' e 'grande fração do volume do hepatócito (slide: 30%)'. Faixa inferior: 'glicose → glicólise (citoplasma) → piruvato → mitocôndria (Krebs + cadeia respiratória) → ATP'."
+      },
+      {
+       "img": "img/c06-2.svg",
+       "title": "Lisossomos: digestão intracelular",
+       "conteudo": "Lisossomo central (esfera) rotulado 'LISOSSOMO — vesícula do Golgi com ~50 hidrolases ácidas · pH ≈ 4,8', com uma bomba 'H⁺' na membrana. Ao redor, 5 setas para cenas: 'AUTOFAGIA — digere organelas velhas (autofagossomo)', 'HETEROFAGIA — digere material endocitado', 'FAGOCITOSE IMUNE — destrói patógenos no macrófago', 'APOPTOSE — participa da morte programada', 'REMODELAMENTO — osteoclasto reabsorve osso'. Pequena faixa: 'Golgi → lisossomo primário + fagossomo → lisossomo secundário'."
+      },
+      {
+       "img": "img/c06-3.svg",
+       "title": "Peroxissomos: oxidação e detox",
+       "conteudo": "Peroxissomo redondo (0,1–1,5 µm) com núcleo cristalino interno. Reação destacada: '2 H₂O₂ → (CATALASE) → 2 H₂O + O₂'. Ao redor, cartões: 'β-oxidação de ácidos graxos de cadeia MUITO longa (a mitocôndria não consegue)', 'metabolismo de aminoácidos e purinas', 'síntese de plasmalogênios → mielina', 'plantas e leveduras: convertem lipídios em carboidratos (glioxissomos)'. Origem em seta: 'fissão de peroxissomos preexistentes ou a partir do RE'."
+      }
+     ]
+    },
+    {
+     "id": "c07",
+     "title": "Citoesqueleto, centrossomo, cílios e flagelos",
+     "images": [
+      {
+       "img": "img/c07-1.svg",
+       "title": "Os três filamentos do citoesqueleto",
+       "conteudo": "Três colunas, cada uma com uma fileira de 3 células epiteliais e o filamento desenhado em cor própria. 'FILAMENTOS INTERMEDIÁRIOS (≈10 nm)' em azul formando rede de célula a célula — 'resistência mecânica (ex.: queratina)'. 'MICROTÚBULOS (≈25 nm, tubulina)' em verde irradiando de um ponto perto do núcleo — 'transporte de vesículas, fuso da divisão, cílios e flagelos'. 'FILAMENTOS DE ACTINA (≈7 nm)' em rosa por baixo da membrana — 'contração muscular, movimento celular, anel da citocinese'. Barra de escala '25 µm' em cada coluna."
+      },
+      {
+       "img": "img/c07-2.svg",
+       "title": "Centrossomo e centríolos",
+       "conteudo": "Célula animal pequena à esquerda com o centrossomo perto do núcleo; seta de zoom para a direita mostrando 'par de CENTRÍOLOS perpendiculares' (dois cilindros em L), cada um com corte mostrando '9 trincas de microtúbulos', envoltos por nuvem 'material pericentriolar (PCM)'. Título 'CENTROSSOMO = principal centro organizador de microtúbulos (MTOC)'. Lista de 4 funções com ícones: 'nucleação de microtúbulos na interfase', 'forma o FUSO MITÓTICO', 'corpo basal de cílios e flagelos', 'define o plano de divisão'. Nota: 'células de plantas superiores não têm centríolos'."
+      },
+      {
+       "img": "img/c07-3.svg",
+       "title": "Cílios x flagelos: o axonema 9+2",
+       "conteudo": "Centro: corte transversal circular do axonema com '9 pares (duplas) de microtúbulos periféricos' em anel e '1 par central', 'braços de dineína' nas duplas e 'membrana plasmática' em volta; título '9 + 2'. Esquerda: epitélio com muitos cílios curtos batendo em onda coordenada empurrando muco — 'CÍLIOS: numerosos, curtos (~10 µm), batimento coordenado · traqueia (remove muco), tuba uterina (leva o ovócito)'. Direita: espermatozoide com cauda longa ondulando — 'FLAGELOS: poucos, longos (~50–200 µm), movimento ondulatório · espermatozoide'. Rodapé com X: 'flagelo bacteriano NÃO tem 9+2'."
+      }
+     ]
+    },
+    {
+     "id": "c08",
+     "title": "Célula vegetal e integração das organelas",
+     "images": [
+      {
+       "img": "img/c08-1.svg",
+       "title": "Parede celular, cloroplasto e vacúolo",
+       "conteudo": "Célula vegetal retangular grande. Rótulos: 'PAREDE CELULAR (celulose) — por fora da membrana; proteção osmótica e forma'; 'VACÚOLO CENTRAL — até 90% do volume; turgor, pigmentos (antocianinas), reservas, defesa'; 'CLOROPLASTO' com zoom lateral mostrando 'dupla membrana', 'tilacoides empilhados em GRANA (clorofila)', 'estroma (ciclo de Calvin)', 'DNA e ribossomos próprios'. Quadro pequeno: 'Parede: plantas = celulose · fungos = quitina · bactérias = peptidoglicano'."
+      },
+      {
+       "img": "img/c08-2.svg",
+       "title": "Célula animal x célula vegetal",
+       "conteudo": "Duas células lado a lado: 'ANIMAL' arredondada e 'VEGETAL' retangular. Tabela embaixo com ✓ e ✗: 'Parede celular: ✗ | ✓ celulose'; 'Cloroplasto/plastos: ✗ | ✓ (cloroplastos, amiloplastos)'; 'Vacúolo: pequenos e múltiplos | grande e central'; 'Centríolos: ✓ | ✗'; 'Lisossomos: frequentes | raros (vacúolo faz a função)'; 'Mitocôndrias: ✓ | ✓'; 'Golgi: ✓ | ✓ (dictiossomos)'."
+      },
+      {
+       "img": "img/c08-3.svg",
+       "title": "Quantas membranas tem cada organela?",
+       "conteudo": "Três colunas com ícones de organelas. 'MEMBRANA DUPLA': núcleo, mitocôndria, cloroplasto. 'MEMBRANA SIMPLES': RE rugoso, RE liso, Golgi, lisossomo, peroxissomo, vacúolo. 'SEM MEMBRANA': ribossomo (e citoesqueleto, centríolos). Ao lado de cada ícone, a função em 3–4 palavras: 'núcleo — DNA e transcrição', 'mitocôndria — ATP', 'cloroplasto — fotossíntese', 'RER — proteínas', 'REL — lipídios, detox, Ca²⁺', 'Golgi — modificar e distribuir', 'lisossomo — digestão', 'peroxissomo — β-oxidação e H₂O₂', 'vacúolo — reserva e turgor', 'ribossomo — síntese proteica'."
+      },
+      {
+       "img": "img/c08-4.svg",
+       "title": "Organelas trabalhando em equipe",
+       "conteudo": "Quatro faixas horizontais, cada uma como fluxograma de ícones. 'SÍNTESE PROTEICA: DNA (núcleo) → mRNA → ribossomo (RER) → Golgi → vesícula → destino'. 'ENERGIA: glicose → glicólise (citoplasma) → mitocôndria (Krebs + cadeia) → ATP para a célula'. 'RECICLAGEM: membrana do RE forma autofagossomo → funde com lisossomo → degrada organela → nutrientes voltam ao citoplasma'. 'SINALIZAÇÃO: sinal na membrana → segundo mensageiro → RE libera Ca²⁺ → mitocôndria aumenta energia → núcleo muda expressão gênica'."
+      }
+     ]
+    }
+   ],
+   "secao": "citologia"
+  },
+  {
+   "slug": "cito03",
+   "title": "Aula 03 · Ciclo celular e divisão celular",
+   "topics": [
+    {
+     "id": "c09",
+     "title": "Interfase: G1, S e G2",
+     "images": [
+      {
+       "img": "img/c09-1.svg",
+       "title": "O ciclo celular: interfase + fase M",
+       "conteudo": "Relógio circular grande dividido em arcos coloridos: 'G1' (maior arco), 'S', 'G2' formando o bloco 'INTERFASE (~90% do tempo)', e um arco menor 'FASE M (mitose + citocinese, ~1 h)'. Seta lateral saindo de G1 para um círculo à parte 'G0 — quiescência (ex.: neurônios)'. No centro: 'ciclo típico humano: 18–24 h'. Rodapé: 'interfase ≠ repouso: intensa atividade metabólica'."
+      },
+      {
+       "img": "img/c09-2.svg",
+       "title": "G1 e o ponto de restrição",
+       "conteudo": "Linha vertical 'G1' à esquerda. Cena 1: célula pequena crescendo até ficar maior com setas 'síntese de proteínas, lipídios e organelas'. Cena 2: fita de DNA com proteínas 'ORC' e 'Cdc6' na origem e 'DNA-helicase' se ligando → 'complexo pré-replicativo: origem pronta para replicar'. Cena 3: placa de pare 'PONTO DE RESTRIÇÃO (checkpoint G1)' com duas saídas: 'condições boas → fase S' e 'sinais insuficientes → G0'."
+      },
+      {
+       "img": "img/c09-3.svg",
+       "title": "Fase S: replicação semiconservativa",
+       "conteudo": "Dupla-hélice parental à esquerda (duas fitas laranja '5′→3′' e '3′→5′') abrindo-se em forquilha; à direita, duas moléculas-filhas, cada uma com 'fita molde antiga' (laranja) + 'fita nova' (vermelha). Título 'SEMICONSERVATIVA: cada filha = 1 fita velha + 1 nova'. Acima, um cromossomo simples virando 'cromossomo com 2 cromátides-irmãs unidas pelo centrômero'. Notas: 'várias origens de replicação ao mesmo tempo', 'histonas também são sintetizadas', 'conteúdo de DNA dobra (slide: 4n; mais preciso: 4C) — nº de cromossomos continua 46'."
+      },
+      {
+       "img": "img/c09-4.svg",
+       "title": "G2: checagem final antes da mitose",
+       "conteudo": "Célula grande com núcleo. Três ícones ao redor: lupa sobre DNA 'VERIFICAÇÃO: proteínas de reparo procuram erros', caixa de peças 'SÍNTESE: ciclinas mitóticas, tubulinas (fuso), condensinas (compactação)', bateria cheia 'CRESCIMENTO: tamanho máximo e reserva de energia'. À direita, cancela 'CHECKPOINT G2/M: DNA replicado por completo e sem danos? sim → mitose · não → bloqueia'."
+      }
+     ]
+    },
+    {
+     "id": "c10",
+     "title": "Mitose e citocinese",
+     "images": [
+      {
+       "img": "img/c10-1.svg",
+       "title": "Prófase e prometáfase",
+       "conteudo": "Dois quadros numerados. '1 PRÓFASE': célula com envelope nuclear ainda inteiro (linha contínua), cromossomos em X se condensando dentro ('2 cromátides-irmãs unidas'), dois centrossomos se afastando com 'fuso mitótico em formação' fora do núcleo, 'nucléolo desaparece'. '2 PROMETÁFASE': envelope em pedaços ('fragmentos do envelope nuclear'), microtúbulos do fuso agarrando cromossomos pelo 'cinetocoro' (ponto no centrômero), cromossomos com setinhas 'em movimento'."
+      },
+      {
+       "img": "img/c10-2.svg",
+       "title": "Metáfase e anáfase",
+       "conteudo": "Dois quadros. '3 METÁFASE': cromossomos enfileirados no meio da célula numa linha tracejada rotulada 'PLACA EQUATORIAL (metafásica)', cada cinetocoro ligado a microtúbulos dos dois polos; selo 'usada para o CARIÓTIPO (máxima condensação)' e cancela 'checkpoint do fuso: todos ligados?'. '4 ANÁFASE': cromátides-irmãs separadas em V indo para polos opostos, setas 'microtúbulos do cinetocoro encurtam' e 'polos se afastam'."
+      },
+      {
+       "img": "img/c10-3.svg",
+       "title": "Telófase e citocinese",
+       "conteudo": "Dois quadros. '5 TELÓFASE': um conjunto de cromossomos em cada polo, 'novo envelope nuclear se forma' em volta de cada conjunto, cromossomos descondensando, 'nucléolos reaparecem'. 'CITOCINESE': célula estrangulada no meio por um anel rosa 'anel contrátil de ACTINA e MIOSINA' formando 'sulco de clivagem', resultando em '2 células-filhas 2n, geneticamente idênticas à mãe'. Faixa inferior com a sequência: 'Prófase → Prometáfase → Metáfase → Anáfase → Telófase → Citocinese'."
+      }
+     ]
+    },
+    {
+     "id": "c11",
+     "title": "Meiose e variabilidade genética",
+     "images": [
+      {
+       "img": "img/c11-1.svg",
+       "title": "Por que a meiose existe",
+       "conteudo": "Esquema de herança humana: 'pai 2n = 46' e 'mãe 2n = 46' → setas 'MEIOSE' → 'espermatozoide n = 23' e 'ovócito n = 23' → 'FECUNDAÇÃO' → 'zigoto 2n = 46'. Ao lado, contra-exemplo riscado: 'sem meiose: 46 + 46 = 92 → dobraria a cada geração'. Três selos numéricos: '2 divisões (meiose I e II)', '4 células-filhas', 'n — haploides e geneticamente únicas'. Rodapé: 'ocorre só nas células germinativas das gônadas'."
+      },
+      {
+       "img": "img/c11-2.svg",
+       "title": "Meiose I: a divisão reducional",
+       "conteudo": "Quatro células em sequência com cromossomos em duas cores (materno azul, paterno vermelho). 'PRÓFASE I': homólogos pareados ('SINAPSE → bivalente/tétrade') com cromátides cruzadas e 'QUIASMA = crossing-over entre cromátides NÃO-irmãs'. 'METÁFASE I': PARES de homólogos na placa equatorial, nota 'orientação aleatória = segregação independente'. 'ANÁFASE I': HOMÓLOGOS indo para polos opostos, 'cromátides-irmãs continuam unidas'. 'TELÓFASE I': 2 células 'n, mas cada cromossomo ainda com 2 cromátides'. Faixa: 'Meiose I = REDUCIONAL (2n → n)'."
+      },
+      {
+       "img": "img/c11-3.svg",
+       "title": "Meiose II: a divisão equacional",
+       "conteudo": "Duas células haploides lado a lado passando pelas etapas, como uma mitose: 'PRÓFASE II' (envelope some, fuso se forma), 'METÁFASE II' (cromossomos INDIVIDUAIS alinhados na placa), 'ANÁFASE II' (CROMÁTIDES-IRMÃS separadas para os polos), 'TELÓFASE II' → '4 células haploides (n), diferentes entre si'. Faixa: 'Meiose II = EQUACIONAL (parecida com a mitose)'."
+      },
+      {
+       "img": "img/c11-4.svg",
+       "title": "Mitose x meiose",
+       "conteudo": "Duas linhas de fluxo. 'MITOSE: célula somática 2N → duplicação → 4N → 1 divisão → 2 células 2N (idênticas)'. 'MEIOSE: célula germinativa 2N → duplicação → 4N → divisão I → 2 células N → divisão II → 4 células N (únicas)'. Tabela compacta abaixo: 'divisões 1 | 2'; 'células-filhas 2 | 4'; 'ploidia 2n | n'; 'crossing-over não | sim (prófase I)'; 'metáfase: cromossomos isolados | pares de homólogos (I)'; 'anáfase: cromátides | homólogos (I) e cromátides (II)'; 'função: crescimento e reparo | gametas'; 'local: células somáticas | gônadas'."
+      }
+     ]
+    },
+    {
+     "id": "c12",
+     "title": "Regulação do ciclo: ciclinas, CDKs e checkpoints",
+     "images": [
+      {
+       "img": "img/c12-1.svg",
+       "title": "Ciclinas e CDKs: o motor do ciclo",
+       "conteudo": "Gráfico de linhas sobre uma faixa de fases 'G1 → S → G2 → M → G1'. Curva azul 'ciclina S' sobe no fim de G1 e se mantém até M; curva verde 'ciclina M' sobe em G2, atinge pico na mitose e despenca de repente no fim de M ('degradada pelo APC'). Abaixo: peças tipo pac-man 'CDK' + 'ciclina' = 'complexo ciclina-CDK ATIVO' com setas para 'S-Cdk inicia a fase S' e 'M-Cdk inicia a mitose'. À direita: 'p27 (inibidor de CDK)' abraçando o complexo → 'complexo INATIVO'."
+      },
+      {
+       "img": "img/c12-2.svg",
+       "title": "Os três checkpoints",
+       "conteudo": "Ciclo circular com setores 'G1', 'S', 'G2', 'M' e um 'CONTROLADOR' central tipo botão. Três cancelas com caixas amarelas: 'CHECKPOINT G1 (G1/S): tamanho, nutrientes, fatores de crescimento, DNA íntegro? — inibidores de Cdk bloqueiam o início da fase S'; 'CHECKPOINT G2/M: DNA todo replicado e sem danos? — inibir a Cdc25 bloqueia o início da mitose'; 'CHECKPOINT DO FUSO (SAC), metáfase → anáfase: todos os cromossomos ligados ao fuso? — inibir o APC retarda o fim da mitose'."
+      },
+      {
+       "img": "img/c12-3.svg",
+       "title": "Câncer: quando os freios falham",
+       "conteudo": "Comparação de dois carros. 'PROTO-ONCOGENE = ACELERADOR' (pedal) → mutação → 'ONCOGENE: acelerador travado'. 'GENE SUPRESSOR DE TUMOR = FREIO (ex.: p53, guardião do genoma)' → mutação → 'freio quebrado'. Ambos levam a 'proliferação descontrolada → tumor'. Embaixo, três alvos de quimioterapia com ícones: 'DNA', 'fuso mitótico (microtúbulos)', 'organelas'."
+      }
+     ]
+    }
+   ],
+   "secao": "citologia"
+  },
+  {
+   "slug": "cito04",
+   "title": "Aula 04 · Gametogênese",
+   "topics": [
+    {
+     "id": "c13",
+     "title": "Gametas e espermatogênese",
+     "images": [
+      {
+       "img": "img/c13-1.svg",
+       "title": "Espermatozoide x ovócito",
+       "conteudo": "Dois gametas lado a lado em escalas diferentes. Esquerda 'ESPERMATOZOIDE' pequeno e alongado com rótulos: 'acrossomo (enzimas hidrolíticas) — penetração', 'cabeça: núcleo n, DNA muito compactado', 'colo', 'peça intermediária (mitocôndrias)', 'cauda = flagelo — mobilidade'. Direita 'OVÓCITO II (ovulado)' grande e redondo com rótulos: 'corona radiata (células foliculares)', 'zona pelúcida', 'citoplasma rico em reservas', 'núcleo parado em METÁFASE II', '1º corpúsculo polar'. Legendas embaixo: 'pequeno, móvel, pouco citoplasma' x 'grande, imóvel, muito citoplasma'."
+      },
+      {
+       "img": "img/c13-2.svg",
+       "title": "Espermatogênese: as quatro etapas",
+       "conteudo": "Corte de túbulo seminífero em cunha, da parede (base) para a luz (centro). Células em fila com rótulos e setas: '1 MULTIPLICAÇÃO: espermatogônias (2n) — mitose' na base; '2 CRESCIMENTO: espermatócito primário (2n)'; '3 MATURAÇÃO: meiose I → 2 espermatócitos secundários (n) → meiose II → 4 espermátides (n)'; '4 ESPERMIOGÊNESE: espermátide vira espermatozoide (forma acrossomo, flagelo, perde citoplasma)' perto da luz, espermatozoides com caudas soltas na 'luz do túbulo'. Célula alta de apoio rotulada 'célula de Sertoli' ao lado."
+      },
+      {
+       "img": "img/c13-3.svg",
+       "title": "Ploidia passo a passo na gametogênese",
+       "conteudo": "Linha do tempo horizontal com uma célula em cada etapa e o par de cromossomos homólogos (azul e vermelho) desenhado dentro. 'Célula germinativa 2n (46 cromossomos, 1 cromátide)' → 'FASE S' → '2n (46 cromossomos, 2 cromátides)' → 'MEIOSE I: separa homólogos' → '2 células n (23 cromossomos, 2 cromátides)' → 'MEIOSE II: separa cromátides' → '4 células n (23 cromossomos, 1 cromátide)'. Selos sobre as setas: 'mitose = multiplicação', 'meiose I = reducional', 'meiose II = equacional'."
+      }
+     ]
+    },
+    {
+     "id": "c14",
+     "title": "Ovogênese, hormônios e ciclo menstrual",
+     "images": [
+      {
+       "img": "img/c14-1.svg",
+       "title": "Ovogênese: dois bloqueios e divisão desigual",
+       "conteudo": "Árvore vertical. 'VIDA FETAL: ovogônia (2n) — mitose' → 'ovócito primário (2n)' com placa 'BLOQUEIO 1: PRÓFASE I — do período fetal até a puberdade'. Seta 'A CADA CICLO, antes da ovulação: termina a MEIOSE I' → à esquerda 'ovócito secundário (n), grande' e à direita bolinha pequena '1º corpúsculo polar'. Ovócito secundário com placa 'BLOQUEIO 2: METÁFASE II — é ovulado assim'. Seta 'SÓ SE HOUVER FECUNDAÇÃO: termina a MEIOSE II' → 'óvulo (n)' + bolinha '2º corpúsculo polar'. Chave final: 'resultado: 1 gameta funcional + corpúsculos polares (degeneram)'."
+      },
+      {
+       "img": "img/c14-2.svg",
+       "title": "Eixo hipotálamo-hipófise-gônadas",
+       "conteudo": "Eixo vertical no centro: 'HIPOTÁLAMO → GnRH' → 'HIPÓFISE anterior → FSH e LH'. Ramo esquerdo 'HOMEM': 'FSH → células de Sertoli → espermatogênese'; 'LH → células de Leydig → TESTOSTERONA'; seta tracejada vermelha de volta ao topo 'testosterona: feedback negativo (−)'. Ramo direito 'MULHER': 'FSH → recruta e amadurece folículos (produzem estrogênio)'; 'PICO de LH → OVULAÇÃO + forma o CORPO LÚTEO (progesterona)'."
+      },
+      {
+       "img": "img/c14-3.svg",
+       "title": "Ciclo menstrual de 28 dias",
+       "conteudo": "Anel circular dividido em 4 setores com ovário e útero desenhados. 'MENSTRUAÇÃO (dias 1–5): queda de estrogênio e progesterona → descamação do endométrio'. 'FASE FOLICULAR (dias 1–13): FSH recruta folículos · estrogênio aumenta · endométrio prolifera' (folículos crescendo). 'OVULAÇÃO (dia 14): PICO DE LH' (estrela/rompimento). 'FASE LÚTEA (dias 15–28): corpo lúteo · PROGESTERONA predomina · endométrio preparado para a nidação'. Seta saindo da fase lútea com duas opções: 'sem gravidez → corpo lúteo regride → menstrua' e 'com gravidez → hCG mantém o corpo lúteo'."
+      },
+      {
+       "img": "img/c14-4.svg",
+       "title": "Espermatogênese x ovogênese",
+       "conteudo": "Tabela de duas colunas com ícones de espermatozoide e ovócito no cabeçalho. Linhas: 'Início: puberdade | vida fetal (pausa até a puberdade)'; 'Duração: contínua por toda a vida | ciclos até a menopausa'; 'Citocinese: igual | desigual'; 'Produto de 1 célula: 4 espermatozoides | 1 óvulo + corpúsculos polares'; 'Meiose: termina antes de sair | só termina se fecundado'; 'Local: túbulos seminíferos | ovário (meiose II na tuba, se fecundado)'."
+      }
+     ]
+    }
+   ],
+   "secao": "citologia"
+  },
+  {
+   "slug": "cito05",
+   "title": "Aulas 05–06 · Desenvolvimento embrionário (2ª–8ª semana) e placenta",
+   "topics": [
+    {
+     "id": "c15",
+     "title": "1ª e 2ª semanas: clivagem, implantação e disco bilaminar",
+     "images": [
+      {
+       "img": "img/c15-1.svg",
+       "title": "Clivagem: do zigoto ao blastocisto",
+       "conteudo": "Tuba uterina desenhada horizontalmente, do ovário (esquerda) ao útero (direita), com faixas verticais de dias. Sobre cada faixa, o embrião: 'Dia 0 — zigoto (fecundação na ampola)', 'Dia 1 — 2 células (24 h)', 'Dia 2 — 4 células (48 h)', 'Dia 3 — 8 células (72 h)', 'Dia 4 — MÓRULA (96 h)', 'Dia 5 — BLASTOCISTO (120 h)' já no útero. Zoom do blastocisto: 'trofoblasto (camada externa → placenta)', 'embrioblasto / massa celular interna (→ embrião)', 'blastocele (cavidade)', 'zona pelúcida se rompendo = eclosão'. Nota: 'divisões por mitose, sem crescimento: blastômeros cada vez menores'."
+      },
+      {
+       "img": "img/c15-2.svg",
+       "title": "Implantação no endométrio",
+       "conteudo": "Corte do endométrio (camada rosa com glândulas e vasos) e blastocisto encostando pelo polo do embrioblasto. Trofoblasto dividido em 'CITOTROFOBLASTO (interno, células individuais, proliferativo)' e 'SINCICIOTROFOBLASTO (externo, multinucleado, invade o endométrio, produz hCG)'. Rótulos: 'ENDOMÉTRIO = local normal da implantação', 'início ~6º–7º dia (fim da 1ª semana)', 'completa ~9º–10º dia'. Quadro lateral de alerta: 'implantação na TUBA = gravidez ectópica'."
+      },
+      {
+       "img": "img/c15-3.svg",
+       "title": "Disco bilaminar e cavidades",
+       "conteudo": "Corte do embrião implantado no 12º–14º dia. Centro: disco de duas camadas 'EPIBLASTO (superior, células altas — origina o embrião)' e 'HIPOBLASTO (inferior, células cúbicas — contribui para o saco vitelino)'. Acima do epiblasto, cavidade 'ÂMNIO / cavidade amniótica (líquido que protege)'. Abaixo do hipoblasto, 'SACO VITELINO (nutrição precoce, hematopoese, células germinativas primordiais)'. Em volta, 'mesoderma extraembrionário' e grande espaço 'CELOMA EXTRAEMBRIONÁRIO → cavidade coriônica'. 'Pedículo de conexão' ligando o disco ao 'córion' (trofoblasto + mesoderma extraembrionário). Selo: '2ª semana = semana dos DOIS'."
+      },
+      {
+       "img": "img/c15-4.svg",
+       "title": "Linha do tempo da 2ª semana",
+       "conteudo": "Régua vertical de dias 7 a 14 à esquerda, com um pequeno desenho do embrião implantado em cada marco e o texto ao lado: 'Dia 7–8: implantação avança; cavidade amniótica se forma; sinciciotrofoblasto se expande'; 'Dia 9: lacunas no sinciciotrofoblasto; saco vitelino primário; implantação quase completa'; 'Dia 10–11: mesoderma extraembrionário; lacunas se ligam aos sinusoides maternos (início da circulação uteroplacentária)'; 'Dia 12–13: saco vitelino secundário; o primário vira resquício'; 'Dia 14: embrião ligado ao córion pelo pedículo de conexão'."
+      }
+     ]
+    },
+    {
+     "id": "c16",
+     "title": "3ª semana: gastrulação, notocorda, neurulação e somitos",
+     "images": [
+      {
+       "img": "img/c16-1.svg",
+       "title": "Gastrulação: o disco vira trilaminar",
+       "conteudo": "Vista de cima do disco embrionário oval com a 'LINHA PRIMITIVA' (sulco) e o 'nó primitivo' na ponta cranial; setas mostrando células do epiblasto migrando para a linha. Abaixo, corte transversal do disco: células do 'EPIBLASTO' entrando pela linha primitiva (setas pretas) e se espalhando: as primeiras substituem o hipoblasto ('ENDODERMA definitivo', amarelo), as seguintes ficam no meio ('MESODERMA', vermelho), as que permanecem em cima viram 'ECTODERMA' (azul). Selo: 'bilaminar → TRILAMINAR · início da 3ª semana · todos os folhetos vêm do epiblasto'."
+      },
+      {
+       "img": "img/c16-2.svg",
+       "title": "Os três folhetos e seus derivados",
+       "conteudo": "Três colunas coloridas com silhueta humana em cada uma. 'ECTODERMA' (azul): 'epiderme, pelos, unhas', 'sistema nervoso (encéfalo, medula, nervos)', 'órgãos dos sentidos'. 'MESODERMA' (vermelho): 'músculos', 'ossos e cartilagens', 'tecidos conjuntivos e sangue', 'coração e vasos', 'rins e gônadas', 'derme'. 'ENDODERMA' (amarelo): 'epitélio do tubo digestivo', 'epitélio respiratório (pulmões)', 'fígado e pâncreas', 'revestimento da bexiga'."
+      },
+      {
+       "img": "img/c16-3.svg",
+       "title": "Notocorda e neurulação",
+       "conteudo": "Sequência vertical de 3 cortes transversais. '1 INDUÇÃO': 'notocorda' (círculo no mesoderma, na linha média) emitindo ondas para o ectoderma acima, que engrossa em 'PLACA NEURAL'. '2 DOBRAMENTO': placa afunda formando 'sulco neural' com 'pregas neurais' laterais subindo. '3 FUSÃO': pregas se fecham formando 'TUBO NEURAL → SNC', coberto pela 'epiderme', com células 'CRISTA NEURAL' se desprendendo dos lados. Faixa de alerta: 'falha no fechamento → espinha bífida (caudal) · anencefalia (cranial) · ácido fólico previne'. Nota: 'notocorda: vestígio no núcleo pulposo dos discos'."
+      },
+      {
+       "img": "img/c16-4.svg",
+       "title": "Somitos: os blocos do corpo",
+       "conteudo": "Vista dorsal do embrião com pares de blocos ao lado do tubo neural, numerados em sequência craniocaudal, e selo 'nº de somitos → estima a idade embrionária'. Ao lado, corte transversal: 'tubo neural' no centro, 'notocorda' abaixo, 'SOMITO (mesoderma paraxial)' de cada lado, depois 'mesoderma intermediário (→ rins e gônadas)' e 'mesoderma da placa lateral (→ paredes e cavidades)'. Somito dividido em 3 cores com setas: 'ESCLERÓTOMO → vértebras e costelas', 'MIÓTOMO → músculo esquelético', 'DERMÁTOMO → derme'."
+      }
+     ]
+    },
+    {
+     "id": "c17",
+     "title": "4ª à 8ª semana: dobramentos, organogênese e teratógenos",
+     "images": [
+      {
+       "img": "img/c17-1.svg",
+       "title": "Dobramentos do embrião",
+       "conteudo": "Duas sequências lado a lado. Esquerda 'DOBRAMENTO CEFALOCAUDAL' (corte sagital): disco plano → embrião curvado em C, com parte do 'saco vitelino' sendo puxada para dentro e virando 'INTESTINO PRIMITIVO (anterior, médio, posterior)', 'âmnio' envolvendo o embrião. Direita 'DOBRAMENTO LATERAL' (corte transversal): bordas do disco descendo e se encontrando na linha média → 'parede corporal ventral fechada', tubo intestinal no centro. Selo: 'disco plano → corpo 3D cilíndrico · 4ª semana'."
+      },
+      {
+       "img": "img/c17-2.svg",
+       "title": "Organogênese: linha do tempo",
+       "conteudo": "Linha do tempo horizontal com 4 marcos e um embrião desenhado em cada: '4ª semana — dobramentos; CORAÇÃO começa a bater (1º órgão funcional); tubo neural fecha; vesículas encefálicas; brotos dos membros superiores'. '5ª semana — brotos dos membros inferiores; face'. '6ª semana — dedos, olhos e orelhas em formação'. '7ª–8ª semana — aspecto humano reconhecível'. Seta final para bebê maior: 'a partir da 9ª semana: PERÍODO FETAL — crescimento e maturação'."
+      },
+      {
+       "img": "img/c17-3.svg",
+       "title": "Teratologia: quando algo dá errado",
+       "conteudo": "Gráfico de barras horizontal das semanas 1 a 38: semanas 1–2 cinza 'tudo ou nada', semanas 3–8 em vermelho forte 'PERÍODO CRÍTICO — órgãos em formação (malformações maiores)', semanas 9–38 em amarelo 'período fetal — defeitos funcionais e de crescimento'. Abaixo, 4 cartões com ícones: 'ÁLCOOL → síndrome alcoólica fetal (déficit cognitivo, microcefalia, face alterada)'; 'MEDICAMENTOS → talidomida (focomelia), ácido valproico (espinha bífida), isotretinoína (defeitos cardíacos e craniofaciais)'; 'INFECÇÕES → rubéola, toxoplasmose, citomegalovírus, Zika (SNC, microcefalia)'; 'RADIAÇÃO → microcefalia, leucemia (altas doses no 1º trimestre)'."
+      },
+      {
+       "img": "img/c17-4.svg",
+       "title": "Planos e eixos do embrião",
+       "conteudo": "Esquerda: adulto em pé com setas 'superior/inferior', 'anterior/posterior'. Centro: embrião curvado com setas equivalentes 'CRANIAL/CAUDAL' e 'DORSAL/VENTRAL', 'medial/lateral'. Direita: três embriões cortados: 'CORTE TRANSVERSAL' (fatia horizontal), 'CORTE MEDIANO (sagital, na linha média)' com variante 'parassagital', 'CORTE CORONAL (frontal)'. Tabela de equivalência: 'superior = cranial · inferior = caudal · anterior = ventral · posterior = dorsal'."
+      }
+     ]
+    },
+    {
+     "id": "c18",
+     "title": "Placenta, membranas fetais e cordão umbilical",
+     "images": [
+      {
+       "img": "img/c18-1.svg",
+       "title": "Placenta: funções e hormônios",
+       "conteudo": "Placenta em forma de disco no centro, com lado 'materno' e lado 'fetal' (cordão saindo). Quatro setas de função em volta: 'RESPIRAÇÃO: troca O₂ e CO₂', 'NUTRIÇÃO: glicose, aminoácidos, lipídios', 'EXCREÇÃO: resíduos fetais para a mãe', 'PROTEÇÃO: barreira para muitos patógenos e toxinas (não todos)'. Embaixo, 4 frascos de hormônio: 'hCG — mantém o corpo lúteo · teste de gravidez', 'hPL — lactogênio placentário: modula a glicose materna para o feto', 'E₃ estriol — bem-estar fetal', 'P4 progesterona — impede contrações prematuras'. Selo: 'sangue materno e fetal NÃO se misturam'."
+      },
+      {
+       "img": "img/c18-2.svg",
+       "title": "Vilosidades coriônicas",
+       "conteudo": "Corte de uma vilosidade coriônica em forma de dedo mergulhada em uma piscina vermelha 'ESPAÇO INTERVILOSO (sangue materno)', com artéria espiral materna jorrando sangue. Camadas da vilosidade de fora para dentro: '1 SINCICIOTROFOBLASTO — multinucleado, em contato direto com o sangue materno', '2 CITOTROFOBLASTO — células proliferativas', 'mesênquima (conjuntivo)', '3 CAPILARES FETAIS — sangue fetal circula por dentro'. Setas de troca: O₂ e nutrientes entrando, CO₂ e resíduos saindo. Placa: 'nunca se misturam'."
+      },
+      {
+       "img": "img/c18-3.svg",
+       "title": "Membranas fetais (anexos embrionários)",
+       "conteudo": "Útero em corte com feto dentro. Rótulos: 'ÂMNIO — membrana interna que delimita a cavidade amniótica (líquido amniótico)'; 'CÓRION — membrana externa; forma a parte fetal da placenta (córion frondoso)'; 'decídua basal — parte materna da placenta'; 'saco vitelino (pequeno, junto ao cordão) — nutrição inicial, hematopoese, intestino primitivo'; 'alantoide — vasos umbilicais e úraco'. Balão lateral: 'líquido amniótico: protege de traumas, regula a temperatura, permite movimentos → músculos e pulmões'. Nota: 'fontes: âmnio no início; depois, sobretudo urina fetal'."
+      },
+      {
+       "img": "img/c18-4.svg",
+       "title": "Cordão umbilical e gêmeos",
+       "conteudo": "Esquerda: corte transversal do cordão com '2 ARTÉRIAS umbilicais (azul) — sangue POBRE em O₂, feto → placenta', '1 VEIA umbilical (vermelha, maior) — sangue RICO em O₂ e nutrientes, placenta → feto', fundo 'geleia de Wharton (conjuntivo mucoso protege os vasos)'. Direita: linha do tempo dos gêmeos monozigóticos: 'divisão até o 3º dia → Di-Di (2 córions, 2 âmnios)', '4º–8º dia → Mono-Di (1 córion, 2 âmnios)', '8º–13º dia → Mono-Mono (1 córion, 1 âmnio)', 'após o 13º dia → gêmeos conjugados'; quadro separado 'dizigóticos (2 óvulos) → sempre Di-Di'."
+      }
+     ]
+    }
+   ],
+   "secao": "citologia"
+  },
+  {
+   "slug": "cito06",
+   "title": "Aulas 07–10 · Histologia humana",
+   "topics": [
+    {
+     "id": "c19",
+     "title": "Tecido epitelial: revestimento e glândulas",
+     "images": [
+      {
+       "img": "img/c19-1.svg",
+       "title": "Características do epitélio",
+       "conteudo": "Bloco de tecido em corte. Em cima, fileira de células coladas umas nas outras rotulada 'células JUSTAPOSTAS, pouca matriz', com setas 'polo apical (voltado à luz)' e 'polo basal'. Linha fina embaixo 'MEMBRANA BASAL'. Abaixo, 'tecido conjuntivo' com capilares vermelhos e setinhas pontilhadas subindo até o epitélio rotuladas 'O₂ e nutrientes por DIFUSÃO'. Selo com X sobre um vaso dentro do epitélio: 'AVASCULAR'. À direita, três ícones de função: 'REVESTIMENTO (pele, mucosas)', 'SECREÇÃO (glândulas)', 'ABSORÇÃO (intestino, túbulos renais)'."
+      },
+      {
+       "img": "img/c19-2.svg",
+       "title": "Como classificar o epitélio de revestimento",
+       "conteudo": "Quadro em árvore. Topo 'EPITÉLIO DE REVESTIMENTO'. Ramo 'Nº DE CAMADAS': 'SIMPLES — uma camada', 'ESTRATIFICADO — duas ou mais', 'PSEUDOESTRATIFICADO — uma camada, núcleos em alturas diferentes', 'DE TRANSIÇÃO — forma muda com a distensão'. Ramo 'FORMA DAS CÉLULAS (da camada superficial)': desenho de célula 'PAVIMENTOSA (achatada)', 'CÚBICA (altura = largura)', 'COLUNAR/CILÍNDRICA (mais alta que larga)'. Regra no rodapé: 'nome = camadas + forma da camada mais superficial'."
+      },
+      {
+       "img": "img/c19-3.svg",
+       "title": "Exemplos clássicos (lâminas)",
+       "conteudo": "Grade 2x3 de mini-cortes histológicos desenhados com legenda: 'SIMPLES PAVIMENTOSO — alvéolos pulmonares, endotélio dos vasos, mesotélio'; 'SIMPLES CÚBICO — túbulos renais, folículos da tireoide'; 'SIMPLES COLUNAR — intestino (microvilosidades); tuba uterina (ciliado)'; 'PSEUDOESTRATIFICADO COLUNAR CILIADO — traqueia e vias respiratórias (com células caliciformes); epidídimo (estereocílios)'; 'ESTRATIFICADO PAVIMENTOSO — queratinizado: epiderme · não queratinizado: boca, esôfago, vagina'; 'TRANSIÇÃO — bexiga (urotélio)'."
+      },
+      {
+       "img": "img/c19-4.svg",
+       "title": "Epitélio glandular: exócrinas x endócrinas",
+       "conteudo": "Duas glândulas lado a lado brotando de um epitélio. Esquerda 'EXÓCRINA': porção secretora ligada à superfície por um 'DUCTO', gotas de secreção saindo na 'superfície/cavidade'; exemplos 'salivares, sudoríparas'. Direita 'ENDÓCRINA': cordões ou folículos de células 'SEM DUCTO' cercados por capilares, setas de hormônio entrando no 'sangue'; exemplo 'tireoide'. Centro: 'MISTA: pâncreas (suco pancreático + insulina)'."
+      }
+     ]
+    },
+    {
+     "id": "c20",
+     "title": "Tecido conjuntivo e tecido adiposo",
+     "images": [
+      {
+       "img": "img/c20-1.svg",
+       "title": "Componentes do tecido conjuntivo",
+       "conteudo": "Grande retângulo de matriz em tom claro com elementos desenhados e rotulados. 'FIBRAS COLÁGENAS (grossas, rosa) — resistência à tração'; 'FIBRAS ELÁSTICAS (finas, ramificadas) — flexibilidade'; 'FIBRAS RETICULARES (rede fina) — suporte'; fundo 'SUBSTÂNCIA FUNDAMENTAL (gel de proteoglicanos e glicoproteínas + água) — meio de difusão'. Células: 'fibroblasto', 'adipócito', 'mastócito', 'macrófago' (grupo 'CÉLULAS FIXAS') e 'neutrófilo', 'eosinófilo', 'linfócito', 'plasmócito' saindo de um capilar (grupo 'CÉLULAS MÓVEIS — vêm do sangue'). Selo: 'muita matriz · origem mesenquimal · vascularizado'."
+      },
+      {
+       "img": "img/c20-2.svg",
+       "title": "Células do conjuntivo e suas funções",
+       "conteudo": "Cinco células em cartões com desenho e função. 'FIBROBLASTO (alongado, núcleo oval) — produz fibras colágenas e elásticas e a substância fundamental · cicatrização'. 'MACRÓFAGO — fagocitose de restos e microrganismos'. 'MASTÓCITO (cheio de grânulos) — libera histamina e heparina · inflamação e alergia'. 'PLASMÓCITO (núcleo em roda de carroça) — produz anticorpos'. 'ADIPÓCITO (grande gota de gordura) — armazena triglicerídeos'."
+      },
+      {
+       "img": "img/c20-3.svg",
+       "title": "Tipos de tecido conjuntivo",
+       "conteudo": "Quadro em árvore 'TECIDO CONJUNTIVO'. Ramo 'PROPRIAMENTE DITO': 'FROUXO — células e fibras soltas; preenche, nutre, defesa (sob epitélios)', 'DENSO NÃO MODELADO — fibras grossas em várias direções (derme profunda)', 'DENSO MODELADO — fibras paralelas (tendões, ligamentos)'. Ramo 'ESPECIALIZADOS': 'ADIPOSO — reserva e isolamento', 'CARTILAGINOSO — sustentação flexível', 'ÓSSEO — sustentação rígida, minerais', 'SANGUÍNEO — transporte e defesa'. Mini-desenho de pele: 'epiderme / conjuntivo frouxo (papilar) / denso não modelado (reticular)'."
+      },
+      {
+       "img": "img/c20-4.svg",
+       "title": "Tecido adiposo branco x marrom",
+       "conteudo": "Duas lâminas desenhadas lado a lado. Esquerda 'BRANCO (UNILOCULAR)': adipócitos grandes, cada um com UMA gota de gordura ocupando tudo e núcleo achatado na borda; funções 'reserva de energia · isolamento térmico · proteção mecânica · maior parte da gordura do adulto'. Direita 'MARROM (MULTILOCULAR)': células menores com VÁRIAS gotículas, núcleo central e muitas mitocôndrias; funções 'TERMOGÊNESE sem tremor (UCP-1) · recém-nascidos e hibernantes'. Faixa inferior: 'ÓRGÃO ENDÓCRINO: leptina, adiponectina e outras adipocinas'."
+      }
+     ]
+    },
+    {
+     "id": "c21",
+     "title": "Cartilagem e tecido ósseo",
+     "images": [
+      {
+       "img": "img/c21-1.svg",
+       "title": "Cartilagem: características e células",
+       "conteudo": "Corte esquemático de cartilagem. Por fora, faixa de 'PERICÔNDRIO (conjuntivo com vasos)' e setas pontilhadas 'nutrientes por DIFUSÃO' indo para dentro. Logo abaixo, células achatadas 'CONDROBLASTOS — produzem matriz'. No interior, matriz azulada homogênea com buracos ovais 'LACUNAS' contendo 'CONDRÓCITOS — mantêm a matriz', alguns em pares/grupos 'grupos isógenos'. Selos: 'AVASCULAR', 'matriz: água + proteoglicanos + colágeno', 'reparo limitado'."
+      },
+      {
+       "img": "img/c21-2.svg",
+       "title": "Hialina, elástica e fibrocartilagem",
+       "conteudo": "Três quadrados de lâmina lado a lado. 'HIALINA': matriz lisa homogênea azulada com condrócitos em lacunas; 'colágeno tipo II · MAIS ABUNDANTE · superfícies articulares, traqueia, cartilagens costais, nariz'. 'ELÁSTICA': condrócitos em meio a fibras escuras ramificadas; 'fibras elásticas · flexível · pavilhão auricular, epiglote, laringe'. 'FIBROCARTILAGEM': fileiras de condrócitos entre feixes grossos ondulados; 'colágeno tipo I · resiste à tração e compressão · discos intervertebrais, meniscos, sínfise púbica'."
+      },
+      {
+       "img": "img/c21-3.svg",
+       "title": "Células do osso: quem faz o quê",
+       "conteudo": "Superfície de uma trabécula óssea rosa. Em cima, fileira de células cúbicas 'OSTEOBLASTOS — BLASTO = constrói: produzem osteoide e ajudam na mineralização'. Dentro do osso, células em lacunas com prolongamentos em canalículos 'OSTEÓCITOS — CITO = conserva: mantêm a matriz, sentem a carga'. Embaixo, célula gigante com vários núcleos escavando uma cavidade 'OSTEOCLASTO — CLASTO = quebra: multinucleado, reabsorve osso'. Faixa: 'matriz = orgânica (osteoide, colágeno I) + mineral (hidroxiapatita: cálcio e fosfato) · vascularizado · remodelação contínua'."
+      },
+      {
+       "img": "img/c21-4.svg",
+       "title": "Osso compacto x esponjoso",
+       "conteudo": "Corte de osso longo com zoom em duas regiões. 'OSSO COMPACTO (cortical)' na parede da diáfise, com zoom de um 'ÓSTEON (sistema de Havers)': 'canal de Havers (vasos e nervos)' no centro, 'lamelas concêntricas' em anéis, 'osteócitos em lacunas', e um 'canal de Volkmann' transversal. 'OSSO ESPONJOSO (trabecular)' nas epífises: rede de 'trabéculas' com espaços preenchidos de 'MEDULA ÓSSEA VERMELHA (hematopoese)'. Rodapé: 'compacto = denso, por fora · esponjoso = trabéculas, por dentro · arquitetura, não maturidade'. Detalhe: 'disco epifisário (cartilagem hialina) → crescimento em comprimento'."
+      }
+     ]
+    },
+    {
+     "id": "c22",
+     "title": "Tecido muscular e tecido nervoso",
+     "images": [
+      {
+       "img": "img/c22-1.svg",
+       "title": "Os três tipos de músculo",
+       "conteudo": "Três colunas com desenho das fibras. 'ESTRIADO ESQUELÉTICO': fibras longas cilíndricas com faixas transversais e VÁRIOS núcleos na periferia; 'voluntário · locomoção e postura'. 'ESTRIADO CARDÍACO': fibras ramificadas com estrias, 1–2 núcleos centrais e linhas escuras em degrau 'DISCOS INTERCALARES'; 'involuntário · rítmico e automático · miocárdio'. 'LISO': células fusiformes sem estrias, um núcleo central alongado; 'involuntário · vísceras, vasos, útero'. Tabela abaixo: 'estrias: sim | sim | não'; 'controle: voluntário | involuntário | involuntário'."
+      },
+      {
+       "img": "img/c22-2.svg",
+       "title": "O neurônio e a direção do sinal",
+       "conteudo": "Neurônio horizontal grande. Esquerda: 'DENDRITOS — recebem sinais e levam ao corpo'. Centro: 'CORPO CELULAR (soma/pericário) — núcleo e organelas; integra os sinais'. Depois 'AXÔNIO — conduz o potencial de ação para LONGE do corpo', coberto por segmentos 'BAINHA DE MIELINA' separados por 'nós de Ranvier'. Direita: 'TERMINAÇÕES AXÔNICAS — sinapse com outra célula'. Setas grandes amarelas ao longo de todo o neurônio: 'dendrito → corpo → axônio → terminal'. Nota: 'mielina = isolante → condução mais rápida (saltatória)'."
+      },
+      {
+       "img": "img/c22-3.svg",
+       "title": "Células da glia",
+       "conteudo": "Neurônio central cercado por células da glia, cada uma com rótulo. 'OLIGODENDRÓCITO (SNC)' com vários braços enrolando mielina em VÁRIOS axônios. 'CÉLULA DE SCHWANN (SNP)' enrolada em UM segmento de um axônio de nervo. 'ASTRÓCITO' em estrela com pés encostados num capilar: 'suporte metabólico, barreira hematoencefálica, regula sinapses'. 'MICRÓGLIA' pequena com prolongamentos: 'defesa e fagocitose no SNC'. 'CÉLULAS EPENDIMÁRIAS' cúbicas forrando uma cavidade: 'revestem ventrículos e canal central; líquor'. Quadro de alerta: 'ESCLEROSE MÚLTIPLA: perda de mielina no SNC → condução lenta ou bloqueada'."
+      },
+      {
+       "img": "img/c22-4.svg",
+       "title": "Nervo e medula no microscópio",
+       "conteudo": "Dois painéis. Esquerda 'NERVO (corte transversal)': nervo redondo com envoltório externo 'EPINEURO (envolve o nervo)', vários fascículos cada um envolto por 'PERINEURO', e dentro bolinhas com halo claro 'axônios mielinizados' separados por 'ENDONEURO (envolve cada fibra)'. Direita 'MEDULA ESPINAL (corte transversal)': 'SUBSTÂNCIA CINZENTA (em H, no centro) — corpos de neurônios e glia', 'SUBSTÂNCIA BRANCA (periférica) — axônios mielinizados', 'canal central revestido por células ependimárias'. Nota: 'no encéfalo é o contrário: cinzenta no córtex, por fora'."
+      }
+     ]
+    }
+   ],
+   "secao": "citologia"
   }
  ],
  "secoes": [
@@ -1367,6 +1941,11 @@
   {
    "id": "bioquimica",
    "title": "Bioquímica",
+   "subtitle": "Revisão para a prova teórica"
+  },
+  {
+   "id": "citologia",
+   "title": "Citologia, Embriologia e Histologia",
    "subtitle": "Revisão para a prova teórica"
   }
  ]

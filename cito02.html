@@ -1,0 +1,1276 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aula 02 · Organelas e suas funções · divando com Jadynha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tw.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen bg-neutral-100 font-sans text-neutral-900 antialiased">
+  <div class="mx-auto max-w-6xl bg-white sm:my-8 sm:rounded-2xl sm:border sm:border-neutral-200">
+
+    <!-- Top bar -->
+    <header class="anim-fade flex items-center justify-between border-b border-neutral-200 px-5 py-4 sm:px-8">
+      <div class="flex items-center gap-3">
+        <a href="index.html" aria-label="Voltar para as aulas" class="-ml-2 flex h-9 w-9 items-center justify-center rounded-full text-neutral-700 transition hover:bg-neutral-100 active:bg-neutral-200 lg:hidden">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5"><path d="M15 18l-6-6 6-6"/></svg>
+        </a>
+        <a href="index.html" class="text-xl font-bold tracking-tight">divando com Jadynha</a>
+      </div>
+    </header>
+
+    <main class="px-5 pb-16 pt-6 sm:px-8">
+      <!-- Breadcrumb -->
+      <nav class="anim-up mb-6 text-xs text-neutral-500" style="--d:60ms" aria-label="breadcrumb">
+        <a href="index.html" class="hover:text-neutral-900">Início</a>
+        <span class="mx-1.5 text-neutral-300">/</span>
+        <a href="index.html#aulas" class="hover:text-neutral-900">Aulas</a>
+        <span class="mx-1.5 text-neutral-300">/</span>
+        <span class="text-neutral-400">Aula 02</span>
+      </nav>
+
+      <!-- Mobile: vídeo → resumo → questões · Desktop: vídeo | questões, resumo embaixo -->
+      <div class="flex flex-col gap-10 lg:grid lg:grid-cols-5">
+
+        <!-- ================= ESQUERDA: vídeo ================= -->
+        <section class="anim-up order-1 min-w-0 lg:order-none lg:col-span-3" style="--d:140ms">
+          <div class="rounded-2xl bg-neutral-100 p-4 sm:p-6">
+            <div class="mx-auto flex aspect-[9/16] w-full max-w-[45vh] items-center justify-center overflow-hidden rounded-2xl bg-neutral-200">
+              <span class="text-sm font-medium text-neutral-500">Vídeo em produção</span>
+            </div>
+          </div>
+
+          <!-- Capítulos (barra estilo YouTube) -->
+          <div class="mt-5">
+            <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-neutral-400">Capítulos</div>
+            <div class="flex h-1.5 gap-1" id="chapter-bar">
+              <!-- CHAPTER_SEG:START -->
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Núcleo, ribossomos e sistema de endomembranas" aria-label="Ir para Núcleo, ribossomos e sistema de endomembranas"></button>
+              <!-- CHAPTER_SEG:END -->
+              <!-- CHAPTER_SEG:START -->
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Mitocôndria, lisossomos e peroxissomos" aria-label="Ir para Mitocôndria, lisossomos e peroxissomos"></button>
+              <!-- CHAPTER_SEG:END -->
+              <!-- CHAPTER_SEG:START -->
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Citoesqueleto, centrossomo, cílios e flagelos" aria-label="Ir para Citoesqueleto, centrossomo, cílios e flagelos"></button>
+              <!-- CHAPTER_SEG:END -->
+              <!-- CHAPTER_SEG:START -->
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Célula vegetal e integração das organelas" aria-label="Ir para Célula vegetal e integração das organelas"></button>
+              <!-- CHAPTER_SEG:END -->
+            </div>
+
+            <ul class="mt-3 divide-y divide-neutral-100 text-sm" id="chapter-list">
+              <!-- CHAPTER:START -->
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
+                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="chapter-title text-neutral-700">Núcleo, ribossomos e sistema de endomembranas</span>
+              </button></li>
+              <!-- CHAPTER:END -->
+              <!-- CHAPTER:START -->
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
+                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="chapter-title text-neutral-700">Mitocôndria, lisossomos e peroxissomos</span>
+              </button></li>
+              <!-- CHAPTER:END -->
+              <!-- CHAPTER:START -->
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
+                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="chapter-title text-neutral-700">Citoesqueleto, centrossomo, cílios e flagelos</span>
+              </button></li>
+              <!-- CHAPTER:END -->
+              <!-- CHAPTER:START -->
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
+                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="chapter-title text-neutral-700">Célula vegetal e integração das organelas</span>
+              </button></li>
+              <!-- CHAPTER:END -->
+            </ul>
+          </div>
+
+          <div class="reveal mt-8 border-t border-neutral-200 pt-8">
+            <p class="text-xs text-neutral-400">Citologia · Aula 02 · 4 tópicos · vídeo em breve</p>
+            <h1 class="mt-1 text-3xl font-normal leading-tight tracking-tight sm:text-4xl">Organelas e suas funções</h1>
+            <p class="mt-4 max-w-prose text-sm leading-relaxed text-neutral-600">Núcleo, ribossomos, retículo endoplasmático, Golgi, mitocôndria, lisossomos, peroxissomos, citoesqueleto, centrossomo, cílios e flagelos, estruturas da célula vegetal e como as organelas trabalham juntas.</p>
+          </div>
+        </section>
+
+        <!-- ================= DIREITA: questões ================= -->
+        <aside class="anim-up order-3 min-w-0 lg:order-none lg:col-span-2" style="--d:240ms">
+          <div id="painel-questoes" class="lg:sticky lg:top-6 lg:max-h-[calc(100vh-3rem)] lg:overflow-y-auto lg:pr-1 lg:pb-2">
+            <div class="mb-4 flex items-baseline justify-between">
+              <h2 class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questões</h2>
+              <span class="text-[11px] text-neutral-400">20 questões</span>
+            </div>
+
+            <div class="space-y-8">
+              <!-- QGROUP:START -->
+              <div class="space-y-4">
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-500">Tópico 01 · <span class="normal-case tracking-normal">Núcleo, ribossomos e sistema de endomembranas</span></div>
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q1">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 1</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Em uma célula que produz grande quantidade de proteínas para secreção e também realiza síntese de lipídios e detoxificação, quais estruturas estão relacionadas, respectivamente, a essas funções?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>REL e lisossomos</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Complexo de Golgi e mitocôndrias</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>RER e REL</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Lisossomos e RER</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q1" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>RER e nucléolo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> proteína de secreção = RER (ribossomos aderidos); lipídios e detox = REL.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q2">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 2</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Os plasmócitos produzem e secretam grandes quantidades de anticorpos (proteínas). Ao microscópio eletrônico, espera-se encontrar neles abundância de:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Retículo endoplasmático rugoso</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Cloroplastos</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Vacúolo central</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Peroxissomos apenas</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q2" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Parede celular</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> células secretoras de proteína têm muito RER e Golgi desenvolvido.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q3">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 3</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Uma proteína é sintetizada no RER e precisa ser glicosilada, empacotada e enviada para a membrana plasmática. A organela que recebe essa proteína pela face cis e a distribui pela face trans é:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O lisossomo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O peroxissomo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A mitocôndria</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O complexo de Golgi</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q3" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O nucléolo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o Golgi recebe vesículas do RER na face cis, processa na região medial e despacha na face trans.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q4">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 4</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Sobre os ribossomos, é correto afirmar:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>São delimitados por membrana dupla</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>São formados por rRNA e proteínas, não têm membrana e podem estar livres ou ligados ao RER</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Existem apenas nas células eucarióticas</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Realizam a síntese de lipídios</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q4" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>São produzidos pelos lisossomos</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> ribossomos são complexos ribonucleoproteicos sem membrana, presentes em todas as células; montados a partir do nucléolo.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q5">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 5</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Um usuário crônico de álcool apresenta hepatócitos com grande desenvolvimento de uma organela ligada à detoxificação de drogas. Trata-se do:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Retículo endoplasmático rugoso</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Nucléolo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Centrossomo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Complexo de Golgi</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q5" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Retículo endoplasmático liso</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o REL do hepatócito metaboliza e desintoxica drogas e álcool, e se expande com o uso repetido.</p>
+                </div>
+                <!-- QUESTION:END -->
+              </div>
+              <!-- QGROUP:END -->
+              <!-- QGROUP:START -->
+              <div class="space-y-4">
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-500">Tópico 02 · <span class="normal-case tracking-normal">Mitocôndria, lisossomos e peroxissomos</span></div>
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q6">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 6</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Um paciente apresenta fadiga muscular intensa por falha na produção de ATP por fosforilação oxidativa. A organela comprometida é:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Lisossomo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Mitocôndria</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Complexo de Golgi</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Peroxissomo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q6" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Ribossomo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> a fosforilação oxidativa ocorre nas cristas da membrana interna da mitocôndria.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q7">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 7</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Células danificadas reciclam suas próprias organelas defeituosas, envolvendo-as em uma membrana e digerindo-as com enzimas ácidas. Esse processo e a organela responsável são:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Heterofagia — peroxissomo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Exocitose — Golgi</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Autofagia — lisossomo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Fagocitose — mitocôndria</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q7" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Pinocitose — ribossomo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> autofagia: o autofagossomo funde-se ao lisossomo, cujas hidrolases ácidas degradam a organela.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q8">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 8</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">A catalase, enzima que converte peróxido de hidrogênio em água e oxigênio, é característica de qual organela?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Peroxissomo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Lisossomo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Mitocôndria</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Retículo endoplasmático rugoso</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q8" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Vacúolo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o peroxissomo produz e degrada H₂O₂; a catalase protege a célula desse composto tóxico.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q9">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 9</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Qual característica sustenta a hipótese endossimbiótica para a origem das mitocôndrias?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Ausência de membranas</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Presença de parede de celulose</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Produção de hidrolases ácidas</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Membrana dupla, DNA circular e ribossomos próprios</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q9" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Origem a partir do complexo de Golgi</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> mitocôndrias lembram bactérias: membrana dupla, DNA circular e ribossomos próprios.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q10">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 10</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Sobre os lisossomos, assinale a alternativa correta:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>São produzidos pelo núcleo e têm pH alcalino</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Realizam a β-oxidação de ácidos graxos de cadeia muito longa</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Sintetizam proteínas de exportação</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Produzem ATP por respiração</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q10" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Contêm hidrolases ácidas, são formados a partir do Golgi e participam da reabsorção óssea pelos osteoclastos</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> lisossomos vêm do Golgi, têm pH ~4,8 e enzimas digestivas; a β-oxidação de cadeias muito longas é do peroxissomo.</p>
+                </div>
+                <!-- QUESTION:END -->
+              </div>
+              <!-- QGROUP:END -->
+              <!-- QGROUP:START -->
+              <div class="space-y-4">
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-500">Tópico 03 · <span class="normal-case tracking-normal">Citoesqueleto, centrossomo, cílios e flagelos</span></div>
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q11">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 11</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Durante a divisão celular, o fuso mitótico é formado por qual componente do citoesqueleto, organizado a partir do centrossomo?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q11" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Filamentos intermediários</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q11" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Filamentos de actina</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q11" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Microtúbulos</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q11" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Queratina</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q11" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Fibras colágenas</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o fuso é feito de microtúbulos (tubulina), nucleados pelo centrossomo.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q12">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 12</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">O anel contrátil que estrangula a célula animal na citocinese é formado por:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q12" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Actina e miosina</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q12" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Microtúbulos e dineína</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q12" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Filamentos intermediários de queratina</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q12" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Centríolos</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q12" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Tubulina e cinesina</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o anel contrátil é de filamentos de actina e miosina, que formam o sulco de clivagem.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q13">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 13</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Fumantes podem ter dificuldade de eliminar muco das vias aéreas por lesão de estruturas com axonema 9+2 que batem de forma coordenada. Essas estruturas são:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q13" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Microvilosidades</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q13" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Flagelos bacterianos</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q13" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Estereocílios</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q13" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Cílios</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q13" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Desmossomos</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o epitélio respiratório tem cílios (9+2) que varrem o muco. Microvilosidades e estereocílios não têm axonema.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q14">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 14</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">O centrossomo da célula animal é formado por:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q14" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Um único centríolo com estrutura 9+2</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q14" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Um par de centríolos perpendiculares envolvidos por material pericentriolar</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q14" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Filamentos de actina dispostos em feixe</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q14" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Uma vesícula com hidrolases</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q14" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Duas membranas concêntricas</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> centrossomo = par de centríolos perpendiculares + material pericentriolar; é o principal MTOC.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q15">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 15</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Sobre cílios e flagelos eucarióticos, é correto afirmar:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q15" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Flagelos são numerosos e curtos</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q15" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O flagelo bacteriano tem axonema 9+2 idêntico ao humano</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q15" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>O movimento independe de ATP</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q15" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>São formados por filamentos intermediários</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q15" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>A dineína gera o deslizamento dos microtúbulos, e o espermatozoide usa um flagelo para se locomover</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> cílio e flagelo eucariótico: axonema 9+2 movido pela dineína com ATP. Flagelos são poucos e longos; o bacteriano é diferente.</p>
+                </div>
+                <!-- QUESTION:END -->
+              </div>
+              <!-- QGROUP:END -->
+              <!-- QGROUP:START -->
+              <div class="space-y-4">
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-500">Tópico 04 · <span class="normal-case tracking-normal">Célula vegetal e integração das organelas</span></div>
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q16">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 16</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Ao comparar células de folha e de fígado, um estudante encontra uma estrutura presente apenas na célula vegetal, que converte energia luminosa em química e possui DNA próprio. Trata-se do:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q16" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Cloroplasto</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q16" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Centríolo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q16" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Lisossomo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q16" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Complexo de Golgi</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q16" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Mitocôndria</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> cloroplasto: dupla membrana, tilacoides com clorofila e DNA próprio. A mitocôndria existe nas duas células.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q17">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 17</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Qual estrutura está presente na célula animal e ausente nas células das plantas superiores?</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q17" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Parede celular</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q17" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Vacúolo central</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q17" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Centríolos</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q17" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Cloroplasto</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q17" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Mitocôndria</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> plantas superiores não têm centríolos; parede, vacúolo central e cloroplasto são vegetais; mitocôndria existe nas duas.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q18">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 18</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Um grupo de organelas delimitadas por membrana dupla é formado por:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q18" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Ribossomo, lisossomo e Golgi</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q18" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>RER, REL e vacúolo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q18" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Peroxissomo, lisossomo e ribossomo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q18" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Golgi, centríolo e núcleo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q18" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Núcleo, mitocôndria e cloroplasto</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> núcleo, mitocôndria e cloroplasto têm membrana dupla; ribossomo não tem membrana.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q19">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 19</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Uma planta murcha quando fica sem água porque perde a pressão exercida pelo conteúdo celular contra a parede. As estruturas mais relacionadas a essa pressão de turgor são:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q19" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Lisossomo e centríolo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q19" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Vacúolo central e parede celular</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q19" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Ribossomo e nucléolo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q19" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Cloroplasto e mitocôndria</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q19" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Golgi e peroxissomo</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> o vacúolo central cheio de água empurra a membrana contra a parede de celulose: turgor.</p>
+                </div>
+                <!-- QUESTION:END -->
+                <!-- QUESTION:START -->
+                <div class="question anim-up rounded-2xl border border-neutral-200 p-4" data-question="q20">
+                  <div class="mb-3 flex items-center justify-between">
+                    <span class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Questão 20</span>
+                    <span class="q-status-ok items-center text-[11px] font-medium text-green-600">✓ Acertou</span>
+                    <span class="q-status-bad items-center text-[11px] font-medium text-red-600">✕ Errou</span>
+                  </div>
+                  <p class="text-sm font-medium leading-relaxed">Na reciclagem de organelas danificadas (autofagia), a sequência correta é:</p>
+                  <div class="mt-3 space-y-2">
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q20" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Ribossomo produz vesícula → núcleo digere → Golgi recicla</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q20" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Mitocôndria envolve a organela → peroxissomo digere</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt opt-correct flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm" data-correct="true">
+                      <input type="radio" name="q20" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Membrana do RE forma autofagossomo → funde-se ao lisossomo → enzimas degradam → produtos voltam ao citoplasma</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q20" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Centrossomo forma fagossomo → vacúolo digere</span>
+                    </label>
+                    <!-- OPTION:END -->
+                    <!-- OPTION:START -->
+                    <label class="opt flex cursor-pointer items-start gap-3 rounded-xl border border-neutral-200 px-3 py-2.5 text-sm">
+                      <input type="radio" name="q20" class="sr-only"><span class="opt-mark mt-1 h-3 w-3 shrink-0 rounded-full border border-neutral-300"></span>
+                      <span>Golgi secreta a organela para fora da célula</span>
+                    </label>
+                    <!-- OPTION:END -->
+                  </div>
+                  <p class="why mt-3 rounded-xl bg-neutral-50 px-3 py-2.5 text-xs leading-relaxed text-neutral-600"><span class="font-semibold text-neutral-800">Por quê:</span> autofagia: autofagossomo + lisossomo; as hidrolases ácidas degradam e os produtos são reaproveitados.</p>
+                </div>
+                <!-- QUESTION:END -->
+              </div>
+              <!-- QGROUP:END -->
+            </div>
+          </div>
+        </aside>
+
+        <!-- ================= RESUMO (largura total) ================= -->
+        <section class="reveal order-2 min-w-0 border-t border-neutral-200 pt-10 lg:order-none lg:col-span-5 lg:mt-4">
+          <div class="mb-1 text-[11px] font-medium uppercase tracking-wider text-neutral-400">Resumo</div>
+          <h2 class="mb-6 text-2xl font-normal tracking-tight">Resumo da aula</h2>
+
+          <div class="space-y-2 rounded-2xl bg-neutral-100 p-2 sm:p-3">
+            <!-- TOPIC:START -->
+          <article class="reveal rounded-xl bg-white">
+            <header class="px-4 py-4 sm:px-5">
+              <div>
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Tópico 01</div>
+                <h3 class="mt-0.5 text-base font-medium">Núcleo, ribossomos e sistema de endomembranas</h3>
+              </div>
+            </header>
+            <div class="space-y-6 border-t border-neutral-100 px-4 pb-6 pt-5 sm:px-5">
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/c05-1.svg" alt="Núcleo: o centro de comando" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Núcleo: o centro de comando.</strong> O <strong class="font-semibold text-neutral-900">núcleo</strong> é delimitado pelo <strong class="font-semibold text-neutral-900">envelope nuclear</strong>, uma <strong class="font-semibold text-neutral-900">membrana dupla</strong> com <strong class="font-semibold text-neutral-900">poros</strong> que controlam a troca com o citoplasma. Dentro ficam a <strong class="font-semibold text-neutral-900">cromatina</strong> (DNA + proteínas, que se condensa em <strong class="font-semibold text-neutral-900">cromossomos</strong> na divisão) e o <strong class="font-semibold text-neutral-900">nucléolo</strong>, onde se produz o <strong class="font-semibold text-neutral-900">rRNA</strong> e se montam as subunidades dos ribossomos. Funções: <strong class="font-semibold text-neutral-900">armazenamento da informação genética</strong>, <strong class="font-semibold text-neutral-900">controle do ciclo celular</strong> (decide se a célula se divide, cresce ou entra em <strong class="font-semibold text-neutral-900">apoptose</strong>) e <strong class="font-semibold text-neutral-900">transcrição</strong>, a produção de <strong class="font-semibold text-neutral-900">mRNA, rRNA e tRNA</strong>. A divisão da célula eucariota em compartimentos (<strong class="font-semibold text-neutral-900">compartimentalização</strong>) permite que reações incompatíveis ocorram ao mesmo tempo.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/c05-2.svg" alt="Ribossomos: fábricas de proteínas" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Ribossomos: fábricas de proteínas.</strong> <strong class="font-semibold text-neutral-900">Ribossomos</strong> são complexos de <strong class="font-semibold text-neutral-900">rRNA + proteínas</strong> formados por <strong class="font-semibold text-neutral-900">duas subunidades</strong> (maior e menor). <strong class="font-semibold text-neutral-900">Não têm membrana</strong> (são complexos ribonucleoproteicos). Fazem a <strong class="font-semibold text-neutral-900">síntese de todas as proteínas</strong> da célula: sem eles não haveria enzimas, hormônios proteicos ou proteínas estruturais. Podem estar <strong class="font-semibold text-neutral-900">livres no citosol</strong>, produzindo proteínas de <strong class="font-semibold text-neutral-900">uso interno</strong>, ou <strong class="font-semibold text-neutral-900">ligados ao RER</strong>, produzindo proteínas para <strong class="font-semibold text-neutral-900">exportação (secreção)</strong>, para a <strong class="font-semibold text-neutral-900">membrana plasmática</strong> e para os <strong class="font-semibold text-neutral-900">lisossomos</strong>.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/c05-3.svg" alt="Retículo endoplasmático rugoso e liso" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Retículo endoplasmático rugoso e liso.</strong> O <strong class="font-semibold text-neutral-900">retículo endoplasmático</strong> é uma rede de membranas contínua com o envelope nuclear. O <strong class="font-semibold text-neutral-900">RER (rugoso)</strong> tem <strong class="font-semibold text-neutral-900">ribossomos aderidos</strong>: <strong class="font-semibold text-neutral-900">sintetiza e modifica proteínas</strong> (dobramento e início da glicosilação). É muito abundante em células <strong class="font-semibold text-neutral-900">secretoras</strong>, como as do <strong class="font-semibold text-neutral-900">pâncreas</strong> e os <strong class="font-semibold text-neutral-900">plasmócitos</strong> (produtores de anticorpos). O <strong class="font-semibold text-neutral-900">REL (liso)</strong> <strong class="font-semibold text-neutral-900">não tem ribossomos</strong>: faz <strong class="font-semibold text-neutral-900">síntese de lipídios</strong> (fosfolipídios e esteroides), <strong class="font-semibold text-neutral-900">detoxificação de drogas e venenos</strong> (muito desenvolvido no <strong class="font-semibold text-neutral-900">fígado</strong>) e <strong class="font-semibold text-neutral-900">armazenamento de Ca²⁺</strong>, essencial para a <strong class="font-semibold text-neutral-900">contração muscular</strong>. Célula que secreta proteína <strong class="font-semibold text-neutral-900">e</strong> faz lipídios e detox usa, respectivamente, <strong class="font-semibold text-neutral-900">RER e REL</strong>.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/c05-4.svg" alt="Complexo de Golgi e a rota secretória" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Complexo de Golgi e a rota secretória.</strong> O <strong class="font-semibold text-neutral-900">complexo de Golgi</strong> é o centro de <strong class="font-semibold text-neutral-900">processamento, modificação e distribuição</strong> de proteínas e lipídios — os “correios” da célula. A <strong class="font-semibold text-neutral-900">face cis</strong> (entrada) recebe vesículas do <strong class="font-semibold text-neutral-900">RER</strong> com proteínas recém-sintetizadas. A <strong class="font-semibold text-neutral-900">região medial</strong> faz a “linha de montagem”: <strong class="font-semibold text-neutral-900">glicosilação</strong> (adição e modificação de açúcares), <strong class="font-semibold text-neutral-900">sulfatação</strong> e <strong class="font-semibold text-neutral-900">fosforilação</strong>. A <strong class="font-semibold text-neutral-900">face trans</strong> (saída) faz a <strong class="font-semibold text-neutral-900">triagem e o empacotamento</strong> em vesículas, enviando o produto para a <strong class="font-semibold text-neutral-900">membrana plasmática</strong>, para <strong class="font-semibold text-neutral-900">secreção (exocitose)</strong> ou para os <strong class="font-semibold text-neutral-900">lisossomos</strong>. Rota completa da síntese proteica: <strong class="font-semibold text-neutral-900">DNA → mRNA → ribossomo (RER) → Golgi → vesícula → destino final</strong>.</p>
+              </div>
+              <!-- BLOCK:END -->
+
+              <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4">
+                <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-amber-700">Macetes</div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="font-semibold">RER</strong> = <strong class="font-semibold">R</strong> de ribossomo e de proteína para exportar; <strong class="font-semibold">REL</strong> = <strong class="font-semibold">L</strong> de lipídio e de “limpeza” (detox).</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Golgi: <strong class="font-semibold">cis</strong> = <strong class="font-semibold">chega</strong>; <strong class="font-semibold">trans</strong> = <strong class="font-semibold">transporta</strong> para fora.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Nucléolo <strong class="font-semibold">fabrica ribossomo</strong>; ribossomo <strong class="font-semibold">fabrica proteína</strong>.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Ribossomo <strong class="font-semibold">não tem membrana</strong>.</span></li>
+                  <!-- TIP:END -->
+                </ul>
+              </div>
+            </div>
+          </article>
+          <!-- TOPIC:END -->
+          <!-- TOPIC:START -->
+          <article class="reveal rounded-xl bg-white">
+            <header class="px-4 py-4 sm:px-5">
+              <div>
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Tópico 02</div>
+                <h3 class="mt-0.5 text-base font-medium">Mitocôndria, lisossomos e peroxissomos</h3>
+              </div>
+            </header>
+            <div class="space-y-6 border-t border-neutral-100 px-4 pb-6 pt-5 sm:px-5">
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/c06-1.svg" alt="Mitocôndria: a usina de energia" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Mitocôndria: a usina de energia.</strong> A <strong class="font-semibold text-neutral-900">mitocôndria</strong> produz a maior parte do <strong class="font-semibold text-neutral-900">ATP</strong> por <strong class="font-semibold text-neutral-900">respiração celular aeróbica</strong>. Tem <strong class="font-semibold text-neutral-900">membrana dupla</strong>: a <strong class="font-semibold text-neutral-900">externa</strong> é lisa; a <strong class="font-semibold text-neutral-900">interna</strong> forma <strong class="font-semibold text-neutral-900">cristas</strong>, onde ficam a <strong class="font-semibold text-neutral-900">cadeia respiratória</strong> e a <strong class="font-semibold text-neutral-900">ATP sintase</strong> (fosforilação oxidativa). O interior é a <strong class="font-semibold text-neutral-900">matriz</strong>, onde ocorre o <strong class="font-semibold text-neutral-900">ciclo de Krebs</strong>. Possui <strong class="font-semibold text-neutral-900">DNA circular próprio e ribossomos</strong>, sinais da sua <strong class="font-semibold text-neutral-900">origem endossimbiótica</strong>, e é herdada <strong class="font-semibold text-neutral-900">da mãe</strong>. Integração: a glicose é quebrada no <strong class="font-semibold text-neutral-900">citoplasma (glicólise)</strong>, e o piruvato segue para a mitocôndria (<strong class="font-semibold text-neutral-900">Krebs + cadeia respiratória</strong>). Segundo os slides, cerca de <strong class="font-semibold text-neutral-900">90% da energia</strong> vem da <strong class="font-semibold text-neutral-900">fosforilação oxidativa</strong> e as mitocôndrias ocupam ~<strong class="font-semibold text-neutral-900">30%</strong> do volume de um hepatócito (Alberts cita ~20%).</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/c06-2.svg" alt="Lisossomos: digestão intracelular" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Lisossomos: digestão intracelular.</strong> <strong class="font-semibold text-neutral-900">Lisossomos</strong> são vesículas membranosas produzidas pelo <strong class="font-semibold text-neutral-900">complexo de Golgi</strong>, com cerca de <strong class="font-semibold text-neutral-900">50 tipos de hidrolases ácidas</strong> (enzimas digestivas) que funcionam em <strong class="font-semibold text-neutral-900">pH ácido (~4,8)</strong>, mantido por bombas de H⁺. São o <strong class="font-semibold text-neutral-900">sistema digestivo da célula</strong>: <strong class="font-semibold text-neutral-900">autofagia</strong> (digestão de organelas defeituosas ou desnecessárias, dentro de um <strong class="font-semibold text-neutral-900">autofagossomo</strong>), <strong class="font-semibold text-neutral-900">heterofagia</strong> (digestão do material trazido por endocitose), <strong class="font-semibold text-neutral-900">fagocitose imunológica</strong> (degradação de patógenos nos <strong class="font-semibold text-neutral-900">macrófagos</strong>), participação na <strong class="font-semibold text-neutral-900">apoptose</strong> e <strong class="font-semibold text-neutral-900">remodelamento tecidual</strong>, como a <strong class="font-semibold text-neutral-900">reabsorção óssea pelos osteoclastos</strong>.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/c06-3.svg" alt="Peroxissomos: oxidação e detox" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Peroxissomos: oxidação e detox.</strong> <strong class="font-semibold text-neutral-900">Peroxissomos</strong> são vesículas de <strong class="font-semibold text-neutral-900">0,1–1,5 µm</strong> presentes em <strong class="font-semibold text-neutral-900">todas as células eucariontes</strong>; surgem por <strong class="font-semibold text-neutral-900">fissão de peroxissomos preexistentes</strong> ou a partir do <strong class="font-semibold text-neutral-900">RE</strong>. Funções: <strong class="font-semibold text-neutral-900">β-oxidação de ácidos graxos de cadeia muito longa</strong> (que a mitocôndria não degrada), <strong class="font-semibold text-neutral-900">detoxificação do H₂O₂</strong> pela <strong class="font-semibold text-neutral-900">catalase</strong> (<strong class="font-semibold text-neutral-900">H₂O₂ → H₂O + O₂</strong>), metabolismo de <strong class="font-semibold text-neutral-900">aminoácidos e purinas</strong> e <strong class="font-semibold text-neutral-900">síntese de plasmalogênios</strong>, fosfolipídios essenciais para a <strong class="font-semibold text-neutral-900">mielina</strong>. Em <strong class="font-semibold text-neutral-900">plantas e leveduras</strong>, convertem <strong class="font-semibold text-neutral-900">lipídios em carboidratos</strong> (os slides chamam de “glioneogênese”; na literatura, é o <strong class="font-semibold text-neutral-900">ciclo do glioxilato</strong> dos glioxissomos).</p>
+              </div>
+              <!-- BLOCK:END -->
+
+              <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4">
+                <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-amber-700">Macetes</div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Mitocôndria e cloroplasto: <strong class="font-semibold">membrana dupla + DNA próprio</strong> = ex-bactérias (endossimbiose).</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span><strong class="font-semibold">Lisossomo</strong> = <strong class="font-semibold">estômago</strong> da célula (ácido + enzimas). <strong class="font-semibold">Peroxissomo</strong> = <strong class="font-semibold">catalase</strong> contra H₂O₂.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Cristas = <strong class="font-semibold">cadeia respiratória</strong>; matriz = <strong class="font-semibold">Krebs</strong>.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Osteoclasto reabsorve osso com ajuda de <strong class="font-semibold">enzimas lisossômicas</strong>.</span></li>
+                  <!-- TIP:END -->
+                </ul>
+              </div>
+            </div>
+          </article>
+          <!-- TOPIC:END -->
+          <!-- TOPIC:START -->
+          <article class="reveal rounded-xl bg-white">
+            <header class="px-4 py-4 sm:px-5">
+              <div>
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Tópico 03</div>
+                <h3 class="mt-0.5 text-base font-medium">Citoesqueleto, centrossomo, cílios e flagelos</h3>
+              </div>
+            </header>
+            <div class="space-y-6 border-t border-neutral-100 px-4 pb-6 pt-5 sm:px-5">
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/c07-1.svg" alt="Os três filamentos do citoesqueleto" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Os três filamentos do citoesqueleto.</strong> O <strong class="font-semibold text-neutral-900">citoesqueleto</strong> é uma rede <strong class="font-semibold text-neutral-900">dinâmica</strong> de filamentos proteicos que dá <strong class="font-semibold text-neutral-900">forma, organização e movimento</strong> à célula. <strong class="font-semibold text-neutral-900">Filamentos de actina (microfilamentos, ~7 nm)</strong>: <strong class="font-semibold text-neutral-900">contração muscular</strong> (com a miosina), <strong class="font-semibold text-neutral-900">movimento celular</strong> e <strong class="font-semibold text-neutral-900">divisão celular</strong> (anel contrátil da citocinese). <strong class="font-semibold text-neutral-900">Filamentos intermediários (~10 nm)</strong>: <strong class="font-semibold text-neutral-900">resistência mecânica</strong> (ex.: queratina nas células epiteliais; lâmina nuclear). <strong class="font-semibold text-neutral-900">Microtúbulos (~25 nm, de tubulina)</strong>: <strong class="font-semibold text-neutral-900">transporte</strong> de vesículas e organelas, formação do <strong class="font-semibold text-neutral-900">fuso mitótico</strong> na divisão e estrutura de <strong class="font-semibold text-neutral-900">cílios e flagelos</strong>.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/c07-2.svg" alt="Centrossomo e centríolos" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Centrossomo e centríolos.</strong> O <strong class="font-semibold text-neutral-900">centrossomo</strong> é o principal <strong class="font-semibold text-neutral-900">centro organizador de microtúbulos (MTOC)</strong> da célula animal. É formado por <strong class="font-semibold text-neutral-900">um par de centríolos dispostos perpendicularmente</strong>, envolvidos por <strong class="font-semibold text-neutral-900">material pericentriolar (PCM)</strong>; cada centríolo tem <strong class="font-semibold text-neutral-900">9 trincas de microtúbulos</strong>. Funções: <strong class="font-semibold text-neutral-900">nucleação de microtúbulos</strong> durante a interfase, <strong class="font-semibold text-neutral-900">formação do fuso mitótico</strong> (essencial para separar os cromossomos), formação de <strong class="font-semibold text-neutral-900">cílios e flagelos</strong> (como <strong class="font-semibold text-neutral-900">corpo basal</strong>) e <strong class="font-semibold text-neutral-900">definição do plano de divisão</strong> celular. Células vegetais superiores <strong class="font-semibold text-neutral-900">não têm centríolos</strong>.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/c07-3.svg" alt="Cílios x flagelos: o axonema 9+2" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Cílios x flagelos: o axonema 9+2.</strong> Cílios e flagelos compartilham o <strong class="font-semibold text-neutral-900">axonema 9+2</strong>: <strong class="font-semibold text-neutral-900">9 pares de microtúbulos periféricos + 1 par central</strong>. Proteínas <strong class="font-semibold text-neutral-900">dineína</strong> formam pontes entre os pares e, gastando ATP, geram o <strong class="font-semibold text-neutral-900">deslizamento dos microtúbulos</strong>, que vira movimento. <strong class="font-semibold text-neutral-900">Cílios</strong>: <strong class="font-semibold text-neutral-900">numerosos e curtos (~10 µm)</strong>, com <strong class="font-semibold text-neutral-900">batimento coordenado</strong>; no <strong class="font-semibold text-neutral-900">epitélio respiratório</strong> removem <strong class="font-semibold text-neutral-900">muco e partículas</strong>, e na <strong class="font-semibold text-neutral-900">tuba uterina</strong> transportam o <strong class="font-semibold text-neutral-900">ovócito</strong>. <strong class="font-semibold text-neutral-900">Flagelos</strong>: <strong class="font-semibold text-neutral-900">poucos e longos (~50–200 µm)</strong>, com <strong class="font-semibold text-neutral-900">movimento ondulatório</strong> propulsivo, como no <strong class="font-semibold text-neutral-900">espermatozoide</strong>. O <strong class="font-semibold text-neutral-900">flagelo bacteriano</strong> tem estrutura completamente diferente, <strong class="font-semibold text-neutral-900">sem axonema 9+2</strong>.</p>
+              </div>
+              <!-- BLOCK:END -->
+
+              <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4">
+                <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-amber-700">Macetes</div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Do mais fino ao mais grosso: <strong class="font-semibold">actina (7) → intermediário (10) → microtúbulo (25 nm)</strong>.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Microtúbulo é o “<strong class="font-semibold">trilho</strong>” (transporte, fuso, cílio); actina é o “<strong class="font-semibold">músculo</strong>”; intermediário é o “<strong class="font-semibold">cabo de aço</strong>”.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Axonema = <strong class="font-semibold">9 + 2</strong>; centríolo = <strong class="font-semibold">9 trincas</strong> e nenhum central.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Cílio = <strong class="font-semibold">muitos e curtos</strong>; flagelo = <strong class="font-semibold">poucos e longos</strong>.</span></li>
+                  <!-- TIP:END -->
+                </ul>
+              </div>
+            </div>
+          </article>
+          <!-- TOPIC:END -->
+          <!-- TOPIC:START -->
+          <article class="reveal rounded-xl bg-white">
+            <header class="px-4 py-4 sm:px-5">
+              <div>
+                <div class="text-[11px] font-medium uppercase tracking-wider text-neutral-400">Tópico 04</div>
+                <h3 class="mt-0.5 text-base font-medium">Célula vegetal e integração das organelas</h3>
+              </div>
+            </header>
+            <div class="space-y-6 border-t border-neutral-100 px-4 pb-6 pt-5 sm:px-5">
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/c08-1.svg" alt="Parede celular, cloroplasto e vacúolo" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Parede celular, cloroplasto e vacúolo.</strong> A <strong class="font-semibold text-neutral-900">parede celular</strong> fica <strong class="font-semibold text-neutral-900">por fora da membrana plasmática</strong>: nas plantas é de <strong class="font-semibold text-neutral-900">celulose</strong> (em microfibrilas), nos fungos de <strong class="font-semibold text-neutral-900">quitina</strong> e nas bactérias de <strong class="font-semibold text-neutral-900">peptidoglicano</strong>. Protege contra <strong class="font-semibold text-neutral-900">ruptura por pressão osmótica</strong>, mantém a forma e permite a <strong class="font-semibold text-neutral-900">pressão de turgor</strong>, que sustenta a planta. O <strong class="font-semibold text-neutral-900">cloroplasto</strong>, exclusivo de <strong class="font-semibold text-neutral-900">plantas e algas</strong>, faz <strong class="font-semibold text-neutral-900">fotossíntese</strong>: tem <strong class="font-semibold text-neutral-900">dupla membrana</strong>, <strong class="font-semibold text-neutral-900">tilacoides</strong> empilhados em <strong class="font-semibold text-neutral-900">grana</strong> (com <strong class="font-semibold text-neutral-900">clorofila</strong>), <strong class="font-semibold text-neutral-900">estroma</strong> com as enzimas do <strong class="font-semibold text-neutral-900">ciclo de Calvin</strong> e <strong class="font-semibold text-neutral-900">DNA e ribossomos próprios</strong> (origem endossimbiótica). O <strong class="font-semibold text-neutral-900">vacúolo central</strong> pode ocupar <strong class="font-semibold text-neutral-900">até 90%</strong> da célula vegetal madura: <strong class="font-semibold text-neutral-900">turgor</strong>, armazenamento de <strong class="font-semibold text-neutral-900">pigmentos (antocianinas)</strong>, nutrientes, íons e resíduos, <strong class="font-semibold text-neutral-900">defesa química</strong> e controle osmótico. Em células animais, os vacúolos são pequenos (digestivos, de armazenamento; contráteis em protistas).</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/c08-2.svg" alt="Célula animal x célula vegetal" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Célula animal x célula vegetal.</strong> Diferenças que caem: a célula <strong class="font-semibold text-neutral-900">vegetal</strong> tem <strong class="font-semibold text-neutral-900">parede de celulose</strong>, <strong class="font-semibold text-neutral-900">cloroplastos e outros plastos</strong> (amiloplastos armazenam amido) e <strong class="font-semibold text-neutral-900">vacúolo grande e central</strong>; a <strong class="font-semibold text-neutral-900">animal</strong> não tem nenhum desses e tem <strong class="font-semibold text-neutral-900">vacúolos pequenos e múltiplos</strong>. A <strong class="font-semibold text-neutral-900">animal</strong> tem <strong class="font-semibold text-neutral-900">centríolos</strong>, ausentes nas plantas superiores, e <strong class="font-semibold text-neutral-900">lisossomos frequentes</strong> (na vegetal são raros: o vacúolo assume a digestão). <strong class="font-semibold text-neutral-900">Ambas</strong> têm <strong class="font-semibold text-neutral-900">mitocôndrias</strong> e <strong class="font-semibold text-neutral-900">complexo de Golgi</strong> (nas plantas, organizado em <strong class="font-semibold text-neutral-900">dictiossomos</strong>). Atenção: a planta tem cloroplasto <strong class="font-semibold text-neutral-900">e também</strong> mitocôndria.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/c08-3.svg" alt="Quantas membranas tem cada organela?" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Quantas membranas tem cada organela?.</strong> Tabela-resumo da aula. <strong class="font-semibold text-neutral-900">Membrana dupla</strong>: <strong class="font-semibold text-neutral-900">núcleo</strong> (armazenamento genético e transcrição), <strong class="font-semibold text-neutral-900">mitocôndria</strong> (ATP) e <strong class="font-semibold text-neutral-900">cloroplasto</strong> (fotossíntese, só vegetais e algas). <strong class="font-semibold text-neutral-900">Membrana simples</strong>: <strong class="font-semibold text-neutral-900">RER</strong> (síntese e dobramento de proteínas), <strong class="font-semibold text-neutral-900">REL</strong> (lipídios, detox, Ca²⁺), <strong class="font-semibold text-neutral-900">Golgi</strong> (modificação e distribuição), <strong class="font-semibold text-neutral-900">lisossomo</strong> (digestão intracelular), <strong class="font-semibold text-neutral-900">peroxissomo</strong> (β-oxidação e detox do H₂O₂) e <strong class="font-semibold text-neutral-900">vacúolo</strong> (armazenamento e turgor). <strong class="font-semibold text-neutral-900">Sem membrana</strong>: <strong class="font-semibold text-neutral-900">ribossomo</strong> (síntese proteica), presente em <strong class="font-semibold text-neutral-900">todas</strong> as células.</p>
+              </div>
+              <!-- BLOCK:END -->
+              <!-- BLOCK:START -->
+              <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
+                <div class="img-fallback skel aspect-video w-full shrink-0 overflow-hidden rounded-2xl sm:aspect-[5/4] sm:w-[280px] lg:w-[340px]">
+                  <img src="img/c08-4.svg" alt="Organelas trabalhando em equipe" loading="lazy" class="h-full w-full object-cover" decoding="async" onerror="this.style.display='none';this.parentNode.classList.remove('skel')">
+                </div>
+                <p class="max-w-prose text-sm leading-relaxed text-neutral-600"><strong class="font-semibold text-neutral-900">Organelas trabalhando em equipe.</strong> As organelas funcionam <strong class="font-semibold text-neutral-900">integradas</strong>. <strong class="font-semibold text-neutral-900">Síntese proteica</strong>: DNA no <strong class="font-semibold text-neutral-900">núcleo</strong> → <strong class="font-semibold text-neutral-900">mRNA</strong> → <strong class="font-semibold text-neutral-900">ribossomo no RER</strong> → <strong class="font-semibold text-neutral-900">Golgi</strong> → <strong class="font-semibold text-neutral-900">vesícula</strong> → destino final. <strong class="font-semibold text-neutral-900">Produção de energia</strong>: glicose processada no <strong class="font-semibold text-neutral-900">citoplasma (glicólise)</strong> → <strong class="font-semibold text-neutral-900">mitocôndria (Krebs + cadeia respiratória)</strong> → <strong class="font-semibold text-neutral-900">ATP</strong> distribuído pela célula. <strong class="font-semibold text-neutral-900">Reciclagem</strong>: membranas do <strong class="font-semibold text-neutral-900">RE</strong> formam o <strong class="font-semibold text-neutral-900">autofagossomo</strong>, que se funde ao <strong class="font-semibold text-neutral-900">lisossomo</strong> e degrada organelas danificadas; os produtos voltam ao citoplasma. <strong class="font-semibold text-neutral-900">Sinalização</strong>: a <strong class="font-semibold text-neutral-900">membrana</strong> recebe o sinal → <strong class="font-semibold text-neutral-900">segundo mensageiro</strong> → o <strong class="font-semibold text-neutral-900">RE libera Ca²⁺</strong> → a <strong class="font-semibold text-neutral-900">mitocôndria</strong> responde com energia → o <strong class="font-semibold text-neutral-900">núcleo</strong> altera a expressão gênica.</p>
+              </div>
+              <!-- BLOCK:END -->
+
+              <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4">
+                <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-amber-700">Macetes</div>
+                <ul class="space-y-1.5 text-sm text-neutral-700">
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Exclusivos da vegetal: <strong class="font-semibold">parede, cloroplasto, vacúolo central</strong> (“<strong class="font-semibold">PCV</strong>”). Exclusivo da animal: <strong class="font-semibold">centríolo</strong>.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Membrana dupla: <strong class="font-semibold">N-M-C</strong> (núcleo, mitocôndria, cloroplasto).</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Planta respira também: tem <strong class="font-semibold">mitocôndria</strong>.</span></li>
+                  <!-- TIP:END -->
+                  <!-- TIP:START -->
+                  <li class="flex gap-2"><span class="text-amber-500">•</span><span>Vacúolo cheio = célula <strong class="font-semibold">túrgida</strong>; a parede impede que ela estoure.</span></li>
+                  <!-- TIP:END -->
+                </ul>
+              </div>
+            </div>
+          </article>
+          <!-- TOPIC:END -->
+          </div>
+        </section>
+      </div>
+
+    </main>
+  </div>
+
+  <script>
+    // Capítulos: clicar = seek; durante a reprodução, destaca o capítulo atual
+    (function () {
+      var v = document.getElementById('player');
+      if (!v) return; // vídeo ainda em produção
+      var segs = document.querySelectorAll('.chapter-seg');
+      var items = document.querySelectorAll('.chapter-item');
+      var starts = Array.prototype.map.call(segs, function (s) { return +s.dataset.start; });
+      function mark() {
+        var i = 0, t = v.currentTime;
+        starts.forEach(function (s, k) { if (t >= s) i = k; });
+        segs.forEach(function (s, k) { s.classList.toggle('is-active', k === i); });
+        items.forEach(function (s, k) { s.classList.toggle('is-active', k === i); });
+      }
+      document.querySelectorAll('[data-start]').forEach(function (el) {
+        el.addEventListener('click', function () { v.currentTime = +el.dataset.start; var p = v.play(); if (p) p.catch(function () {}); mark(); });
+      });
+      v.addEventListener('timeupdate', mark);
+      mark();
+    })();
+  </script>
+  <script>
+    // Desktop: a coluna de questões cabe sempre na parte visível da tela (sem cortar alternativas)
+    (function () {
+      var p = document.getElementById('painel-questoes'), mq = window.matchMedia('(min-width: 1024px)'), raf = 0;
+      function fit() {
+        raf = 0;
+        if (!mq.matches) { p.style.maxHeight = ''; return; }
+        var top = Math.max(p.getBoundingClientRect().top, 24);
+        p.style.maxHeight = Math.max(window.innerHeight - top - 24, 240) + 'px';
+      }
+      function req() { if (!raf) raf = requestAnimationFrame(fit); }
+      window.addEventListener('scroll', req, { passive: true });
+      window.addEventListener('resize', req);
+      fit();
+    })();
+  </script>
+</body>
+</html>

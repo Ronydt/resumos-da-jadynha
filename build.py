@@ -14,11 +14,12 @@ Escreve:
 
 Uso:  python site/build.py   (de qualquer pasta)
 
-Seções: o manifesto tem "secoes" e cada aula tem "secao". Fisiologia e
-bioquímica usam templates/aula.tpl.html; anatomia usa templates/anatomia.tpl.html.
-Ordem na página inicial: SECTION_ORDER (bioquímica primeiro).
-Aulas de anatomia ou bioquímica sem entrada em conteudo.json (ou com tópicos
-faltando) viram página "em produção" (textos do manifesto), nunca quebram o build.
+Seções: o manifesto tem "secoes" e cada aula tem "secao". Fisiologia,
+bioquímica e citologia usam templates/aula.tpl.html; anatomia usa templates/anatomia.tpl.html.
+Ordem na página inicial: SECTION_ORDER (citologia primeiro: próxima prova).
+Aulas de anatomia, bioquímica ou citologia sem entrada em conteudo.json (ou com
+tópicos faltando) viram página "em produção" (textos do manifesto), nunca quebram o build.
+Seções tolerantes como bioquímica: TOLERANT (ícone/cor/kicker de reserva em FALLBACK).
 Fisiologia continua exigindo conteudo.json completo.
 
 Teste com dados alternativos:  DIVA_DATA=/pasta/com/jsons python build.py
@@ -33,8 +34,8 @@ import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE_TITLE = "Revisão para as provas"
-SITE_SUBTITLE = "Bioquímica · Anatomia Humana · Fisiologia Humana e Biofísica"
-SECTION_ORDER = ["bioquimica", "anatomia", "fisiologia"]   # bioquímica primeiro: próxima prova
+SITE_SUBTITLE = "Citologia, Embriologia e Histologia · Bioquímica · Anatomia Humana · Fisiologia Humana e Biofísica"
+SECTION_ORDER = ["citologia", "bioquimica", "anatomia", "fisiologia"]   # citologia primeiro: próxima prova
 
 
 def load(rel, default=None):
@@ -208,12 +209,13 @@ def build_lesson(ma, ca, caps, tpl, secao="fisiologia"):
     (página/tópicos "em produção"); em fisiologia o comportamento é o original."""
     slug = ma["slug"]
     topics = ma["topics"]
-    bioq = secao == "bioquimica"
+    bioq = secao in TOLERANT
     em_producao = False
     if bioq:
-        fb_icon, fb_color = BIOQ_FALLBACK.get(slug, ("🧪", "#E3F0D8"))
+        fb_map, fb_def, fb_kicker = TOLERANT[secao]
+        fb_icon, fb_color = fb_map.get(slug, fb_def)
         num = re.sub(r"\D", "", slug)
-        base = {"short": "Aula %s" % num if num else ma["title"], "kicker": "Bioquímica",
+        base = {"short": "Aula %s" % num if num else ma["title"], "kicker": fb_kicker,
                 "title": ma["title"], "icon": fb_icon, "color": fb_color,
                 "description": "Conteúdo completo em produção — por enquanto, os esquemas e o resumo de cada tópico.",
                 "topics": []}
@@ -302,7 +304,7 @@ def build_lesson(ma, ca, caps, tpl, secao="fisiologia"):
                            ["em produção" if em_producao else plural(qn, "questão", "questões")])
     search = [ma["title"]] + [t["title"] for t in topics]
     if bioq:
-        search = ["bioquímica"] + search + [im["title"] for t in topics for im in t.get("images", [])]
+        search = [TOLERANT[secao][2].lower()] + search + [im["title"] for t in topics for im in t.get("images", [])]
     card = fill(CARD,
                 href="%s.html" % slug, slug=slug,
                 search_text=attr(" ".join(search)),
@@ -322,6 +324,22 @@ BIOQ_FALLBACK = {
     "bioq07": ("🔄", "#DCD6F7"),   # introdução ao metabolismo — lilás
     "bioq08": ("🍬", "#F8D7DE"),   # glicólise — rosa
     "bioq09": ("⚡", "#BFE8D3"),   # Krebs e cadeia respiratória — menta
+}
+
+# ---------------------------------------------------------------- citologia
+CITO_FALLBACK = {
+    "cito01": ("🔬", "#DCE9F8"),   # estrutura geral das células
+    "cito02": ("🧫", "#BFE8D3"),   # organelas
+    "cito03": ("🧬", "#DCD6F7"),   # ciclo e divisão celular
+    "cito04": ("🥚", "#F9C6B8"),   # gametogênese
+    "cito05": ("👶", "#FBE3A0"),   # desenvolvimento embrionário e placenta
+    "cito06": ("🧱", "#F8D7DE"),   # histologia
+}
+
+# seções com página tolerante (conteúdo pode faltar): id -> (fallback, padrão, kicker)
+TOLERANT = {
+    "bioquimica": (BIOQ_FALLBACK, ("🧪", "#E3F0D8"), "Bioquímica"),
+    "citologia": (CITO_FALLBACK, ("🔬", "#DCE9F8"), "Citologia"),
 }
 
 
@@ -358,9 +376,12 @@ SECTION = """      <!-- SECAO:START {{sec_id}} -->
 SEC_STYLE = {
     "anatomia": ("text-rose-600", "bg-rose-500", "Prova prática · feita"),
     "fisiologia": ("text-blue-600", "bg-blue-500", "Prova teórica"),
-    "bioquimica": ("text-emerald-600", "bg-emerald-500", "Prova teórica · próxima"),
+    "bioquimica": ("text-emerald-600", "bg-emerald-500", "Prova teórica"),
+    "citologia": ("text-violet-600", "bg-violet-500", "Prova teórica · próxima"),
 }
-SECAO_PADRAO = {"bioquimica": {"id": "bioquimica", "title": "Bioquímica", "subtitle": "Revisão para a prova teórica"}}
+SECAO_PADRAO = {"bioquimica": {"id": "bioquimica", "title": "Bioquímica", "subtitle": "Revisão para a prova teórica"},
+                "citologia": {"id": "citologia", "title": "Citologia, Embriologia e Histologia",
+                              "subtitle": "Revisão para a prova teórica"}}
 
 SIMULADO = """        <!-- Simulado da prova prática -->
         <div id="simulado" class="sim anim-up mb-8 overflow-hidden rounded-2xl bg-neutral-900 p-5 text-white sm:p-7" style="--d:260ms">
@@ -665,9 +686,9 @@ def main():
                 print("%-20s %2d questões  vídeo: %-3s capítulos: %-3s fotos: %2d  identificação: %d%s" % (
                     ma["slug"], qn, "sim" if has_video else "não", "sim" if has_caps else "não", nf, ni,
                     "" if ca else "  (sem conteudo.json: página em produção)"))
-            elif sec["id"] == "bioquimica":
+            elif sec["id"] in TOLERANT:
                 ca = caulas.get(ma["slug"])
-                card, qn, has_video, has_caps = build_lesson(ma, ca, caps, tpl_aula, "bioquimica")
+                card, qn, has_video, has_caps = build_lesson(ma, ca, caps, tpl_aula, sec["id"])
                 print("%-20s %2d questões  vídeo: %-3s capítulos: %-3s%s" % (
                     ma["slug"], qn, "sim" if has_video else "não", "sim" if has_caps else "não",
                     "" if ca else "  (sem conteudo.json: página em produção)"))

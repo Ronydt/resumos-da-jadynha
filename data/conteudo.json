@@ -5574,6 +5574,2241 @@
      ]
     }
    ]
+  },
+  {
+   "slug": "cito01",
+   "short": "Aula 01",
+   "kicker": "Citologia · Aula 01",
+   "title": "Estrutura geral das células",
+   "icon": "🔬",
+   "color": "#DCE9F8",
+   "description": "Teoria celular, células procarióticas x eucarióticas, Gram-positivas x Gram-negativas, membrana plasmática (mosaico fluido), transporte passivo e ativo, sinalização celular e doenças de base celular.",
+   "topics": [
+    {
+     "id": "c01",
+     "title": "Procariontes x eucariontes",
+     "blocks": [
+      {
+       "img": "img/c01-1.svg",
+       "title": "Teoria celular e os dois tipos de célula",
+       "texto": "A **teoria celular** tem três ideias: **todo ser vivo é formado por células**, a **célula é a unidade fundamental da vida** e **toda célula surge de outra célula**. Existem dois grandes tipos. A **procariótica** (pro = antes, karyon = núcleo) **não tem núcleo delimitado por membrana**: o DNA fica disperso numa região do citoplasma chamada **nucleoide**. São as **bactérias e arqueas**. A **eucariótica** (eu = verdadeiro) tem **núcleo verdadeiro**, envolto pelo **envelope nuclear**, e **organelas membranosas** especializadas. São as células de **animais, plantas, fungos e protozoários**. Eucarióticas costumam medir **10–100 µm**; procarióticas, **1–10 µm**."
+      },
+      {
+       "img": "img/c01-2.svg",
+       "title": "Anatomia da célula procariótica",
+       "texto": "A procariótica é simples, mas eficiente. Seus componentes: **DNA circular único** no **nucleoide** (sem membrana em volta); **ribossomos 70S**, formados pelas subunidades **30S e 50S**, que fazem a síntese de proteínas e são **alvo de antibióticos**; **parede celular de peptidoglicano** (nas bactérias), que dá forma e protege contra a ruptura osmótica; e **membrana plasmática**, a bicamada fosfolipídica que envolve o citoplasma e regula o transporte. Muitas bactérias têm **plasmídeos**, pequenos DNAs circulares extras que podem carregar **genes de resistência** e passar de uma bactéria para outra. A reprodução é por **fissão binária**."
+      },
+      {
+       "img": "img/c01-3.svg",
+       "title": "Gram-positiva x Gram-negativa",
+       "texto": "A **coloração de Gram** é um exame diagnóstico clássico baseado na **parede bacteriana**, essencial para escolher o antibiótico. **Gram-positivas** têm uma **camada grossa de peptidoglicano** e **não têm membrana externa**: retêm o corante e ficam **roxas**. **Gram-negativas** têm uma **camada fina de peptidoglicano** coberta por uma **membrana externa** rica em **lipopolissacarídeo (LPS, a endotoxina)**: ficam **rosadas/avermelhadas**. Essa membrana externa funciona como barreira extra e, quando se altera, **impede a entrada de antibióticos** — uma das bases da **resistência bacteriana**."
+      },
+      {
+       "img": "img/c01-4.svg",
+       "title": "Comparação e o porquê dos antibióticos",
+       "texto": "A comparação explica a **toxicidade seletiva** dos antibióticos. A **penicilina** impede a síntese do **peptidoglicano** da parede bacteriana; as **células humanas não têm parede celular**, então não são atingidas. Outros antibióticos (como tetraciclinas e aminoglicosídeos) atacam os **ribossomos 70S** e poupam os **80S** humanos. Resumo das diferenças: núcleo (ausente x presente), DNA (**circular** no citoplasma x **linear** em cromossomos), ribossomos (**70S** x **80S**), organelas membranosas (ausentes x presentes), tamanho (1–10 x 10–100 µm) e reprodução (**fissão binária** x **mitose/meiose**)."
+      }
+     ],
+     "tips": [
+      "**Pro** = antes do núcleo; **Eu** = núcleo verdadeiro.",
+      "Ribossomo **70S** = bactéria (**30 + 50**); **80S** = eucarioto (**40 + 60**). Não é soma simples: S mede sedimentação.",
+      "Gram **+** = **parede grossa, roxa**; Gram **−** = parede fina + **membrana externa com LPS**, rosa.",
+      "Penicilina mata bactéria e não você porque **você não tem peptidoglicano**."
+     ],
+     "questions": [
+      {
+       "q": "Ao analisar uma amostra ao microscópio eletrônico, um estudante observa células sem envelope nuclear, com DNA circular disperso no citoplasma e ribossomos 70S. Essas células são:",
+       "opts": [
+        "Eucarióticas animais",
+        "Eucarióticas vegetais",
+        "Procarióticas, como bactérias",
+        "Fungos unicelulares",
+        "Protozoários"
+       ],
+       "a": 2,
+       "why": "ausência de núcleo delimitado, DNA circular no nucleoide e ribossomos 70S são marcas das procarióticas (bactérias e arqueas)."
+      },
+      {
+       "q": "A penicilina destrói bactérias sem lesar as células do paciente. Isso acontece porque ela:",
+       "opts": [
+        "Inibe a síntese do peptidoglicano da parede celular, estrutura ausente nas células humanas",
+        "Destrói o núcleo das bactérias, ausente nas células humanas",
+        "Bloqueia ribossomos 80S",
+        "Dissolve a bicamada fosfolipídica de qualquer célula",
+        "Impede a mitose bacteriana"
+       ],
+       "a": 0,
+       "why": "bactéria não tem núcleo e não faz mitose. O alvo da penicilina é o peptidoglicano, que só existe na parede bacteriana."
+      },
+      {
+       "q": "Na coloração de Gram, uma bactéria que apresenta camada fina de peptidoglicano e membrana externa com lipopolissacarídeo é classificada como:",
+       "opts": [
+        "Gram-positiva, corada em roxo",
+        "Gram-negativa, corada em rosa/vermelho",
+        "Gram-positiva, sem parede",
+        "Eucariótica",
+        "Gram-negativa, com camada grossa de peptidoglicano"
+       ],
+       "a": 1,
+       "why": "Gram-negativa = peptidoglicano fino + membrana externa com LPS (endotoxina). Gram-positiva tem camada grossa e fica roxa."
+      },
+      {
+       "q": "Qual característica é encontrada tanto em células procarióticas quanto em eucarióticas?",
+       "opts": [
+        "Envelope nuclear",
+        "Mitocôndrias",
+        "Complexo de Golgi",
+        "Ribossomos 80S",
+        "Membrana plasmática e ribossomos"
+       ],
+       "a": 4,
+       "why": "toda célula tem membrana plasmática, citoplasma, material genético e ribossomos (70S nas procarióticas, 80S nas eucarióticas)."
+      },
+      {
+       "q": "Alguns antibióticos, como as tetraciclinas, inibem a síntese proteica bacteriana com pouco efeito sobre as células humanas. A base estrutural dessa seletividade é a diferença entre:",
+       "opts": [
+        "Membrana plasmática bacteriana e humana, que são idênticas",
+        "Os ribossomos 70S bacterianos e os ribossomos 80S humanos",
+        "O DNA linear bacteriano e o DNA circular humano",
+        "As mitocôndrias bacterianas e humanas",
+        "A parede de celulose bacteriana e a humana"
+       ],
+       "a": 1,
+       "why": "bactéria tem ribossomo 70S (30S + 50S); a célula humana, 80S (40S + 60S). O DNA bacteriano é circular, e bactéria não tem mitocôndria."
+      }
+     ]
+    },
+    {
+     "id": "c02",
+     "title": "Membrana plasmática: mosaico fluido",
+     "blocks": [
+      {
+       "img": "img/c02-1.svg",
+       "title": "A bicamada fosfolipídica",
+       "texto": "A membrana plasmática segue o **modelo do mosaico fluido**. Sua estrutura básica é uma **bicamada de fosfolipídios**. Cada fosfolipídio é **anfipático**: tem **cabeça polar (hidrofílica)**, que fica voltada para a água dos meios extra e intracelular, e **caudas apolares (hidrofóbicas)**, escondidas no interior da bicamada. É **fluido** porque lipídios e muitas proteínas **se deslocam lateralmente**; é **mosaico** porque proteínas variadas ficam inseridas na bicamada, como peças de um mosaico. O **colesterol**, entre os fosfolipídios, **regula a fluidez** da membrana nas células animais."
+      },
+      {
+       "img": "img/c02-2.svg",
+       "title": "Proteínas: quem faz o trabalho",
+       "texto": "Se os fosfolipídios dão a **estrutura**, as **proteínas** dão a **função**. **Proteínas integrais** atravessam a bicamada (transmembrana); **proteínas periféricas** ficam associadas a uma das faces. Elas atuam como **canais** e **transportadoras** (passagem **seletiva** de íons e moléculas polares, como glicose), **receptores** de hormônios e sinais químicos, **enzimas**, moléculas de **adesão** entre células e com a matriz extracelular, e pontos de **ancoragem do citoesqueleto**. Por isso, quando a pergunta fala em passagem controlada de **íons**, a resposta é **proteínas de canal ou de transporte**."
+      },
+      {
+       "img": "img/c02-3.svg",
+       "title": "Carboidratos e funções da membrana",
+       "texto": "Os **carboidratos** ficam na **face externa**, ligados a proteínas (**glicoproteínas**) ou a lipídios (**glicolipídios**), formando o **glicocálice**. Eles funcionam como um **crachá**: servem para **reconhecimento celular** (por exemplo, os antígenos dos **grupos sanguíneos ABO**) e adesão. Em conjunto, a membrana garante **seletividade** (controla o que entra e sai), **comunicação** (receptores), **reconhecimento**, **adesão** e **transporte**. Frase da revisão: **fosfolipídios (estrutura), proteínas (função) e carboidratos (reconhecimento)**; o **colesterol regula a fluidez**."
+      }
+     ],
+     "tips": [
+      "Fosfolipídio = **cabeça que ama água, cauda que foge dela**.",
+      "**Fluido** = as peças se mexem; **mosaico** = proteínas espalhadas na bicamada.",
+      "Estrutura = **fosfolipídio**; função = **proteína**; crachá = **carboidrato**; fluidez = **colesterol**.",
+      "Íon não atravessa a bicamada sozinho: precisa de **proteína canal ou transportadora**."
+     ],
+     "questions": [
+      {
+       "q": "A organização da membrana plasmática permite que ela funcione como barreira seletiva entre os meios intra e extracelular. Qual componente forma a estrutura básica em bicamada dessa membrana?",
+       "opts": [
+        "Glicoproteínas",
+        "Fosfolipídios",
+        "Proteínas periféricas",
+        "Colesterol",
+        "Ribossomos"
+       ],
+       "a": 1,
+       "why": "a bicamada é formada por fosfolipídios anfipáticos. Colesterol só regula a fluidez; glicoproteínas fazem reconhecimento.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "Uma célula precisa permitir a passagem controlada de determinados íons através da membrana plasmática. Qual componente está mais diretamente envolvido nesse transporte seletivo?",
+       "opts": [
+        "Fosfolipídios do núcleo",
+        "Colesterol mitocondrial",
+        "Ribossomos livres",
+        "Proteínas de canal ou transporte",
+        "Filamentos de cromatina"
+       ],
+       "a": 3,
+       "why": "íons são carregados e não atravessam o interior hidrofóbico da bicamada; passam por proteínas de canal ou transportadoras.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "No modelo do mosaico fluido, a molécula inserida entre os fosfolipídios que regula a fluidez da membrana das células animais é:",
+       "opts": [
+        "O colesterol",
+        "A glicose",
+        "O glicogênio",
+        "A actina",
+        "O RNA ribossômico"
+       ],
+       "a": 0,
+       "why": "o colesterol se encaixa entre os fosfolipídios e estabiliza a fluidez da membrana animal."
+      },
+      {
+       "q": "Na transfusão de sangue, a compatibilidade ABO depende de moléculas presentes na superfície das hemácias. Esses marcadores de reconhecimento pertencem a qual componente da membrana?",
+       "opts": [
+        "Fosfolipídios da face interna",
+        "Proteínas do citoesqueleto",
+        "Carboidratos ligados a proteínas e lipídios (glicocálice)",
+        "Colesterol",
+        "Ribossomos aderidos"
+       ],
+       "a": 2,
+       "why": "os antígenos A e B são cadeias de carboidrato do glicocálice: glicoproteínas e glicolipídios fazem o reconhecimento celular."
+      },
+      {
+       "q": "Sobre a membrana plasmática, assinale a alternativa correta:",
+       "opts": [
+        "É rígida, e suas proteínas ficam imóveis",
+        "Os fosfolipídios voltam as caudas hidrofóbicas para a água",
+        "Os carboidratos ficam voltados para o citoplasma",
+        "As proteínas não participam do transporte",
+        "Os fosfolipídios voltam as cabeças polares para os meios aquosos e as caudas apolares para o interior da bicamada"
+       ],
+       "a": 4,
+       "why": "cabeça hidrofílica fica voltada para a água; cauda hidrofóbica, para dentro. A membrana é fluida, e o glicocálice fica na face externa."
+      }
+     ]
+    },
+    {
+     "id": "c03",
+     "title": "Transporte pela membrana",
+     "blocks": [
+      {
+       "img": "img/c03-1.svg",
+       "title": "Transporte passivo: a favor do gradiente",
+       "texto": "No **transporte passivo** a substância vai **a favor do gradiente de concentração** (do mais para o menos concentrado) e **não há gasto de ATP**. Na **difusão simples**, moléculas **pequenas e apolares** (lipossolúveis) atravessam **direto pela bicamada**: **O₂, CO₂, etanol, lipídios, gases anestésicos**. Na **difusão facilitada**, moléculas **polares ou íons** passam por **proteínas de canal** ou **carreadoras**: **glicose (GLUT)** e íons **Na⁺, K⁺, Cl⁻**. Por isso, **quanto mais lipossolúvel um fármaco, mais facilmente atravessa a membrana**."
+      },
+      {
+       "img": "img/c03-2.svg",
+       "title": "Osmose e tonicidade",
+       "texto": "**Osmose** é o movimento da **água** através da membrana, do meio **menos concentrado em soluto (hipotônico)** para o **mais concentrado (hipertônico)**, em grande parte por **aquaporinas**. Aplicação clássica: o **soro fisiológico 0,9%** é **isotônico** ao plasma, então a hemácia não ganha nem perde água. Numa **solução hipotônica**, a água **entra** na hemácia, que **incha e rompe (hemólise)**. Numa **hipertônica**, a água **sai** e a célula **murcha (crenação)**. A osmose também explica **edemas** e a escolha de soluções **iso/hipo/hipertônicas** na prática clínica."
+      },
+      {
+       "img": "img/c03-3.svg",
+       "title": "Transporte ativo: bombas com ATP",
+       "texto": "No **transporte ativo**, a substância vai **contra o gradiente** e a célula **gasta ATP**. O exemplo principal é a **bomba de sódio e potássio (Na⁺/K⁺-ATPase)**: a cada ciclo, **3 Na⁺ saem e 2 K⁺ entram**. Ela mantém o **potencial de repouso** dos neurônios e é fundamental para a **contração muscular**. Outro exemplo é a **bomba de prótons** das células gástricas, responsável pela **acidificação do estômago** e alvo dos **inibidores de bomba de prótons (omeprazol, pantoprazol)**. Na literatura, essa bomba gástrica troca H⁺ por K⁺ (**H⁺/K⁺-ATPase**); os slides a chamam de H⁺-ATPase."
+      },
+      {
+       "img": "img/c03-4.svg",
+       "title": "Transporte em massa: endocitose e exocitose",
+       "texto": "Partículas grandes e grandes volumes são transportados em **vesículas**, com gasto de energia. **Endocitose** (entrada): **fagocitose** (“comer”: **macrófagos e neutrófilos** englobam bactérias e restos celulares; base da **imunidade inata**), **pinocitose** (“beber”: ingestão de líquido e moléculas dissolvidas em vesículas pequenas) e **endocitose mediada por receptor** (captação seletiva, como o **LDL** pelos receptores hepáticos; mutações nesses receptores causam **hipercolesterolemia familiar**). **Exocitose** (saída): vesículas se fundem à membrana e liberam **hormônios, neurotransmissores e proteínas**."
+      }
+     ],
+     "tips": [
+      "**Passivo** = ladeira abaixo, **sem ATP**. **Ativo** = ladeira acima, **com ATP**.",
+      "Na/K: **3 sai, 2 entra** (“**S**ódio **S**ai”).",
+      "Osmose: a **água segue o soluto**. Hipotônico **h**emolisa (água entra).",
+      "**Fago** = comer; **pino** = beber; **exo** = pôr para fora."
+     ],
+     "questions": [
+      {
+       "q": "Um paciente recebe soro fisiológico (NaCl 0,9%) sem apresentar hemólise. Se recebesse por engano uma solução muito hipotônica, o esperado nas hemácias seria:",
+       "opts": [
+        "Saída de água e murchamento (crenação)",
+        "Entrada de água, inchaço e possível hemólise",
+        "Nenhuma alteração, pois a membrana é impermeável à água",
+        "Entrada de sódio por transporte ativo",
+        "Saída de potássio por fagocitose"
+       ],
+       "a": 1,
+       "why": "no meio hipotônico há menos soluto fora; a água entra por osmose, a hemácia incha e pode romper. O soro 0,9% é isotônico."
+      },
+      {
+       "q": "A bomba Na⁺/K⁺-ATPase, essencial para o potencial de repouso dos neurônios, realiza a cada ciclo:",
+       "opts": [
+        "Saída de 2 Na⁺ e entrada de 3 K⁺, sem gasto de ATP",
+        "Entrada de 3 Na⁺ e saída de 2 K⁺ por difusão",
+        "Saída de 3 Na⁺ e entrada de 2 K⁺, com gasto de ATP",
+        "Troca de água por glicose",
+        "Entrada de H⁺ no estômago"
+       ],
+       "a": 2,
+       "why": "transporte ativo: 3 Na⁺ para fora e 2 K⁺ para dentro, contra o gradiente, usando ATP."
+      },
+      {
+       "q": "O O₂ e o CO₂ atravessam a membrana plasmática diretamente pela bicamada lipídica, a favor do gradiente e sem gasto de energia. Esse processo é a:",
+       "opts": [
+        "Difusão facilitada por canal",
+        "Endocitose mediada por receptor",
+        "Osmose",
+        "Difusão simples",
+        "Bomba de prótons"
+       ],
+       "a": 3,
+       "why": "moléculas pequenas e apolares passam direto pela bicamada: difusão simples (transporte passivo)."
+      },
+      {
+       "q": "O omeprazol é usado para reduzir a acidez gástrica. Seu alvo é:",
+       "opts": [
+        "A bomba de prótons das células gástricas, um transporte ativo",
+        "A aquaporina das hemácias",
+        "O receptor de LDL do fígado",
+        "O canal de cloreto dos neurônios",
+        "O transportador GLUT da glicose"
+       ],
+       "a": 0,
+       "why": "o omeprazol inibe a bomba de prótons (H⁺/K⁺-ATPase), que acidifica o estômago com gasto de ATP."
+      },
+      {
+       "q": "Um macrófago engloba uma bactéria emitindo pseudópodes e formando uma vesícula intracelular. Esse processo é chamado de:",
+       "opts": [
+        "Pinocitose",
+        "Exocitose",
+        "Difusão facilitada",
+        "Osmose",
+        "Fagocitose"
+       ],
+       "a": 4,
+       "why": "fagocitose = “comer” partículas grandes, típica de macrófagos e neutrófilos. Pinocitose é a ingestão de líquido."
+      }
+     ]
+    },
+    {
+     "id": "c04",
+     "title": "Sinalização celular e doenças de base celular",
+     "blocks": [
+      {
+       "img": "img/c04-1.svg",
+       "title": "Quatro formas de comunicação celular",
+       "texto": "As células conversam por moléculas sinalizadoras que se ligam a **receptores**. Quatro tipos: **endócrina** (hormônios viajam pelo **sangue** até células **distantes**); **parácrina** (sinal age em células **vizinhas**) e **autócrina** (age na **própria célula** que o liberou), importantes na **inflamação e regeneração** de tecidos; **neuronal** (o neurônio leva o sinal por longa distância pelo axônio e libera **neurotransmissor** de forma **rápida e específica** na sinapse); e **dependente de contato** (a molécula sinalizadora fica **presa à membrana** e só age em células encostadas)."
+      },
+      {
+       "img": "img/c04-2.svg",
+       "title": "Quando a célula falha: doenças",
+       "texto": "Muitas doenças nascem de falhas celulares. **Câncer**: mutações em **proto-oncogenes** e **genes supressores de tumor** fazem a célula **perder o controle da proliferação**; os quimioterápicos atacam **DNA, mitose e organelas**. **Diabetes tipo 1**: **destruição autoimune das células β** do pâncreas, com falta de insulina. **Tipo 2**: **resistência à insulina**, com menor translocação do **GLUT-4** para a membrana e menor captação de glicose (os slides falam em resistência dos receptores; na literatura, a falha está principalmente na sinalização após o receptor). **Doenças mitocondriais**: mutações no **DNA mitocondrial** causam miopatias e encefalopatias (ex.: **MELAS**), com **herança materna**. **Resistência bacteriana**: **plasmídeos** transferem genes de resistência, e alterações na **membrana externa** das Gram-negativas barram antibióticos."
+      }
+     ],
+     "tips": [
+      "**Endócrina** = correio pelo sangue; **parácrina** = vizinho; **autócrina** = fala sozinha; **contato** = aperto de mão.",
+      "Proto-oncogene = **acelerador**; supressor de tumor = **freio**.",
+      "DM1 = **falta** insulina; DM2 = insulina **não funciona bem**.",
+      "DNA mitocondrial vem **da mãe**."
+     ],
+     "questions": [
+      {
+       "q": "Durante uma inflamação, células liberam mediadores que atuam em células vizinhas do mesmo tecido, sem passar pela corrente sanguínea. Esse tipo de sinalização é:",
+       "opts": [
+        "Endócrina",
+        "Parácrina",
+        "Dependente de anticorpos",
+        "Neuronal de longa distância",
+        "Fissão binária"
+       ],
+       "a": 1,
+       "why": "sinal que age em células próximas = parácrina. Endócrina usa o sangue para chegar a alvos distantes."
+      },
+      {
+       "q": "A insulina é produzida pelo pâncreas e age em células do fígado, músculo e tecido adiposo, chegando a elas pelo sangue. Essa é uma sinalização:",
+       "opts": [
+        "Autócrina",
+        "Dependente de contato",
+        "Endócrina",
+        "Parácrina",
+        "Sináptica"
+       ],
+       "a": 2,
+       "why": "hormônio levado pelo sangue a células distantes = sinalização endócrina."
+      },
+      {
+       "q": "No diabetes mellitus tipo 2, a principal alteração celular descrita é:",
+       "opts": [
+        "Destruição autoimune das células β",
+        "Ausência total de receptores de membrana",
+        "Mutação no DNA mitocondrial",
+        "Resistência à ação da insulina, com menor captação de glicose via GLUT-4",
+        "Excesso de peptidoglicano"
+       ],
+       "a": 3,
+       "why": "no tipo 2 a insulina existe, mas a resposta das células é reduzida; menos GLUT-4 chega à membrana. A destruição autoimune é o tipo 1."
+      },
+      {
+       "q": "Um paciente com miopatia e encefalopatia tem uma mutação herdada exclusivamente da mãe. A organela mais provavelmente envolvida é:",
+       "opts": [
+        "Mitocôndria, que possui DNA próprio de herança materna",
+        "Lisossomo",
+        "Ribossomo",
+        "Complexo de Golgi",
+        "Peroxissomo"
+       ],
+       "a": 0,
+       "why": "o DNA mitocondrial é transmitido pelo ovócito; mutações nele causam doenças como a MELAS."
+      },
+      {
+       "q": "A disseminação de resistência a antibióticos entre bactérias ocorre com frequência por meio de:",
+       "opts": [
+        "Mitose bacteriana",
+        "Ribossomos 80S",
+        "Envelope nuclear",
+        "Meiose",
+        "Plasmídeos que carregam genes de resistência"
+       ],
+       "a": 4,
+       "why": "plasmídeos são DNAs circulares extras transferidos entre bactérias. Bactérias não fazem mitose nem meiose."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cito02",
+   "short": "Aula 02",
+   "kicker": "Citologia · Aula 02",
+   "title": "Organelas e suas funções",
+   "icon": "🧫",
+   "color": "#BFE8D3",
+   "description": "Núcleo, ribossomos, retículo endoplasmático, Golgi, mitocôndria, lisossomos, peroxissomos, citoesqueleto, centrossomo, cílios e flagelos, estruturas da célula vegetal e como as organelas trabalham juntas.",
+   "topics": [
+    {
+     "id": "c05",
+     "title": "Núcleo, ribossomos e sistema de endomembranas",
+     "blocks": [
+      {
+       "img": "img/c05-1.svg",
+       "title": "Núcleo: o centro de comando",
+       "texto": "O **núcleo** é delimitado pelo **envelope nuclear**, uma **membrana dupla** com **poros** que controlam a troca com o citoplasma. Dentro ficam a **cromatina** (DNA + proteínas, que se condensa em **cromossomos** na divisão) e o **nucléolo**, onde se produz o **rRNA** e se montam as subunidades dos ribossomos. Funções: **armazenamento da informação genética**, **controle do ciclo celular** (decide se a célula se divide, cresce ou entra em **apoptose**) e **transcrição**, a produção de **mRNA, rRNA e tRNA**. A divisão da célula eucariota em compartimentos (**compartimentalização**) permite que reações incompatíveis ocorram ao mesmo tempo."
+      },
+      {
+       "img": "img/c05-2.svg",
+       "title": "Ribossomos: fábricas de proteínas",
+       "texto": "**Ribossomos** são complexos de **rRNA + proteínas** formados por **duas subunidades** (maior e menor). **Não têm membrana** (são complexos ribonucleoproteicos). Fazem a **síntese de todas as proteínas** da célula: sem eles não haveria enzimas, hormônios proteicos ou proteínas estruturais. Podem estar **livres no citosol**, produzindo proteínas de **uso interno**, ou **ligados ao RER**, produzindo proteínas para **exportação (secreção)**, para a **membrana plasmática** e para os **lisossomos**."
+      },
+      {
+       "img": "img/c05-3.svg",
+       "title": "Retículo endoplasmático rugoso e liso",
+       "texto": "O **retículo endoplasmático** é uma rede de membranas contínua com o envelope nuclear. O **RER (rugoso)** tem **ribossomos aderidos**: **sintetiza e modifica proteínas** (dobramento e início da glicosilação). É muito abundante em células **secretoras**, como as do **pâncreas** e os **plasmócitos** (produtores de anticorpos). O **REL (liso)** **não tem ribossomos**: faz **síntese de lipídios** (fosfolipídios e esteroides), **detoxificação de drogas e venenos** (muito desenvolvido no **fígado**) e **armazenamento de Ca²⁺**, essencial para a **contração muscular**. Célula que secreta proteína **e** faz lipídios e detox usa, respectivamente, **RER e REL**."
+      },
+      {
+       "img": "img/c05-4.svg",
+       "title": "Complexo de Golgi e a rota secretória",
+       "texto": "O **complexo de Golgi** é o centro de **processamento, modificação e distribuição** de proteínas e lipídios — os “correios” da célula. A **face cis** (entrada) recebe vesículas do **RER** com proteínas recém-sintetizadas. A **região medial** faz a “linha de montagem”: **glicosilação** (adição e modificação de açúcares), **sulfatação** e **fosforilação**. A **face trans** (saída) faz a **triagem e o empacotamento** em vesículas, enviando o produto para a **membrana plasmática**, para **secreção (exocitose)** ou para os **lisossomos**. Rota completa da síntese proteica: **DNA → mRNA → ribossomo (RER) → Golgi → vesícula → destino final**."
+      }
+     ],
+     "tips": [
+      "**RER** = **R** de ribossomo e de proteína para exportar; **REL** = **L** de lipídio e de “limpeza” (detox).",
+      "Golgi: **cis** = **chega**; **trans** = **transporta** para fora.",
+      "Nucléolo **fabrica ribossomo**; ribossomo **fabrica proteína**.",
+      "Ribossomo **não tem membrana**."
+     ],
+     "questions": [
+      {
+       "q": "Em uma célula que produz grande quantidade de proteínas para secreção e também realiza síntese de lipídios e detoxificação, quais estruturas estão relacionadas, respectivamente, a essas funções?",
+       "opts": [
+        "REL e lisossomos",
+        "Complexo de Golgi e mitocôndrias",
+        "RER e REL",
+        "Lisossomos e RER",
+        "RER e nucléolo"
+       ],
+       "a": 2,
+       "why": "proteína de secreção = RER (ribossomos aderidos); lipídios e detox = REL.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "Os plasmócitos produzem e secretam grandes quantidades de anticorpos (proteínas). Ao microscópio eletrônico, espera-se encontrar neles abundância de:",
+       "opts": [
+        "Retículo endoplasmático rugoso",
+        "Cloroplastos",
+        "Vacúolo central",
+        "Peroxissomos apenas",
+        "Parede celular"
+       ],
+       "a": 0,
+       "why": "células secretoras de proteína têm muito RER e Golgi desenvolvido."
+      },
+      {
+       "q": "Uma proteína é sintetizada no RER e precisa ser glicosilada, empacotada e enviada para a membrana plasmática. A organela que recebe essa proteína pela face cis e a distribui pela face trans é:",
+       "opts": [
+        "O lisossomo",
+        "O peroxissomo",
+        "A mitocôndria",
+        "O complexo de Golgi",
+        "O nucléolo"
+       ],
+       "a": 3,
+       "why": "o Golgi recebe vesículas do RER na face cis, processa na região medial e despacha na face trans."
+      },
+      {
+       "q": "Sobre os ribossomos, é correto afirmar:",
+       "opts": [
+        "São delimitados por membrana dupla",
+        "São formados por rRNA e proteínas, não têm membrana e podem estar livres ou ligados ao RER",
+        "Existem apenas nas células eucarióticas",
+        "Realizam a síntese de lipídios",
+        "São produzidos pelos lisossomos"
+       ],
+       "a": 1,
+       "why": "ribossomos são complexos ribonucleoproteicos sem membrana, presentes em todas as células; montados a partir do nucléolo."
+      },
+      {
+       "q": "Um usuário crônico de álcool apresenta hepatócitos com grande desenvolvimento de uma organela ligada à detoxificação de drogas. Trata-se do:",
+       "opts": [
+        "Retículo endoplasmático rugoso",
+        "Nucléolo",
+        "Centrossomo",
+        "Complexo de Golgi",
+        "Retículo endoplasmático liso"
+       ],
+       "a": 4,
+       "why": "o REL do hepatócito metaboliza e desintoxica drogas e álcool, e se expande com o uso repetido."
+      }
+     ]
+    },
+    {
+     "id": "c06",
+     "title": "Mitocôndria, lisossomos e peroxissomos",
+     "blocks": [
+      {
+       "img": "img/c06-1.svg",
+       "title": "Mitocôndria: a usina de energia",
+       "texto": "A **mitocôndria** produz a maior parte do **ATP** por **respiração celular aeróbica**. Tem **membrana dupla**: a **externa** é lisa; a **interna** forma **cristas**, onde ficam a **cadeia respiratória** e a **ATP sintase** (fosforilação oxidativa). O interior é a **matriz**, onde ocorre o **ciclo de Krebs**. Possui **DNA circular próprio e ribossomos**, sinais da sua **origem endossimbiótica**, e é herdada **da mãe**. Integração: a glicose é quebrada no **citoplasma (glicólise)**, e o piruvato segue para a mitocôndria (**Krebs + cadeia respiratória**). Segundo os slides, cerca de **90% da energia** vem da **fosforilação oxidativa** e as mitocôndrias ocupam ~**30%** do volume de um hepatócito (Alberts cita ~20%)."
+      },
+      {
+       "img": "img/c06-2.svg",
+       "title": "Lisossomos: digestão intracelular",
+       "texto": "**Lisossomos** são vesículas membranosas produzidas pelo **complexo de Golgi**, com cerca de **50 tipos de hidrolases ácidas** (enzimas digestivas) que funcionam em **pH ácido (~4,8)**, mantido por bombas de H⁺. São o **sistema digestivo da célula**: **autofagia** (digestão de organelas defeituosas ou desnecessárias, dentro de um **autofagossomo**), **heterofagia** (digestão do material trazido por endocitose), **fagocitose imunológica** (degradação de patógenos nos **macrófagos**), participação na **apoptose** e **remodelamento tecidual**, como a **reabsorção óssea pelos osteoclastos**."
+      },
+      {
+       "img": "img/c06-3.svg",
+       "title": "Peroxissomos: oxidação e detox",
+       "texto": "**Peroxissomos** são vesículas de **0,1–1,5 µm** presentes em **todas as células eucariontes**; surgem por **fissão de peroxissomos preexistentes** ou a partir do **RE**. Funções: **β-oxidação de ácidos graxos de cadeia muito longa** (que a mitocôndria não degrada), **detoxificação do H₂O₂** pela **catalase** (**H₂O₂ → H₂O + O₂**), metabolismo de **aminoácidos e purinas** e **síntese de plasmalogênios**, fosfolipídios essenciais para a **mielina**. Em **plantas e leveduras**, convertem **lipídios em carboidratos** (os slides chamam de “glioneogênese”; na literatura, é o **ciclo do glioxilato** dos glioxissomos)."
+      }
+     ],
+     "tips": [
+      "Mitocôndria e cloroplasto: **membrana dupla + DNA próprio** = ex-bactérias (endossimbiose).",
+      "**Lisossomo** = **estômago** da célula (ácido + enzimas). **Peroxissomo** = **catalase** contra H₂O₂.",
+      "Cristas = **cadeia respiratória**; matriz = **Krebs**.",
+      "Osteoclasto reabsorve osso com ajuda de **enzimas lisossômicas**."
+     ],
+     "questions": [
+      {
+       "q": "Um paciente apresenta fadiga muscular intensa por falha na produção de ATP por fosforilação oxidativa. A organela comprometida é:",
+       "opts": [
+        "Lisossomo",
+        "Mitocôndria",
+        "Complexo de Golgi",
+        "Peroxissomo",
+        "Ribossomo"
+       ],
+       "a": 1,
+       "why": "a fosforilação oxidativa ocorre nas cristas da membrana interna da mitocôndria."
+      },
+      {
+       "q": "Células danificadas reciclam suas próprias organelas defeituosas, envolvendo-as em uma membrana e digerindo-as com enzimas ácidas. Esse processo e a organela responsável são:",
+       "opts": [
+        "Heterofagia — peroxissomo",
+        "Exocitose — Golgi",
+        "Autofagia — lisossomo",
+        "Fagocitose — mitocôndria",
+        "Pinocitose — ribossomo"
+       ],
+       "a": 2,
+       "why": "autofagia: o autofagossomo funde-se ao lisossomo, cujas hidrolases ácidas degradam a organela."
+      },
+      {
+       "q": "A catalase, enzima que converte peróxido de hidrogênio em água e oxigênio, é característica de qual organela?",
+       "opts": [
+        "Peroxissomo",
+        "Lisossomo",
+        "Mitocôndria",
+        "Retículo endoplasmático rugoso",
+        "Vacúolo"
+       ],
+       "a": 0,
+       "why": "o peroxissomo produz e degrada H₂O₂; a catalase protege a célula desse composto tóxico."
+      },
+      {
+       "q": "Qual característica sustenta a hipótese endossimbiótica para a origem das mitocôndrias?",
+       "opts": [
+        "Ausência de membranas",
+        "Presença de parede de celulose",
+        "Produção de hidrolases ácidas",
+        "Membrana dupla, DNA circular e ribossomos próprios",
+        "Origem a partir do complexo de Golgi"
+       ],
+       "a": 3,
+       "why": "mitocôndrias lembram bactérias: membrana dupla, DNA circular e ribossomos próprios."
+      },
+      {
+       "q": "Sobre os lisossomos, assinale a alternativa correta:",
+       "opts": [
+        "São produzidos pelo núcleo e têm pH alcalino",
+        "Realizam a β-oxidação de ácidos graxos de cadeia muito longa",
+        "Sintetizam proteínas de exportação",
+        "Produzem ATP por respiração",
+        "Contêm hidrolases ácidas, são formados a partir do Golgi e participam da reabsorção óssea pelos osteoclastos"
+       ],
+       "a": 4,
+       "why": "lisossomos vêm do Golgi, têm pH ~4,8 e enzimas digestivas; a β-oxidação de cadeias muito longas é do peroxissomo."
+      }
+     ]
+    },
+    {
+     "id": "c07",
+     "title": "Citoesqueleto, centrossomo, cílios e flagelos",
+     "blocks": [
+      {
+       "img": "img/c07-1.svg",
+       "title": "Os três filamentos do citoesqueleto",
+       "texto": "O **citoesqueleto** é uma rede **dinâmica** de filamentos proteicos que dá **forma, organização e movimento** à célula. **Filamentos de actina (microfilamentos, ~7 nm)**: **contração muscular** (com a miosina), **movimento celular** e **divisão celular** (anel contrátil da citocinese). **Filamentos intermediários (~10 nm)**: **resistência mecânica** (ex.: queratina nas células epiteliais; lâmina nuclear). **Microtúbulos (~25 nm, de tubulina)**: **transporte** de vesículas e organelas, formação do **fuso mitótico** na divisão e estrutura de **cílios e flagelos**."
+      },
+      {
+       "img": "img/c07-2.svg",
+       "title": "Centrossomo e centríolos",
+       "texto": "O **centrossomo** é o principal **centro organizador de microtúbulos (MTOC)** da célula animal. É formado por **um par de centríolos dispostos perpendicularmente**, envolvidos por **material pericentriolar (PCM)**; cada centríolo tem **9 trincas de microtúbulos**. Funções: **nucleação de microtúbulos** durante a interfase, **formação do fuso mitótico** (essencial para separar os cromossomos), formação de **cílios e flagelos** (como **corpo basal**) e **definição do plano de divisão** celular. Células vegetais superiores **não têm centríolos**."
+      },
+      {
+       "img": "img/c07-3.svg",
+       "title": "Cílios x flagelos: o axonema 9+2",
+       "texto": "Cílios e flagelos compartilham o **axonema 9+2**: **9 pares de microtúbulos periféricos + 1 par central**. Proteínas **dineína** formam pontes entre os pares e, gastando ATP, geram o **deslizamento dos microtúbulos**, que vira movimento. **Cílios**: **numerosos e curtos (~10 µm)**, com **batimento coordenado**; no **epitélio respiratório** removem **muco e partículas**, e na **tuba uterina** transportam o **ovócito**. **Flagelos**: **poucos e longos (~50–200 µm)**, com **movimento ondulatório** propulsivo, como no **espermatozoide**. O **flagelo bacteriano** tem estrutura completamente diferente, **sem axonema 9+2**."
+      }
+     ],
+     "tips": [
+      "Do mais fino ao mais grosso: **actina (7) → intermediário (10) → microtúbulo (25 nm)**.",
+      "Microtúbulo é o “**trilho**” (transporte, fuso, cílio); actina é o “**músculo**”; intermediário é o “**cabo de aço**”.",
+      "Axonema = **9 + 2**; centríolo = **9 trincas** e nenhum central.",
+      "Cílio = **muitos e curtos**; flagelo = **poucos e longos**."
+     ],
+     "questions": [
+      {
+       "q": "Durante a divisão celular, o fuso mitótico é formado por qual componente do citoesqueleto, organizado a partir do centrossomo?",
+       "opts": [
+        "Filamentos intermediários",
+        "Filamentos de actina",
+        "Microtúbulos",
+        "Queratina",
+        "Fibras colágenas"
+       ],
+       "a": 2,
+       "why": "o fuso é feito de microtúbulos (tubulina), nucleados pelo centrossomo."
+      },
+      {
+       "q": "O anel contrátil que estrangula a célula animal na citocinese é formado por:",
+       "opts": [
+        "Actina e miosina",
+        "Microtúbulos e dineína",
+        "Filamentos intermediários de queratina",
+        "Centríolos",
+        "Tubulina e cinesina"
+       ],
+       "a": 0,
+       "why": "o anel contrátil é de filamentos de actina e miosina, que formam o sulco de clivagem."
+      },
+      {
+       "q": "Fumantes podem ter dificuldade de eliminar muco das vias aéreas por lesão de estruturas com axonema 9+2 que batem de forma coordenada. Essas estruturas são:",
+       "opts": [
+        "Microvilosidades",
+        "Flagelos bacterianos",
+        "Estereocílios",
+        "Cílios",
+        "Desmossomos"
+       ],
+       "a": 3,
+       "why": "o epitélio respiratório tem cílios (9+2) que varrem o muco. Microvilosidades e estereocílios não têm axonema."
+      },
+      {
+       "q": "O centrossomo da célula animal é formado por:",
+       "opts": [
+        "Um único centríolo com estrutura 9+2",
+        "Um par de centríolos perpendiculares envolvidos por material pericentriolar",
+        "Filamentos de actina dispostos em feixe",
+        "Uma vesícula com hidrolases",
+        "Duas membranas concêntricas"
+       ],
+       "a": 1,
+       "why": "centrossomo = par de centríolos perpendiculares + material pericentriolar; é o principal MTOC."
+      },
+      {
+       "q": "Sobre cílios e flagelos eucarióticos, é correto afirmar:",
+       "opts": [
+        "Flagelos são numerosos e curtos",
+        "O flagelo bacteriano tem axonema 9+2 idêntico ao humano",
+        "O movimento independe de ATP",
+        "São formados por filamentos intermediários",
+        "A dineína gera o deslizamento dos microtúbulos, e o espermatozoide usa um flagelo para se locomover"
+       ],
+       "a": 4,
+       "why": "cílio e flagelo eucariótico: axonema 9+2 movido pela dineína com ATP. Flagelos são poucos e longos; o bacteriano é diferente."
+      }
+     ]
+    },
+    {
+     "id": "c08",
+     "title": "Célula vegetal e integração das organelas",
+     "blocks": [
+      {
+       "img": "img/c08-1.svg",
+       "title": "Parede celular, cloroplasto e vacúolo",
+       "texto": "A **parede celular** fica **por fora da membrana plasmática**: nas plantas é de **celulose** (em microfibrilas), nos fungos de **quitina** e nas bactérias de **peptidoglicano**. Protege contra **ruptura por pressão osmótica**, mantém a forma e permite a **pressão de turgor**, que sustenta a planta. O **cloroplasto**, exclusivo de **plantas e algas**, faz **fotossíntese**: tem **dupla membrana**, **tilacoides** empilhados em **grana** (com **clorofila**), **estroma** com as enzimas do **ciclo de Calvin** e **DNA e ribossomos próprios** (origem endossimbiótica). O **vacúolo central** pode ocupar **até 90%** da célula vegetal madura: **turgor**, armazenamento de **pigmentos (antocianinas)**, nutrientes, íons e resíduos, **defesa química** e controle osmótico. Em células animais, os vacúolos são pequenos (digestivos, de armazenamento; contráteis em protistas)."
+      },
+      {
+       "img": "img/c08-2.svg",
+       "title": "Célula animal x célula vegetal",
+       "texto": "Diferenças que caem: a célula **vegetal** tem **parede de celulose**, **cloroplastos e outros plastos** (amiloplastos armazenam amido) e **vacúolo grande e central**; a **animal** não tem nenhum desses e tem **vacúolos pequenos e múltiplos**. A **animal** tem **centríolos**, ausentes nas plantas superiores, e **lisossomos frequentes** (na vegetal são raros: o vacúolo assume a digestão). **Ambas** têm **mitocôndrias** e **complexo de Golgi** (nas plantas, organizado em **dictiossomos**). Atenção: a planta tem cloroplasto **e também** mitocôndria."
+      },
+      {
+       "img": "img/c08-3.svg",
+       "title": "Quantas membranas tem cada organela?",
+       "texto": "Tabela-resumo da aula. **Membrana dupla**: **núcleo** (armazenamento genético e transcrição), **mitocôndria** (ATP) e **cloroplasto** (fotossíntese, só vegetais e algas). **Membrana simples**: **RER** (síntese e dobramento de proteínas), **REL** (lipídios, detox, Ca²⁺), **Golgi** (modificação e distribuição), **lisossomo** (digestão intracelular), **peroxissomo** (β-oxidação e detox do H₂O₂) e **vacúolo** (armazenamento e turgor). **Sem membrana**: **ribossomo** (síntese proteica), presente em **todas** as células."
+      },
+      {
+       "img": "img/c08-4.svg",
+       "title": "Organelas trabalhando em equipe",
+       "texto": "As organelas funcionam **integradas**. **Síntese proteica**: DNA no **núcleo** → **mRNA** → **ribossomo no RER** → **Golgi** → **vesícula** → destino final. **Produção de energia**: glicose processada no **citoplasma (glicólise)** → **mitocôndria (Krebs + cadeia respiratória)** → **ATP** distribuído pela célula. **Reciclagem**: membranas do **RE** formam o **autofagossomo**, que se funde ao **lisossomo** e degrada organelas danificadas; os produtos voltam ao citoplasma. **Sinalização**: a **membrana** recebe o sinal → **segundo mensageiro** → o **RE libera Ca²⁺** → a **mitocôndria** responde com energia → o **núcleo** altera a expressão gênica."
+      }
+     ],
+     "tips": [
+      "Exclusivos da vegetal: **parede, cloroplasto, vacúolo central** (“**PCV**”). Exclusivo da animal: **centríolo**.",
+      "Membrana dupla: **N-M-C** (núcleo, mitocôndria, cloroplasto).",
+      "Planta respira também: tem **mitocôndria**.",
+      "Vacúolo cheio = célula **túrgida**; a parede impede que ela estoure."
+     ],
+     "questions": [
+      {
+       "q": "Ao comparar células de folha e de fígado, um estudante encontra uma estrutura presente apenas na célula vegetal, que converte energia luminosa em química e possui DNA próprio. Trata-se do:",
+       "opts": [
+        "Cloroplasto",
+        "Centríolo",
+        "Lisossomo",
+        "Complexo de Golgi",
+        "Mitocôndria"
+       ],
+       "a": 0,
+       "why": "cloroplasto: dupla membrana, tilacoides com clorofila e DNA próprio. A mitocôndria existe nas duas células."
+      },
+      {
+       "q": "Qual estrutura está presente na célula animal e ausente nas células das plantas superiores?",
+       "opts": [
+        "Parede celular",
+        "Vacúolo central",
+        "Centríolos",
+        "Cloroplasto",
+        "Mitocôndria"
+       ],
+       "a": 2,
+       "why": "plantas superiores não têm centríolos; parede, vacúolo central e cloroplasto são vegetais; mitocôndria existe nas duas."
+      },
+      {
+       "q": "Um grupo de organelas delimitadas por membrana dupla é formado por:",
+       "opts": [
+        "Ribossomo, lisossomo e Golgi",
+        "RER, REL e vacúolo",
+        "Peroxissomo, lisossomo e ribossomo",
+        "Golgi, centríolo e núcleo",
+        "Núcleo, mitocôndria e cloroplasto"
+       ],
+       "a": 4,
+       "why": "núcleo, mitocôndria e cloroplasto têm membrana dupla; ribossomo não tem membrana."
+      },
+      {
+       "q": "Uma planta murcha quando fica sem água porque perde a pressão exercida pelo conteúdo celular contra a parede. As estruturas mais relacionadas a essa pressão de turgor são:",
+       "opts": [
+        "Lisossomo e centríolo",
+        "Vacúolo central e parede celular",
+        "Ribossomo e nucléolo",
+        "Cloroplasto e mitocôndria",
+        "Golgi e peroxissomo"
+       ],
+       "a": 1,
+       "why": "o vacúolo central cheio de água empurra a membrana contra a parede de celulose: turgor."
+      },
+      {
+       "q": "Na reciclagem de organelas danificadas (autofagia), a sequência correta é:",
+       "opts": [
+        "Ribossomo produz vesícula → núcleo digere → Golgi recicla",
+        "Mitocôndria envolve a organela → peroxissomo digere",
+        "Membrana do RE forma autofagossomo → funde-se ao lisossomo → enzimas degradam → produtos voltam ao citoplasma",
+        "Centrossomo forma fagossomo → vacúolo digere",
+        "Golgi secreta a organela para fora da célula"
+       ],
+       "a": 2,
+       "why": "autofagia: autofagossomo + lisossomo; as hidrolases ácidas degradam e os produtos são reaproveitados."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cito03",
+   "short": "Aula 03",
+   "kicker": "Citologia · Aula 03",
+   "title": "Ciclo celular e divisão celular",
+   "icon": "🧬",
+   "color": "#DCD6F7",
+   "description": "Interfase (G1, S, G2 e G0), fases da mitose e citocinese, meiose I e II, fontes de variabilidade genética, comparação mitose x meiose, ciclinas, CDKs e os checkpoints do ciclo.",
+   "topics": [
+    {
+     "id": "c09",
+     "title": "Interfase: G1, S e G2",
+     "blocks": [
+      {
+       "img": "img/c09-1.svg",
+       "title": "O ciclo celular: interfase + fase M",
+       "texto": "O **ciclo celular** é a sequência ordenada em que a célula **cresce, replica seu DNA e se divide** em duas células-filhas geneticamente idênticas. Tem duas grandes etapas: **interfase** (preparação) e **fase M** (divisão do núcleo e do citoplasma). Células humanas típicas completam o ciclo em **18–24 horas**; a **interfase** ocupa cerca de **90%** desse tempo e **não é repouso**: é um período de intensa atividade metabólica. A **mitose** dura cerca de **1 hora**. Células que param de se dividir saem para **G0 (quiescência)**; **neurônios** podem nunca mais se dividir."
+      },
+      {
+       "img": "img/c09-2.svg",
+       "title": "G1 e o ponto de restrição",
+       "texto": "Na **G1 (primeiro crescimento)** a célula **aumenta de volume**, sintetiza **proteínas, lipídios** e **organelas** e produz as **enzimas e fatores** necessários para a fase S. É a fase **mais variável em duração**. Nela as origens de replicação são preparadas (montagem do **complexo pré-replicativo**: ORC, Cdc6 e DNA-helicase). No fim de G1 está o **ponto de restrição (checkpoint G1)**: a célula avalia se as condições internas e externas são favoráveis. Se os sinais forem insuficientes, entra em **G0**."
+      },
+      {
+       "img": "img/c09-3.svg",
+       "title": "Fase S: replicação semiconservativa",
+       "texto": "Na **fase S (síntese)** o DNA é **replicado de forma semiconservativa**: cada fita parental serve de **molde** para uma fita nova, e cada molécula-filha fica com **uma fita antiga e uma nova**. **Múltiplas origens de replicação** funcionam ao mesmo tempo para acelerar o processo, e **histonas** são sintetizadas para empacotar o DNA novo. Ao final, a célula tem o **dobro de DNA**: cada cromossomo passa a ter **duas cromátides-irmãs** unidas pelo centrômero. Os slides chamam isso de “4n”; a notação mais precisa é **2n = 46 cromossomos com 4C de DNA** (o número de cromossomos não muda)."
+      },
+      {
+       "img": "img/c09-4.svg",
+       "title": "G2: checagem final antes da mitose",
+       "texto": "Na **G2 (segundo crescimento)** a célula faz a **preparação final**. **Proteínas de reparo** rastreiam o genoma em busca de erros de replicação; danos não corrigidos ativam o **checkpoint G2/M** e **bloqueiam a entrada na mitose**. Aumenta a síntese de **ciclinas mitóticas**, **tubulinas** (para o fuso) e **condensinas** (para compactar os cromossomos). A célula atinge seu **tamanho máximo** e estoca energia e precursores para suportar a divisão."
+      }
+     ],
+     "tips": [
+      "Ordem: **G1 → S → G2 → M** (“**G**ente **S**empre **G**osta de **M**itose”).",
+      "**S** = **S**íntese de DNA. Só na fase S o DNA duplica.",
+      "G0 = célula “**aposentada**” da divisão (neurônio).",
+      "Depois da fase S: **mesmo número de cromossomos**, **dobro de DNA** (2 cromátides cada)."
+     ],
+     "questions": [
+      {
+       "q": "Em qual fase do ciclo celular ocorre a replicação semiconservativa do DNA?",
+       "opts": [
+        "G1",
+        "G2",
+        "Fase S",
+        "Prófase",
+        "G0"
+       ],
+       "a": 2,
+       "why": "a fase S (síntese) é a única em que o DNA é replicado."
+      },
+      {
+       "q": "Neurônios maduros raramente se dividem e permanecem metabolicamente ativos fora do ciclo. Diz-se que estão em:",
+       "opts": [
+        "G0, um estado de quiescência",
+        "Fase S permanente",
+        "Metáfase bloqueada",
+        "Telófase",
+        "Meiose II"
+       ],
+       "a": 0,
+       "why": "células que saem do ciclo após G1 entram em G0 (quiescência)."
+      },
+      {
+       "q": "Sobre a interfase, assinale a alternativa correta:",
+       "opts": [
+        "É uma fase de repouso metabólico",
+        "Ocupa cerca de 10% do ciclo",
+        "Nela os cromossomos estão alinhados na placa equatorial",
+        "É formada por G1, S e G2 e ocupa a maior parte do ciclo, com intensa atividade metabólica",
+        "Termina com a separação das cromátides-irmãs"
+       ],
+       "a": 3,
+       "why": "a interfase (G1, S, G2) ocupa ~90% do ciclo e é muito ativa; alinhamento e separação de cromátides são eventos da mitose."
+      },
+      {
+       "q": "Uma célula humana em G1 tem 46 cromossomos. Ao final da fase S, ela terá:",
+       "opts": [
+        "92 cromossomos de uma cromátide",
+        "23 cromossomos",
+        "46 cromossomos de uma cromátide cada",
+        "92 cromossomos de duas cromátides",
+        "46 cromossomos, cada um com duas cromátides-irmãs"
+       ],
+       "a": 4,
+       "why": "a replicação dobra o DNA, mas as cromátides-irmãs ficam unidas: o número de cromossomos continua 46."
+      },
+      {
+       "q": "Na fase G2, a célula intensifica a produção de tubulina. Essa proteína será usada para:",
+       "opts": [
+        "Formar o fuso mitótico",
+        "Replicar o DNA",
+        "Formar a parede celular",
+        "Produzir ATP",
+        "Digerir organelas"
+       ],
+       "a": 0,
+       "why": "tubulina forma os microtúbulos do fuso mitótico."
+      }
+     ]
+    },
+    {
+     "id": "c10",
+     "title": "Mitose e citocinese",
+     "blocks": [
+      {
+       "img": "img/c10-1.svg",
+       "title": "Prófase e prometáfase",
+       "texto": "A **mitose** (cariocinese) divide o núcleo e distribui os cromossomos igualmente. Na **prófase**, os cromossomos replicados **se condensam** e ficam visíveis, cada um com **duas cromátides-irmãs** unidas; o **nucléolo desaparece**; os **centrossomos** se separam e o **fuso mitótico** começa a se formar **fora do núcleo** (o envelope nuclear ainda está intacto). Na **prometáfase**, o **envelope nuclear se fragmenta** e os microtúbulos do fuso se ligam aos **cinetocoros** (no centrômero), e os cromossomos começam a se mover ativamente."
+      },
+      {
+       "img": "img/c10-2.svg",
+       "title": "Metáfase e anáfase",
+       "texto": "Na **metáfase**, os cromossomos estão **alinhados na placa equatorial** (metafásica), exatamente no meio entre os dois polos, com os cinetocoros de cada cromátide-irmã ligados a **polos opostos**. Como a condensação é máxima, a metáfase é usada em laboratório para o **cariótipo**. Antes de avançar, o **checkpoint do fuso** confere se todos os cromossomos estão corretamente ligados. Na **anáfase**, as **cromátides-irmãs se separam** de forma sincronizada e cada uma é puxada para um polo: os **microtúbulos do cinetocoro encurtam** e os **polos se afastam**."
+      },
+      {
+       "img": "img/c10-3.svg",
+       "title": "Telófase e citocinese",
+       "texto": "Na **telófase**, os dois conjuntos de cromossomos chegam aos polos, um **novo envelope nuclear** se forma em volta de cada um, os cromossomos **descondensam** e os **nucléolos reaparecem**. A **citocinese** é a divisão do citoplasma: na célula animal, um **anel contrátil de actina e miosina** forma o **sulco de clivagem** e separa as duas células. Resultado: **duas células-filhas diploides (2n), geneticamente idênticas** à célula-mãe. Os slides listam **cinco fases** (com a prometáfase, como no Alberts); muitos livros contam **quatro** (prófase, metáfase, anáfase, telófase), incluindo a prometáfase na prófase."
+      }
+     ],
+     "tips": [
+      "**PMAT**: **P**rófase (condensa), **M**etáfase (meio), **A**náfase (afasta), **T**elófase (termina).",
+      "Metáfase = **M**eio = **cariótipo**.",
+      "Anáfase da mitose separa **cromátides-irmãs**.",
+      "Citocinese animal = **anel de actina e miosina** (estrangula de fora para dentro)."
+     ],
+     "questions": [
+      {
+       "q": "Durante a mitose, existe uma fase em que os cromossomos ficam posicionados na região equatorial da célula e ligados às fibras do fuso. Essa fase é denominada:",
+       "opts": [
+        "Prófase",
+        "Metáfase",
+        "Anáfase",
+        "Telófase",
+        "Interfase"
+       ],
+       "a": 1,
+       "why": "na metáfase os cromossomos se alinham na placa equatorial, ligados ao fuso pelos cinetocoros.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "O laboratório de citogenética precisa analisar o cariótipo de um paciente. As células são bloqueadas na fase em que os cromossomos estão mais condensados e alinhados. Essa fase é a:",
+       "opts": [
+        "Prófase",
+        "Telófase",
+        "Interfase",
+        "Metáfase",
+        "Citocinese"
+       ],
+       "a": 3,
+       "why": "na metáfase a condensação é máxima e os cromossomos estão alinhados, ideal para o cariótipo."
+      },
+      {
+       "q": "A separação das cromátides-irmãs, que migram para polos opostos pelo encurtamento dos microtúbulos do cinetocoro, caracteriza a:",
+       "opts": [
+        "Anáfase",
+        "Metáfase",
+        "Prófase",
+        "Prometáfase",
+        "Telófase"
+       ],
+       "a": 0,
+       "why": "anáfase = separação das cromátides-irmãs, que são puxadas aos polos."
+      },
+      {
+       "q": "A fragmentação do envelope nuclear e a ligação dos microtúbulos aos cinetocoros caracterizam a:",
+       "opts": [
+        "Telófase",
+        "Interfase",
+        "Anáfase",
+        "Citocinese",
+        "Prometáfase"
+       ],
+       "a": 4,
+       "why": "na prometáfase o envelope se fragmenta e o fuso captura os cromossomos pelos cinetocoros."
+      },
+      {
+       "q": "Ao final de uma mitose seguida de citocinese em uma célula humana somática, obtêm-se:",
+       "opts": [
+        "Quatro células haploides diferentes",
+        "Duas células haploides idênticas",
+        "Duas células diploides geneticamente idênticas à célula-mãe",
+        "Uma célula diploide e três corpúsculos polares",
+        "Duas células com 92 cromossomos"
+       ],
+       "a": 2,
+       "why": "mitose mantém a ploidia: duas células 2n = 46 idênticas à mãe."
+      }
+     ]
+    },
+    {
+     "id": "c11",
+     "title": "Meiose e variabilidade genética",
+     "blocks": [
+      {
+       "img": "img/c11-1.svg",
+       "title": "Por que a meiose existe",
+       "texto": "A **meiose** é a divisão das **células germinativas** (nas **gônadas**) que produz **gametas** — espermatozoides e ovócitos. Sem ela, a fusão de gametas **dobraria** o número de cromossomos a cada geração. No ser humano: **2n = 46 → gametas n = 23 → zigoto 2n = 46**. Há **uma única duplicação do DNA** (na fase S anterior) seguida de **duas divisões** (meiose I e II), gerando **4 células haploides** e **geneticamente únicas**."
+      },
+      {
+       "img": "img/c11-2.svg",
+       "title": "Meiose I: a divisão reducional",
+       "texto": "A **meiose I** é **reducional**: reduz o número de cromossomos à metade. **Prófase I**: a mais longa e complexa (subfases leptóteno, zigóteno, paquíteno, diplóteno e diacinese). Os **cromossomos homólogos se pareiam (sinapse)** formando **bivalentes**, e ocorre o **crossing-over** (troca de pedaços entre **cromátides não-irmãs**, visível como **quiasma**). **Metáfase I**: **os pares de homólogos** (e não cromossomos isolados) se alinham na placa equatorial, com orientação **aleatória** (segregação independente). **Anáfase I**: separam-se os **homólogos**; as cromátides-irmãs **continuam unidas**. **Telófase I**: duas células **haploides**, mas cada cromossomo ainda tem **duas cromátides**."
+      },
+      {
+       "img": "img/c11-3.svg",
+       "title": "Meiose II: a divisão equacional",
+       "texto": "A **meiose II** é **equacional** e se parece com uma mitose. **Prófase II**: o envelope nuclear se desfaz, os cromossomos se condensam e o fuso se forma em cada célula haploide. **Metáfase II**: os cromossomos (ainda com duas cromátides) se alinham **individualmente** na placa equatorial. **Anáfase II**: as **cromátides-irmãs** finalmente se separam. **Telófase II**: formam-se **quatro células haploides (n)**, **geneticamente distintas** entre si por causa do **crossing-over** e da **segregação independente**."
+      },
+      {
+       "img": "img/c11-4.svg",
+       "title": "Mitose x meiose",
+       "texto": "Comparação que cai em prova. **Mitose**: **1 divisão**, **2 células-filhas diploides (2n)** **idênticas** à mãe, **sem crossing-over**, em **células somáticas**, para **crescimento e renovação** dos tecidos. **Meiose**: **2 divisões**, **4 células haploides (n)** **geneticamente únicas**, **com crossing-over na prófase I**, nas **células germinativas das gônadas**, para formar **gametas**. Na metáfase da mitose alinham-se **cromossomos isolados**; na metáfase I, **pares de homólogos**. Fontes de **variabilidade**: **crossing-over**, **segregação independente** dos homólogos (2²³ combinações possíveis em humanos) e a **fecundação** ao acaso."
+      }
+     ],
+     "tips": [
+      "Meiose **I** separa **homólogos** (reduz); meiose **II** separa **irmãs** (igual à mitose).",
+      "Crossing-over = **prófase I**, entre cromátides **não-irmãs**.",
+      "Mitose: **2 iguais 2n**. Meiose: **4 diferentes n**.",
+      "Variabilidade: **crossing + segregação independente + fecundação**."
+     ],
+     "questions": [
+      {
+       "q": "Mitose e meiose apresentam resultados diferentes. Qual alternativa descreve corretamente uma característica da meiose?",
+       "opts": [
+        "Produz duas células diploides geneticamente idênticas",
+        "Apresenta apenas uma divisão celular",
+        "Ocorre sem duplicação prévia do DNA",
+        "Produz exclusivamente células somáticas",
+        "Produz quatro células haploides e favorece a variabilidade genética"
+       ],
+       "a": 4,
+       "why": "meiose: duas divisões após uma duplicação, quatro células n diferentes entre si.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "O crossing-over, importante fonte de variabilidade genética, ocorre:",
+       "opts": [
+        "Na prófase I, entre cromátides não-irmãs de cromossomos homólogos",
+        "Na anáfase II, entre cromátides-irmãs",
+        "Na metáfase da mitose",
+        "Na interfase, durante a replicação",
+        "Na telófase I, entre células-filhas"
+       ],
+       "a": 0,
+       "why": "na prófase I os homólogos pareados trocam segmentos entre cromátides não-irmãs (quiasmas)."
+      },
+      {
+       "q": "Na anáfase I da meiose, migram para polos opostos:",
+       "opts": [
+        "As cromátides-irmãs",
+        "Os cromossomos homólogos, com as cromátides-irmãs ainda unidas",
+        "Os centríolos sem cromossomos",
+        "Os nucléolos",
+        "Os corpúsculos polares"
+       ],
+       "a": 1,
+       "why": "a anáfase I separa homólogos (reducional); as irmãs só se separam na anáfase II."
+      },
+      {
+       "q": "Comparando mitose e meiose quanto ao número de divisões, células-filhas e ploidia, a alternativa correta é:",
+       "opts": [
+        "Mitose: 2 divisões, 4 células n; meiose: 1 divisão, 2 células 2n",
+        "Ambas: 1 divisão e 2 células 2n",
+        "Mitose: 1 divisão, 2 células 2n; meiose: 2 divisões, 4 células n",
+        "Mitose: 1 divisão, 4 células n; meiose: 2 divisões, 2 células 2n",
+        "Mitose: 2 divisões, 2 células n; meiose: 1 divisão, 4 células 2n"
+       ],
+       "a": 2,
+       "why": "resposta da questão discursiva da revisão: mitose 1/2/2n; meiose 2/4/n."
+      },
+      {
+       "q": "Na metáfase I da meiose, diferentemente da metáfase mitótica, alinham-se na placa equatorial:",
+       "opts": [
+        "Cromossomos individuais",
+        "Cromátides já separadas",
+        "Núcleos haploides",
+        "Pares de cromossomos homólogos (bivalentes) em orientação aleatória",
+        "Apenas os cromossomos sexuais"
+       ],
+       "a": 3,
+       "why": "metáfase I alinha bivalentes; a orientação aleatória de cada par gera a segregação independente."
+      }
+     ]
+    },
+    {
+     "id": "c12",
+     "title": "Regulação do ciclo: ciclinas, CDKs e checkpoints",
+     "blocks": [
+      {
+       "img": "img/c12-1.svg",
+       "title": "Ciclinas e CDKs: o motor do ciclo",
+       "texto": "O ciclo é comandado por **CDKs (quinases dependentes de ciclina)**, enzimas que só ficam **ativas quando ligadas a uma ciclina**. As **ciclinas** têm concentração que **sobe e cai** ao longo do ciclo: a **ciclina S** sobe no fim de G1 e ativa a **S-Cdk**, que dispara a **replicação**; a **ciclina M** sobe em G2 e ativa a **M-Cdk**, que inicia a **mitose**; no fim da mitose, a ciclina M é **degradada** (via APC) e a célula sai da divisão. **Proteínas inativadoras**, como a **p27** (inibidor de CDK), se ligam ao complexo ciclina-CDK e o **desligam**."
+      },
+      {
+       "img": "img/c12-2.svg",
+       "title": "Os três checkpoints",
+       "texto": "Os **checkpoints** são pontos de controle que só deixam o ciclo avançar se tudo estiver certo. **Checkpoint G1 (G1/S)**: avalia **tamanho celular, nutrientes, fatores de crescimento, condições do ambiente e integridade do DNA** antes de a célula se comprometer com a replicação (inibidores de Cdk bloqueiam o início da fase S). **Checkpoint G2/M**: verifica se **toda a replicação foi concluída** e se há **danos no DNA**, impedindo que células danificadas entrem em mitose (a inibição da fosfatase Cdc25 bloqueia a entrada). **Checkpoint do fuso (SAC)**: garante que **todos os cromossomos estão ligados ao fuso** antes da separação na anáfase (a inibição do APC retarda o fim da mitose)."
+      },
+      {
+       "img": "img/c12-3.svg",
+       "title": "Câncer: quando os freios falham",
+       "texto": "O **câncer** surge quando mutações quebram o controle do ciclo. **Proto-oncogenes** estimulam a divisão (**aceleradores**); mutados viram **oncogenes**, que aceleram sem parar. **Genes supressores de tumor** freiam o ciclo e induzem reparo ou apoptose (**freios**; o mais famoso é o **p53**, o “guardião do genoma”, que atua no checkpoint G1); quando perdidos, a célula escapa dos checkpoints. Resultado: **proliferação descontrolada**. Os **quimioterápicos** atacam **DNA**, a **mitose** (ex.: drogas que agem nos microtúbulos do fuso) e organelas — por isso afetam também tecidos normais que se dividem muito."
+      }
+     ],
+     "tips": [
+      "CDK é o **motor**; ciclina é a **chave** (sem ciclina, CDK desligada).",
+      "Três pedágios: **G1/S** (posso replicar?), **G2/M** (replicou certo?), **fuso** (todos presos?).",
+      "Proto-oncogene = **acelerador**; supressor (p53) = **freio**.",
+      "Ciclina M despenca = **fim da mitose**."
+     ],
+     "questions": [
+      {
+       "q": "Antes de iniciar a duplicação do DNA, a célula passa por um importante ponto de controle. O checkpoint G1/S verifica principalmente:",
+       "opts": [
+        "O alinhamento dos cromossomos na placa equatorial",
+        "A separação das cromátides-irmãs",
+        "Se o tamanho celular, as condições ambientais e a integridade do DNA são adequados",
+        "Se a citocinese já foi concluída",
+        "Se os cromossomos já chegaram aos polos celulares"
+       ],
+       "a": 2,
+       "why": "o checkpoint G1 avalia tamanho, nutrientes, fatores de crescimento e DNA antes da fase S; alinhamento é avaliado no checkpoint do fuso.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "As CDKs controlam a progressão do ciclo celular. Para estarem ativas, elas precisam:",
+       "opts": [
+        "Ligar-se a uma ciclina específica",
+        "Ligar-se à p27",
+        "Ser degradadas pelo APC",
+        "Permanecer livres no núcleo",
+        "Ligar-se ao DNA mitocondrial"
+       ],
+       "a": 0,
+       "why": "CDK só funciona associada a ciclina; a p27 inativa o complexo."
+      },
+      {
+       "q": "Uma célula com DNA danificado após a replicação é impedida de entrar em mitose. O ponto de controle responsável é o:",
+       "opts": [
+        "Checkpoint do fuso",
+        "Ponto de restrição de G1",
+        "Checkpoint da citocinese",
+        "Checkpoint G2/M",
+        "Checkpoint de G0"
+       ],
+       "a": 3,
+       "why": "o checkpoint G2/M confere se a replicação terminou e se há danos antes da mitose."
+      },
+      {
+       "q": "O checkpoint do fuso (SAC) impede a anáfase até que:",
+       "opts": [
+        "O DNA seja replicado",
+        "A célula atinja o tamanho de G1",
+        "O nucléolo reapareça",
+        "O envelope nuclear se reorganize",
+        "Todos os cromossomos estejam corretamente ligados ao fuso"
+       ],
+       "a": 4,
+       "why": "o SAC garante a ligação de todos os cinetocoros ao fuso, evitando erros de segregação (aneuploidias)."
+      },
+      {
+       "q": "Mutações que inativam o gene p53, que normalmente interrompe o ciclo em células com DNA danificado, favorecem o câncer porque esse gene é um:",
+       "opts": [
+        "Proto-oncogene",
+        "Gene supressor de tumor",
+        "Gene de ciclina M",
+        "Gene mitocondrial",
+        "Gene de histona"
+       ],
+       "a": 1,
+       "why": "p53 é supressor de tumor (freio); sua perda deixa células danificadas proliferarem."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cito04",
+   "short": "Aula 04",
+   "kicker": "Citologia · Aula 04",
+   "title": "Gametogênese",
+   "icon": "🥚",
+   "color": "#F9C6B8",
+   "description": "Espermatozoide x ovócito, as etapas da espermatogênese, a ovogênese com seus dois bloqueios e a divisão desigual, o eixo hipotálamo-hipófise-gônadas e o ciclo menstrual.",
+   "topics": [
+    {
+     "id": "c13",
+     "title": "Gametas e espermatogênese",
+     "blocks": [
+      {
+       "img": "img/c13-1.svg",
+       "title": "Espermatozoide x ovócito",
+       "texto": "Os gametas são especializados em funções opostas. O **espermatozoide** é **pequeno**, com **mínimo citoplasma** e **DNA muito compactado**; é especializado em **mobilidade** (**flagelo**, movido pela energia das **mitocôndrias da peça intermediária**) e **penetração** (**acrossomo** com **enzimas hidrolíticas**). O **ovócito** é **grande** e imóvel, com citoplasma rico em reservas (os slides dizem “vitelo”; o ovócito humano tem pouco vitelo, mas muitas reservas e organelas), protegido pela **zona pelúcida** e pela **corona radiata**. O ovócito ovulado está **bloqueado na metáfase II** até a fecundação."
+      },
+      {
+       "img": "img/c13-2.svg",
+       "title": "Espermatogênese: as quatro etapas",
+       "texto": "A **espermatogênese** ocorre nos **túbulos seminíferos** dos testículos, a partir da **puberdade** e de forma **contínua**. **1. Multiplicação**: as **espermatogônias (2n)** se multiplicam por **mitose**. **2. Crescimento**: algumas viram **espermatócitos primários (2n)**, que aumentam de volume e se preparam para a meiose. **3. Maturação**: a **meiose I** forma **dois espermatócitos secundários (n)**, e a **meiose II** forma **quatro espermátides (n)**. **4. Espermiogênese**: a espermátide se **diferencia** em espermatozoide (forma o **acrossomo** a partir do Golgi, o **flagelo** a partir do centríolo e **elimina citoplasma**). As **células de Sertoli** sustentam e nutrem o processo. Cada espermatócito primário gera **4 espermatozoides**."
+      },
+      {
+       "img": "img/c13-3.svg",
+       "title": "Ploidia passo a passo na gametogênese",
+       "texto": "A gametogênese aplica a meiose da aula anterior. A célula germinativa **2n (46 cromossomos)** replica o DNA na **fase S** — continua **2n**, mas cada cromossomo fica com **duas cromátides**. A **meiose I** separa os **homólogos**: as duas células resultantes já são **n (23 cromossomos)**, ainda com duas cromátides. A **meiose II** separa as **cromátides-irmãs**: formam-se células **n** com cromossomos de **uma cromátide**. Por isso: espermatogônia e espermatócito primário são **2n**; espermatócito secundário, espermátide e espermatozoide são **n**. O mesmo vale na mulher: ovogônia e ovócito primário **2n**; ovócito secundário e óvulo **n**."
+      }
+     ],
+     "tips": [
+      "Ordem masculina: **gônia → cito I → cito II → tide → zoide** (2n, 2n, n, n, n).",
+      "Espermi**ogênese** = só **diferenciação** (sem divisão); esperma**togênese** = processo todo.",
+      "Acrossomo = **broca** (enzimas); peça intermediária = **bateria** (mitocôndrias).",
+      "Na mitose das gônias o número não muda; a redução acontece na **meiose I**."
+     ],
+     "questions": [
+      {
+       "q": "Na espermatogênese, a etapa em que as espermátides se diferenciam em espermatozoides, formando acrossomo e flagelo e eliminando citoplasma, chama-se:",
+       "opts": [
+        "Multiplicação",
+        "Crescimento",
+        "Espermiogênese",
+        "Meiose I",
+        "Ovulação"
+       ],
+       "a": 2,
+       "why": "espermiogênese é a diferenciação final, sem divisão celular."
+      },
+      {
+       "q": "Qual célula da linhagem espermática é haploide?",
+       "opts": [
+        "Espermatogônia",
+        "Espermatócito primário",
+        "Célula de Sertoli",
+        "Espermatócito secundário",
+        "Célula de Leydig"
+       ],
+       "a": 3,
+       "why": "após a meiose I as células já são n: espermatócito secundário, espermátide e espermatozoide."
+      },
+      {
+       "q": "O acrossomo do espermatozoide é importante porque:",
+       "opts": [
+        "Contém enzimas hidrolíticas que ajudam a atravessar as camadas que envolvem o ovócito",
+        "Armazena mitocôndrias para o movimento",
+        "Contém o DNA mitocondrial transmitido ao embrião",
+        "Forma o flagelo",
+        "Produz testosterona"
+       ],
+       "a": 0,
+       "why": "o acrossomo, derivado do Golgi, libera enzimas para penetrar corona radiata e zona pelúcida."
+      },
+      {
+       "q": "A partir de um espermatócito primário, ao final da espermatogênese, obtêm-se:",
+       "opts": [
+        "Um espermatozoide e três corpúsculos polares",
+        "Quatro espermatozoides haploides",
+        "Dois espermatozoides diploides",
+        "Quatro espermatogônias",
+        "Oito espermátides"
+       ],
+       "a": 1,
+       "why": "no homem a citocinese é igual: 1 espermatócito I → 4 espermátides → 4 espermatozoides n."
+      },
+      {
+       "q": "Sobre os gametas humanos, assinale a correta:",
+       "opts": [
+        "O espermatozoide tem grande quantidade de citoplasma",
+        "O ovócito ovulado já completou a meiose II",
+        "O espermatozoide é imóvel",
+        "A zona pelúcida envolve o espermatozoide",
+        "O ovócito ovulado está bloqueado em metáfase II e é envolvido pela zona pelúcida e pela corona radiata"
+       ],
+       "a": 4,
+       "why": "o ovócito II só completa a meiose II se for fecundado; o espermatozoide é pequeno, móvel e com pouco citoplasma."
+      }
+     ]
+    },
+    {
+     "id": "c14",
+     "title": "Ovogênese, hormônios e ciclo menstrual",
+     "blocks": [
+      {
+       "img": "img/c14-1.svg",
+       "title": "Ovogênese: dois bloqueios e divisão desigual",
+       "texto": "A **ovogênese** começa **antes do nascimento**. Na vida fetal, as **ovogônias (2n)** se multiplicam por **mitose** e viram **ovócitos primários (2n)**, que iniciam a meiose I e **param na prófase I** (**bloqueio 1**), assim permanecendo até a puberdade — por anos ou décadas (os slides citam diacinese; a literatura descreve a parada no **diplóteno**, fase de dictióteno). A cada ciclo, um ovócito primário **completa a meiose I** pouco antes da ovulação, formando o **ovócito secundário (n)** e o **1º corpúsculo polar**. O ovócito secundário **para na metáfase II** (**bloqueio 2**) e é ovulado assim; **só completa a meiose II se houver fecundação**, formando o **óvulo** e o **2º corpúsculo polar**. Como a **citocinese é desigual**, quase todo o citoplasma fica em uma célula: **um único gameta funcional**, rico em reservas para o embrião, e **corpúsculos polares** que **degeneram**."
+      },
+      {
+       "img": "img/c14-2.svg",
+       "title": "Eixo hipotálamo-hipófise-gônadas",
+       "texto": "A gametogênese é controlada pelo **eixo hipotálamo-hipófise-gônadas**. O **hipotálamo** libera **GnRH**, que faz a **hipófise** liberar **FSH e LH**. **No homem**: **FSH → células de Sertoli → regula a espermatogênese**; **LH → células de Leydig → produção de testosterona**; a **testosterona** faz **feedback negativo** sobre hipotálamo e hipófise. **Na mulher**: **FSH recruta e amadurece os folículos ovarianos** (que produzem estrogênio); o **pico de LH desencadeia a ovulação** e transforma o folículo rompido no **corpo lúteo**, produtor de progesterona."
+      },
+      {
+       "img": "img/c14-3.svg",
+       "title": "Ciclo menstrual de 28 dias",
+       "texto": "Num ciclo típico de **28 dias**: **menstruação (dias 1–5)** — a **queda de estrogênio e progesterona** provoca a **descamação do endométrio**. **Fase folicular (dias 1–13)** — o **FSH recruta folículos**, o **estrogênio aumenta** e o **endométrio prolifera**. **Ovulação (~dia 14)** — causada pelo **pico de LH**. **Fase lútea (dias 15–28)** — o **corpo lúteo** se desenvolve, a **progesterona predomina** e o endométrio é preparado para a **nidação** (implantação). Sem fecundação, o corpo lúteo regride, os hormônios caem e vem nova menstruação; com gravidez, o **hCG** do embrião mantém o corpo lúteo."
+      },
+      {
+       "img": "img/c14-4.svg",
+       "title": "Espermatogênese x ovogênese",
+       "texto": "Diferenças principais. **Início**: espermatogênese na **puberdade**; ovogênese na **vida fetal**, com pausa até a puberdade. **Continuidade**: o homem produz gametas **continuamente** a vida toda; na mulher o processo é **cíclico** até a **menopausa**, e **não há produção de novas ovogônias na vida adulta**. **Citocinese**: **igual** no homem (**4 gametas**) e **desigual** na mulher (**1 gameta + corpúsculos polares**). **Meiose**: completa no homem; na mulher a **meiose II só termina após a fecundação**."
+      }
+     ],
+     "tips": [
+      "Ovogênese tem **2 bloqueios**: **prófase I** (até a puberdade) e **metáfase II** (até a fecundação).",
+      "Citocinese **desigual** = **1 óvulo grandão + corpúsculos polares** que morrem.",
+      "**FSH** = **F**olículo (e **S**ertoli); **LH** = **L**eydig e ovu**L**ação.",
+      "Fase folicular = **estrogênio**; fase lútea = **progesterona**."
+     ],
+     "questions": [
+      {
+       "q": "Durante a ovogênese humana, a divisão do citoplasma ocorre de maneira desigual. Qual é a principal consequência desse processo?",
+       "opts": [
+        "Formação de quatro óvulos funcionais de mesmo tamanho",
+        "Formação de um gameta funcional e corpúsculos polares",
+        "Formação de duas células diploides idênticas",
+        "Produção contínua de ovogônias durante toda a vida adulta",
+        "Conclusão da meiose II antes da fertilização"
+       ],
+       "a": 1,
+       "why": "a citocinese desigual concentra o citoplasma em um gameta; os corpúsculos polares degeneram.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "O ovócito liberado na ovulação está bloqueado em qual fase, e quando ela é concluída?",
+       "opts": [
+        "Prófase I; na puberdade",
+        "Metáfase I; na ovulação",
+        "Anáfase II; na menstruação",
+        "Telófase I; na implantação",
+        "Metáfase II; apenas se houver fecundação"
+       ],
+       "a": 4,
+       "why": "o ovócito secundário para em metáfase II e só completa a meiose II com a entrada do espermatozoide."
+      },
+      {
+       "q": "Na ovogênese, a sequência correta das células, com sua ploidia, é:",
+       "opts": [
+        "Ovogônia (2n) → ovócito primário (2n) → ovócito secundário (n) → óvulo (n)",
+        "Ovogônia (n) → ovócito primário (n) → ovócito secundário (2n) → óvulo (2n)",
+        "Ovócito primário (n) → ovogônia (2n) → óvulo (n)",
+        "Ovogônia (2n) → ovócito secundário (2n) → ovócito primário (n) → óvulo (n)",
+        "Ovogônia (2n) → óvulo (2n)"
+       ],
+       "a": 0,
+       "why": "ovogônia e ovócito primário são 2n; após a meiose I, ovócito secundário e óvulo são n."
+      },
+      {
+       "q": "No homem, o LH atua sobre as células de Leydig estimulando:",
+       "opts": [
+        "A meiose das espermatogônias",
+        "A produção de testosterona",
+        "A formação do acrossomo",
+        "A secreção de FSH pelo hipotálamo",
+        "A fagocitose de corpos residuais"
+       ],
+       "a": 1,
+       "why": "LH → Leydig → testosterona; FSH → Sertoli → espermatogênese."
+      },
+      {
+       "q": "O evento que desencadeia a ovulação, por volta do 14º dia de um ciclo de 28 dias, é:",
+       "opts": [
+        "A queda de progesterona",
+        "O aumento de hCG",
+        "A descamação do endométrio",
+        "O pico de LH",
+        "A regressão do corpo lúteo"
+       ],
+       "a": 3,
+       "why": "o pico de LH provoca a ruptura do folículo maduro e a formação do corpo lúteo."
+      },
+      {
+       "q": "Comparando espermatogênese e ovogênese, é correto afirmar:",
+       "opts": [
+        "Ambas começam na puberdade",
+        "Ambas geram quatro gametas funcionais por célula",
+        "A ovogênese começa na vida fetal e gera um gameta funcional por ovócito primário; a espermatogênese começa na puberdade e gera quatro",
+        "A mulher produz ovogônias por toda a vida",
+        "Na espermatogênese a citocinese é desigual"
+       ],
+       "a": 2,
+       "why": "ovogênese: início fetal, citocinese desigual, 1 gameta. Espermatogênese: puberdade, contínua, 4 gametas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cito05",
+   "short": "Aulas 05–06",
+   "kicker": "Citologia · Aulas 05–06",
+   "title": "Desenvolvimento embrionário e placenta",
+   "icon": "👶",
+   "color": "#FBE3A0",
+   "description": "Clivagem e implantação, disco bilaminar da 2ª semana, gastrulação e folhetos germinativos, notocorda, neurulação e somitos, dobramentos e organogênese da 4ª à 8ª semana, teratógenos, placenta, membranas fetais, cordão umbilical e gêmeos.",
+   "topics": [
+    {
+     "id": "c15",
+     "title": "1ª e 2ª semanas: clivagem, implantação e disco bilaminar",
+     "blocks": [
+      {
+       "img": "img/c15-1.svg",
+       "title": "Clivagem: do zigoto ao blastocisto",
+       "texto": "Após a **fecundação** (geralmente na **ampola da tuba uterina**), o **zigoto** inicia a **clivagem (segmentação)**: **divisões mitóticas rápidas sem crescimento**, gerando **blastômeros** cada vez menores, ainda dentro da **zona pelúcida**. Sequência aproximada: **2 células no dia 1**, **4 no dia 2**, **8 no dia 3**, **mórula** (bola maciça de células) no **dia 4** e **blastocisto** no **dia 5**, já no útero. O blastocisto tem o **trofoblasto** (camada externa, futura parte fetal da **placenta**), o **embrioblasto** ou massa celular interna (futuro **embrião**) e uma cavidade, a **blastocele**. Ele **eclode** da zona pelúcida para poder se implantar."
+      },
+      {
+       "img": "img/c15-2.svg",
+       "title": "Implantação no endométrio",
+       "texto": "A **implantação** é a fixação e invasão do blastocisto no **endométrio** (mucosa interna do útero, preparada pela progesterona). Começa no **fim da 1ª semana (~6º–7º dia)** e prossegue durante a 2ª semana. O trofoblasto se diferencia em **citotrofoblasto** (camada interna, de células individuais e **proliferativas**) e **sinciciotrofoblasto** (camada externa, **multinucleada**, sem limites celulares, que **invade o endométrio** e produz **hCG**, o hormônio detectado no teste de gravidez). Implantação fora do útero, como na **tuba uterina**, é **gravidez ectópica**."
+      },
+      {
+       "img": "img/c15-3.svg",
+       "title": "Disco bilaminar e cavidades",
+       "texto": "Na **2ª semana**, o embrioblasto vira o **disco embrionário bilaminar**: **epiblasto** (camada **superior**, que dará origem à **maioria das estruturas do embrião**) e **hipoblasto** (camada **inferior**, que **contribui para o saco vitelino**). Surgem as cavidades: **âmnio** (cavidade amniótica, acima do epiblasto, cheia de líquido que protegerá o embrião) e **saco vitelino** (abaixo do hipoblasto; **nutrição precoce**, primeiras células do sangue e origem das **células germinativas primordiais**). O **mesoderma extraembrionário** aparece e, entre suas camadas, forma-se o **celoma extraembrionário**, que vira a **cavidade coriônica**. O embrião fica preso ao córion pelo **pedículo de conexão** (futuro cordão umbilical). Macete: “**semana dos dois**” — 2 camadas do trofoblasto, 2 do disco e 2 cavidades."
+      },
+      {
+       "img": "img/c15-4.svg",
+       "title": "Linha do tempo da 2ª semana",
+       "texto": "Marcos da 2ª semana: **dias 7–8** — a implantação avança, forma-se a **cavidade amniótica** e o sinciciotrofoblasto se expande. **Dia 9** — surgem **lacunas** no sinciciotrofoblasto e o **saco vitelino primário**; o embrião fica totalmente coberto. **Dias 10–11** — forma-se o **mesoderma extraembrionário**, e as lacunas se comunicam com os **sinusoides maternos**: começa a **circulação uteroplacentária**. **Dias 12–13** — forma-se o **saco vitelino secundário**, e o primário é reduzido a resquício. **Dia 14** — o embrião está ligado ao **córion** pelo **pedículo de conexão**."
+      }
+     ],
+     "tips": [
+      "Ordem: **zigoto → mórula (dia 4) → blastocisto (dia 5) → implantação (dia 6–7)**.",
+      "Trofoblasto = **placenta**; embrioblasto = **embrião**.",
+      "**Sincício** = muitos núcleos sem divisão de células; é ele que **invade** e faz **hCG**.",
+      "Epiblasto = **em cima** e **origina o embrião**; hipoblasto = **embaixo** e vai para o **saco vitelino**."
+     ],
+     "questions": [
+      {
+       "q": "Uma paciente apresenta atraso menstrual e teste de gravidez positivo. Considerando uma gestação intrauterina normal, em qual tecido ocorre a implantação inicial do blastocisto?",
+       "opts": [
+        "Miométrio uterino",
+        "Endométrio uterino",
+        "Epitélio vaginal",
+        "Ovário",
+        "Tuba uterina"
+       ],
+       "a": 1,
+       "why": "o blastocisto se implanta no endométrio; implantação na tuba é gravidez ectópica.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "A sequência correta das etapas iniciais do desenvolvimento é:",
+       "opts": [
+        "Blastocisto → mórula → zigoto → implantação",
+        "Mórula → zigoto → blastocisto → gástrula",
+        "Zigoto → blastocisto → mórula → implantação",
+        "Zigoto → mórula → blastocisto → implantação",
+        "Implantação → zigoto → mórula → blastocisto"
+       ],
+       "a": 3,
+       "why": "zigoto (dia 0) → clivagem → mórula (dia 4) → blastocisto (dia 5) → implantação (dias 6–7)."
+      },
+      {
+       "q": "Na implantação, a camada multinucleada do trofoblasto que invade o endométrio e produz hCG é o:",
+       "opts": [
+        "Sinciciotrofoblasto",
+        "Citotrofoblasto",
+        "Epiblasto",
+        "Hipoblasto",
+        "Âmnio"
+       ],
+       "a": 0,
+       "why": "o sinciciotrofoblasto é multinucleado, invasivo e produtor de hCG; o citotrofoblasto é proliferativo."
+      },
+      {
+       "q": "No disco embrionário bilaminar da 2ª semana, a camada que dará origem à maioria das estruturas do embrião é o:",
+       "opts": [
+        "Hipoblasto",
+        "Trofoblasto",
+        "Epiblasto",
+        "Saco vitelino",
+        "Córion"
+       ],
+       "a": 2,
+       "why": "o epiblasto origina os três folhetos na gastrulação; o hipoblasto contribui para o saco vitelino."
+      },
+      {
+       "q": "O saco vitelino humano, embora não armazene vitelo em quantidade, é importante porque:",
+       "opts": [
+        "Produz todo o líquido amniótico",
+        "Forma a parte materna da placenta",
+        "Origina o sistema nervoso",
+        "Substitui o cordão umbilical",
+        "Participa da nutrição inicial, da hematopoese precoce e da origem das células germinativas primordiais"
+       ],
+       "a": 4,
+       "why": "o saco vitelino tem papel na nutrição precoce, nas primeiras células sanguíneas, nas células germinativas e no intestino primitivo."
+      }
+     ]
+    },
+    {
+     "id": "c16",
+     "title": "3ª semana: gastrulação, notocorda, neurulação e somitos",
+     "blocks": [
+      {
+       "img": "img/c16-1.svg",
+       "title": "Gastrulação: o disco vira trilaminar",
+       "texto": "A **gastrulação** é o evento mais importante da **3ª semana**: o disco **bilaminar** vira **trilaminar**, com os **três folhetos germinativos**. No epiblasto surge a **linha primitiva**. Células do **epiblasto migram** através dela: as primeiras **substituem o hipoblasto** e formam o **endoderma**; outras se espalham entre as camadas e formam o **mesoderma**; as que ficam na superfície formam o **ectoderma**. Ou seja, **os três folhetos vêm do epiblasto**. Não confundir: **clivagem** são as divisões do zigoto; **neurulação** é a formação do tubo neural."
+      },
+      {
+       "img": "img/c16-2.svg",
+       "title": "Os três folhetos e seus derivados",
+       "texto": "**Ectoderma** (externo): **epiderme** e anexos (pelos, unhas), **sistema nervoso** (central e periférico) e componentes dos **órgãos dos sentidos**. **Mesoderma** (médio): **músculos**, **ossos e cartilagens**, **tecidos conjuntivos**, **sangue**, **coração e vasos**, **rins** e gônadas, e a derme. **Endoderma** (interno): **epitélio de revestimento de grande parte dos tratos digestório e respiratório**, **fígado**, **pâncreas** e o revestimento da bexiga. Atenção: do intestino, o **epitélio** vem do endoderma, mas a **musculatura** da parede vem do mesoderma."
+      },
+      {
+       "img": "img/c16-3.svg",
+       "title": "Notocorda e neurulação",
+       "texto": "A **notocorda** é uma estrutura **axial**, **mesodérmica** e **transitória** que define o eixo do embrião e **induz o ectoderma acima dela a formar a placa neural**. Ela orienta a formação das vértebras, mas **não vira a coluna**: seus remanescentes formam o **núcleo pulposo** dos discos intervertebrais. Na **neurulação**, a **placa neural** se dobra (**sulco** e **pregas neurais**) e as pregas se fundem formando o **tubo neural**, precursor de **todo o sistema nervoso central**. Das bordas saem as células da **crista neural** (gânglios, parte do sistema nervoso periférico, melanócitos). Falhas no fechamento causam **espinha bífida** e **anencefalia**; o **ácido fólico** antes e no início da gestação reduz esse risco."
+      },
+      {
+       "img": "img/c16-4.svg",
+       "title": "Somitos: os blocos do corpo",
+       "texto": "No fim da 3ª semana, o **mesoderma paraxial** (ao lado do tubo neural) se segmenta em **somitos**, **blocos pareados** que surgem em sequência **craniocaudal**. O **número de somitos** é usado para **estimar a idade embrionária**. Cada somito origina: **esclerótomo → vértebras e costelas**; **miótomo → musculatura esquelética**; **dermátomo → derme**. Mais lateralmente, o **mesoderma intermediário** forma rins e gônadas, e o **mesoderma da placa lateral** forma as paredes do corpo e as cavidades."
+      }
+     ],
+     "tips": [
+      "**Gastrulação** = **3** folhetos na **3**ª semana.",
+      "**Ecto** = **E**pi**d**erme + nervos (“o que **vê e sente**”); **Meso** = **M**úsculo, **M**edula óssea, **M**ovimento; **Endo** = **E**ntranhas (tubo digestivo, pulmão).",
+      "Notocorda **induz** a placa neural; sobra dela = **núcleo pulposo**.",
+      "Somito: **escleró** = esqueleto, **mió** = músculo, **dermá** = derme."
+     ],
+     "questions": [
+      {
+       "q": "No começo da terceira semana, células do epiblasto migram para constituir três camadas embrionárias. Como se denomina esse processo?",
+       "opts": [
+        "Neurulação",
+        "Clivagem",
+        "Gastrulação",
+        "Fecundação",
+        "Implantação"
+       ],
+       "a": 2,
+       "why": "gastrulação forma os três folhetos a partir do epiblasto, pela linha primitiva.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "Uma estrutura embrionária axial produz sinais que induzem o desenvolvimento da placa neural. Essa estrutura é:",
+       "opts": [
+        "Cório",
+        "Notocorda",
+        "Âmnio",
+        "Placenta",
+        "Hipoblasto"
+       ],
+       "a": 1,
+       "why": "a notocorda, mesodérmica e axial, induz o ectoderma sobrejacente a formar a placa neural.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "O epitélio que reveste o tubo digestivo e o respiratório deriva principalmente do:",
+       "opts": [
+        "Ectoderma",
+        "Mesoderma paraxial",
+        "Trofoblasto",
+        "Endoderma",
+        "Hipoblasto primitivo"
+       ],
+       "a": 3,
+       "why": "endoderma = epitélio dos tratos digestório e respiratório, fígado e pâncreas."
+      },
+      {
+       "q": "Uma criança nasce com espinha bífida. Essa malformação resulta de falha em qual processo?",
+       "opts": [
+        "Fechamento do tubo neural durante a neurulação",
+        "Formação dos somitos",
+        "Implantação do blastocisto",
+        "Clivagem do zigoto",
+        "Formação da placenta"
+       ],
+       "a": 0,
+       "why": "defeitos de fechamento do tubo neural causam espinha bífida e anencefalia; o ácido fólico reduz o risco."
+      },
+      {
+       "q": "Os somitos derivam do mesoderma paraxial e originam, por meio do esclerótomo, do miótomo e do dermátomo, respectivamente:",
+       "opts": [
+        "Rins, coração e pulmões",
+        "Epiderme, unhas e pelos",
+        "Derme, vértebras e músculos",
+        "Encéfalo, medula e nervos",
+        "Vértebras e costelas, músculo esquelético e derme"
+       ],
+       "a": 4,
+       "why": "esclerótomo → esqueleto axial; miótomo → músculo esquelético; dermátomo → derme."
+      },
+      {
+       "q": "Sobre a notocorda, é correto afirmar:",
+       "opts": [
+        "Converte-se integralmente na coluna vertebral",
+        "Deriva do ectoderma e forma o tubo neural",
+        "É mesodérmica, organiza o eixo e deixa remanescentes no núcleo pulposo dos discos intervertebrais",
+        "Forma o saco vitelino",
+        "Surge apenas no período fetal"
+       ],
+       "a": 2,
+       "why": "a notocorda não vira a coluna: induz a placa neural e sobra como núcleo pulposo."
+      }
+     ]
+    },
+    {
+     "id": "c17",
+     "title": "4ª à 8ª semana: dobramentos, organogênese e teratógenos",
+     "blocks": [
+      {
+       "img": "img/c17-1.svg",
+       "title": "Dobramentos do embrião",
+       "texto": "Na **4ª semana**, o disco embrionário plano sofre **dobramentos** e vira um **corpo tridimensional, aproximadamente cilíndrico**. O **dobramento cefalocaudal** curva o embrião no eixo longitudinal (forma de “C”), e o **dobramento lateral** aproxima as paredes laterais, que se fecham formando a **parede corporal ventral**. Com isso, **parte do saco vitelino é incorporada** ao corpo, originando o **intestino primitivo** (anterior, médio e posterior), e o âmnio passa a envolver todo o embrião."
+      },
+      {
+       "img": "img/c17-2.svg",
+       "title": "Organogênese: linha do tempo",
+       "texto": "Da **4ª à 8ª semana** ocorre a **organogênese**, a formação inicial de **todos os órgãos e sistemas** — o **período embrionário propriamente dito**. **4ª semana**: dobramentos; o **coração começa a bater** (é o **primeiro órgão funcional**); o **tubo neural se fecha** e surgem as **vesículas encefálicas primárias**; aparecem os **brotos dos membros superiores**. **5ª semana**: brotos dos **membros inferiores** e desenvolvimento da **face**. **6ª semana**: **dedos, olhos e orelhas** em formação. **7ª–8ª semana**: embrião com **aspecto humano reconhecível**. Ao fim da 8ª semana começa o **período fetal** (a partir da **9ª semana**), marcado por **crescimento e maturação funcional**."
+      },
+      {
+       "img": "img/c17-3.svg",
+       "title": "Teratologia: quando algo dá errado",
+       "texto": "**Teratógeno** é qualquer agente capaz de causar **malformações congênitas**. A **suscetibilidade é máxima entre a 3ª e a 8ª semana**, quando os órgãos estão se formando (nas duas primeiras semanas vale o “tudo ou nada”: ou o embrião se perde, ou se recupera). Principais teratógenos: **álcool** (**síndrome alcoólica fetal**: déficit cognitivo, microcefalia, alterações faciais); **medicamentos** (**talidomida** → **focomelia**; **ácido valproico** → **espinha bífida**; **isotretinoína** → defeitos **cardíacos** e craniofaciais); **infecções** (**rubéola, toxoplasmose, citomegalovírus, Zika** — afetam o SNC e outros órgãos); **radiação** em altas doses no primeiro trimestre (microcefalia, leucemia)."
+      },
+      {
+       "img": "img/c17-4.svg",
+       "title": "Planos e eixos do embrião",
+       "texto": "Para descrever o embrião usam-se termos próprios: **cranial** (em direção à cabeça; no adulto, superior), **caudal** (em direção à cauda; inferior), **dorsal** (costas; posterior) e **ventral** (barriga; anterior); **medial** e **lateral** em relação à linha média. Os cortes podem ser **transversal**, **mediano** (sagital, na linha média), **parassagital** (paralelo à linha média) e **coronal (frontal)**. Esses termos aparecem em todas as figuras de dobramento e de neurulação."
+      }
+     ],
+     "tips": [
+      "**4ª semana** = semana do **dobra e bate**: dobramentos + coração batendo.",
+      "Embrionário = **até a 8ª semana**; fetal = **da 9ª em diante** (crescer e amadurecer).",
+      "Período crítico para teratógenos: **3ª–8ª semana**.",
+      "**Talidomida** = **focomelia** (membros curtos); **valproato** = **tubo neural**."
+     ],
+     "questions": [
+      {
+       "q": "O dobramento embrionário ocorrido na quarta semana contribui diretamente para:",
+       "opts": [
+        "A transformação do embrião em uma estrutura tridimensional e a incorporação de parte do saco vitelino",
+        "A formação do zigoto",
+        "O surgimento de todos os dentes permanentes",
+        "A regressão imediata de toda a placenta",
+        "A formação exclusiva do tecido adiposo"
+       ],
+       "a": 0,
+       "why": "os dobramentos cefalocaudal e lateral criam o corpo cilíndrico e incorporam parte do saco vitelino como intestino primitivo.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "Após a conclusão da oitava semana de desenvolvimento pós-fecundação, a etapa seguinte recebe o nome de período:",
+       "opts": [
+        "De mórula",
+        "De blastocisto",
+        "Pré-implantacional",
+        "Fetal",
+        "De gastrulação"
+       ],
+       "a": 3,
+       "why": "da 9ª semana em diante começa o período fetal, de crescimento e maturação.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "Qual é o primeiro órgão a se tornar funcional no embrião, começando a bater na 4ª semana?",
+       "opts": [
+        "Fígado",
+        "Rim",
+        "Coração",
+        "Pulmão",
+        "Encéfalo"
+       ],
+       "a": 2,
+       "why": "o coração primitivo começa a bater na 4ª semana; é o primeiro órgão funcional."
+      },
+      {
+       "q": "Uma gestante usou um medicamento teratogênico na 5ª semana de gestação. O risco de malformações graves é alto porque esse período corresponde:",
+       "opts": [
+        "Ao período fetal, de crescimento",
+        "À organogênese, quando os órgãos estão em formação",
+        "Às duas primeiras semanas, regidas pelo tudo ou nada",
+        "Ao final do terceiro trimestre",
+        "À fase de mórula"
+       ],
+       "a": 1,
+       "why": "entre a 3ª e a 8ª semana ocorre a organogênese, período de maior vulnerabilidade a teratógenos."
+      },
+      {
+       "q": "A associação correta entre teratógeno e efeito é:",
+       "opts": [
+        "Rubéola — focomelia",
+        "Álcool — espinha bífida exclusivamente",
+        "Isotretinoína — ausência de membros",
+        "Ácido valproico — síndrome alcoólica fetal",
+        "Talidomida — focomelia"
+       ],
+       "a": 4,
+       "why": "talidomida causa focomelia; ácido valproico, espinha bífida; álcool, síndrome alcoólica fetal; rubéola afeta SNC, coração e olhos."
+      }
+     ]
+    },
+    {
+     "id": "c18",
+     "title": "Placenta, membranas fetais e cordão umbilical",
+     "blocks": [
+      {
+       "img": "img/c18-1.svg",
+       "title": "Placenta: funções e hormônios",
+       "texto": "A **placenta** é a interface mãe-filho. Funções: **respiração** (troca de **O₂ e CO₂**), **nutrição** (transfere **glicose, aminoácidos e lipídios**), **excreção** (elimina resíduos metabólicos fetais) e **proteção** (barreira para **muitos** patógenos e toxinas — mas não todos: álcool, vários fármacos e alguns vírus atravessam). As circulações **materna e fetal permanecem separadas** pela barreira placentária. Também é **endócrina**: **hCG** (mantém o **corpo lúteo** no início e é detectada nos **testes de gravidez**), **hPL** (lactogênio placentário, modula o metabolismo materno de glicose para favorecer o feto), **estriol** (indicador de bem-estar fetal) e **progesterona** (mantém a gestação impedindo contrações uterinas prematuras)."
+      },
+      {
+       "img": "img/c18-2.svg",
+       "title": "Vilosidades coriônicas",
+       "texto": "A **unidade funcional da placenta** são as **vilosidades coriônicas**, projeções do **córion** (trofoblasto + mesoderma extraembrionário) que mergulham no **sangue materno** dos **espaços intervilosos**. De fora para dentro: **sinciciotrofoblasto** (camada **multinucleada** em **contato direto com o sangue materno**, produtora de hormônios), **citotrofoblasto** (células **indiferenciadas e proliferativas**), um eixo de conjuntivo e os **capilares fetais**. O sangue fetal **circula dentro** da vilosidade e **nunca se mistura** com o materno; as trocas ocorrem através dessas camadas."
+      },
+      {
+       "img": "img/c18-3.svg",
+       "title": "Membranas fetais (anexos embrionários)",
+       "texto": "As **membranas fetais** são estruturas **extraembrionárias** que protegem, nutrem e sustentam o embrião. **Âmnio**: membrana que **delimita a cavidade amniótica**, cheia de **líquido amniótico**, que **protege contra traumas**, **regula a temperatura** e **permite os movimentos fetais**, importantes para o desenvolvimento **muscular e pulmonar**. Dizer que o âmnio “forma” o líquido é uma simplificação: mais tarde a principal fonte é a **urina fetal**. **Córion**: membrana externa que forma a **parte fetal da placenta**. **Saco vitelino**: nutrição inicial, **hematopoese precoce** e formação do **intestino primitivo**. **Alantoide**: ligada ao desenvolvimento dos **vasos umbilicais** e ao **úraco**."
+      },
+      {
+       "img": "img/c18-4.svg",
+       "title": "Cordão umbilical e gêmeos",
+       "texto": "O **cordão umbilical** liga o feto à placenta e contém **2 artérias umbilicais**, que levam **sangue desoxigenado do feto para a placenta**, **1 veia umbilical**, que traz **sangue oxigenado e nutrientes da placenta ao feto**, e a **geleia de Wharton**, conjuntivo mucoso que protege os vasos. (Atenção: aqui a **veia** carrega o sangue **oxigenado**.) **Gêmeos**: os **dizigóticos** vêm de dois óvulos e são sempre **dicoriônicos-diamnióticos**. Nos **monozigóticos**, depende de quando o embrião se divide: **até o 3º dia** → **Di-Di**; **4º–8º dia** → **monocoriônicos-diamnióticos**; **8º–13º dia** → **monocoriônicos-monoamnióticos**; **após o 13º dia** → **gêmeos conjugados**."
+      }
+     ],
+     "tips": [
+      "Placenta = **pulmão + intestino + rim + glândula** do feto.",
+      "**hCG** = hormônio do **teste de gravidez** e “**guarda-costas**” do corpo lúteo.",
+      "Cordão: **2 artérias + 1 veia** (“**AVA**”); a **veia leva O₂ ao feto**.",
+      "Âmnio = **dentro** (líquido); córion = **fora** (placenta)."
+     ],
+     "questions": [
+      {
+       "q": "No acompanhamento pré-natal, a placenta é essencial porque:",
+       "opts": [
+        "Substitui inteiramente os pulmões maternos",
+        "Promove trocas de gases, nutrientes e resíduos entre as circulações materna e fetal",
+        "Produz todo o líquido amniótico durante a gestação",
+        "Converte o intestino fetal em fígado",
+        "Impede a passagem de qualquer substância"
+       ],
+       "a": 1,
+       "why": "a placenta faz trocas sem misturar os sangues e tem função endócrina; não bloqueia todas as substâncias.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "O feto encontra-se envolvido por uma membrana que delimita a cavidade preenchida por líquido amniótico. Essa membrana é o:",
+       "opts": [
+        "Cório",
+        "Saco vitelino",
+        "Âmnio",
+        "Alantoide",
+        "Endométrio"
+       ],
+       "a": 2,
+       "why": "o âmnio delimita a cavidade amniótica.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "O hormônio detectado nos testes de gravidez, produzido pelo sinciciotrofoblasto e que mantém o corpo lúteo no início da gestação, é:",
+       "opts": [
+        "hCG (gonadotrofina coriônica)",
+        "FSH",
+        "Testosterona",
+        "Estriol",
+        "Ocitocina"
+       ],
+       "a": 0,
+       "why": "o hCG mantém o corpo lúteo produzindo progesterona até a placenta assumir."
+      },
+      {
+       "q": "Sobre o cordão umbilical, é correto afirmar:",
+       "opts": [
+        "Possui duas veias e uma artéria",
+        "As artérias umbilicais levam sangue oxigenado ao feto",
+        "É preenchido por cartilagem hialina",
+        "A veia umbilical leva sangue desoxigenado à placenta",
+        "Possui duas artérias que levam sangue pobre em O₂ à placenta e uma veia que traz sangue rico em O₂ ao feto"
+       ],
+       "a": 4,
+       "why": "2 artérias (feto → placenta, sangue desoxigenado) + 1 veia (placenta → feto, oxigenado), envoltas pela geleia de Wharton."
+      },
+      {
+       "q": "Na vilosidade coriônica, a camada multinucleada em contato direto com o sangue materno do espaço interviloso é o:",
+       "opts": [
+        "Citotrofoblasto",
+        "Endotélio fetal",
+        "Âmnio",
+        "Sinciciotrofoblasto",
+        "Decídua basal"
+       ],
+       "a": 3,
+       "why": "o sinciciotrofoblasto reveste a vilosidade e fica banhado pelo sangue materno; o sangue fetal fica nos capilares internos."
+      },
+      {
+       "q": "Gêmeos monozigóticos que compartilham a mesma placenta (um córion), mas têm âmnios separados, resultam de divisão do embrião aproximadamente entre:",
+       "opts": [
+        "O 4º e o 8º dia",
+        "Antes do 3º dia",
+        "O 8º e o 13º dia",
+        "Após o 13º dia",
+        "Somente após o nascimento"
+       ],
+       "a": 0,
+       "why": "divisão no blastocisto (dias 4–8) gera monocoriônicos-diamnióticos; antes do 3º dia, Di-Di; após o 13º, conjugados."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cito06",
+   "short": "Aulas 07–10",
+   "kicker": "Citologia · Aulas 07–10",
+   "title": "Histologia humana",
+   "icon": "🧱",
+   "color": "#F8D7DE",
+   "description": "Tecido epitelial de revestimento e glandular, tecido conjuntivo e adiposo, cartilagem, tecido ósseo, os três tipos de músculo, neurônio e células da glia, com as lâminas mais cobradas.",
+   "topics": [
+    {
+     "id": "c19",
+     "title": "Tecido epitelial: revestimento e glândulas",
+     "blocks": [
+      {
+       "img": "img/c19-1.svg",
+       "title": "Características do epitélio",
+       "texto": "O **tecido epitelial** é formado por **células justapostas**, com **pouca ou nenhuma matriz extracelular**, **polaridade** (polo apical e basal) e apoiadas sobre uma **membrana basal**. É **avascular**: **não tem vasos sanguíneos próprios**, então **O₂ e nutrientes chegam por difusão** a partir dos **capilares do tecido conjuntivo subjacente**. **Renova-se continuamente**. Funções: **revestimento** de superfícies externas e internas, **secreção** (forma as glândulas exócrinas e endócrinas) e **absorção** (intestino delgado, túbulos renais)."
+      },
+      {
+       "img": "img/c19-2.svg",
+       "title": "Como classificar o epitélio de revestimento",
+       "texto": "O epitélio de revestimento é classificado por **número de camadas** e **forma das células**. Camadas: **simples** (uma camada), **estratificado** (duas ou mais), **pseudoestratificado** (parece ter várias camadas porque os núcleos ficam em alturas diferentes, mas **todas as células tocam a membrana basal** — é uma camada só) e **de transição** (urotélio, cuja forma muda conforme a distensão). Forma: **pavimentoso** (achatado), **cúbico** e **colunar ou cilíndrico** (mais alto que largo). No estratificado, o nome segue a forma da **camada mais superficial**."
+      },
+      {
+       "img": "img/c19-3.svg",
+       "title": "Exemplos clássicos (lâminas)",
+       "texto": "Exemplos que caem: **simples pavimentoso** — **alvéolos pulmonares**, **endotélio** dos vasos e mesotélio das serosas (camada fina facilita trocas). **Simples cúbico** — **túbulos renais** e **folículos da tireoide**. **Simples colunar** — intestino (com microvilosidades) e **tuba uterina** (ciliado). **Pseudoestratificado colunar ciliado** — **vias respiratórias** (traqueia) e epidídimo (com estereocílios). **Estratificado pavimentoso** — **queratinizado** na **epiderme** e **não queratinizado** na boca, **esôfago** e vagina (proteção contra atrito). **Transição** — **bexiga**."
+      },
+      {
+       "img": "img/c19-4.svg",
+       "title": "Epitélio glandular: exócrinas x endócrinas",
+       "texto": "As glândulas surgem do epitélio que invade o conjuntivo. **Exócrinas** mantêm **ductos** e lançam a secreção em **superfícies ou cavidades**: **salivares**, **sudoríparas**, glândulas mamárias. **Endócrinas** **perdem o ducto** e liberam **hormônios no interstício**, de onde alcançam a **circulação**: **tireoide**, hipófise, suprarrenal. O **pâncreas** é **misto**: parte exócrina (suco digestivo pelo ducto) e parte endócrina (ilhotas com insulina e glucagon)."
+      }
+     ],
+     "tips": [
+      "Epitélio **não tem vaso**: vive da **difusão** do conjuntivo de baixo.",
+      "Pseudoestratificado = “**falso**” estratificado: **uma** camada só.",
+      "**Fino troca** (simples pavimentoso: alvéolo); **grosso protege** (estratificado: pele).",
+      "**Exo** = tem **ducto**, joga para fora; **endo** = **sem ducto**, joga no **sangue**."
+     ],
+     "questions": [
+      {
+       "q": "Em uma lâmina histológica de alvéolos pulmonares, observa-se uma única camada de células achatadas. Esse revestimento é classificado como epitélio:",
+       "opts": [
+        "Simples pavimentoso",
+        "Estratificado cúbico",
+        "Pseudoestratificado cilíndrico",
+        "De transição",
+        "Estratificado pavimentoso"
+       ],
+       "a": 0,
+       "why": "uma camada de células achatadas = simples pavimentoso, ideal para trocas gasosas.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "O tecido epitelial não possui vasos sanguíneos próprios. Assim, o oxigênio alcança suas células principalmente por:",
+       "opts": [
+        "Transporte direto pelos axônios",
+        "Secreção de osteoblastos",
+        "Difusão dos capilares do conjuntivo subjacente",
+        "Fagocitose das células superficiais",
+        "Vasos localizados entre as células epiteliais"
+       ],
+       "a": 2,
+       "why": "o epitélio é avascular e se nutre por difusão a partir do conjuntivo abaixo da membrana basal.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "As glândulas sudoríparas lançam seu produto na superfície cutânea por meio de ductos. Por esse motivo são classificadas como:",
+       "opts": [
+        "Endócrinas",
+        "Exócrinas",
+        "Neurais",
+        "Sinoviais",
+        "Hemopoiéticas"
+       ],
+       "a": 1,
+       "why": "glândula com ducto que libera secreção em superfície = exócrina.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "A epiderme, camada superficial da pele, é formada por epitélio:",
+       "opts": [
+        "Simples cúbico",
+        "Pseudoestratificado ciliado",
+        "De transição",
+        "Estratificado pavimentoso queratinizado",
+        "Simples colunar com microvilosidades"
+       ],
+       "a": 3,
+       "why": "a epiderme tem várias camadas, a superficial achatada e queratinizada, para proteção."
+      },
+      {
+       "q": "O revestimento da traqueia, que parece ter várias camadas porque os núcleos estão em alturas diferentes, mas em que todas as células tocam a membrana basal, é o epitélio:",
+       "opts": [
+        "Estratificado pavimentoso",
+        "Simples pavimentoso",
+        "Simples cúbico",
+        "De transição",
+        "Pseudoestratificado colunar ciliado"
+       ],
+       "a": 4,
+       "why": "pseudoestratificado: uma só camada com núcleos em alturas variadas; na traqueia é ciliado, com células caliciformes."
+      },
+      {
+       "q": "A tireoide libera seus hormônios diretamente no interstício, de onde eles alcançam a circulação, sem ductos excretores. Ela é uma glândula:",
+       "opts": [
+        "Endócrina",
+        "Exócrina",
+        "Mista exócrina",
+        "Sudorípara",
+        "Sebácea"
+       ],
+       "a": 0,
+       "why": "glândula sem ducto que secreta hormônio para o sangue = endócrina."
+      }
+     ]
+    },
+    {
+     "id": "c20",
+     "title": "Tecido conjuntivo e tecido adiposo",
+     "blocks": [
+      {
+       "img": "img/c20-1.svg",
+       "title": "Componentes do tecido conjuntivo",
+       "texto": "O **tecido conjuntivo** é o **mais abundante e variado** do corpo. Sua marca é a **grande quantidade de matriz extracelular** produzida pelas células (o contrário do epitélio). Tem origem **mesenquimal** (mesoderma) e, em geral, é **vascularizado**. Componentes: **células fixas** (**fibroblastos, adipócitos, mastócitos, macrófagos residentes**), **células móveis** que migram do sangue conforme a necessidade (**neutrófilos, eosinófilos, linfócitos**), **fibras** — **colágenas** (resistência), **reticulares** (suporte) e **elásticas** (flexibilidade) — e **substância fundamental**, um **gel de proteoglicanos e glicoproteínas** que serve de meio de difusão."
+      },
+      {
+       "img": "img/c20-2.svg",
+       "title": "Células do conjuntivo e suas funções",
+       "texto": "O **fibroblasto** é a **principal célula** do conjuntivo propriamente dito: **sintetiza as fibras colágenas e elásticas** e os demais componentes da matriz, sendo central na **cicatrização e reparo**. **Macrófagos** fazem **fagocitose**; **mastócitos** liberam **mediadores inflamatórios** (histamina, heparina) em inflamações e alergias; **plasmócitos** (derivados do linfócito B) **produzem anticorpos**; **adipócitos** armazenam gordura. Em uma área em reparação, quem produz colágeno é o **fibroblasto**."
+      },
+      {
+       "img": "img/c20-3.svg",
+       "title": "Tipos de tecido conjuntivo",
+       "texto": "Tipos: **conjuntivo propriamente dito** — **frouxo** (muitas células, fibras soltas; preenche espaços, nutre os epitélios e participa da defesa; fica logo abaixo dos epitélios), **denso não modelado** (fibras colágenas grossas em várias direções; resiste a forças de vários lados, como na derme profunda) e **denso modelado** (fibras paralelas; **tendões e ligamentos**). **Conjuntivos especializados**: **adiposo**, **cartilaginoso**, **ósseo** e **sanguíneo**. Todos compartilham **matriz abundante** e funções de **ligar, sustentar, preencher e proteger**."
+      },
+      {
+       "img": "img/c20-4.svg",
+       "title": "Tecido adiposo branco x marrom",
+       "texto": "O **tecido adiposo** é um conjuntivo especializado cujos **adipócitos armazenam triglicerídeos**. O **branco (unilocular)** tem **uma grande gota de gordura** por célula, com o núcleo empurrado para a periferia: **reserva de energia, isolamento térmico e proteção mecânica**; é a maior parte da gordura do adulto. O **marrom (multilocular)** tem **várias gotículas** e é **rico em mitocôndrias** com a **proteína desacopladora UCP-1**, que libera a energia como calor: **termogênese sem tremor**, abundante em **recém-nascidos** e hibernantes. O adiposo também é **órgão endócrino**: secreta **leptina, adiponectina** e outras adipocinas."
+      }
+     ],
+     "tips": [
+      "Epitélio = **muita célula, pouca matriz**; conjuntivo = **muita matriz**.",
+      "**Fibroblasto** = **fábrica de fibras** (colágeno).",
+      "**Plasmócito** = anticorpo; **mastócito** = histamina; **macrófago** = come.",
+      "Branco = **1 gota, guarda**; marrom = **várias gotas, esquenta**."
+     ],
+     "questions": [
+      {
+       "q": "Em uma região de tecido conjuntivo frouxo em reparação, qual célula está mais diretamente associada à síntese das fibras colágenas?",
+       "opts": [
+        "Mastócito",
+        "Plasmócito",
+        "Fibroblasto",
+        "Neutrófilo",
+        "Osteoclasto"
+       ],
+       "a": 2,
+       "why": "o fibroblasto produz fibras colágenas, elásticas e substância fundamental.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "Em uma lâmina de tecido conjuntivo especializado, predominam células volumosas com gotícula lipídica. Sua função principal é:",
+       "opts": [
+        "Produção de anticorpos",
+        "Armazenamento de energia em forma de lipídios",
+        "Condução de impulsos elétricos",
+        "Formação da matriz óssea",
+        "Produção de bile"
+       ],
+       "a": 1,
+       "why": "adipócitos armazenam triglicerídeos (reserva energética) e também secretam adipocinas.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "A característica que melhor define o tecido conjuntivo é:",
+       "opts": [
+        "Células justapostas e ausência de matriz",
+        "Ausência de vasos sanguíneos",
+        "Capacidade de contração",
+        "Grande quantidade de matriz extracelular produzida por suas células",
+        "Condução de impulsos elétricos"
+       ],
+       "a": 3,
+       "why": "conjuntivo = matriz abundante (fibras + substância fundamental); células justapostas são do epitélio."
+      },
+      {
+       "q": "Os tendões, que transmitem a força dos músculos aos ossos em uma direção principal, são formados por tecido conjuntivo:",
+       "opts": [
+        "Denso modelado, com fibras colágenas paralelas",
+        "Frouxo, com fibras soltas",
+        "Adiposo unilocular",
+        "Reticular",
+        "Mucoso"
+       ],
+       "a": 0,
+       "why": "fibras colágenas paralelas (denso modelado) resistem à tração em uma direção."
+      },
+      {
+       "q": "Recém-nascidos mantêm a temperatura corporal em parte pela termogênese sem tremor. O tecido responsável e sua característica são:",
+       "opts": [
+        "Adiposo branco, com uma única gota lipídica",
+        "Cartilagem hialina, avascular",
+        "Músculo liso, involuntário",
+        "Conjuntivo denso, com fibras paralelas",
+        "Adiposo marrom, multilocular e rico em mitocôndrias com UCP-1"
+       ],
+       "a": 4,
+       "why": "a UCP-1 desacopla a cadeia respiratória e transforma energia em calor no adiposo marrom."
+      },
+      {
+       "q": "Durante uma reação alérgica, a célula do conjuntivo que libera histamina é o:",
+       "opts": [
+        "Fibroblasto",
+        "Adipócito",
+        "Mastócito",
+        "Plasmócito",
+        "Condrócito"
+       ],
+       "a": 2,
+       "why": "mastócitos têm grânulos com histamina e heparina, liberados na inflamação e alergia."
+      }
+     ]
+    },
+    {
+     "id": "c21",
+     "title": "Cartilagem e tecido ósseo",
+     "blocks": [
+      {
+       "img": "img/c21-1.svg",
+       "title": "Cartilagem: características e células",
+       "texto": "A **cartilagem** é um **conjuntivo especializado**, resistente e flexível, com **matriz abundante** de **água, proteoglicanos e colágeno**. É **avascular**: recebe nutrientes por **difusão**, a partir do **pericôndrio** (conjuntivo que a envolve, exceto nas superfícies articulares e na fibrocartilagem), e por isso tem **capacidade de reparo limitada**. **Condroblastos** produzem **ativamente** a matriz; quando ficam aprisionados nela, viram **condrócitos**, que vivem em **lacunas** e **mantêm** a matriz. Não confundir: condroblasto = **produção**; condrócito = **manutenção**."
+      },
+      {
+       "img": "img/c21-2.svg",
+       "title": "Hialina, elástica e fibrocartilagem",
+       "texto": "Três tipos. **Hialina**: a **mais abundante**; matriz **homogênea** (azulada na coloração H&E), rica em **colágeno tipo II**; está nas **superfícies articulares**, **traqueia**, **cartilagens costais** e nariz, e forma o molde do esqueleto fetal e o **disco epifisário**. **Elástica**: rica em **fibras elásticas**, mais flexível; **pavilhão auricular (orelha externa)**, **epiglote** e parte da laringe. **Fibrocartilagem**: feixes abundantes de **colágeno tipo I**, resiste à **tração e compressão**; **discos intervertebrais**, **meniscos** e **sínfise púbica**."
+      },
+      {
+       "img": "img/c21-3.svg",
+       "title": "Células do osso: quem faz o quê",
+       "texto": "O **tecido ósseo** é o conjuntivo **mais mineralizado**: matriz orgânica (**osteoide**, rica em **colágeno tipo I**) endurecida por **cristais de hidroxiapatita** (cálcio e fosfato). É **vascularizado** e está em **remodelação contínua**. **Osteoblastos** **sintetizam o osteoide** e favorecem sua mineralização (blasto = constrói). **Osteócitos** são osteoblastos **maduros aprisionados em lacunas**, ligados por canalículos; **mantêm a matriz** e detectam cargas (cito = conserva). **Osteoclastos** são **células gigantes multinucleadas** (derivadas de monócitos) que **reabsorvem osso** com enzimas lisossômicas (clasto = quebra). Remodelar exige os dois: osteoclasto retira, osteoblasto repõe."
+      },
+      {
+       "img": "img/c21-4.svg",
+       "title": "Osso compacto x esponjoso",
+       "texto": "A arquitetura macroscópica do osso tem **dois padrões**. **Osso compacto (cortical)**: camada **densa e externa**, de alta resistência, organizada em **ósteons (sistemas de Havers)** — **lamelas concêntricas** ao redor de um **canal de Havers** com **vasos e nervos**; predomina na **diáfise** dos ossos longos. **Osso esponjoso (trabecular)**: rede de **trabéculas** com **medula óssea** nos espaços; mais leve, predomina nas **epífises** e nos ossos chatos e é rico em **tecido hematopoético**. O esponjoso **não é fraco**: suas trabéculas seguem as linhas de força. Compacto e esponjoso descrevem **arquitetura**, não maturidade do osso."
+      }
+     ],
+     "tips": [
+      "**Blasto** constrói, **cito** conserva, **clasto** quebra.",
+      "Cartilagem mais comum e das articulações = **hialina**; orelha = **elástica**; disco intervertebral = **fibro**.",
+      "Cartilagem **sem vaso** (cicatriza mal); osso **com vaso** (remodela sempre).",
+      "Compacto = **por fora, ósteons**; esponjoso = **por dentro, trabéculas + medula**."
+     ],
+     "questions": [
+      {
+       "q": "Uma amostra de cartilagem da traqueia apresenta matriz homogênea e condrócitos em lacunas. A classificação mais provável é:",
+       "opts": [
+        "Fibrocartilagem",
+        "Cartilagem elástica",
+        "Cartilagem hialina",
+        "Tecido ósseo compacto",
+        "Conjuntivo denso modelado"
+       ],
+       "a": 2,
+       "why": "traqueia, superfícies articulares e cartilagens costais têm cartilagem hialina, de matriz homogênea.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "Durante a formação de tecido ósseo novo, qual célula sintetiza osteoide?",
+       "opts": [
+        "Osteoclasto",
+        "Condrócito",
+        "Macrófago",
+        "Osteoblasto",
+        "Adipócito"
+       ],
+       "a": 3,
+       "why": "osteoblasto produz a matriz orgânica (osteoide) e favorece sua mineralização.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "Na análise macroscópica de um osso, observam-se uma região densa externa e trabéculas internas. Essas regiões correspondem, respectivamente, a:",
+       "opts": [
+        "Osso compacto e osso esponjoso",
+        "Cartilagem elástica e hialina",
+        "Osso imaturo e epitélio",
+        "Tecido adiposo e conjuntivo frouxo",
+        "Pericôndrio e tecido nervoso"
+       ],
+       "a": 0,
+       "why": "compacto = camada densa externa; esponjoso = trabéculas com medula.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "Em um processo de remodelação, qual célula realiza a reabsorção óssea?",
+       "opts": [
+        "Fibroblasto",
+        "Osteoclasto",
+        "Condrócito",
+        "Osteoblasto",
+        "Neurônio"
+       ],
+       "a": 1,
+       "why": "osteoclastos são células gigantes multinucleadas que degradam a matriz óssea mineralizada.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "Qual célula está diretamente associada à síntese ativa da matriz cartilaginosa?",
+       "opts": [
+        "Osteoclasto",
+        "Plasmócito",
+        "Astrócito",
+        "Micróglia",
+        "Condroblasto"
+       ],
+       "a": 4,
+       "why": "condroblastos produzem a matriz; ao ficarem presos nela, viram condrócitos, que a mantêm.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "A fibrocartilagem, presente nos discos intervertebrais e na sínfise púbica, é especialmente adaptada a resistir a:",
+       "opts": [
+        "Apenas impulsos elétricos",
+        "Trocas gasosas",
+        "Tração e compressão",
+        "Produção hormonal",
+        "Contração involuntária"
+       ],
+       "a": 2,
+       "why": "os feixes de colágeno tipo I da fibrocartilagem suportam tração e compressão.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "A cartilagem que apresenta abundantes fibras elásticas é encontrada, por exemplo, no(a):",
+       "opts": [
+        "Disco intervertebral",
+        "Pavilhão auricular",
+        "Superfície articular",
+        "Corpo da vértebra",
+        "Diáfise óssea"
+       ],
+       "a": 1,
+       "why": "cartilagem elástica: pavilhão auricular e epiglote.",
+       "fonte": "revisao"
+      }
+     ]
+    },
+    {
+     "id": "c22",
+     "title": "Tecido muscular e tecido nervoso",
+     "blocks": [
+      {
+       "img": "img/c22-1.svg",
+       "title": "Os três tipos de músculo",
+       "texto": "O tecido muscular é especializado em **contração**. **Estriado esquelético**: fibras longas, **multinucleadas** (núcleos na periferia), com estrias; contração **voluntária**, por estímulo nervoso; músculos ligados ao esqueleto (locomoção e postura). **Estriado cardíaco**: estriado, **involuntário**, com fibras **ramificadas**, 1 ou 2 núcleos centrais e **discos intercalares** que unem as células; contração **rítmica e automática** no **miocárdio**. **Liso**: **sem estrias**, **involuntário**, células **fusiformes** com um núcleo central; está na parede de **vísceras** (intestino), **vasos** e **útero**."
+      },
+      {
+       "img": "img/c22-2.svg",
+       "title": "O neurônio e a direção do sinal",
+       "texto": "O **tecido nervoso** recebe, processa e transmite informações. É formado por **neurônios** (células **excitáveis**, que geram e conduzem sinais elétricos) e **células da glia**. Partes do neurônio: **dendritos** **recebem** sinais e os levam ao corpo; **corpo celular (pericário ou soma)** contém o **núcleo e as organelas** e integra os sinais; **axônio** **conduz o potencial de ação para longe do corpo celular**, até as **terminações axônicas**, que transmitem a informação por **sinapses**. A **bainha de mielina** isola segmentos do axônio e **aumenta a velocidade de condução** (o impulso “salta” entre os nós de Ranvier). Num **arco reflexo**, quem recebe, processa e conduz é o **tecido nervoso**."
+      },
+      {
+       "img": "img/c22-3.svg",
+       "title": "Células da glia",
+       "texto": "A **glia** dá suporte, protege e regula o ambiente dos neurônios. **Oligodendrócito**: produz a **bainha de mielina no SNC** (encéfalo e medula); cada um mieliniza **vários axônios**. **Célula de Schwann**: produz **mielina no SNP** (nervos); cada uma envolve um segmento de um axônio. **Astrócito**: **suporte metabólico**, regulação do meio extracelular e das sinapses e participação na **barreira hematoencefálica** (os slides dizem que os astrócitos a formam; a barreira propriamente dita são as junções do endotélio, que os astrócitos induzem). **Micróglia**: **macrófagos do SNC** (defesa e fagocitose). **Células ependimárias**: revestem os **ventrículos** e o **canal central da medula** e participam da circulação do líquor. Na **esclerose múltipla**, a perda de mielina do SNC **torna a condução lenta ou a bloqueia**."
+      },
+      {
+       "img": "img/c22-4.svg",
+       "title": "Nervo e medula no microscópio",
+       "texto": "Nas lâminas: um **nervo** periférico é um feixe de axônios envolto por conjuntivo em três níveis — **epineuro** (envolve o nervo todo), **perineuro** (envolve cada fascículo) e **endoneuro** (envolve cada fibra). Os axônios mielinizados aparecem com um halo claro (a mielina). Na **medula espinal**, a **substância cinzenta** fica **no centro, em forma de H**, com **corpos de neurônios** e glia; a **substância branca** fica **por fora**, com **axônios mielinizados** (a mielina dá a cor clara). No centro está o **canal central**, revestido por **células ependimárias**. No encéfalo a disposição se inverte: a cinzenta forma o **córtex**, por fora."
+      }
+     ],
+     "tips": [
+      "Músculo **com estria e sem vontade** = **cardíaco** (discos intercalares).",
+      "Liso = **fusiforme, um núcleo, involuntário** (intestino, vasos, útero).",
+      "**D**endrito **D**á entrada; **A**xônio **A**fasta do corpo.",
+      "**O**ligodendrócito = mielina no SNC (**O**rgão central); **S**chwann = **S**istema periférico."
+     ],
+     "questions": [
+      {
+       "q": "Uma biópsia do miocárdio revela fibras estriadas e ramificadas, unidas por discos intercalares. O tecido descrito é:",
+       "opts": [
+        "Muscular liso",
+        "Muscular estriado cardíaco",
+        "Muscular estriado esquelético",
+        "Epitelial glandular",
+        "Conjuntivo reticular"
+       ],
+       "a": 1,
+       "why": "estrias + ramificações + discos intercalares = músculo estriado cardíaco.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "A parede do intestino possui células musculares fusiformes que contraem independentemente da vontade. Essas células pertencem ao tecido:",
+       "opts": [
+        "Muscular estriado esquelético",
+        "Muscular estriado cardíaco",
+        "Epitelial estratificado",
+        "Ósseo esponjoso",
+        "Muscular liso"
+       ],
+       "a": 4,
+       "why": "fusiforme, sem estrias e involuntário = músculo liso.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "Qual célula do tecido nervoso tem como característica principal gerar e transmitir sinais elétricos?",
+       "opts": [
+        "Astrócito",
+        "Oligodendrócito",
+        "Neurônio",
+        "Fibroblasto",
+        "Adipócito"
+       ],
+       "a": 2,
+       "why": "neurônios são as células excitáveis; a glia dá suporte.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "Um exame demonstra perda de mielina no sistema nervoso central. Qual célula é responsável pela produção normal dessa mielina?",
+       "opts": [
+        "Oligodendrócito",
+        "Microglia",
+        "Astrócito",
+        "Célula de Schwann",
+        "Célula muscular lisa"
+       ],
+       "a": 0,
+       "why": "no SNC a mielina é feita pelo oligodendrócito; a célula de Schwann faz a do SNP.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "Qual estrutura do neurônio conduz o potencial de ação para longe do corpo celular, em direção às terminações?",
+       "opts": [
+        "Dendrito",
+        "Núcleo",
+        "Lacuna",
+        "Axônio",
+        "Pericôndrio"
+       ],
+       "a": 3,
+       "why": "o axônio leva o impulso para longe do soma; os dendritos recebem sinais.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "A mielinização dos axônios dos nervos periféricos é realizada principalmente por:",
+       "opts": [
+        "Micróglia",
+        "Astrócitos",
+        "Ependimócitos",
+        "Osteoblastos",
+        "Células de Schwann"
+       ],
+       "a": 4,
+       "why": "células de Schwann produzem a mielina do SNP.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "Em um arco reflexo, o tecido responsável por receber estímulos, processar informações e conduzir sinais elétricos é o:",
+       "opts": [
+        "Tecido ósseo",
+        "Tecido nervoso",
+        "Tecido epitelial",
+        "Tecido adiposo",
+        "Tecido cartilaginoso"
+       ],
+       "a": 1,
+       "why": "receber, processar e transmitir informação é a função do tecido nervoso.",
+       "fonte": "revisao"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
