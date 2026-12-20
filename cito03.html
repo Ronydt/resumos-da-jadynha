@@ -39,8 +39,9 @@
         <!-- ================= ESQUERDA: vídeo ================= -->
         <section class="anim-up order-1 min-w-0 lg:order-none lg:col-span-3" style="--d:140ms">
           <div class="rounded-2xl bg-neutral-100 p-4 sm:p-6">
-            <div class="mx-auto flex aspect-[9/16] w-full max-w-[45vh] items-center justify-center overflow-hidden rounded-2xl bg-neutral-200">
-              <span class="text-sm font-medium text-neutral-500">Vídeo em produção</span>
+            <div class="skel skel-dark mx-auto aspect-[9/16] w-full max-w-[45vh] overflow-hidden rounded-2xl">
+              <video id="player" class="h-full w-full object-contain" controls preload="none" playsinline
+                poster="img/poster-cito03.jpg" src="videos/cito03.mp4"></video>
             </div>
           </div>
 
@@ -49,41 +50,41 @@
             <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-neutral-400">Capítulos</div>
             <div class="flex h-1.5 gap-1" id="chapter-bar">
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Interfase: G1, S e G2" aria-label="Ir para Interfase: G1, S e G2"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 207.3" data-start="0" title="Interfase: G1, S e G2" aria-label="Ir para Interfase: G1, S e G2"></button>
               <!-- CHAPTER_SEG:END -->
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Mitose e citocinese" aria-label="Ir para Mitose e citocinese"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 176.6" data-start="207.3" title="Mitose e citocinese" aria-label="Ir para Mitose e citocinese"></button>
               <!-- CHAPTER_SEG:END -->
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Meiose e variabilidade genética" aria-label="Ir para Meiose e variabilidade genética"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 203.2" data-start="384" title="Meiose e variabilidade genética" aria-label="Ir para Meiose e variabilidade genética"></button>
               <!-- CHAPTER_SEG:END -->
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Regulação do ciclo: ciclinas, CDKs e checkpoints" aria-label="Ir para Regulação do ciclo: ciclinas, CDKs e checkpoints"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 183.9" data-start="587.1" title="Regulação do ciclo: ciclinas, CDKs e checkpoints" aria-label="Ir para Regulação do ciclo: ciclinas, CDKs e checkpoints"></button>
               <!-- CHAPTER_SEG:END -->
             </div>
 
             <ul class="mt-3 divide-y divide-neutral-100 text-sm" id="chapter-list">
               <!-- CHAPTER:START -->
               <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
                 <span class="chapter-title text-neutral-700">Interfase: G1, S e G2</span>
               </button></li>
               <!-- CHAPTER:END -->
               <!-- CHAPTER:START -->
-              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="207.3">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">03:27</span>
                 <span class="chapter-title text-neutral-700">Mitose e citocinese</span>
               </button></li>
               <!-- CHAPTER:END -->
               <!-- CHAPTER:START -->
-              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="384">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">06:24</span>
                 <span class="chapter-title text-neutral-700">Meiose e variabilidade genética</span>
               </button></li>
               <!-- CHAPTER:END -->
               <!-- CHAPTER:START -->
-              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="587.1">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">09:47</span>
                 <span class="chapter-title text-neutral-700">Regulação do ciclo: ciclinas, CDKs e checkpoints</span>
               </button></li>
               <!-- CHAPTER:END -->
@@ -91,7 +92,7 @@
           </div>
 
           <div class="reveal mt-8 border-t border-neutral-200 pt-8">
-            <p class="text-xs text-neutral-400">Citologia · Aula 03 · 4 tópicos · vídeo em breve</p>
+            <p class="text-xs text-neutral-400">Citologia · Aula 03 · 4 tópicos · 13 min</p>
             <h1 class="mt-1 text-3xl font-normal leading-tight tracking-tight sm:text-4xl">Ciclo celular e divisão celular</h1>
             <p class="mt-4 max-w-prose text-sm leading-relaxed text-neutral-600">Interfase (G1, S, G2 e G0), fases da mitose e citocinese, meiose I e II, fontes de variabilidade genética, comparação mitose x meiose, ciclinas, CDKs e os checkpoints do ciclo.</p>
           </div>
