@@ -6070,7 +6070,7 @@
       {
        "img": "img/c06-3.svg",
        "title": "Peroxissomos: oxidação e detox",
-       "texto": "**Peroxissomos** são vesículas de **0,1–1,5 µm** presentes em **todas as células eucariontes**; surgem por **fissão de peroxissomos preexistentes** ou a partir do **RE**. Funções: **β-oxidação de ácidos graxos de cadeia muito longa** (que a mitocôndria não degrada), **detoxificação do H₂O₂** pela **catalase** (**H₂O₂ → H₂O + O₂**), metabolismo de **aminoácidos e purinas** e **síntese de plasmalogênios**, fosfolipídios essenciais para a **mielina**. Em **plantas e leveduras**, convertem **lipídios em carboidratos** (os slides chamam de “glioneogênese”; na literatura, é o **ciclo do glioxilato** dos glioxissomos)."
+       "texto": "**Peroxissomos** são vesículas de **0,1–1,5 µm** presentes em **praticamente todas as células eucariontes**; surgem por **fissão de peroxissomos preexistentes** ou a partir do **RE**. Funções: **β-oxidação de ácidos graxos de cadeia muito longa** (que a mitocôndria não degrada), **detoxificação do H₂O₂** pela **catalase** (**H₂O₂ → H₂O + O₂**), metabolismo de **aminoácidos e purinas** e **síntese de plasmalogênios**, fosfolipídios essenciais para a **mielina**. Em **plantas e leveduras**, convertem **lipídios em carboidratos** (os slides chamam de “glioneogênese”; na literatura, é o **ciclo do glioxilato** dos glioxissomos)."
       }
      ],
      "tips": [
@@ -7045,7 +7045,7 @@
      ],
      "tips": [
       "**Gastrulação** = **3** folhetos na **3**ª semana.",
-      "**Ecto** = **E**pi**d**erme + nervos (“o que **vê e sente**”); **Meso** = **M**úsculo, **M**edula óssea, **M**ovimento; **Endo** = **E**ntranhas (tubo digestivo, pulmão).",
+      "**Ecto** = **E**pi**d**erme + nervos (“o que **vê e sente**”); **Meso** = **M**úsculo, **M**edula **óssea** (a medula espinal é ecto!), **M**ovimento; **Endo** = **E**ntranhas (tubo digestivo, pulmão).",
       "Notocorda **induz** a placa neural; sobra dela = **núcleo pulposo**.",
       "Somito: **escleró** = esqueleto, **mió** = músculo, **dermá** = derme."
      ],
@@ -7457,7 +7457,7 @@
       {
        "img": "img/c20-1.svg",
        "title": "Componentes do tecido conjuntivo",
-       "texto": "O **tecido conjuntivo** é o **mais abundante e variado** do corpo. Sua marca é a **grande quantidade de matriz extracelular** produzida pelas células (o contrário do epitélio). Tem origem **mesenquimal** (mesoderma) e, em geral, é **vascularizado**. Componentes: **células fixas** (**fibroblastos, adipócitos, mastócitos, macrófagos residentes**), **células móveis** que migram do sangue conforme a necessidade (**neutrófilos, eosinófilos, linfócitos**), **fibras** — **colágenas** (resistência), **reticulares** (suporte) e **elásticas** (flexibilidade) — e **substância fundamental**, um **gel de proteoglicanos e glicoproteínas** que serve de meio de difusão."
+       "texto": "O **tecido conjuntivo** é o **mais abundante e variado** do corpo. Sua marca é a **grande quantidade de matriz extracelular** produzida pelas células (o contrário do epitélio). Tem origem **mesenquimal** (principalmente do mesoderma) e, em geral, é **vascularizado**. Componentes: **células fixas** (**fibroblastos, adipócitos, mastócitos, macrófagos residentes**), **células móveis** que migram do sangue conforme a necessidade (**neutrófilos, eosinófilos, linfócitos**), **fibras** — **colágenas** (resistência), **reticulares** (suporte) e **elásticas** (flexibilidade) — e **substância fundamental**, um **gel de proteoglicanos e glicoproteínas** que serve de meio de difusão."
       },
       {
        "img": "img/c20-2.svg",
@@ -7679,6 +7679,19 @@
        ],
        "a": 1,
        "why": "cartilagem elástica: pavilhão auricular e epiglote.",
+       "fonte": "revisao"
+      },
+      {
+       "q": "Em uma lâmina de cartilagem, células maduras aparecem dentro de pequenas cavidades (lacunas). Como são denominadas?",
+       "opts": [
+        "Osteoblastos",
+        "Fibroblastos",
+        "Osteoclastos",
+        "Condrócitos",
+        "Neurônios"
+       ],
+       "a": 3,
+       "why": "condrócitos são as células cartilaginosas maduras, alojadas em lacunas; mantêm a matriz produzida pelos condroblastos.",
        "fonte": "revisao"
       }
      ]

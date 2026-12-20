@@ -1622,7 +1622,7 @@
       {
        "img": "img/c11-4.svg",
        "title": "Mitose x meiose",
-       "conteudo": "Duas linhas de fluxo. 'MITOSE: célula somática 2N → duplicação → 4N → 1 divisão → 2 células 2N (idênticas)'. 'MEIOSE: célula germinativa 2N → duplicação → 4N → divisão I → 2 células N → divisão II → 4 células N (únicas)'. Tabela compacta abaixo: 'divisões 1 | 2'; 'células-filhas 2 | 4'; 'ploidia 2n | n'; 'crossing-over não | sim (prófase I)'; 'metáfase: cromossomos isolados | pares de homólogos (I)'; 'anáfase: cromátides | homólogos (I) e cromátides (II)'; 'função: crescimento e reparo | gametas'; 'local: células somáticas | gônadas'."
+       "conteudo": "Duas linhas de fluxo. 'MITOSE: célula somática 2n → duplicação (2n, 4C) → 1 divisão → 2 células 2n (idênticas)'. 'MEIOSE: célula germinativa 2n → duplicação (2n, 4C) → divisão I → 2 células n (2C) → divisão II → 4 células n (1C, únicas)'. Tabela compacta abaixo: 'divisões 1 | 2'; 'células-filhas 2 | 4'; 'ploidia 2n | n'; 'crossing-over não | sim (prófase I)'; 'metáfase: cromossomos isolados | pares de homólogos (I)'; 'anáfase: cromátides | homólogos (I) e cromátides (II)'; 'função: crescimento e reparo | gametas'; 'local: células somáticas | gônadas'."
       }
      ]
     },
@@ -1661,7 +1661,7 @@
       {
        "img": "img/c13-1.svg",
        "title": "Espermatozoide x ovócito",
-       "conteudo": "Dois gametas lado a lado em escalas diferentes. Esquerda 'ESPERMATOZOIDE' pequeno e alongado com rótulos: 'acrossomo (enzimas hidrolíticas) — penetração', 'cabeça: núcleo n, DNA muito compactado', 'colo', 'peça intermediária (mitocôndrias)', 'cauda = flagelo — mobilidade'. Direita 'OVÓCITO II (ovulado)' grande e redondo com rótulos: 'corona radiata (células foliculares)', 'zona pelúcida', 'citoplasma rico em reservas', 'núcleo parado em METÁFASE II', '1º corpúsculo polar'. Legendas embaixo: 'pequeno, móvel, pouco citoplasma' x 'grande, imóvel, muito citoplasma'."
+       "conteudo": "Dois gametas lado a lado em escalas diferentes. Esquerda 'ESPERMATOZOIDE' pequeno e alongado com rótulos: 'acrossomo (enzimas hidrolíticas) — penetração', 'cabeça: núcleo n, DNA muito compactado', 'colo', 'peça intermediária (mitocôndrias)', 'cauda = flagelo — mobilidade'. Direita 'OVÓCITO II (ovulado)' grande e redondo com rótulos: 'corona radiata (células foliculares)', 'zona pelúcida', 'citoplasma rico em reservas', 'cromossomos parados em METÁFASE II (no fuso, sem envelope nuclear)', '1º corpúsculo polar'. Legendas embaixo: 'pequeno, móvel, pouco citoplasma' x 'grande, imóvel, muito citoplasma'."
       },
       {
        "img": "img/c13-2.svg",
