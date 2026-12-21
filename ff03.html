@@ -39,8 +39,9 @@
         <!-- ================= ESQUERDA: vídeo ================= -->
         <section class="anim-up order-1 min-w-0 lg:order-none lg:col-span-3" style="--d:140ms">
           <div class="rounded-2xl bg-neutral-100 p-4 sm:p-6">
-            <div class="mx-auto flex aspect-[9/16] w-full max-w-[45vh] items-center justify-center overflow-hidden rounded-2xl bg-neutral-200">
-              <span class="text-sm font-medium text-neutral-500">Vídeo em produção</span>
+            <div class="skel skel-dark mx-auto aspect-[9/16] w-full max-w-[45vh] overflow-hidden rounded-2xl">
+              <video id="player" class="h-full w-full object-contain" controls preload="none" playsinline
+                poster="img/poster-ff03.jpg" src="videos/ff03.mp4"></video>
             </div>
           </div>
 
@@ -49,41 +50,41 @@
             <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-neutral-400">Capítulos</div>
             <div class="flex h-1.5 gap-1" id="chapter-bar">
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Junção neuromuscular em detalhe" aria-label="Ir para Junção neuromuscular em detalhe"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 301.2" data-start="0" title="Junção neuromuscular em detalhe" aria-label="Ir para Junção neuromuscular em detalhe"></button>
               <!-- CHAPTER_SEG:END -->
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Acoplamento excitação-contração e ciclo das pontes cruzadas" aria-label="Ir para Acoplamento excitação-contração e ciclo das pontes cruzadas"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 286.4" data-start="301.2" title="Acoplamento excitação-contração e ciclo das pontes cruzadas" aria-label="Ir para Acoplamento excitação-contração e ciclo das pontes cruzadas"></button>
               <!-- CHAPTER_SEG:END -->
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Mecânica do músculo esquelético" aria-label="Ir para Mecânica do músculo esquelético"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 282.4" data-start="587.6" title="Mecânica do músculo esquelético" aria-label="Ir para Mecânica do músculo esquelético"></button>
               <!-- CHAPTER_SEG:END -->
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Músculo liso: contração sem troponina" aria-label="Ir para Músculo liso: contração sem troponina"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 293.4" data-start="870" title="Músculo liso: contração sem troponina" aria-label="Ir para Músculo liso: contração sem troponina"></button>
               <!-- CHAPTER_SEG:END -->
             </div>
 
             <ul class="mt-3 divide-y divide-neutral-100 text-sm" id="chapter-list">
               <!-- CHAPTER:START -->
               <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
                 <span class="chapter-title text-neutral-700">Junção neuromuscular em detalhe</span>
               </button></li>
               <!-- CHAPTER:END -->
               <!-- CHAPTER:START -->
-              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="301.2">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">05:01</span>
                 <span class="chapter-title text-neutral-700">Acoplamento excitação-contração e ciclo das pontes cruzadas</span>
               </button></li>
               <!-- CHAPTER:END -->
               <!-- CHAPTER:START -->
-              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="587.6">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">09:48</span>
                 <span class="chapter-title text-neutral-700">Mecânica do músculo esquelético</span>
               </button></li>
               <!-- CHAPTER:END -->
               <!-- CHAPTER:START -->
-              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="870">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">14:30</span>
                 <span class="chapter-title text-neutral-700">Músculo liso: contração sem troponina</span>
               </button></li>
               <!-- CHAPTER:END -->
@@ -91,7 +92,7 @@
           </div>
 
           <div class="reveal mt-8 border-t border-neutral-200 pt-8">
-            <p class="text-xs text-neutral-400">Fisiologia · Prova final · Aula 03 · 4 tópicos · vídeo em breve</p>
+            <p class="text-xs text-neutral-400">Fisiologia · Prova final · Aula 03 · 4 tópicos · 20 min</p>
             <h1 class="mt-1 text-3xl font-normal leading-tight tracking-tight sm:text-4xl">Contração muscular</h1>
             <p class="mt-4 max-w-prose text-sm leading-relaxed text-neutral-600">Junção neuromuscular em detalhe (receptor nicotínico, potencial de placa, fármacos e miastenia), acoplamento excitação-contração e ciclo das pontes cruzadas, mecânica do músculo esquelético (comprimento-tensão, unidades motoras, somação, energia) e o músculo liso.</p>
           </div>
