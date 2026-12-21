@@ -7822,6 +7822,1976 @@
      ]
     }
    ]
+  },
+  {
+   "slug": "ff01",
+   "short": "Aula 01",
+   "kicker": "Fisiologia · Prova final · Aula 01",
+   "title": "Homeostase, membrana e bioeletricidade",
+   "icon": "⚡",
+   "color": "#DCE9F8",
+   "description": "Compartimentos líquidos em números, feedback e ganho, leis da difusão e da osmose, bomba Na⁺/K⁺ e cotransportes, equações de Nernst e Goldman, canais de Na⁺ com duas comportas, períodos refratários e condução saltatória.",
+   "topics": [
+    {
+     "id": "f01",
+     "title": "Meio interno, compartimentos e controle por feedback",
+     "blocks": [
+      {
+       "img": "img/f01-1.svg",
+       "title": "Compartimentos líquidos em números",
+       "texto": "O corpo de um adulto de 70 kg tem cerca de **60% de água (≈ 42 L)**. Cerca de **28 L (40% do peso)** formam o **líquido intracelular (LIC)** e **14 L (20%)** o **líquido extracelular (LEC)**, dividido em **intersticial (≈ 11 L)** e **plasma (≈ 3 L)**; há ainda o **líquido transcelular** (1–2 L: líquor, sinovial, pleural, peritoneal, intraocular), citado nos slides como um espaço à parte. O LEC é o **meio interno** de Claude Bernard: todas as células vivem nele. Os números do Guyton mostram o tamanho das diferenças: **Na⁺ 142 mEq/L fora x ~10 dentro**; **K⁺ 4 fora x 140 dentro**; **Cl⁻ 103 x 4**; **HCO₃⁻ 28 x 10**; **Ca²⁺** livre cerca de **10.000 vezes** menor dentro. Dentro da célula, os ânions que equilibram o K⁺ são sobretudo **fosfatos e proteínas** (segundo os slides, o LIC é rico em K⁺, Mg²⁺ e “Fe³⁺”; o ferro não é um eletrólito importante do LIC no Guyton). Essas diferenças são a energia potencial que move o transporte secundário e gera os potenciais elétricos."
+      },
+      {
+       "img": "img/f01-2.svg",
+       "title": "Feedback negativo e ganho do sistema",
+       "texto": "**Homeostase** é a manutenção de condições quase constantes no meio interno. Quase todos os sistemas de controle funcionam por **feedback negativo**: o desvio de uma variável dispara uma resposta **no sentido oposto**. A eficiência do controle é medida pelo **ganho**: **ganho = correção ÷ erro**. Exemplo do Guyton: uma transfusão faria a pressão arterial subir de **100 para 175 mmHg** sem controle; com os barorreceptores ela sobe só até **125 mmHg**. A **correção** foi **−50** mmHg e o **erro** que restou foi **+25** mmHg: **ganho = −2**. O sinal negativo indica feedback negativo; quanto maior o valor absoluto, melhor o controle. O sistema de controle da **temperatura** tem ganho de cerca de **−33**, bem mais eficiente. Nenhum sistema corrige 100% do desvio: sempre resta um erro, menor quanto maior o ganho. Além do feedback, o corpo usa o **controle antecipatório (feedforward / adaptativo)**: o cerebelo, por exemplo, prevê e corrige movimentos rápidos antes que o erro apareça."
+      },
+      {
+       "img": "img/f01-3.svg",
+       "title": "Feedback positivo: útil ou ciclo vicioso",
+       "texto": "No **feedback positivo** a resposta **reforça** o estímulo inicial. Isso costuma gerar **instabilidade**: na hemorragia grave (perda de cerca de **2 L**), a queda da pressão reduz o fluxo nas coronárias, o coração enfraquece, a pressão cai ainda mais e o ciclo leva à morte; se a perda for de **1 L**, os mecanismos de feedback negativo vencem e a pessoa se recupera. Mas o feedback positivo também é **útil** quando faz parte de um processo com fim definido, que no conjunto restaura a homeostase: o **parto** (o estiramento do colo uterino libera **ocitocina**, que aumenta a contração, até a saída do bebê), a **coagulação** (a trombina ativa mais fatores de coagulação até fechar o vaso) e o próprio **potencial de ação** (a entrada de Na⁺ despolariza a membrana e abre mais canais de Na⁺: é o **ciclo de Hodgkin**, que garante o “tudo ou nada”). Os slides resumem: homeostase = condições quase constantes no meio interno; o livro mostra que ela depende desses circuitos."
+      }
+     ],
+     "tips": [
+      "Água: regra **60-40-20** (total 60%, LIC 40%, LEC 20% do peso).",
+      "**Ganho = correção ÷ erro**; sinal negativo = feedback negativo; quanto maior o módulo, melhor.",
+      "Feedback positivo bom tem **fim**: parto, coagulação, potencial de ação.",
+      "Na⁺ **142** fora, K⁺ **140** dentro: números quase espelhados."
+     ],
+     "questions": [
+      {
+       "q": "Em um experimento, um estímulo faria a temperatura corporal subir 10 °C se não houvesse controle, mas com os mecanismos homeostáticos ela sobe apenas 0,3 °C. Qual é, aproximadamente, o ganho desse sistema de controle?",
+       "opts": [
+        "−1",
+        "−3",
+        "−10",
+        "−33",
+        "+33"
+       ],
+       "a": 3,
+       "why": "a correção foi −9,7 °C e o erro restante +0,3 °C; ganho = −9,7 ÷ 0,3 ≈ −33, o valor que o Guyton cita para a temperatura."
+      },
+      {
+       "q": "Num adulto de 70 kg, qual é o volume aproximado de líquido intracelular?",
+       "opts": [
+        "28 L",
+        "3 L",
+        "11 L",
+        "14 L",
+        "42 L"
+       ],
+       "a": 0,
+       "why": "o LIC corresponde a cerca de 40% do peso (28 L); 14 L é o LEC, 11 L o intersticial, 3 L o plasma e 42 L a água total."
+      },
+      {
+       "q": "Assinale a alternativa que descreve um feedback positivo que contribui para a homeostase.",
+       "opts": [
+        "Queda da glicemia estimula a secreção de glucagon",
+        "Aumento da PA estimula os barorreceptores e reduz a frequência cardíaca",
+        "Estiramento do colo uterino estimula ocitocina, que intensifica as contrações até o nascimento",
+        "Aumento da temperatura provoca sudorese",
+        "Aumento da osmolaridade estimula a sede"
+       ],
+       "a": 2,
+       "why": "no parto a resposta reforça o estímulo e o ciclo termina com a expulsão do feto; as demais alternativas são feedback negativo."
+      },
+      {
+       "q": "Um paciente perde cerca de 2 L de sangue e entra em um ciclo de queda da PA, redução do fluxo coronariano e enfraquecimento cardíaco. Esse fenômeno é um exemplo de:",
+       "opts": [
+        "Feedback negativo de alto ganho",
+        "Controle antecipatório (feedforward)",
+        "Homeostase compensada",
+        "Ganho igual a zero",
+        "Feedback positivo em ciclo vicioso"
+       ],
+       "a": 4,
+       "why": "cada etapa piora a anterior; quando o feedback positivo supera os mecanismos de feedback negativo, leva à morte."
+      },
+      {
+       "q": "Qual par de valores aproximados (LEC x LIC, em mEq/L) está correto?",
+       "opts": [
+        "Na⁺ 14 x 142",
+        "K⁺ 4 x 140",
+        "Cl⁻ 4 x 103",
+        "HCO₃⁻ 10 x 28",
+        "Ca²⁺ 0,0001 x 2,4"
+       ],
+       "a": 1,
+       "why": "o K⁺ é 4 mEq/L fora e cerca de 140 dentro; nas outras opções os valores estão invertidos."
+      },
+      {
+       "q": "O ganho de um sistema de controle por feedback negativo indica:",
+       "opts": [
+        "A velocidade com que o sinal nervoso chega ao efetor",
+        "O valor de referência da variável controlada",
+        "A quantidade de hormônio liberada",
+        "A eficiência da correção, calculada como correção dividida pelo erro restante",
+        "A energia gasta pelo efetor"
+       ],
+       "a": 3,
+       "why": "ganho = correção/erro; quanto maior o valor absoluto, menor o erro que sobra e mais eficiente o controle."
+      }
+     ]
+    },
+    {
+     "id": "f02",
+     "title": "Difusão, canais e osmose em profundidade",
+     "blocks": [
+      {
+       "img": "img/f02-1.svg",
+       "title": "O que acelera ou freia a difusão",
+       "texto": "Os slides definem a difusão como o movimento aleatório das moléculas pela **energia cinética** (calor). O Guyton detalha os fatores. A **difusão simples** ocorre (1) **pela bicamada**, tanto mais rápida quanto maior a **lipossolubilidade** (O₂, CO₂, N₂, álcool, esteroides), e (2) por **canais proteicos**, que são **seletivos** (diâmetro, forma e cargas internas: o canal de Na⁺ tem cargas negativas fortes que puxam o Na⁺; o de K⁺ é menor e retira a água de hidratação do K⁺). Muitos canais têm **comportas**: **dependentes de voltagem** (canais de Na⁺ e K⁺ dos nervos) e **dependentes de ligante** (receptor nicotínico de acetilcolina). A **velocidade efetiva** é proporcional à **diferença de concentração** (C₁ − C₂) e também cresce com **diferença de pressão** e **diferença de potencial elétrico** (para íons); aumenta com **área**, **número de canais** e **temperatura**, e cai com **espessura** e **tamanho da molécula**."
+      },
+      {
+       "img": "img/f02-2.svg",
+       "title": "Difusão facilitada tem limite (saturação)",
+       "texto": "Na **difusão facilitada** a molécula se liga a uma **proteína transportadora** que muda de forma e a libera do outro lado (ex.: **glicose** e a maioria dos aminoácidos pelos **GLUT**). Como continua a favor do gradiente, **não gasta ATP**. A diferença crucial para a difusão simples está na **cinética**: na simples a velocidade cresce **proporcionalmente** à concentração; na facilitada ela se aproxima de uma **velocidade máxima (Vmáx)**, porque o número de transportadores é limitado e cada ciclo de mudança de forma leva tempo. É a **saturação**. A **insulina** aumenta muito a difusão facilitada de glicose no músculo e no tecido adiposo ao levar mais GLUT4 para a membrana. Saturação, **especificidade** e **competição** entre moléculas parecidas são marcas de transporte mediado por proteína (também valem para o transporte ativo)."
+      },
+      {
+       "img": "img/f02-3.svg",
+       "title": "Osmose, osmolaridade e tonicidade",
+       "texto": "**Osmose** é a difusão efetiva de **água** através de membrana seletivamente permeável, do lado de **maior concentração de água** (menos soluto) para o de **menor concentração de água** (mais soluto). Segundo os slides, a bicamada “impede a fácil penetração da água”; no Guyton, ela barra as substâncias **hidrossolúveis** (íons, glicose, ureia), enquanto a água, molécula pequena, atravessa com facilidade pela bicamada e pelas **aquaporinas**. A **pressão osmótica** é a pressão necessária para impedir essa passagem; depende do **número de partículas**, não da massa delas. Por isso se usa o **osmol**: 1 mol de glicose = 1 osmol; 1 mol de NaCl ≈ 2 osmóis. Os líquidos corporais têm cerca de **300 mOsm/L** (corrigido pela atração entre íons, **≈ 282 mOsm/L**), e cada **1 mOsm/L** de diferença gera cerca de **19,3 mmHg** de pressão osmótica, uma força enorme. **Tonicidade** descreve o efeito sobre o volume celular: **isotônica** (NaCl **0,9%**, glicose **5%**) não altera o volume; **hipotônica** faz a célula **inchar** (hemólise); **hipertônica** faz a célula **murchar**. Nos slides, a osmose explica o funcionamento renal, o **edema** e a **hemólise**."
+      }
+     ],
+     "tips": [
+      "Difusão facilitada **satura** (Vmáx); a simples não.",
+      "Lipossolúvel passa pela bicamada; íon precisa de canal.",
+      "Isotônicas clássicas: **soro fisiológico 0,9%** e **glicose 5%**.",
+      "Pressão osmótica conta **partículas**: NaCl vale quase o dobro da glicose."
+     ],
+     "questions": [
+      {
+       "q": "Em um experimento, aumenta-se progressivamente a concentração extracelular de glicose. A velocidade de entrada de glicose na célula sobe e depois se estabiliza em um platô. Esse comportamento indica que:",
+       "opts": [
+        "A glicose atravessa por difusão simples pela bicamada",
+        "O transporte depende de proteínas transportadoras em número limitado (saturação)",
+        "A glicose entra por osmose",
+        "O transporte é feito por canais de vazamento sempre abertos",
+        "A membrana ficou impermeável à glicose"
+       ],
+       "a": 1,
+       "why": "a curva com Vmáx é típica da difusão facilitada: quando todos os GLUT estão ocupados, mais glicose não acelera o transporte."
+      },
+      {
+       "q": "Qual fator DIMINUI a velocidade de difusão simples de um gás através de uma membrana?",
+       "opts": [
+        "Aumento da área da membrana",
+        "Aumento da diferença de concentração",
+        "Aumento da temperatura",
+        "Aumento da lipossolubilidade do gás",
+        "Aumento da espessura da membrana"
+       ],
+       "a": 4,
+       "why": "a velocidade cai com a espessura e o tamanho da molécula; as outras opções aumentam a difusão."
+      },
+      {
+       "q": "Um paciente recebe por engano grande volume intravenoso de solução com 150 mOsm/L. O que se espera que aconteça com as hemácias?",
+       "opts": [
+        "Murchar, perdendo água para o plasma",
+        "Não mudar de volume",
+        "Inchar pela entrada de água, podendo sofrer hemólise",
+        "Perder K⁺ e ganhar Na⁺ por transporte ativo",
+        "Aumentar a síntese de hemoglobina"
+       ],
+       "a": 2,
+       "why": "a solução é hipotônica (abaixo de ~282 mOsm/L); a água entra na célula por osmose."
+      },
+      {
+       "q": "Por que uma solução de NaCl tem pressão osmótica quase duas vezes maior que uma solução de glicose de mesma concentração molar?",
+       "opts": [
+        "Porque o NaCl se dissocia em dois íons, dobrando o número de partículas",
+        "Porque o NaCl é mais pesado que a glicose",
+        "Porque o Na⁺ atravessa a membrana mais rápido",
+        "Porque a glicose é transportada ativamente",
+        "Porque o Cl⁻ atrai água por ligação covalente"
+       ],
+       "a": 0,
+       "why": "a pressão osmótica depende do número de partículas osmoticamente ativas, não da massa."
+      },
+      {
+       "q": "Os canais de Na⁺ e de K⁺ dependentes de voltagem da membrana do axônio são exemplos de:",
+       "opts": [
+        "Proteínas transportadoras que gastam ATP",
+        "Canais com comporta, que abrem ou fecham conforme o potencial elétrico da membrana",
+        "Canais sempre abertos de vazamento",
+        "Receptores metabotrópicos acoplados à proteína G",
+        "Bombas eletrogênicas"
+       ],
+       "a": 1,
+       "why": "comportas de voltagem respondem a mudanças do potencial de membrana; comportas de ligante respondem a substâncias como a ACh."
+      },
+      {
+       "q": "Sobre a osmose, assinale a alternativa correta.",
+       "opts": [
+        "A água se move do lado com mais soluto para o lado com menos soluto",
+        "A pressão osmótica depende da massa das partículas dissolvidas",
+        "Uma diferença de 1 mOsm/L gera menos de 1 mmHg de pressão osmótica",
+        "Solução hipertônica faz a célula inchar",
+        "A água se move para o lado com menor concentração de água, e uma diferença de 1 mOsm/L gera cerca de 19 mmHg"
+       ],
+       "a": 4,
+       "why": "a água vai para onde há mais soluto (menos água); cada mOsm/L de diferença equivale a ~19,3 mmHg, por isso pequenas diferenças movem muita água."
+      }
+     ]
+    },
+    {
+     "id": "f03",
+     "title": "Transporte ativo: bomba Na⁺/K⁺ e cotransportes",
+     "blocks": [
+      {
+       "img": "img/f03-1.svg",
+       "title": "A bomba Na⁺/K⁺-ATPase por dentro",
+       "texto": "A **Na⁺/K⁺-ATPase** tem uma **subunidade α** grande (com **3 sítios para Na⁺** voltados para dentro, **2 sítios para K⁺** voltados para fora e o sítio de **ATPase**) e uma **subunidade β** menor. Quando 3 Na⁺ e 2 K⁺ se ligam, a ATPase quebra **1 ATP**, a proteína muda de forma e expulsa os 3 Na⁺ e captura os 2 K⁺. Três funções: (1) manter os **gradientes de concentração** de Na⁺ e K⁺, base dos potenciais elétricos e do transporte secundário; (2) ser **eletrogênica**: sai uma carga positiva a mais em cada ciclo, contribuindo com cerca de **−4 mV** para o potencial de repouso; (3) **controlar o volume celular**: dentro da célula há muitas proteínas e moléculas que não saem; sem a bomba, o Na⁺ e a água entrariam e a célula **incharia** até estourar. A bomba responde a aumentos de Na⁺ intracelular acelerando. Os **digitálicos** (digoxina) inibem essa bomba (aplicação vista na aula 04)."
+      },
+      {
+       "img": "img/f03-2.svg",
+       "title": "Outras bombas primárias",
+       "texto": "O **transporte ativo primário** usa diretamente a energia do **ATP** e move substâncias **contra o gradiente**. Além da Na⁺/K⁺-ATPase, o Guyton destaca: a **Ca²⁺-ATPase**, presente na membrana celular (bombeia Ca²⁺ para fora) e no **retículo sarcoplasmático/endoplasmático** (bombeia Ca²⁺ para dentro das organelas); por isso o Ca²⁺ do citosol é cerca de **10.000 vezes** menor que o do LEC, e é esse “silêncio” que permite ao Ca²⁺ funcionar como sinal (contração, liberação de neurotransmissor). A **H⁺/K⁺-ATPase** das glândulas gástricas concentra H⁺ cerca de **um milhão de vezes** no suco gástrico, e bombas de H⁺ dos **túbulos renais** secretam ácido na urina. Detalhe energético: a energia necessária é proporcional ao **logaritmo** da razão de concentração; concentrar 10 vezes custa cerca de 1.400 calorias por osmol, 100 vezes custa o dobro."
+      },
+      {
+       "img": "img/f03-3.svg",
+       "title": "Transporte ativo secundário: cotransporte e contratransporte",
+       "texto": "No **transporte ativo secundário** a energia não vem do ATP diretamente, mas do **gradiente de Na⁺** criado pela Na⁺/K⁺-ATPase: o Na⁺, ao entrar a favor do gradiente, arrasta outra substância **contra** o gradiente dela. **Cotransporte** (mesmo sentido): **SGLT** leva **Na⁺ + glicose** no intestino e no túbulo proximal; há também cotransporte de Na⁺ com aminoácidos. **Contratransporte** (sentidos opostos): o **trocador Na⁺/Ca²⁺** (3 Na⁺ entram, 1 Ca²⁺ sai) ajuda a manter o Ca²⁺ baixo no músculo cardíaco; o **trocador Na⁺/H⁺** do túbulo proximal secreta H⁺. Consequência prática: **se a bomba Na⁺/K⁺ parar, o transporte secundário também para**, porque o gradiente de Na⁺ se desfaz. É por isso que inibir a bomba no coração (digoxina) reduz a saída de Ca²⁺ pelo trocador e aumenta a força de contração. O transporte de glicose pelo epitélio mostra a combinação: entra pelo **SGLT** (secundário) e sai para o sangue pelo **GLUT** (facilitada)."
+      }
+     ],
+     "tips": [
+      "Bomba: **3 Na⁺ fora, 2 K⁺ dentro, 1 ATP**; eletrogênica (~−4 mV) e controla volume.",
+      "**Co** = mesmo sentido (SGLT); **contra** = sentidos opostos (Na⁺/Ca²⁺, Na⁺/H⁺).",
+      "Secundário depende do primário: **parou a bomba, parou o SGLT**.",
+      "Ca²⁺ do citosol ~10.000x menor que fora: é isso que o torna um bom sinal."
+     ],
+     "questions": [
+      {
+       "q": "Uma célula é tratada com ouabaína, que bloqueia a Na⁺/K⁺-ATPase. Além da perda gradual dos gradientes iônicos, espera-se:",
+       "opts": [
+        "Redução do volume celular por perda de água",
+        "Aumento do transporte de glicose pelo SGLT",
+        "Inchaço celular, pela entrada de Na⁺ e água",
+        "Hiperpolarização permanente da membrana",
+        "Aumento da concentração intracelular de K⁺"
+       ],
+       "a": 2,
+       "why": "a bomba controla o volume celular; sem ela o Na⁺ se acumula dentro, a água entra por osmose e a célula incha."
+      },
+      {
+       "q": "Por que a Na⁺/K⁺-ATPase é chamada de eletrogênica?",
+       "opts": [
+        "Porque gera o potencial de ação",
+        "Porque transporta mais cargas positivas para fora do que para dentro a cada ciclo",
+        "Porque só funciona quando a membrana despolariza",
+        "Porque transporta elétrons do ATP",
+        "Porque é um canal de Na⁺ dependente de voltagem"
+       ],
+       "a": 1,
+       "why": "3 Na⁺ saem e 2 K⁺ entram: uma carga positiva a mais sai por ciclo, o que contribui com cerca de −4 mV para o repouso."
+      },
+      {
+       "q": "O cotransporte de glicose com Na⁺ no epitélio intestinal (SGLT) deixaria de funcionar se:",
+       "opts": [
+        "A concentração de glicose no intestino aumentasse",
+        "Os canais de K⁺ fossem bloqueados",
+        "Houvesse mais GLUT2 na membrana basolateral",
+        "A insulina estivesse baixa",
+        "A Na⁺/K⁺-ATPase da membrana basolateral fosse inibida"
+       ],
+       "a": 4,
+       "why": "o SGLT usa a energia do gradiente de Na⁺; sem a bomba o gradiente se desfaz e o cotransporte para."
+      },
+      {
+       "q": "O trocador Na⁺/Ca²⁺ da membrana da célula cardíaca é um exemplo de:",
+       "opts": [
+        "Contratransporte (transporte ativo secundário)",
+        "Transporte ativo primário",
+        "Difusão facilitada",
+        "Cotransporte acoplado ao ATP",
+        "Endocitose mediada por receptor"
+       ],
+       "a": 0,
+       "why": "o Na⁺ entra a favor do gradiente e o Ca²⁺ sai contra o gradiente, em sentidos opostos, usando a energia do gradiente de Na⁺."
+      },
+      {
+       "q": "A concentração de Ca²⁺ livre no citosol é cerca de 10.000 vezes menor que no líquido extracelular. Isso se deve principalmente a:",
+       "opts": [
+        "Difusão simples de Ca²⁺ para fora",
+        "Ligação do Ca²⁺ à hemoglobina",
+        "Canais de Ca²⁺ dependentes de voltagem sempre abertos",
+        "Ca²⁺-ATPases da membrana e do retículo, além do trocador Na⁺/Ca²⁺",
+        "Osmose"
+       ],
+       "a": 3,
+       "why": "bombas primárias (Ca²⁺-ATPase) e o contratransporte com Na⁺ mantêm o Ca²⁺ citosólico muito baixo, o que permite usá-lo como sinal."
+      },
+      {
+       "q": "Assinale a alternativa correta sobre o transporte ativo.",
+       "opts": [
+        "Ocorre sempre a favor do gradiente",
+        "O transporte secundário usa ATP diretamente",
+        "A difusão facilitada é um tipo de transporte ativo",
+        "O transporte ativo primário usa ATP diretamente e pode concentrar H⁺ cerca de um milhão de vezes no estômago",
+        "Bombas não apresentam saturação"
+       ],
+       "a": 3,
+       "why": "a H⁺/K⁺-ATPase da célula parietal é um transporte primário que gera gradientes enormes; bombas também saturam."
+      }
+     ]
+    },
+    {
+     "id": "f04",
+     "title": "Potencial de repouso: Nernst e Goldman",
+     "blocks": [
+      {
+       "img": "img/f04-1.svg",
+       "title": "Equação de Nernst: o potencial de equilíbrio",
+       "texto": "Se a membrana fosse permeável a **um só íon**, ele se difundiria a favor do gradiente até que a **carga elétrica** criada pela própria difusão o impedisse de continuar. Esse potencial, em que a força química e a força elétrica se equilibram, é o **potencial de Nernst (potencial de equilíbrio)**. A 37 °C: **FEM (mV) = ± 61 × log (concentração dentro ÷ concentração fora)**, com sinal **negativo para íon positivo**. **K⁺**: 140/4 = 35 → log ≈ 1,54 → **E_K ≈ −94 mV**: o K⁺ sai, deixa ânions dentro, e o interior fica negativo. **Na⁺**: 14/142 → **E_Na ≈ +61 mV**: o Na⁺ tenderia a entrar até o interior ficar positivo. Ponto-chave: para criar esse potencial basta mover uma **quantidade minúscula** de íons (cerca de 1/3.000.000 do K⁺ dentro); as concentrações praticamente não mudam."
+      },
+      {
+       "img": "img/f04-2.svg",
+       "title": "Goldman: vários íons, pesos diferentes",
+       "texto": "Na célula real, vários íons atravessam a membrana. A **equação de Goldman (GHK)** calcula o potencial levando em conta, para Na⁺, K⁺ e Cl⁻, **o gradiente de cada um** e **a permeabilidade da membrana a cada um**. O íon mais permeável “puxa” o potencial para perto do seu potencial de Nernst. Em repouso, os **canais de vazamento de K⁺** tornam a membrana cerca de **100 vezes mais permeável ao K⁺ do que ao Na⁺**. Assim, o Guyton monta o potencial de repouso da **fibra nervosa grande** em três parcelas: a difusão de K⁺ sozinha daria **−94 mV**; o pequeno vazamento de Na⁺ leva a cerca de **−86 mV**; a **bomba Na⁺/K⁺** (eletrogênica) acrescenta cerca de **−4 mV**, chegando a **−90 mV**. Em neurônios menores (soma) o repouso fica em torno de **−65 a −70 mV**, valor usado nos slides e nos cards antigos."
+      },
+      {
+       "img": "img/f04-3.svg",
+       "title": "Mexendo nos íons: hipercalemia e hipocalemia",
+       "texto": "Como o repouso depende sobretudo do **gradiente de K⁺**, mudanças do **K⁺ extracelular** mexem diretamente nele (pelo Nernst). Na **hipercalemia** (K⁺ alto fora) a razão dentro/fora diminui, o potencial fica **menos negativo** (despolarizado). Isso parece excitar, mas a despolarização mantida deixa parte dos **canais de Na⁺ inativados**, e a célula conduz pior: no coração surgem **bloqueios e arritmias**, e K⁺ muito alto pode parar o coração em diástole. Na **hipocalemia** (K⁺ baixo fora) a membrana tende a **hiperpolarizar** e a **repolarização** fica alterada, com fraqueza muscular e **arritmias**. É exatamente o que os slides da aula 04 resumem (“muito K⁺ fora → membrana menos negativa → condução prejudicada”; “pouco K⁺ fora → altera a repolarização”). O **Na⁺ extracelular** pesa pouco no repouso, porque a permeabilidade ao Na⁺ é baixa, mas é decisivo para o potencial de ação."
+      }
+     ],
+     "tips": [
+      "Nernst: **±61 log(dentro/fora)**; K⁺ **−94**, Na⁺ **+61** mV.",
+      "O repouso fica perto do E_K porque a membrana é **~100x mais permeável ao K⁺**.",
+      "Conta do Guyton: **−86 (difusão) − 4 (bomba) = −90 mV**.",
+      "Hipercalemia = membrana **menos negativa**; hipocalemia = **mais negativa**."
+     ],
+     "questions": [
+      {
+       "q": "Considerando 140 mEq/L de K⁺ dentro e 4 mEq/L fora, o potencial de Nernst do K⁺ a 37 °C é aproximadamente:",
+       "opts": [
+        "+61 mV",
+        "−55 mV",
+        "−70 mV",
+        "−94 mV",
+        "−120 mV"
+       ],
+       "a": 3,
+       "why": "−61 × log(35) ≈ −61 × 1,54 ≈ −94 mV."
+      },
+      {
+       "q": "Por que o potencial de repouso da fibra nervosa grande (−90 mV) fica tão próximo do potencial de equilíbrio do K⁺?",
+       "opts": [
+        "Porque o Na⁺ não tem gradiente de concentração",
+        "Porque a bomba Na⁺/K⁺ gera sozinha −90 mV",
+        "Porque a membrana em repouso é muito mais permeável ao K⁺ do que ao Na⁺",
+        "Porque os canais de Na⁺ ficam abertos em repouso",
+        "Porque o Cl⁻ é bombeado ativamente para dentro"
+       ],
+       "a": 2,
+       "why": "pela equação de Goldman, o íon mais permeável domina; os canais de vazamento de K⁺ deixam o K⁺ ~100x mais permeável."
+      },
+      {
+       "q": "Qual é a contribuição aproximada da bomba Na⁺/K⁺ para o potencial de repouso da fibra nervosa grande?",
+       "opts": [
+        "−4 mV",
+        "−94 mV",
+        "−40 mV",
+        "+61 mV",
+        "Nenhuma"
+       ],
+       "a": 0,
+       "why": "a difusão de K⁺ e Na⁺ leva a ~−86 mV e a bomba eletrogênica acrescenta ~−4 mV, chegando a −90 mV."
+      },
+      {
+       "q": "Um paciente com insuficiência renal apresenta K⁺ plasmático de 7,5 mEq/L. Qual alteração é esperada no potencial de repouso das células cardíacas?",
+       "opts": [
+        "Hiperpolarização, ficando mais negativo que −90 mV",
+        "Fica menos negativo (despolarizado), o que inativa parte dos canais de Na⁺ e prejudica a condução",
+        "Nenhuma, pois o repouso depende do Na⁺",
+        "Inversão para +61 mV",
+        "Aumento da velocidade de condução por mais canais de Na⁺ disponíveis"
+       ],
+       "a": 1,
+       "why": "K⁺ alto fora reduz o gradiente de K⁺; a membrana despolariza, canais de Na⁺ inativam e surgem bloqueios e arritmias."
+      },
+      {
+       "q": "A equação de Goldman difere da equação de Nernst porque:",
+       "opts": [
+        "Considera apenas um íon",
+        "Não depende das concentrações",
+        "Só vale para o Na⁺",
+        "Ignora a permeabilidade da membrana",
+        "Considera vários íons ao mesmo tempo, ponderados pela permeabilidade da membrana a cada um"
+       ],
+       "a": 4,
+       "why": "Nernst dá o potencial de equilíbrio de um íon isolado; Goldman combina gradientes e permeabilidades de Na⁺, K⁺ e Cl⁻."
+      },
+      {
+       "q": "Para gerar o potencial de repouso, a quantidade de K⁺ que precisa sair da célula é:",
+       "opts": [
+        "Cerca de metade do K⁺ intracelular",
+        "Suficiente para igualar as concentrações dentro e fora",
+        "Minúscula, sem mudança perceptível das concentrações",
+        "Igual à quantidade de Na⁺ que entra",
+        "Maior que a quantidade presente no plasma"
+       ],
+       "a": 2,
+       "why": "basta deslocar uma fração ínfima dos íons (cerca de 1/3.000.000) para criar a diferença de potencial; as concentrações praticamente não mudam."
+      }
+     ]
+    },
+    {
+     "id": "f05",
+     "title": "Potencial de ação: canais, refratariedade e condução",
+     "blocks": [
+      {
+       "img": "img/f05-1.svg",
+       "title": "Canal de Na⁺ com duas comportas",
+       "texto": "O **canal de Na⁺ dependente de voltagem** tem **duas comportas**: a de **ativação** (externa) e a de **inativação** (interna). Em repouso, a de ativação está fechada e a de inativação aberta: canal **fechado, mas pronto**. Quando a membrana atinge o **limiar** (na fibra grande, de −90 para cerca de **−65 mV**), a comporta de ativação abre em ~0,1 ms; a entrada de Na⁺ despolariza mais e abre mais canais (**feedback positivo**). Em poucos décimos de milissegundo a comporta de **inativação fecha**, e ela **só reabre quando a membrana volta ao repouso**. O **canal de K⁺ dependente de voltagem** abre **lentamente**, mais ou menos quando os canais de Na⁺ inativam: a saída de K⁺ repolariza a membrana. Como os canais de K⁺ demoram a fechar, a membrana passa um pouco do repouso (**hiperpolarização**, segundo os slides −80/−90 mV no neurônio). O pico (overshoot) na fibra grande é de cerca de **+35 mV**."
+      },
+      {
+       "img": "img/f05-2.svg",
+       "title": "Limiar, tudo ou nada e períodos refratários",
+       "texto": "O potencial de ação só ocorre se a despolarização atingir o **limiar**, ponto em que a entrada de Na⁺ supera a saída de K⁺ e o feedback positivo se instala: é a lei do **tudo ou nada**. Uma vez disparado, o potencial se **propaga** em todas as direções pela membrana sem perder amplitude. Logo após o disparo há o **período refratário absoluto**: enquanto os canais de Na⁺ estão abertos ou **inativados**, **nenhum estímulo**, por mais forte, gera novo potencial (na fibra mielinizada grande dura cerca de 1/2.500 s, limitando a cerca de **2.500 impulsos por segundo**). Segue-se o **período refratário relativo**: parte dos canais de Na⁺ já se recuperou, mas os canais de K⁺ ainda estão abertos; um estímulo **mais forte que o normal** consegue disparar. A refratariedade impede que o impulso volte para trás e limita a frequência de disparo. O **Ca²⁺ extracelular** estabiliza os canais de Na⁺: na **hipocalcemia** eles abrem com despolarização mínima, gerando disparos espontâneos e **tetania**."
+      },
+      {
+       "img": "img/f05-3.svg",
+       "title": "Condução saltatória na fibra mielinizada",
+       "texto": "Nas fibras grandes, a **bainha de mielina** (células de Schwann no SNP, oligodendrócitos no SNC) funciona como **isolante**. Os canais de Na⁺ concentram-se nos **nodos de Ranvier**, intervalos de cerca de 1–3 mm sem mielina. O potencial de ação acontece só nos nodos e a corrente “salta” de um nodo ao seguinte: é a **condução saltatória**. Vantagens: **velocidade** muito maior (de cerca de **0,25 m/s** nas fibras amielínicas finas para até **100 m/s** nas mielinizadas grandes; 5 a 50 vezes mais rápido) e **economia de energia**, porque só os nodos despolarizam e a bomba Na⁺/K⁺ precisa recompor muito menos íons. Doenças desmielinizantes, como a **esclerose múltipla**, lentificam ou bloqueiam a condução. Os **anestésicos locais** (lidocaína, procaína) bloqueiam os canais de Na⁺ e impedem a propagação do impulso de dor."
+      }
+     ],
+     "tips": [
+      "Canal de Na⁺: **ativação abre rápido, inativação fecha logo** e só reabre após repolarizar.",
+      "Refratário **absoluto** = nada dispara; **relativo** = só estímulo forte.",
+      "Mielina + nodos de Ranvier = **salto**: rápido e econômico.",
+      "Ca²⁺ baixo fora = canal de Na⁺ “solto”: **hipocalcemia dá tetania**."
+     ],
+     "questions": [
+      {
+       "q": "Durante o período refratário absoluto de um neurônio, um segundo estímulo muito intenso não gera potencial de ação porque:",
+       "opts": [
+        "A bomba Na⁺/K⁺ está parada",
+        "Os canais de Na⁺ estão abertos ou inativados e não podem ser reabertos até a repolarização",
+        "Os canais de K⁺ estão todos fechados",
+        "Não há mais Na⁺ no líquido extracelular",
+        "A membrana ficou permeável ao Cl⁻"
+       ],
+       "a": 1,
+       "why": "a comporta de inativação só reabre quando a membrana volta perto do repouso; até lá nenhum estímulo dispara."
+      },
+      {
+       "q": "Um estímulo aplicado logo após o pico do potencial de ação só consegue disparar novo potencial se for mais forte que o normal. Esse momento corresponde ao:",
+       "opts": [
+        "Potencial de repouso",
+        "Período de despolarização",
+        "Período refratário relativo",
+        "Período refratário absoluto",
+        "Overshoot"
+       ],
+       "a": 2,
+       "why": "no refratário relativo parte dos canais de Na⁺ já se recuperou, mas os de K⁺ ainda estão abertos; é preciso estímulo maior."
+      },
+      {
+       "q": "Na esclerose múltipla ocorre destruição da mielina no SNC. A principal consequência sobre a condução nervosa é:",
+       "opts": [
+        "Lentificação ou bloqueio da condução, pela perda da condução saltatória",
+        "Aumento da velocidade de condução",
+        "Aumento do período refratário absoluto apenas",
+        "Inversão do potencial de repouso",
+        "Aumento da liberação de neurotransmissor"
+       ],
+       "a": 0,
+       "why": "sem o isolamento da mielina, a corrente se dissipa entre os nodos e a condução fica lenta ou falha."
+      },
+      {
+       "q": "Uma paciente com hipocalcemia grave apresenta espasmos e formigamentos. Isso ocorre porque o Ca²⁺ extracelular baixo:",
+       "opts": [
+        "Hiperpolariza a membrana",
+        "Bloqueia os canais de Na⁺",
+        "Aumenta a atividade da bomba Na⁺/K⁺",
+        "Reduz o limiar do músculo liso apenas",
+        "Facilita a abertura dos canais de Na⁺, causando disparos espontâneos (tetania)"
+       ],
+       "a": 4,
+       "why": "o Ca²⁺ estabiliza os canais de Na⁺; quando cai, eles abrem com despolarização mínima e a fibra dispara sozinha."
+      },
+      {
+       "q": "Qual evento ocorre durante a repolarização do potencial de ação?",
+       "opts": [
+        "Abertura da comporta de ativação dos canais de Na⁺",
+        "Entrada de Ca²⁺ pelos canais de K⁺",
+        "Fechamento da comporta de inativação do Na⁺ e saída de K⁺ por canais dependentes de voltagem",
+        "Entrada maciça de Na⁺",
+        "Parada da bomba Na⁺/K⁺"
+       ],
+       "a": 2,
+       "why": "os canais de Na⁺ inativam e os canais de K⁺ voltagem-dependentes, mais lentos, abrem; o K⁺ sai e o interior volta a ficar negativo."
+      },
+      {
+       "q": "A abertura de canais de Na⁺ que despolariza a membrana e abre ainda mais canais de Na⁺ é um exemplo de:",
+       "opts": [
+        "Feedback negativo",
+        "Período refratário",
+        "Transporte ativo",
+        "Feedback positivo",
+        "Condução saltatória"
+       ],
+       "a": 3,
+       "why": "é o ciclo de Hodgkin: a resposta reforça o estímulo até todos os canais disponíveis se abrirem (tudo ou nada)."
+      },
+      {
+       "q": "Sobre a condução saltatória, assinale a alternativa correta.",
+       "opts": [
+        "Ocorre em fibras amielínicas",
+        "Os canais de Na⁺ ficam concentrados embaixo da mielina",
+        "É mais lenta, porém mais econômica",
+        "O potencial de ação ocorre nos nodos de Ranvier, aumentando a velocidade e reduzindo o gasto de energia",
+        "Depende da entrada de Cl⁻ nos nodos"
+       ],
+       "a": 3,
+       "why": "a despolarização ocorre só nos nodos; a fibra conduz mais rápido e a bomba Na⁺/K⁺ precisa recompor menos íons."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "ff02",
+   "short": "Aula 02",
+   "kicker": "Fisiologia · Prova final · Aula 02",
+   "title": "Sistema nervoso central",
+   "icon": "🧠",
+   "color": "#E8DDF6",
+   "description": "Níveis de organização do SNC e o neurônio motor como integrador, a sinapse química passo a passo (retardo, liberação, receptores e proteína G), PEPS, PIPS, somação e inibição pré-sináptica, e as classes de neurotransmissores com suas aplicações clínicas.",
+   "topics": [
+    {
+     "id": "f06",
+     "title": "Organização do SNC e o neurônio como integrador",
+     "blocks": [
+      {
+       "img": "img/f06-1.svg",
+       "title": "Sensorial, integrativo e motor em três níveis",
+       "texto": "Os slides apresentam as três funções do SNC: **receptora**, **integrativa** e **efetora**. O Guyton acrescenta duas ideias centrais. (1) **Integração = seleção**: mais de **99%** da informação sensorial é descartada como irrelevante (não prestamos atenção à roupa no corpo); o que importa é comparado com **memórias** guardadas nas próprias sinapses (facilitação) e canalizado para a resposta adequada. (2) **Três níveis** de funcionamento: o **medular** (reflexos de retirada, marcha, reflexos viscerais), o **subcortical** (bulbo, ponte, mesencéfalo, hipotálamo, cerebelo, núcleos da base: pressão arterial, respiração, equilíbrio, salivação, padrões emocionais) e o **cortical** (grande armazém de memórias, que torna as respostas precisas e elaboradas). Os níveis inferiores funcionam sozinhos, mas o córtex “abre” e refina essas funções. O papel efetor é exercido sobre **músculo esquelético**, **músculo liso** e **glândulas**."
+      },
+      {
+       "img": "img/f06-2.svg",
+       "title": "O neurônio motor anterior: milhares de entradas",
+       "texto": "O neurônio típico do Guyton é o **neurônio motor anterior** da medula. Ele recebe de **10.000 a 200.000 botões sinápticos**, **80 a 95%** nos **dendritos** e **5 a 20%** no **corpo celular**; alguns excitam, outros inibem. Por isso o neurônio é um **integrador**: soma milhares de sinais e decide se dispara. Três detalhes que vão além dos slides: o **potencial de repouso do soma** é de cerca de **−65 mV**, menos negativo que o da fibra grande (−90 mV), o que permite controlar o neurônio nos dois sentidos (despolarizar ou hiperpolarizar); a decisão de disparar acontece no **segmento inicial do axônio** (cone de implantação), onde há cerca de **7 vezes mais canais de Na⁺** e o limiar é mais baixo; e o **corpo celular** sintetiza as proteínas e os neuropeptídeos que o axônio transporta até os terminais. O caminho da informação continua o dos slides: **dendritos → corpo → axônio → terminal**."
+      },
+      {
+       "img": "img/f06-3.svg",
+       "title": "Tipos de conexão entre neurônios",
+       "texto": "Segundo os slides, o terminal pré-sináptico pode contatar o neurônio seguinte em três locais: **axodendrítica** (axônio → dendrito, a mais numerosa), **axossomática** (axônio → corpo celular) e **axoaxônica** (axônio → axônio). A localização muda o peso funcional: sinapses no **corpo celular**, perto do segmento inicial, influenciam mais o disparo do que sinapses em dendritos distantes, porque os potenciais locais se atenuam ao longo do dendrito (condução **decremental**). As sinapses **axoaxônicas** permitem controlar a liberação de outro terminal **antes** que o sinal chegue ao neurônio-alvo: é a base da **inibição pré-sináptica** (muito comum nas vias sensoriais e de dor) e da facilitação pré-sináptica. A célula pós-sináptica pode ser outro neurônio, uma fibra muscular (junção neuromuscular) ou uma glândula."
+      }
+     ],
+     "tips": [
+      "SNC **filtra**: mais de 99% da informação sensorial é descartada.",
+      "Três níveis: **medula** (reflexo), **subcortical** (vida vegetativa), **córtex** (precisão e memória).",
+      "Neurônio motor: **até 200 mil** botões; decide no **segmento inicial** do axônio.",
+      "Axoaxônica = controle **pré-sináptico**."
+     ],
+     "questions": [
+      {
+       "q": "O neurônio motor anterior da medula recebe milhares de sinapses excitatórias e inibitórias. O local onde ocorre a decisão de disparar o potencial de ação é:",
+       "opts": [
+        "O dendrito mais distante",
+        "O núcleo do neurônio",
+        "O segmento inicial do axônio (cone de implantação)",
+        "O terminal axônico",
+        "A fenda sináptica"
+       ],
+       "a": 2,
+       "why": "o segmento inicial tem densidade de canais de Na⁺ cerca de 7 vezes maior e limiar mais baixo."
+      },
+      {
+       "q": "Por que o potencial de repouso do soma neuronal (~−65 mV) ser menos negativo que o da fibra grande (−90 mV) é vantajoso?",
+       "opts": [
+        "Porque impede qualquer inibição",
+        "Porque permite controlar o neurônio nos dois sentidos: excitar ou inibir",
+        "Porque elimina a necessidade de neurotransmissores",
+        "Porque torna o neurônio refratário",
+        "Porque aumenta a velocidade de condução saltatória"
+       ],
+       "a": 1,
+       "why": "partindo de −65 mV, sinais excitatórios aproximam do limiar e sinais inibitórios afastam; o controle é bidirecional."
+      },
+      {
+       "q": "Uma sinapse em que o terminal de um axônio contata o terminal de outro axônio, controlando sua liberação de neurotransmissor, é chamada de:",
+       "opts": [
+        "Axossomática",
+        "Axodendrítica",
+        "Dendrodendrítica",
+        "Junção neuromuscular",
+        "Axoaxônica"
+       ],
+       "a": 4,
+       "why": "a sinapse axoaxônica é a base da inibição e da facilitação pré-sinápticas."
+      },
+      {
+       "q": "Você deixa de perceber a pressão do relógio no pulso poucos minutos depois de colocá-lo. Esse fato ilustra qual característica do SNC?",
+       "opts": [
+        "A função integrativa, que descarta a maior parte da informação sensorial irrelevante",
+        "A função efetora sobre o músculo liso",
+        "A ausência de receptores no punho",
+        "O bloqueio dos nervos periféricos",
+        "A condução saltatória"
+       ],
+       "a": 0,
+       "why": "o SNC seleciona; mais de 99% da informação sensorial é descartada como irrelevante."
+      },
+      {
+       "q": "Reflexos de retirada, regulação da pressão arterial e pensamento elaborado são funções, respectivamente, de quais níveis do SNC?",
+       "opts": [
+        "Cortical, medular e subcortical",
+        "Subcortical, cortical e medular",
+        "Medular, subcortical e cortical",
+        "Medular, cortical e subcortical",
+        "Todos ocorrem apenas no córtex"
+       ],
+       "a": 2,
+       "why": "medula: reflexos; tronco encefálico/hipotálamo (subcortical): funções vegetativas; córtex: memória e pensamento."
+      },
+      {
+       "q": "Sobre a distribuição das sinapses no neurônio motor anterior, é correto afirmar que:",
+       "opts": [
+        "A maioria fica no axônio",
+        "São todas excitatórias",
+        "Ficam apenas no corpo celular",
+        "80 a 95% ficam nos dendritos e o restante no corpo celular",
+        "São no máximo algumas dezenas"
+       ],
+       "a": 3,
+       "why": "são 10.000 a 200.000 botões, sobretudo nos dendritos (80–95%), excitatórios e inibitórios."
+      }
+     ]
+    },
+    {
+     "id": "f07",
+     "title": "Sinapse química passo a passo",
+     "blocks": [
+      {
+       "img": "img/f07-1.svg",
+       "title": "Do potencial de ação à liberação",
+       "texto": "O terminal pré-sináptico contém **vesículas** com neurotransmissor e **mitocôndrias** (ATP para sintetizá-lo). Sua membrana tem muitos **canais de Ca²⁺ dependentes de voltagem** perto das zonas de liberação. Quando o **potencial de ação** chega, esses canais abrem e o **Ca²⁺ entra**; o Ca²⁺ liga-se a proteínas dos **sítios de liberação**, as vesículas se **fundem** com a membrana e despejam o conteúdo na **fenda** (200–300 Å) por **exocitose**. A quantidade liberada é **proporcional ao Ca²⁺ que entra**. O transmissor difunde, liga-se aos **receptores** e depois é removido por (1) **difusão** para fora da fenda, (2) **degradação enzimática** (acetilcolinesterase) ou (3) **recaptação** ativa pelo terminal (aminas, glutamato, GABA). Todo esse processo leva pelo menos **0,5 ms**: é o **retardo sináptico**, usado para estimar quantos neurônios há num circuito."
+      },
+      {
+       "img": "img/f07-2.svg",
+       "title": "Química x elétrica: comparação completa",
+       "texto": "Quase todas as sinapses do SNC são **químicas**. Elas têm duas propriedades decisivas. **Unidirecionalidade**: o transmissor sai sempre do terminal pré e age nos receptores pós (princípio da condução em um só sentido), o que permite que o sinal siga caminhos definidos. **Plasticidade**: o efeito pode ser excitar, inibir ou **modificar a sensibilidade** da célula (slides), ser amplificado, sofrer fadiga ou facilitação; é aí que ficam a memória e o aprendizado. As **sinapses elétricas** são formadas por **junções comunicantes (gap)**: canais de proteína (**conexons**, feitos de **conexinas**) que ligam o citoplasma de duas células e deixam os íons passarem livremente. São **mais rápidas**, geralmente **bidirecionais** e sincronizam grupos de células: segundo os slides, transmitem o potencial de fibra a fibra no **músculo liso visceral** e no **músculo cardíaco**; no SNC aparecem em pequenos grupos de neurônios que disparam juntos."
+      },
+      {
+       "img": "img/f07-3.svg",
+       "title": "Receptores: ionotrópicos e metabotrópicos (proteína G)",
+       "texto": "Os slides descrevem o receptor com **componente de ligação** (na fenda) e **componente ionóforo**, que pode ser um **canal iônico** ou um **ativador de segundos mensageiros**. **Ionotrópicos**: o receptor é o próprio canal. Canais **catiônicos** (revestidos de cargas negativas, atraem Na⁺) **excitam**; canais **aniônicos** (cargas positivas, deixam passar Cl⁻) **inibem**. Abrem e fecham em **milissegundos**: ideais para sinais rápidos. **Metabotrópicos**: o receptor ativa a **proteína G** (α, β, γ). Ao ligar o transmissor, a subunidade α troca **GDP por GTP**, solta-se de βγ e pode: (1) abrir ou fechar **canais** (ex.: canal de K⁺ que mantém o neurônio inibido), (2) ativar **AMPc ou GMPc**, (3) ativar **enzimas** (proteínas quinases) e (4) ativar a **transcrição gênica**, com efeitos que duram dias ou meses (memória de longo prazo). Segundo os slides, a proteína G é ativada “pelo impulso nervoso”; mais precisamente, é ativada **pela ligação do neurotransmissor** ao receptor. O mesmo transmissor pode excitar numa célula e inibir em outra: **quem decide é o receptor**."
+      }
+     ],
+     "tips": [
+      "**Sem Ca²⁺ não há exocitose**; liberação proporcional ao Ca²⁺ que entra.",
+      "Química = **unidirecional e plástica**; elétrica = **rápida e bidirecional**.",
+      "Retardo sináptico: **≥ 0,5 ms** por sinapse.",
+      "Proteína G: α troca **GDP por GTP** e se solta; quatro efeitos (canal, AMPc/GMPc, enzima, gene)."
+     ],
+     "questions": [
+      {
+       "q": "O tempo mínimo de cerca de 0,5 ms gasto na transmissão por uma sinapse química (retardo sináptico) deve-se principalmente a:",
+       "opts": [
+        "Condução saltatória no axônio",
+        "Liberação do transmissor, difusão na fenda, ligação ao receptor e abertura dos canais pós-sinápticos",
+        "Passagem de íons pelas junções gap",
+        "Síntese do neurotransmissor no núcleo",
+        "Período refratário absoluto do neurônio pós-sináptico"
+       ],
+       "a": 1,
+       "why": "o retardo sináptico soma exocitose, difusão, ligação ao receptor e mudança de permeabilidade."
+      },
+      {
+       "q": "A característica da sinapse química que garante que os sinais sigam caminhos definidos no SNC é:",
+       "opts": [
+        "A transmissão em um só sentido, do terminal pré para a célula pós-sináptica",
+        "A passagem livre de íons entre os citoplasmas",
+        "A ausência de retardo",
+        "A transmissão bidirecional",
+        "A ausência de receptores"
+       ],
+       "a": 0,
+       "why": "o transmissor é liberado só pelo terminal pré-sináptico e age só nos receptores pós: condução unidirecional."
+      },
+      {
+       "q": "Em uma sinapse, a quantidade de neurotransmissor liberada a cada potencial de ação é proporcional:",
+       "opts": [
+        "Ao K⁺ que sai do terminal",
+        "Ao Na⁺ que entra na célula pós-sináptica",
+        "Ao número de mitocôndrias do neurônio pós",
+        "À quantidade de acetilcolinesterase",
+        "Ao Ca²⁺ que entra no terminal pré-sináptico"
+       ],
+       "a": 4,
+       "why": "o Ca²⁺ liga-se aos sítios de liberação e promove a fusão das vesículas; mais Ca²⁺, mais vesículas liberadas."
+      },
+      {
+       "q": "Um neurotransmissor que se liga a um receptor acoplado à proteína G pode causar efeito duradouro (horas a meses) porque:",
+       "opts": [
+        "O receptor metabotrópico é o próprio canal iônico",
+        "A proteína G degrada o neurotransmissor",
+        "A subunidade α pode ativar segundos mensageiros, enzimas e até a transcrição gênica",
+        "Ele permanece na fenda por meses",
+        "A sinapse vira elétrica"
+       ],
+       "a": 2,
+       "why": "a cascata de segundos mensageiros e a ativação de genes produzem mudanças estruturais e duradouras."
+      },
+      {
+       "q": "Qual opção descreve corretamente uma sinapse elétrica?",
+       "opts": [
+        "Usa vesículas de acetilcolina",
+        "É estritamente unidirecional",
+        "É formada por conexons (junções gap) que deixam os íons passarem diretamente e sincronizam células",
+        "Tem retardo maior que a química",
+        "Depende de receptores metabotrópicos"
+       ],
+       "a": 2,
+       "why": "as junções gap ligam os citoplasmas; a transmissão é rápida, em geral bidirecional, como no músculo cardíaco e liso visceral."
+      },
+      {
+       "q": "A ativação de um receptor ionotrópico que abre canais aniônicos (Cl⁻) em um neurônio produz, em geral:",
+       "opts": [
+        "Inibição, pela entrada de Cl⁻",
+        "Excitação, pela entrada de Na⁺",
+        "Ativação de AMPc",
+        "Liberação de Ca²⁺ do retículo",
+        "Despolarização até o limiar"
+       ],
+       "a": 0,
+       "why": "segundo os slides, canais aniônicos são revestidos de cargas positivas e medeiam transmissão inibitória."
+      },
+      {
+       "q": "Sobre a remoção do neurotransmissor da fenda sináptica, assinale a alternativa INCORRETA.",
+       "opts": [
+        "Parte do transmissor difunde para fora da fenda",
+        "A acetilcolina é degradada pela acetilcolinesterase",
+        "Aminas como a serotonina são recaptadas pelo terminal",
+        "O glutamato pode ser recaptado",
+        "O neurotransmissor só é removido quando a célula pós-sináptica o absorve por endocitose"
+       ],
+       "a": 4,
+       "why": "os três mecanismos clássicos são difusão, degradação enzimática e recaptação; a endocitose pela célula pós não é o mecanismo principal."
+      }
+     ]
+    },
+    {
+     "id": "f08",
+     "title": "PEPS, PIPS, somação e inibição pré-sináptica",
+     "blocks": [
+      {
+       "img": "img/f08-1.svg",
+       "title": "PEPS e PIPS: deslocando o soma em relação ao limiar",
+       "texto": "O **potencial excitatório pós-sináptico (PEPS)** é uma despolarização local do soma; o **potencial inibitório pós-sináptico (PIPS)** é uma hiperpolarização. Os slides listam os mecanismos. **Excitatórios**: abrir canais de **Na⁺** (o mais importante), **reduzir** a condutância de canais de **Cl⁻ ou K⁺**, aumentar receptores excitatórios ou reduzir os inibitórios. **Inibitórios**: abrir canais de **Cl⁻** (o potencial de Nernst do Cl⁻ é cerca de **−70 mV**, mais negativo que o repouso do soma, então o Cl⁻ entra), abrir canais de **K⁺** (E_K ≈ −90 mV, o K⁺ sai) ou mudar o número de receptores. No exemplo do Guyton, o soma em repouso a **−65 mV** precisa subir cerca de **+20 mV**, até **−45 mV**, para o segmento inicial disparar; um PIPS típico leva a membrana a **−70 mV**. Também existe **inibição por curto-circuito**: abrir canais de Cl⁻ “prende” o potencial perto de −70 mV e anula PEPS simultâneos."
+      },
+      {
+       "img": "img/f08-2.svg",
+       "title": "Somação espacial e temporal",
+       "texto": "Um único terminal produz um PEPS de **menos de 1 mV**; para levar o soma de −65 a −45 mV são necessários cerca de **40 a 80 terminais** disparando juntos. Por isso o neurônio depende de **somação**. **Somação espacial**: vários terminais em pontos diferentes do neurônio disparam ao mesmo tempo e seus potenciais se somam. **Somação temporal**: o mesmo terminal dispara repetidamente e rápido; como cada PEPS dura cerca de **15 ms**, um novo PEPS chega antes de o anterior desaparecer. PEPS e PIPS se somam **algebricamente**: o que importa é o saldo no segmento inicial. Quando a soma fica abaixo do limiar, o neurônio está **facilitado**: um pequeno estímulo extra o faz disparar. Quanto mais o saldo ultrapassa o limiar, **maior a frequência** de disparos. O neurônio é, assim, um pequeno computador analógico que converte a soma das entradas em frequência de potenciais de ação."
+      },
+      {
+       "img": "img/f08-3.svg",
+       "title": "Inibição pré-sináptica e fatores que mudam a excitabilidade",
+       "texto": "Na **inibição pré-sináptica**, um terminal inibitório faz sinapse **axoaxônica** sobre o terminal excitatório e, liberando principalmente **GABA**, abre canais de **Cl⁻** nesse terminal. Os potenciais de ação que chegam ficam menores, entra menos **Ca²⁺** e **menos transmissor** é liberado. É muito usada nas **vias sensoriais e da dor**, para afinar o sinal. A excitabilidade dos neurônios também varia com o meio interno. **Alcalose** aumenta muito a excitabilidade: um pH de **7,8** pode causar **convulsões** (pessoas com epilepsia podem ter crise ao **hiperventilar**). **Acidose** deprime: pH perto de **7,0** leva ao **coma** (acidose diabética ou urêmica grave). **Hipóxia** de poucos segundos causa inconsciência. **Cafeína** e **teofilina** aumentam a excitabilidade; a **estricnina** bloqueia a **glicina** (inibitória na medula) e provoca convulsões; os **anestésicos** em geral elevam o limiar. A **fadiga sináptica** (esgotamento de vesículas em descargas muito rápidas) ajuda a encerrar crises convulsivas."
+      }
+     ],
+     "tips": [
+      "Soma: repouso **−65**, limiar **−45**: precisa de **+20 mV**.",
+      "PIPS: **Cl⁻ entra** (E_Cl ≈ −70) ou **K⁺ sai** (E_K ≈ −90).",
+      "**Espacial** = vários terminais juntos; **temporal** = o mesmo terminal rápido.",
+      "**Alcalose agita** (convulsão), **acidose apaga** (coma)."
+     ],
+     "questions": [
+      {
+       "q": "Um neurônio recebe ao mesmo tempo sinais de 60 terminais excitatórios localizados em pontos diferentes do seu soma e dendritos e dispara um potencial de ação. Esse fenômeno é chamado de:",
+       "opts": [
+        "Somação temporal",
+        "Somação espacial",
+        "Inibição pré-sináptica",
+        "Período refratário",
+        "Fadiga sináptica"
+       ],
+       "a": 1,
+       "why": "vários terminais disparando simultaneamente em locais distintos caracterizam a somação espacial."
+      },
+      {
+       "q": "A abertura de canais de Cl⁻ na membrana pós-sináptica causa PIPS porque:",
+       "opts": [
+        "O potencial de Nernst do Cl⁻ (~−70 mV) é mais negativo que o repouso do soma, e o Cl⁻ entra",
+        "O Cl⁻ sai da célula levando cargas negativas",
+        "O Cl⁻ ativa canais de Na⁺",
+        "O Cl⁻ entra e despolariza a membrana",
+        "O Cl⁻ bloqueia a bomba Na⁺/K⁺"
+       ],
+       "a": 0,
+       "why": "a entrada de Cl⁻ leva o soma de −65 para cerca de −70 mV, afastando-o do limiar."
+      },
+      {
+       "q": "Qual mecanismo produz efeito EXCITATÓRIO sobre o neurônio pós-sináptico, segundo os slides e o Guyton?",
+       "opts": [
+        "Abertura de canais de K⁺",
+        "Abertura de canais de Cl⁻",
+        "Aumento do número de receptores inibitórios",
+        "Hiperpolarização da membrana",
+        "Redução da condutância de canais de Cl⁻ ou K⁺"
+       ],
+       "a": 4,
+       "why": "fechar canais de Cl⁻ ou K⁺ reduz as correntes que mantêm o potencial negativo e aproxima o soma do limiar."
+      },
+      {
+       "q": "Na inibição pré-sináptica, o GABA liberado sobre um terminal excitatório reduz a transmissão porque:",
+       "opts": [
+        "Bloqueia os receptores do neurônio pós-sináptico",
+        "Destrói as vesículas do terminal",
+        "Abre canais de Cl⁻ no terminal, reduzindo a entrada de Ca²⁺ e a liberação do transmissor",
+        "Aumenta a entrada de Na⁺ no terminal",
+        "Hiperpolariza diretamente o músculo"
+       ],
+       "a": 2,
+       "why": "a sinapse axoaxônica diminui o potencial no terminal, entra menos Ca²⁺ e menos transmissor é liberado."
+      },
+      {
+       "q": "Um paciente com epilepsia apresenta crise após hiperventilar por ansiedade. A explicação fisiológica mais provável é:",
+       "opts": [
+        "Acidose respiratória, que aumenta a excitabilidade neuronal",
+        "Alcalose respiratória, que aumenta a excitabilidade neuronal",
+        "Hipercalcemia",
+        "Bloqueio dos receptores de glutamato",
+        "Aumento da inibição pré-sináptica"
+       ],
+       "a": 1,
+       "why": "a hiperventilação elimina CO₂ e causa alcalose; a alcalose aumenta a excitabilidade e pode desencadear convulsões."
+      },
+      {
+       "q": "Um único terminal excitatório disparando muito rapidamente consegue levar o neurônio ao limiar porque:",
+       "opts": [
+        "Cada PEPS é de 20 mV",
+        "O terminal passa a liberar GABA",
+        "Os PIPS desaparecem",
+        "A sinapse vira elétrica",
+        "Cada PEPS dura cerca de 15 ms e o seguinte se soma ao anterior (somação temporal)"
+       ],
+       "a": 4,
+       "why": "como o PEPS persiste por vários milissegundos, disparos rápidos se empilham até atingir o limiar."
+      },
+      {
+       "q": "A estricnina causa convulsões graves porque:",
+       "opts": [
+        "Bloqueia os receptores de glicina, neurotransmissor inibitório da medula espinal",
+        "Aumenta a degradação de acetilcolina",
+        "Bloqueia canais de Na⁺",
+        "Aumenta a liberação de GABA",
+        "Causa acidose"
+       ],
+       "a": 0,
+       "why": "sem a inibição glicinérgica, os neurônios motores ficam hiperexcitáveis."
+      }
+     ]
+    },
+    {
+     "id": "f09",
+     "title": "Neurotransmissores: classes, funções e clínica",
+     "blocks": [
+      {
+       "img": "img/f09-1.svg",
+       "title": "Pequenas moléculas x neuropeptídeos",
+       "texto": "O Guyton separa dois grandes grupos. **Pequenas moléculas de ação rápida**: classe I **acetilcolina**; classe II **aminas** (**norepinefrina**, epinefrina, **dopamina**, **serotonina**, **histamina**); classe III **aminoácidos** (**GABA**, **glicina**, **glutamato**, aspartato); classe IV **óxido nítrico**. São sintetizados **no próprio terminal** e armazenados em vesículas **recicladas** muitas vezes; produzem as respostas rápidas do SNC (sensação, movimento). **Neuropeptídeos** (endorfinas, substância P, ADH, ocitocina e muitos outros) são feitos como proteínas grandes nos **ribossomos do corpo celular**, viajam pelo axônio (transporte axonal lento, ~ alguns cm por dia) e são liberados em **quantidades muito menores**, mas são **cerca de 1.000 vezes mais potentes** e seus efeitos **duram muito mais** (fechar canais por longo tempo, mudar o número de receptores, ativar genes). A lista dos slides (ACh, norepinefrina, epinefrina, histamina, GABA, serotonina, glutamato) é toda de pequenas moléculas."
+      },
+      {
+       "img": "img/f09-2.svg",
+       "title": "Mapa dos principais transmissores",
+       "texto": "Os slides trazem as origens segundo o Guyton. **Acetilcolina**: em geral **excitatória**; liberada pelas grandes células piramidais do **córtex motor**, por neurônios dos **núcleos da base**, pelos **neurônios motores** dos músculos esqueléticos, pelos **pré-ganglionares** de todo o sistema autônomo, pelos **pós-ganglionares parassimpáticos** e por alguns pós-ganglionares simpáticos (glândulas sudoríparas); pode inibir em alguns alvos (ex.: nervo vago no coração, via receptor muscarínico). **Norepinefrina**: em geral excitatória; tronco encefálico e hipotálamo, **locus ceruleus** (ponte; vigília e atenção) e **pós-ganglionares simpáticos**. **Dopamina**: neurônios da **substância negra** projetando-se para o **estriado**; os slides a chamam de “em geral inibitória”, mas o efeito depende do receptor (D1 tende a excitar, D2 a inibir). **GABA**: sempre inibitório no adulto; medula, cerebelo, núcleos da base, córtex. **Glutamato**: sempre excitatório; vias sensoriais e córtex. **Serotonina**: dos **núcleos da rafe** para o corno dorsal da medula (**inibe a dor**) e o hipotálamo; regula **humor** e **sono**. A **glicina** é o principal inibitório da **medula espinal**."
+      },
+      {
+       "img": "img/f09-3.svg",
+       "title": "Transmissores na clínica",
+       "texto": "Entender o transmissor explica fármacos e doenças. **Doença de Parkinson**: degeneração dos neurônios **dopaminérgicos** da **substância negra**; a falta de dopamina no estriado causa **rigidez, tremor e lentidão**; trata-se com **levodopa** (precursor que atravessa a barreira hematoencefálica). **Depressão**: os **ISRS** (fluoxetina, sertralina) bloqueiam a **recaptação de serotonina** e prolongam sua ação na fenda. **Ansiedade e convulsões**: os **benzodiazepínicos** e barbitúricos aumentam o efeito do **GABA** no receptor **GABA-A**, um canal de **Cl⁻** (ionotrópico): mais PIPS, menos excitabilidade. **Excitotoxicidade**: no AVC isquêmico, o excesso de **glutamato** abre canais (receptor NMDA) que deixam entrar muito **Ca²⁺** e mata neurônios. **Tétano**: a toxina tetânica bloqueia a liberação de **glicina e GABA** dos interneurônios inibitórios da medula, causando espasmos e rigidez. **Alzheimer**: perda de neurônios **colinérgicos**; usam-se **inibidores da acetilcolinesterase** (donepezila). Cada exemplo aplica o princípio do slide: o efeito depende do transmissor **e** do receptor."
+      }
+     ],
+     "tips": [
+      "Pequenas moléculas: **rápidas**, feitas no **terminal**. Neuropeptídeos: **lentos**, feitos no **corpo celular**, ~1.000x mais potentes.",
+      "**GABA** inibe no encéfalo, **glicina** inibe na medula, **glutamato** sempre excita.",
+      "Dopamina: **substância negra → estriado**; falta = **Parkinson**.",
+      "Serotonina: **rafe**; inibe dor, regula humor e sono (alvo dos ISRS)."
+     ],
+     "questions": [
+      {
+       "q": "Um paciente apresenta tremor de repouso, rigidez e lentidão dos movimentos. A degeneração neuronal mais provavelmente envolvida é a dos neurônios:",
+       "opts": [
+        "Serotoninérgicos dos núcleos da rafe",
+        "Colinérgicos do córtex motor",
+        "Gabaérgicos do cerebelo",
+        "Dopaminérgicos da substância negra, que se projetam para o estriado",
+        "Noradrenérgicos do locus ceruleus"
+       ],
+       "a": 3,
+       "why": "no Parkinson falta dopamina no estriado (núcleos da base) por perda dos neurônios da substância negra."
+      },
+      {
+       "q": "Os neuropeptídeos diferem dos neurotransmissores de pequenas moléculas porque:",
+       "opts": [
+        "São sintetizados no terminal axônico",
+        "São liberados em grandes quantidades e agem em milissegundos",
+        "São sintetizados nos ribossomos do corpo celular, liberados em pequenas quantidades e têm efeitos prolongados",
+        "Não precisam de receptores",
+        "São sempre excitatórios"
+       ],
+       "a": 2,
+       "why": "neuropeptídeos são proteínas feitas no soma, transportadas pelo axônio, muito potentes e de ação lenta e duradoura."
+      },
+      {
+       "q": "Os benzodiazepínicos têm efeito ansiolítico e anticonvulsivante porque:",
+       "opts": [
+        "Potencializam a ação do GABA no receptor GABA-A, aumentando a entrada de Cl⁻",
+        "Bloqueiam a recaptação de serotonina",
+        "Aumentam a liberação de glutamato",
+        "Inibem a acetilcolinesterase",
+        "Bloqueiam receptores de dopamina"
+       ],
+       "a": 0,
+       "why": "mais corrente de Cl⁻ gera PIPS maiores e reduz a excitabilidade neuronal."
+      },
+      {
+       "q": "Sobre a serotonina, assinale a alternativa correta, de acordo com os slides.",
+       "opts": [
+        "É secretada principalmente pela substância negra",
+        "Tem sempre efeito excitatório",
+        "É o principal transmissor da junção neuromuscular",
+        "Atua apenas no sistema nervoso periférico",
+        "É secretada pelos núcleos da rafe e inibe as vias da dor na medula, além de participar do controle do humor e do sono"
+       ],
+       "a": 4,
+       "why": "os núcleos da rafe projetam para os cornos dorsais da medula e para o hipotálamo."
+      },
+      {
+       "q": "No AVC isquêmico, parte da morte neuronal ocorre por excitotoxicidade. Esse mecanismo envolve:",
+       "opts": [
+        "Excesso de GABA, com hiperpolarização permanente",
+        "Excesso de glutamato, com entrada excessiva de Ca²⁺ nos neurônios",
+        "Falta de acetilcolina na placa motora",
+        "Aumento da recaptação de serotonina",
+        "Bloqueio de canais de Cl⁻"
+       ],
+       "a": 1,
+       "why": "o glutamato em excesso ativa receptores (NMDA) que deixam entrar muito Ca²⁺, ativando processos que matam a célula."
+      },
+      {
+       "q": "Qual neurotransmissor é liberado pelos neurônios pós-ganglionares do sistema nervoso parassimpático?",
+       "opts": [
+        "Norepinefrina",
+        "Dopamina",
+        "Glutamato",
+        "Acetilcolina",
+        "Serotonina"
+       ],
+       "a": 3,
+       "why": "segundo os slides, a ACh é liberada pelos pré-ganglionares de todo o SNA e pelos pós-ganglionares parassimpáticos."
+      },
+      {
+       "q": "Os slides afirmam que a dopamina tem, em geral, efeito inibitório. Qual complemento está de acordo com a fisiologia atual?",
+       "opts": [
+        "A dopamina não tem receptores específicos",
+        "A dopamina é sempre excitatória",
+        "O efeito depende do receptor: receptores D1 tendem a excitar e D2 a inibir",
+        "A dopamina age apenas no coração",
+        "A dopamina é um neuropeptídeo"
+       ],
+       "a": 2,
+       "why": "o mesmo transmissor pode ter efeitos opostos conforme o receptor da célula-alvo, como os slides destacam."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "ff03",
+   "short": "Aula 03",
+   "kicker": "Fisiologia · Prova final · Aula 03",
+   "title": "Contração muscular",
+   "icon": "💪",
+   "color": "#F6DADA",
+   "description": "Junção neuromuscular em detalhe (receptor nicotínico, potencial de placa, fármacos e miastenia), acoplamento excitação-contração e ciclo das pontes cruzadas, mecânica do músculo esquelético (comprimento-tensão, unidades motoras, somação, energia) e o músculo liso.",
+   "topics": [
+    {
+     "id": "f10",
+     "title": "Junção neuromuscular em detalhe",
+     "blocks": [
+      {
+       "img": "img/f10-1.svg",
+       "title": "Estrutura da placa motora e o ciclo da acetilcolina",
+       "texto": "Os slides dão a sequência: **terminal pré-sináptico → fenda → placa motora**. O Guyton detalha. O terminal fica numa **goteira sináptica** da fibra; o fundo dessa goteira tem dobras, as **fendas subneurais**, que aumentam muito a área com **receptores de acetilcolina**. O terminal guarda cerca de **300.000 vesículas**; cada potencial de ação abre canais de **Ca²⁺ dependentes de voltagem** nas **barras densas** e libera cerca de **125 vesículas** de **ACh**. A **acetilcolinesterase**, presa à lâmina basal da fenda, destrói a ACh em poucos milissegundos, garantindo **um potencial de ação muscular por impulso nervoso**. A **colina** liberada é recaptada e, com **acetil-CoA** (das mitocôndrias), forma nova ACh pela enzima **colina acetiltransferase** no terminal. Do ponto de vista biofísico (slides): sinal **elétrico → químico → elétrico → mecânico**."
+      },
+      {
+       "img": "img/f10-2.svg",
+       "title": "Receptor nicotínico e potencial de placa",
+       "texto": "O **receptor nicotínico** é um **canal ionotrópico** de cinco subunidades (**duas α**, uma β, uma δ e uma **ε no adulto / γ no feto**). As **duas moléculas de ACh** ligam-se às subunidades α e o canal se abre (~0,65 nm), deixando passar cátions: sobretudo **Na⁺** para dentro, pois é o íon com maior força motriz (a entrada de Na⁺ supera a saída de K⁺); ânions como o Cl⁻ são repelidos pelas cargas negativas do canal. Isso gera o **potencial da placa motora**, uma despolarização local de **50 a 75 mV** que abre canais de Na⁺ dependentes de voltagem vizinhos e dispara o **potencial de ação muscular** (slides, etapas 3 e 4). Normalmente o potencial de placa é cerca de **3 vezes** maior que o necessário: é o **fator de segurança** da junção. Quando ele cai (curare, miastenia, estimulação muito repetida que esgota as vesículas = **fadiga da junção**) a fibra deixa de responder."
+      },
+      {
+       "img": "img/f10-3.svg",
+       "title": "Fármacos, toxinas e miastenia grave",
+       "texto": "Cada etapa da junção é alvo de um fármaco. **Bloqueadores competitivos** (curare; na anestesia **rocurônio, vecurônio, atracúrio, cisatracúrio**, citados nos slides) ocupam o receptor nicotínico sem abri-lo: o potencial de placa não atinge o limiar e o músculo fica **flácido**. Substâncias que **ativam o receptor e não são destruídas pela acetilcolinesterase** (**metacolina, carbacol, nicotina**; e a **succinilcolina** na anestesia) mantêm a placa despolarizada: primeiro fasciculações, depois os canais de Na⁺ vizinhos ficam inativados e a fibra para de responder. **Inibidores da acetilcolinesterase** fazem a ACh se acumular: a **neostigmina** e a **fisostigmina** agem por algumas horas; os **organofosforados** (inseticidas, gases de nervos) inibem a enzima por semanas, causando espasmo muscular, inclusive da laringe, e morte. Na **miastenia grave**, **autoanticorpos** destroem ou bloqueiam os receptores de ACh: os potenciais de placa ficam fracos, há **fraqueza que piora com o uso**, e o risco maior é a **paralisia respiratória**. O tratamento com **neostigmina** aumenta a ACh disponível e melhora a força em minutos; o biomédico investiga os **anticorpos anti-receptor de ACh** (slides)."
+      }
+     ],
+     "tips": [
+      "~**125 vesículas** por impulso; potencial de placa **50–75 mV**; fator de segurança **~3x**.",
+      "Receptor nicotínico: **2 ACh** nas subunidades **α**; passa sobretudo **Na⁺**.",
+      "Curare **bloqueia**; neostigmina **acumula** ACh; organofosforado acumula **por semanas**.",
+      "Miastenia: **anticorpo contra o receptor**; trata com **anticolinesterásico**."
+     ],
+     "questions": [
+      {
+       "q": "Uma paciente com miastenia grave melhora a força muscular poucos minutos após receber neostigmina. O mecanismo dessa melhora é:",
+       "opts": [
+        "Destruição dos anticorpos anti-receptor",
+        "Aumento da síntese de receptores nicotínicos",
+        "Inibição da acetilcolinesterase, aumentando a ACh disponível na fenda",
+        "Bloqueio dos canais de Ca²⁺ do terminal",
+        "Liberação de Ca²⁺ do retículo sarcoplasmático"
+       ],
+       "a": 2,
+       "why": "com menos degradação, a ACh se acumula e ativa os receptores restantes, elevando o potencial de placa acima do limiar."
+      },
+      {
+       "q": "O receptor nicotínico da placa motora é um canal ionotrópico. Ao ser ativado por duas moléculas de ACh, ele permite principalmente:",
+       "opts": [
+        "A entrada de Na⁺, gerando o potencial da placa motora",
+        "A entrada de Cl⁻, hiperpolarizando a fibra",
+        "A saída de Ca²⁺ do retículo",
+        "A ativação de proteína G",
+        "A saída exclusiva de K⁺"
+       ],
+       "a": 0,
+       "why": "o canal é catiônico; o Na⁺ tem a maior força motriz e entra, despolarizando a placa em 50–75 mV."
+      },
+      {
+       "q": "Um trabalhador rural é intoxicado por inseticida organofosforado. Espera-se encontrar:",
+       "opts": [
+        "Paralisia flácida por falta de ACh",
+        "Bloqueio dos receptores nicotínicos",
+        "Ausência de liberação de vesículas",
+        "Acúmulo de ACh por inibição prolongada da acetilcolinesterase, com espasmos musculares",
+        "Hiperpolarização da placa motora"
+       ],
+       "a": 3,
+       "why": "organofosforados inibem a acetilcolinesterase por semanas; a ACh acumulada causa espasmos, inclusive respiratórios."
+      },
+      {
+       "q": "O fator de segurança da junção neuromuscular significa que:",
+       "opts": [
+        "Cada impulso libera apenas uma vesícula",
+        "A acetilcolinesterase só age em emergências",
+        "O músculo contrai sem ACh",
+        "O receptor nicotínico não pode ser bloqueado",
+        "O potencial de placa normal é cerca de 3 vezes maior que o necessário para disparar o potencial de ação"
+       ],
+       "a": 4,
+       "why": "essa margem garante a transmissão; quando ela cai (curare, miastenia, fadiga) a fibra deixa de responder."
+      },
+      {
+       "q": "Qual é a diferença entre o rocurônio e a succinilcolina na junção neuromuscular?",
+       "opts": [
+        "Os dois inibem a acetilcolinesterase",
+        "O rocurônio bloqueia o receptor sem abri-lo; a succinilcolina ativa o receptor e mantém a placa despolarizada",
+        "O rocurônio impede a liberação de ACh, como a toxina botulínica",
+        "A succinilcolina aumenta a degradação de ACh",
+        "Ambos aumentam a força de contração"
+       ],
+       "a": 1,
+       "why": "o rocurônio é bloqueador competitivo (não despolarizante); a succinilcolina é despolarizante, não degradada pela AChE."
+      },
+      {
+       "q": "A toxina botulínica, usada também com fins estéticos, causa paralisia porque:",
+       "opts": [
+        "Bloqueia o receptor nicotínico",
+        "Inibe a acetilcolinesterase",
+        "Impede a liberação de ACh pelo terminal do neurônio motor",
+        "Destrói o retículo sarcoplasmático",
+        "Aumenta o Ca²⁺ intracelular"
+       ],
+       "a": 2,
+       "why": "sem exocitose de ACh não há potencial de placa e o músculo fica flácido."
+      }
+     ]
+    },
+    {
+     "id": "f11",
+     "title": "Acoplamento excitação-contração e ciclo das pontes cruzadas",
+     "blocks": [
+      {
+       "img": "img/f11-1.svg",
+       "title": "Túbulos T, tríade e liberação de Ca²⁺",
+       "texto": "Os slides dizem que a eletricidade do potencial de ação “flui pelo centro da fibra” e faz o retículo liberar Ca²⁺. O caminho são os **túbulos T** (transversos): invaginações do sarcolema que levam o potencial de ação até o interior da fibra, em contato com as **cisternas terminais** do **retículo sarcoplasmático**, formando a **tríade**. Na parede do túbulo T ficam os **receptores de di-hidropiridina (DHP)**, que funcionam como **sensores de voltagem**; no músculo esquelético eles estão **ligados mecanicamente** aos **receptores de rianodina (RyR)**, canais de liberação de Ca²⁺ do retículo. A despolarização muda a forma do DHP, que abre o RyR, e o Ca²⁺ guardado (ligado à **calsequestrina**) inunda o sarcoplasma: o Ca²⁺ livre sobe de menos de **10⁻⁷ M** para cerca de **2 × 10⁻⁴ M**. Em seguida, a **bomba de Ca²⁺ (SERCA)** do retículo recolhe o Ca²⁺ (slides, etapa 7), e o “pulso” de Ca²⁺ dura cerca de **1/20 s**. Aplicação: na **hipertermia maligna**, mutações do RyR fazem anestésicos inalatórios e succinilcolina liberarem Ca²⁺ sem controle (rigidez, febre); o antídoto é o **dantroleno**, que bloqueia o RyR."
+      },
+      {
+       "img": "img/f11-2.svg",
+       "title": "Troponina e tropomiosina: o interruptor do Ca²⁺",
+       "texto": "O **filamento fino** é formado por **F-actina** (dupla hélice com **sítios ativos** para a miosina), **tropomiosina** (que, em repouso, **cobre** os sítios ativos) e o complexo **troponina**, com três subunidades: **troponina I** (forte afinidade pela actina; inibe), **troponina T** (liga-se à tropomiosina) e **troponina C** (liga **Ca²⁺**). Quando o Ca²⁺ se liga à **troponina C**, o complexo muda de forma e **puxa a tropomiosina** para o sulco da actina, **expondo os sítios ativos**. Os slides corrigem um erro comum nas questões: o Ca²⁺ **não** se liga à miosina nem fornece energia; ele apenas **libera o bloqueio**. O **filamento grosso** tem cerca de 200 moléculas de **miosina**, cada uma com **2 cadeias pesadas** e **4 cadeias leves**; a **cabeça** tem atividade de **ATPase**. A **titina**, citada nos slides como mola, mantém a miosina centrada e dá elasticidade passiva ao sarcômero. As **troponinas cardíacas (I e T)** são isoformas próprias do coração, liberadas no sangue no infarto: são o marcador laboratorial usado pelo biomédico."
+      },
+      {
+       "img": "img/f11-3.svg",
+       "title": "O ciclo das pontes cruzadas (teoria da catraca)",
+       "texto": "O deslizamento dos filamentos (slides, etapa 6) é explicado pela **teoria da “catraca” (walk-along)**. (1) Um **ATP** se liga à cabeça da miosina e ela **se solta** da actina. (2) A cabeça **hidrolisa o ATP** em ADP + Pi (que continuam ligados) e se **engatilha**, ficando perpendicular ao filamento: a energia do ATP fica armazenada na conformação da cabeça. (3) Com os sítios ativos expostos pelo Ca²⁺, a cabeça se liga à actina; a liberação do **Pi** dispara o **golpe de força**: a cabeça inclina e puxa o filamento fino em direção ao centro do sarcômero. (4) O **ADP** sai e a cabeça fica presa em estado de **rigor** até que um novo ATP a solte. Cada cabeça repete o ciclo várias vezes por segundo, de forma independente das vizinhas. Consequências: o ATP é necessário tanto para **contrair** quanto para **soltar** (sem ATP, após a morte, as pontes ficam presas: **rigor mortis**); e quanto **maior o trabalho**, **mais ATP** é gasto (**efeito Fenn**). O relaxamento depende de remover o Ca²⁺ (SERCA, que também gasta ATP)."
+      }
+     ],
+     "tips": [
+      "Tríade: **túbulo T (DHP, sensor) + 2 cisternas do retículo (RyR, canal)**.",
+      "Troponina **C** = **C**álcio; **I** = **I**nibe; **T** = **T**ropomiosina.",
+      "Ciclo: **ATP solta → hidrólise engatilha → Pi sai = golpe → ADP sai = rigor**.",
+      "ATP serve para **soltar** a miosina e para a **SERCA** recolher o Ca²⁺."
+     ],
+     "questions": [
+      {
+       "q": "No músculo esquelético, o receptor de di-hidropiridina (DHP) do túbulo T atua principalmente como:",
+       "opts": [
+        "Bomba de Ca²⁺ do retículo",
+        "Receptor nicotínico de acetilcolina",
+        "Proteína que armazena Ca²⁺ dentro do retículo",
+        "Sensor de voltagem ligado mecanicamente ao receptor de rianodina, abrindo-o para liberar Ca²⁺",
+        "Canal de K⁺ da repolarização"
+       ],
+       "a": 3,
+       "why": "a despolarização do túbulo T muda a forma do DHP, que abre o RyR do retículo sarcoplasmático."
+      },
+      {
+       "q": "Durante o ciclo das pontes cruzadas, o golpe de força ocorre quando:",
+       "opts": [
+        "O ATP se liga à cabeça da miosina",
+        "A cabeça de miosina, ligada à actina, libera o fosfato inorgânico (Pi)",
+        "O Ca²⁺ se liga à miosina",
+        "A tropomiosina cobre os sítios ativos",
+        "A SERCA bombeia Ca²⁺ para o retículo"
+       ],
+       "a": 1,
+       "why": "a energia armazenada no engatilhamento é liberada quando o Pi sai e a cabeça inclina, puxando a actina."
+      },
+      {
+       "q": "Algumas horas após a morte, os músculos ficam rígidos (rigor mortis). Isso ocorre porque:",
+       "opts": [
+        "Sem ATP, as cabeças de miosina não conseguem se soltar da actina",
+        "O Ca²⁺ é totalmente bombeado para o retículo",
+        "A acetilcolina se acumula na fenda",
+        "A tropomiosina é degradada",
+        "O músculo é desnervado"
+       ],
+       "a": 0,
+       "why": "o ATP é necessário para desfazer a ligação actina-miosina; na falta dele as pontes ficam presas."
+      },
+      {
+       "q": "A subunidade do complexo troponina que se liga ao Ca²⁺ e desencadeia o deslocamento da tropomiosina é a:",
+       "opts": [
+        "Troponina I",
+        "Troponina T",
+        "Calmodulina",
+        "Titina",
+        "Troponina C"
+       ],
+       "a": 4,
+       "why": "a troponina C liga Ca²⁺; a I tem afinidade pela actina e a T pela tropomiosina."
+      },
+      {
+       "q": "Durante uma anestesia com halotano e succinilcolina, um paciente desenvolve rigidez muscular intensa e febre alta. O mecanismo da hipertermia maligna envolve:",
+       "opts": [
+        "Bloqueio dos receptores nicotínicos",
+        "Liberação descontrolada de Ca²⁺ por receptores de rianodina mutados",
+        "Falta de ATP no músculo",
+        "Excesso de acetilcolinesterase",
+        "Hiperpolarização do sarcolema"
+       ],
+       "a": 1,
+       "why": "o RyR alterado libera Ca²⁺ sem controle; contração e metabolismo intensos geram calor; trata-se com dantroleno."
+      },
+      {
+       "q": "Sobre o acoplamento excitação-contração no músculo esquelético, assinale a alternativa correta.",
+       "opts": [
+        "O Ca²⁺ fornece diretamente a energia para o deslizamento",
+        "O potencial de ação fica restrito à superfície da fibra",
+        "O Ca²⁺ vem principalmente do líquido extracelular",
+        "A acetilcolina entra na fibra e libera Ca²⁺",
+        "Os túbulos T levam o potencial de ação para o interior da fibra, junto às cisternas do retículo sarcoplasmático"
+       ],
+       "a": 4,
+       "why": "os túbulos T conduzem a despolarização até as tríades, onde o retículo libera Ca²⁺ armazenado."
+      },
+      {
+       "q": "Um estudante afirma que, quanto mais trabalho o músculo realiza, menos ATP ele consome. Essa afirmação está:",
+       "opts": [
+        "Correta, porque o Ca²⁺ substitui o ATP",
+        "Correta, porque o músculo fica mais eficiente",
+        "Incorreta, porque o ATP só é gasto no relaxamento",
+        "Incorreta, porque o músculo não usa ATP",
+        "Incorreta: pelo efeito Fenn, mais trabalho significa mais ciclos das pontes cruzadas e mais ATP gasto"
+       ],
+       "a": 4,
+       "why": "o consumo de energia aumenta com o trabalho realizado (efeito Fenn)."
+      }
+     ]
+    },
+    {
+     "id": "f12",
+     "title": "Mecânica do músculo esquelético",
+     "blocks": [
+      {
+       "img": "img/f12-1.svg",
+       "title": "Relação comprimento-tensão do sarcômero",
+       "texto": "A força que o sarcômero gera depende de **quantas pontes cruzadas** conseguem agarrar a actina, e isso depende da **sobreposição** dos filamentos. Entre cerca de **2,0 e 2,2 µm** a sobreposição é ótima e a **tensão ativa é máxima**. Esticando além disso, a sobreposição diminui e a força cai até **zero em cerca de 3,65 µm**, quando a actina não alcança mais a miosina. Encurtando abaixo de 2,0 µm, as actinas dos dois lados se sobrepõem e, perto de **1,6 µm**, a miosina encosta nas linhas Z: a força também cai. No músculo inteiro, a força máxima ocorre perto do **comprimento natural de repouso**; ao estirar mais aparece **tensão passiva** (titina, tecido conjuntivo). Bandas: **A** (anisotrópica, comprimento da miosina, não muda), **I** (isotrópica, só actina, **encurta** na contração), **zona H** (só miosina, **encurta**), **linha M** (centro) e **linha Z** (limites). Essa mesma relação, no coração, é a base da **lei de Frank-Starling** (aula 04)."
+      },
+      {
+       "img": "img/f12-2.svg",
+       "title": "Unidades motoras e somação",
+       "texto": "Uma **unidade motora** é um neurônio motor e **todas as fibras que ele inerva**. Músculos de controle fino (oculares, laringe) têm unidades com **pouquíssimas fibras**; músculos grandes de postura têm **várias centenas** por unidade. A força é graduada por **somação**. (1) **Somação de múltiplas fibras (recrutamento)**: o SNC ativa primeiro as unidades **pequenas** e, conforme precisa de mais força, as **maiores** (**princípio do tamanho**, de Henneman), o que permite gradação fina com pouca força e grandes incrementos com muita força. (2) **Somação por frequência**: abalos que chegam antes de o anterior terminar se somam; acima de uma frequência crítica eles se fundem numa contração lisa e máxima, a **tetanização** (o Ca²⁺ fica alto continuamente). As unidades disparam de forma **assíncrona**, alternando-se, o que deixa a contração suave. Mesmo em repouso há um pouco de atividade: o **tônus muscular**, mantido por impulsos da medula."
+      },
+      {
+       "img": "img/f12-3.svg",
+       "title": "Tipos de fibra, contração isométrica x isotônica e energia",
+       "texto": "As fibras não são todas iguais. **Lentas (tipo I, vermelhas)**: menores, inervadas por neurônios pequenos, muita **mioglobina**, muitas **mitocôndrias** e capilares; metabolismo **oxidativo**; **resistentes à fadiga** (postura, maratona). **Rápidas (tipo II, brancas)**: maiores, retículo sarcoplasmático extenso (liberação rápida de Ca²⁺), metabolismo **glicolítico**; força e velocidade, mas **cansam rápido** (salto, sprint). A contração pode ser **isométrica** (gera tensão **sem encurtar**, como segurar um peso parado) ou **isotônica** (o músculo **encurta** com carga constante). A energia vem do **ATP**, cujo estoque dura apenas **1–2 s**; ele é reposto pela **fosfocreatina** (mais **5–8 s**), pela **glicólise** anaeróbia (cerca de **1 min**, com produção de lactato) e pelo **metabolismo oxidativo** (horas; mais de 95% da energia em exercício prolongado). A **eficiência** do músculo é **menor que 25%**: a maior parte da energia vira **calor**, por isso o exercício esquenta o corpo (e o tremor serve para gerar calor no frio). Os slides resumem a biofísica: energia química do ATP convertida em energia mecânica."
+      }
+     ],
+     "tips": [
+      "Força máxima com sarcômero de **2,0–2,2 µm**; zero em **3,65 µm**.",
+      "Na contração **banda A não muda**; **banda I e zona H encurtam**.",
+      "Recrutamento: **pequenas primeiro** (princípio do tamanho); frequência alta = **tetanização**.",
+      "Energia: **ATP 1–2 s → fosfocreatina 5–8 s → glicólise ~1 min → oxidativo horas**."
+     ],
+     "questions": [
+      {
+       "q": "Um sarcômero estirado até 3,65 µm, ao ser estimulado, gera tensão ativa praticamente nula porque:",
+       "opts": [
+        "Não há Ca²⁺ disponível",
+        "Os filamentos de actina e miosina deixam de se sobrepor e as pontes cruzadas não conseguem se ligar",
+        "A miosina bate nas linhas Z",
+        "O ATP se esgota",
+        "Os túbulos T se rompem"
+       ],
+       "a": 1,
+       "why": "sem sobreposição não há pontes cruzadas; a força máxima ocorre entre 2,0 e 2,2 µm."
+      },
+      {
+       "q": "Durante a contração do músculo esquelético, qual estrutura do sarcômero mantém o mesmo comprimento?",
+       "opts": [
+        "Banda A",
+        "Banda I",
+        "Zona H",
+        "Distância entre as linhas Z",
+        "Sarcômero inteiro"
+       ],
+       "a": 0,
+       "why": "a banda A corresponde ao comprimento da miosina, que não muda; banda I e zona H encurtam porque os filamentos deslizam."
+      },
+      {
+       "q": "Ao pegar um copo de plástico vazio e depois uma garrafa cheia, o SNC aumenta a força principalmente ativando primeiro unidades motoras pequenas e depois as maiores. Isso é chamado de:",
+       "opts": [
+        "Tetanização",
+        "Efeito Fenn",
+        "Princípio do tamanho (recrutamento ordenado)",
+        "Fadiga muscular",
+        "Rigor"
+       ],
+       "a": 2,
+       "why": "unidades pequenas são recrutadas primeiro, permitindo gradação fina com pouca força."
+      },
+      {
+       "q": "Um atleta de 100 metros rasos depende principalmente de qual combinação?",
+       "opts": [
+        "Fibras lentas e metabolismo oxidativo",
+        "Fibras tipo I ricas em mioglobina",
+        "Apenas o ATP estocado durante toda a prova",
+        "Glicólise por horas",
+        "Fibras rápidas, ATP estocado, fosfocreatina e glicólise anaeróbia"
+       ],
+       "a": 4,
+       "why": "esforços de ~10 s usam fibras tipo II e as fontes rápidas: ATP, fosfocreatina e glicólise."
+      },
+      {
+       "q": "Segurar um peso imóvel com o braço flexionado é um exemplo de contração:",
+       "opts": [
+        "Isotônica concêntrica",
+        "Isométrica, pois há tensão sem encurtamento do músculo",
+        "Tetânica involuntária",
+        "Por somação espacial",
+        "Do músculo liso"
+       ],
+       "a": 1,
+       "why": "na contração isométrica o músculo gera tensão sem mudar de comprimento."
+      },
+      {
+       "q": "Quando estímulos chegam a uma fibra muscular em frequência muito alta, as contrações se fundem em uma contração lisa e máxima. Esse fenômeno é a:",
+       "opts": [
+        "Fadiga",
+        "Somação espacial",
+        "Hipertrofia",
+        "Tetanização",
+        "Atrofia"
+       ],
+       "a": 3,
+       "why": "na somação por frequência, acima da frequência crítica os abalos se fundem e o Ca²⁺ permanece elevado."
+      },
+      {
+       "q": "Por que o exercício intenso aumenta a temperatura corporal?",
+       "opts": [
+        "Porque o ATP libera Ca²⁺ quente",
+        "Porque a acetilcolina é exotérmica",
+        "Porque o músculo deixa de usar ATP",
+        "Porque a fosfocreatina se acumula",
+        "Porque a eficiência da contração muscular é menor que 25% e o restante da energia vira calor"
+       ],
+       "a": 4,
+       "why": "a maior parte da energia química não vira trabalho e é liberada como calor."
+      }
+     ]
+    },
+    {
+     "id": "f13",
+     "title": "Músculo liso: contração sem troponina",
+     "blocks": [
+      {
+       "img": "img/f13-1.svg",
+       "title": "Multiunitário x unitário (visceral)",
+       "texto": "O músculo liso (slides: involuntário, sem estrias, vísceras e vasos, contração lenta e sustentada) tem dois tipos. **Multiunitário**: fibras independentes, cada uma inervada separadamente, controladas sobretudo por nervos (**músculo ciliar e íris**, **piloeretores**). **Unitário ou visceral**: centenas de fibras unidas por **junções gap**, que funcionam como **sincício** e contraem juntas (**intestino, ureteres, útero, bexiga, vasos pequenos**); é aqui que os slides citam a sinapse elétrica do músculo liso visceral. A inervação é **autonômica** e não há placa motora: as fibras nervosas têm **varicosidades** que liberam **ACh** ou **norepinefrina** numa **junção difusa**, a distância. O efeito depende do receptor: a ACh contrai o músculo intestinal, a norepinefrina o relaxa; em vasos é o contrário em muitos leitos. O potencial de repouso é de **−50 a −60 mV**, e o potencial de ação depende mais de **canais de Ca²⁺** (lentos) do que de canais de Na⁺; no visceral há **ondas lentas** de marca-passo e potenciais em ponta."
+      },
+      {
+       "img": "img/f13-2.svg",
+       "title": "Calmodulina e quinase da cadeia leve",
+       "texto": "O músculo liso tem **actina e miosina**, mas **não tem troponina** nem sarcômeros organizados: os filamentos de actina prendem-se a **corpos densos** (equivalentes às linhas Z) espalhados no citoplasma e na membrana. O sinal também é o **Ca²⁺**, mas a via é outra. O Ca²⁺ vem **em boa parte do líquido extracelular** (canais da membrana) e também de um retículo sarcoplasmático pouco desenvolvido (com **cavéolas** na membrana). O Ca²⁺ liga-se à **calmodulina**; o complexo ativa a **quinase da cadeia leve da miosina (MLCK)**, que **fosforila** a cadeia leve reguladora da miosina; só então a cabeça liga-se à actina e as pontes ciclam. Ou seja: no esquelético a regulação está no **filamento fino** (troponina); no liso, no **filamento grosso** (fosforilação da miosina). O relaxamento ocorre quando o Ca²⁺ é bombeado para fora/para o retículo e a **miosina fosfatase** remove o fosfato. Hormônios e fatores locais (NO, CO₂, adenosina, hipóxia) podem contrair ou relaxar o liso **sem potencial de ação**."
+      },
+      {
+       "img": "img/f13-3.svg",
+       "title": "Lento, econômico e com trava (latch)",
+       "texto": "O músculo liso é especializado em **sustentar** força. As pontes cruzadas ciclam **10 a 300 vezes mais devagar** que no esquelético, mas cada uma fica **mais tempo** ligada; por isso a energia gasta para manter a mesma tensão é **1/10 a 1/300** da do esquelético. A contração começa **50 a 100 ms** após o estímulo e dura segundos. Mesmo assim, a **força máxima por área** é igual ou maior (até **4–6 kg/cm²**, contra 3–4 no esquelético) e ele pode **encurtar até 80%** do comprimento (esquelético, menos de 30%), útil para esvaziar vísceras. O **mecanismo de trava (latch)**: após a contração plena, mesmo com pouco Ca²⁺ e baixa fosforilação, as pontes permanecem ligadas e a força se mantém por **horas** com gasto mínimo, como no **tônus** dos vasos e esfíncteres. O **estresse-relaxamento** permite que órgãos ocos (bexiga, estômago) recebam mais volume sem grande aumento de pressão. Fármacos: os **bloqueadores de canais de Ca²⁺** (anlodipino, nifedipino) relaxam o liso vascular e baixam a pressão arterial."
+      }
+     ],
+     "tips": [
+      "Liso: **calmodulina → MLCK → fosforila miosina**; esquelético: **troponina C**.",
+      "Liso usa muito **Ca²⁺ extracelular**: bloqueador de canal de Ca²⁺ relaxa vaso.",
+      "**Unitário** = junção gap, sincício (vísceras); **multiunitário** = fibra a fibra (íris, piloeretor).",
+      "**Latch**: força por horas com pouco ATP."
+     ],
+     "questions": [
+      {
+       "q": "No músculo liso, o Ca²⁺ inicia a contração ao:",
+       "opts": [
+        "Ligar-se à troponina C e deslocar a tropomiosina",
+        "Ligar-se à calmodulina, que ativa a quinase da cadeia leve da miosina, fosforilando a miosina",
+        "Ligar-se diretamente à actina",
+        "Ativar a acetilcolinesterase",
+        "Ligar-se ao receptor de rianodina do túbulo T"
+       ],
+       "a": 1,
+       "why": "o músculo liso não tem troponina; a regulação é pela fosforilação da cadeia leve da miosina."
+      },
+      {
+       "q": "O músculo liso dos vasos consegue manter o tônus por horas com baixo consumo de ATP graças:",
+       "opts": [
+        "À ausência de actina",
+        "Ao período refratário longo",
+        "Ao mecanismo de trava (latch), em que as pontes permanecem ligadas com pouca fosforilação",
+        "À tetanização",
+        "À somação espacial"
+       ],
+       "a": 2,
+       "why": "no latch a força se mantém com pouco Ca²⁺ e pouco gasto de energia."
+      },
+      {
+       "q": "Um anti-hipertensivo bloqueador de canais de Ca²⁺ tipo L reduz a pressão arterial porque:",
+       "opts": [
+        "Aumenta a liberação de norepinefrina",
+        "Bloqueia receptores nicotínicos",
+        "Aumenta a fosforilação da miosina",
+        "Estimula a MLCK",
+        "Reduz a entrada de Ca²⁺ extracelular no músculo liso vascular, que relaxa e dilata os vasos"
+       ],
+       "a": 4,
+       "why": "o músculo liso depende muito do Ca²⁺ do LEC; com menos Ca²⁺, menos contração e vasodilatação."
+      },
+      {
+       "q": "As fibras musculares lisas do intestino contraem de forma coordenada, como uma unidade, porque:",
+       "opts": [
+        "Cada fibra recebe uma placa motora própria",
+        "Estão unidas por junções gap e formam um músculo liso unitário (visceral)",
+        "São multinucleadas",
+        "Têm túbulos T muito desenvolvidos",
+        "Contraem por ação da troponina"
+       ],
+       "a": 1,
+       "why": "as junções gap permitem que o potencial passe de fibra a fibra; segundo os slides, é a sinapse elétrica do liso visceral."
+      },
+      {
+       "q": "Qual característica é própria do músculo liso em comparação com o esquelético?",
+       "opts": [
+        "Ciclo das pontes cruzadas mais rápido",
+        "Sarcômeros organizados com linhas Z",
+        "Encurtamento máximo menor",
+        "Filamentos de actina presos a corpos densos e capacidade de encurtar até cerca de 80%",
+        "Dependência exclusiva do Ca²⁺ do retículo"
+       ],
+       "a": 3,
+       "why": "corpos densos substituem as linhas Z e permitem grande encurtamento, útil para esvaziar vísceras."
+      },
+      {
+       "q": "O músculo da íris e o músculo ciliar do olho são exemplos de músculo liso multiunitário. Isso significa que:",
+       "opts": [
+        "Suas fibras funcionam de forma independente, cada uma com inervação própria",
+        "Contraem apenas por estiramento",
+        "Formam um sincício com junções gap",
+        "Não recebem inervação autonômica",
+        "São estriados"
+       ],
+       "a": 0,
+       "why": "no multiunitário o controle é fibra a fibra, permitindo ajustes finos como o diâmetro pupilar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "ff04",
+   "short": "Aula 04",
+   "kicker": "Fisiologia · Prova final · Aula 04",
+   "title": "Fisiologia circulatória e cardíaca",
+   "icon": "🫀",
+   "color": "#F8D7DE",
+   "description": "Potencial de ação ventricular em fases 0–4 e refratariedade, automatismo do nó SA e velocidades de condução, ondas, intervalos e derivações do ECG, ciclo cardíaco com volumes, pressões e alça pressão-volume, débito cardíaco, Frank-Starling e regulação autonômica e iônica.",
+   "topics": [
+    {
+     "id": "f14",
+     "title": "Músculo cardíaco: potencial de ação em fases e acoplamento",
+     "blocks": [
+      {
+       "img": "img/f14-1.svg",
+       "title": "As fases 0–4 do potencial de ação ventricular",
+       "texto": "Os slides comparam: no **esquelético** o potencial é **rápido e sem platô** (canais rápidos de Na⁺, milissegundos); no **cardíaco** é **prolongado, com platô**, por **canais rápidos de Na⁺** e **canais lentos de Ca²⁺**, com **redução da permeabilidade ao K⁺**. O Guyton descreve as fases do miócito ventricular: **fase 0** (despolarização rápida: canais rápidos de Na⁺ abrem, potencial vai de −90 a cerca de **+20 mV**); **fase 1** (repolarização inicial: os canais de Na⁺ inativam e um pouco de K⁺ sai); **fase 2** (**platô**, cerca de **0,2 s**: canais de **Ca²⁺ tipo L** deixam o Ca²⁺ entrar e a permeabilidade ao **K⁺ diminui**); **fase 3** (repolarização rápida: canais de Ca²⁺ fecham e a permeabilidade ao K⁺ aumenta); **fase 4** (repouso estável em cerca de **−90 mV**). A duração total é de **0,2 s no átrio** a **0,3 s no ventrículo**, centenas de vezes mais longa que no esquelético."
+      },
+      {
+       "img": "img/f14-2.svg",
+       "title": "Refratariedade longa: o coração não tetaniza",
+       "texto": "Por causa do platô, o **período refratário** do ventrículo é longo: cerca de **0,25 a 0,30 s** de refratário **absoluto** (quase toda a duração do potencial), seguido de **cerca de 0,05 s** de refratário **relativo**, em que um estímulo mais forte pode provocar uma **extrassístole**. O átrio tem refratário menor (**~0,15 s**). A consequência é fundamental: a contração termina antes que um novo potencial seja possível, e o coração **não pode ser tetanizado** como o músculo esquelético. Assim ele sempre **relaxa e se enche** entre um batimento e outro, o que é indispensável para funcionar como bomba. Os slides mostram outro detalhe estrutural: os **discos intercalados** têm **junções gap** que fazem o miocárdio funcionar como **sincício**. Há dois sincícios, o **atrial** e o **ventricular**, separados pelo **esqueleto fibroso** das valvas; o impulso só passa de um para o outro pelo **nó AV e feixe de His**."
+      },
+      {
+       "img": "img/f14-3.svg",
+       "title": "Acoplamento excitação-contração cardíaco e fármacos",
+       "texto": "No coração (slides, etapas 2–5): durante o platô, o Ca²⁺ entra pelos **canais tipo L** e **estimula o retículo sarcoplasmático a liberar mais Ca²⁺** (**liberação de Ca²⁺ induzida por Ca²⁺**, pelos receptores de rianodina cardíacos). Diferente do esquelético, onde o DHP abre o RyR mecanicamente, no coração o **Ca²⁺ do LEC** é indispensável. Os **túbulos T cardíacos** são cerca de **5 vezes mais largos** e contêm mucopolissacarídeos que guardam Ca²⁺; por isso a **força de contração depende muito do Ca²⁺ extracelular** (um coração isolado em solução sem Ca²⁺ para de contrair em cerca de 1 minuto). No relaxamento, o Ca²⁺ volta ao retículo pela **SERCA** e sai da célula pelo **trocador Na⁺/Ca²⁺**, que depende do gradiente de Na⁺ mantido pela bomba Na⁺/K⁺. Fármacos dos slides: a **digoxina** inibe a bomba Na⁺/K⁺; o Na⁺ intracelular sobe, o trocador expulsa menos Ca²⁺, mais Ca²⁺ é guardado no retículo e a **força aumenta** (inotrópico positivo). Os **bloqueadores de canais de Ca²⁺** (verapamil, diltiazem) reduzem a entrada de Ca²⁺: **menos força** e **condução mais lenta no nó AV**."
+      }
+     ],
+     "tips": [
+      "Fases: **0 Na⁺ entra, 1 K⁺ transitório, 2 platô Ca²⁺, 3 K⁺ sai, 4 repouso −90**.",
+      "Refratário ventricular **0,25–0,30 s**: o coração **não tetaniza**.",
+      "Cardíaco: **Ca²⁺ chama Ca²⁺** (LEC → retículo); esquelético: DHP abre RyR mecanicamente.",
+      "**Digoxina** ↑ força (via bomba e trocador); **verapamil** ↓ força e ↓ condução AV."
+     ],
+     "questions": [
+      {
+       "q": "O platô do potencial de ação do músculo ventricular deve-se principalmente a:",
+       "opts": [
+        "Entrada de Ca²⁺ por canais tipo L e redução da permeabilidade ao K⁺",
+        "Entrada maciça de Na⁺ por canais rápidos",
+        "Saída de Cl⁻",
+        "Inibição da bomba Na⁺/K⁺",
+        "Abertura de receptores nicotínicos"
+       ],
+       "a": 0,
+       "why": "na fase 2 o Ca²⁺ entra lentamente e o K⁺ sai menos, mantendo o potencial perto de zero por ~0,2 s."
+      },
+      {
+       "q": "Diferentemente do músculo esquelético, o músculo cardíaco não pode ser tetanizado. A principal razão é:",
+       "opts": [
+        "A ausência de actina e miosina",
+        "A falta de retículo sarcoplasmático",
+        "A ausência de junções gap",
+        "O período refratário longo, que dura quase todo o potencial de ação e a contração",
+        "A inervação exclusivamente parassimpática"
+       ],
+       "a": 3,
+       "why": "o refratário de 0,25–0,30 s impede nova excitação antes do relaxamento, garantindo o enchimento."
+      },
+      {
+       "q": "Um coração isolado perfundido com solução sem Ca²⁺ para de contrair em pouco tempo, enquanto um músculo esquelético nas mesmas condições continua contraindo por mais tempo. Isso ocorre porque:",
+       "opts": [
+        "O esquelético não usa Ca²⁺",
+        "No coração, o Ca²⁺ extracelular que entra pelos canais tipo L é necessário para disparar a liberação de Ca²⁺ do retículo",
+        "O coração não tem retículo sarcoplasmático",
+        "O esquelético usa calmodulina",
+        "No coração, o Ca²⁺ vem da acetilcolina"
+       ],
+       "a": 1,
+       "why": "a liberação de Ca²⁺ induzida por Ca²⁺ depende do influxo pela membrana; no esquelético o DHP abre o RyR mecanicamente."
+      },
+      {
+       "q": "A digoxina aumenta a força de contração cardíaca porque:",
+       "opts": [
+        "Abre canais de Ca²⁺ tipo L",
+        "Estimula receptores β1",
+        "Inibe a bomba Na⁺/K⁺; com mais Na⁺ dentro, o trocador Na⁺/Ca²⁺ remove menos Ca²⁺ e mais Ca²⁺ fica disponível",
+        "Bloqueia a SERCA",
+        "Aumenta a acetilcolina no nó SA"
+       ],
+       "a": 2,
+       "why": "é o mecanismo citado nos slides (digoxina ↑ Ca²⁺ intracelular): efeito inotrópico positivo."
+      },
+      {
+       "q": "Na fase 0 do potencial de ação do miócito ventricular ocorre:",
+       "opts": [
+        "Abertura dos canais rápidos de Na⁺ e despolarização rápida",
+        "Platô por entrada de Ca²⁺",
+        "Repolarização por saída de K⁺",
+        "Repouso estável em −90 mV",
+        "Liberação de ACh"
+       ],
+       "a": 0,
+       "why": "a fase 0 é a despolarização rápida pelos canais rápidos de Na⁺, de −90 até ~+20 mV."
+      },
+      {
+       "q": "Um paciente em uso de verapamil, bloqueador de canais de Ca²⁺, pode apresentar:",
+       "opts": [
+        "Aumento da força de contração e taquicardia",
+        "Aumento da condução no nó AV",
+        "Redução da força de contração e lentificação da condução no nó AV",
+        "Tetania cardíaca",
+        "Hipercalcemia"
+       ],
+       "a": 2,
+       "why": "menos Ca²⁺ entra no miócito (menos força) e nas células nodais, cujo potencial depende de Ca²⁺ (condução AV mais lenta)."
+      }
+     ]
+    },
+    {
+     "id": "f15",
+     "title": "Automatismo do nó SA e sistema de condução",
+     "blocks": [
+      {
+       "img": "img/f15-1.svg",
+       "title": "Por que o nó SA dispara sozinho",
+       "texto": "Os slides dizem que o **nó sinoatrial (SA)**, no átrio direito, tem células **autoexcitáveis** e é o **marca-passo** que determina a frequência. O Guyton explica o mecanismo. A célula do nó SA tem potencial “de repouso” de apenas **−55 a −60 mV**, porque sua membrana é naturalmente **permeável ao Na⁺** (e ao Ca²⁺). Nesse nível, os **canais rápidos de Na⁺ ficam inativados**; por isso o disparo depende de **canais lentos de Ca²⁺** e é mais lento e arredondado. Na **fase 4** o Na⁺ vaza para dentro (corrente “funny”, canais HCN) e o potencial sobe aos poucos (**pré-potencial**) até o **limiar de cerca de −40 mV**; abrem-se os canais de Ca²⁺ e ocorre o potencial de ação; depois canais de K⁺ abrem, repolarizando e levando a membrana a −55/−60 mV, e o ciclo recomeça. Não existe repouso estável: é isso que define o **automatismo**. Quanto mais inclinada a rampa da fase 4, maior a frequência."
+      },
+      {
+       "img": "img/f15-2.svg",
+       "title": "Caminho e velocidades do impulso",
+       "texto": "O impulso nasce no nó SA e se espalha pelos átrios (músculo atrial a **0,3 m/s**; feixes internodais e interatrial a cerca de **1 m/s**). Chega ao **nó AV** cerca de **0,03 s** depois. No nó AV ocorre o **retardo**: **0,09 s** no próprio nó e mais **0,04 s** no feixe penetrante, cerca de **0,13 s** no sistema AV (o impulso leva ~**0,16 s** do nó SA até os ventrículos). A condução no nó AV é muito lenta (**0,02–0,05 m/s**) porque as células são pequenas, têm potencial menos negativo e **poucas junções gap**. O retardo dá tempo para os **átrios esvaziarem** nos ventrículos antes da sístole ventricular (cards antigos). O **esqueleto fibroso** é isolante: normalmente o único caminho é o **feixe de His**, que conduz **em um só sentido**. Daí em diante, as **fibras de Purkinje** são as mais rápidas do coração (**1,5–4 m/s**, cerca de 6 vezes o músculo ventricular e 150 vezes o nó AV), graças a muitas junções gap e grande diâmetro: todo o ventrículo despolariza em cerca de **0,06 s** e contrai quase ao mesmo tempo."
+      },
+      {
+       "img": "img/f15-3.svg",
+       "title": "Hierarquia dos marca-passos e controle autonômico",
+       "texto": "Todo o sistema de condução tem automatismo, mas com frequências diferentes: **nó SA 70–80/min**, **nó AV 40–60/min**, **fibras de Purkinje 15–40/min**. O nó SA comanda porque é o **mais rápido**: ele descarrega as outras estruturas antes que elas atinjam o limiar sozinhas. Se outro local passar a disparar mais rápido, surge um **marca-passo ectópico**. No **bloqueio AV total**, os ventrículos ficam alguns segundos parados (desmaio: **síndrome de Stokes-Adams**) até as Purkinje assumirem a **15–40/min**. O **sistema autônomo** ajusta o marca-passo (os slides dizem que o coração não depende do SNA para gerar cada batimento, mas o SNA modula). O **vago** libera **ACh** (receptor **muscarínico**): aumenta a permeabilidade ao **K⁺**, **hiperpolariza** o nó SA (−65 a −75 mV), a rampa demora mais e a **frequência cai**; também retarda a condução AV. Estimulação vagal forte pode parar o coração por alguns segundos, até haver “escape” ventricular a 20–40/min. O **simpático** libera **norepinefrina** (receptor **β1**): aumenta a permeabilidade ao **Na⁺ e Ca²⁺**, a rampa fica mais inclinada, a **frequência sobe**, a condução acelera e a **força de contração aumenta**."
+      }
+     ],
+     "tips": [
+      "Nó SA: **sem repouso estável** (−55/−60), rampa de Na⁺ até **−40**, disparo por **Ca²⁺**.",
+      "Retardo AV ~**0,13 s**; Purkinje é a **mais rápida** (1,5–4 m/s).",
+      "Frequências: **SA 70–80 > AV 40–60 > Purkinje 15–40**.",
+      "Vago: **K⁺ sai, hiperpolariza, FC cai**; simpático: **Na⁺/Ca²⁺, FC e força sobem**."
+     ],
+     "questions": [
+      {
+       "q": "O potencial de ação das células do nó sinoatrial é mais lento e arredondado que o do miócito ventricular porque:",
+       "opts": [
+        "Não há canais de Ca²⁺ nas células nodais",
+        "Os canais de K⁺ ficam sempre fechados",
+        "O potencial de repouso é de −90 mV",
+        "Com o potencial de repouso em torno de −55 a −60 mV, os canais rápidos de Na⁺ estão inativados e o disparo depende de canais lentos de Ca²⁺",
+        "Elas são inervadas por neurônios motores somáticos"
+       ],
+       "a": 3,
+       "why": "no nó SA os canais rápidos de Na⁺ permanecem inativados; a fase 0 é feita por canais de Ca²⁺."
+      },
+      {
+       "q": "Por que o nó SA, e não o nó AV, é o marca-passo normal do coração?",
+       "opts": [
+        "Porque o nó AV não tem automatismo",
+        "Porque sua frequência intrínseca de descarga é a mais alta, e ele despolariza as outras estruturas antes que atinjam o limiar",
+        "Porque recebe mais fibras simpáticas",
+        "Porque é o maior",
+        "Porque fica no ventrículo esquerdo"
+       ],
+       "a": 1,
+       "why": "o marca-passo mais rápido comanda: SA 70–80/min contra 40–60 do AV e 15–40 das Purkinje."
+      },
+      {
+       "q": "Um paciente com bloqueio atrioventricular total tem frequência ventricular de 35 bpm. Esse ritmo é gerado provavelmente:",
+       "opts": [
+        "Pelo nó sinoatrial",
+        "Pelos átrios",
+        "Por marca-passo do sistema His-Purkinje",
+        "Pelo nervo vago",
+        "Pelo músculo esquelético"
+       ],
+       "a": 2,
+       "why": "sem condução AV, as fibras de Purkinje assumem com sua frequência intrínseca (15–40/min)."
+      },
+      {
+       "q": "A acetilcolina liberada pelo nervo vago reduz a frequência cardíaca porque:",
+       "opts": [
+        "Aumenta a permeabilidade ao K⁺ das células do nó SA, hiperpolarizando-as e tornando a rampa até o limiar mais demorada",
+        "Bloqueia os canais de K⁺",
+        "Aumenta a entrada de Ca²⁺ no nó SA",
+        "Estimula receptores β1",
+        "Abre receptores nicotínicos no miocárdio"
+       ],
+       "a": 0,
+       "why": "a hiperpolarização (−65 a −75 mV) afasta o potencial do limiar e reduz a frequência de disparo."
+      },
+      {
+       "q": "Qual estrutura do sistema de condução tem a MENOR velocidade de condução, permitindo o enchimento ventricular antes da sístole?",
+       "opts": [
+        "Fibras de Purkinje",
+        "Feixe de His",
+        "Músculo ventricular",
+        "Feixe interatrial",
+        "Nó atrioventricular"
+       ],
+       "a": 4,
+       "why": "o nó AV conduz a 0,02–0,05 m/s (poucas junções gap, células pequenas): retardo de ~0,13 s no sistema AV."
+      },
+      {
+       "q": "Normalmente o impulso só passa dos átrios para os ventrículos pelo feixe de His porque:",
+       "opts": [
+        "O nó SA fica no ventrículo",
+        "Átrios e ventrículos são separados por um esqueleto fibroso isolante",
+        "As fibras de Purkinje bloqueiam o impulso",
+        "Não há junções gap nos ventrículos",
+        "O vago bloqueia todas as outras vias"
+       ],
+       "a": 1,
+       "why": "o tecido fibroso das valvas isola os dois sincícios; o His conduz em um só sentido."
+      },
+      {
+       "q": "A estimulação simpática do coração causa:",
+       "opts": [
+        "Redução da frequência e da força",
+        "Aumento da frequência e da força, por aumento da permeabilidade ao Na⁺ e Ca²⁺ (receptor β1)",
+        "Hiperpolarização do nó SA",
+        "Bloqueio do nó AV",
+        "Aumento da permeabilidade ao K⁺"
+       ],
+       "a": 1,
+       "why": "a norepinefrina via β1 acelera a rampa do nó SA, acelera a condução e aumenta a contratilidade."
+      }
+     ]
+    },
+    {
+     "id": "f16",
+     "title": "ECG: ondas, intervalos e derivações",
+     "blocks": [
+      {
+       "img": "img/f16-1.svg",
+       "title": "Ondas e intervalos de um batimento",
+       "texto": "O ECG registra, na pele, as correntes geradas pela despolarização e repolarização do coração (slides). **Onda P**: despolarização atrial (precede a contração atrial). **Complexo QRS**: despolarização ventricular (precede a contração ventricular); a **repolarização atrial** ocorre ao mesmo tempo e fica **escondida** no QRS. **Onda T**: repolarização ventricular. Intervalos que caem em prova: **intervalo PR (PQ)**, do início de P ao início de QRS, cerca de **0,16 s**: inclui o **retardo no nó AV**; **QRS** de cerca de **0,06–0,10 s**; **segmento ST**: ventrículo todo despolarizado, normalmente na linha de base (desnivelado na **isquemia/infarto**); **intervalo QT**, do início de Q ao fim de T, cerca de **0,35 s**: corresponde à **duração da sístole elétrica ventricular** (o potencial de ação com seu platô). Papel padrão: **25 mm/s**, cada quadradinho = **0,04 s**, cada quadrado grande = **0,20 s**; **10 mm = 1 mV**. Atenção: o ECG mostra **atividade elétrica**, não a força de contração."
+      },
+      {
+       "img": "img/f16-2.svg",
+       "title": "Frequência cardíaca e derivações de Einthoven",
+       "texto": "A **frequência cardíaca** sai do ECG pelo intervalo entre dois batimentos: **FC = 60 ÷ intervalo RR (em segundos)**. Ex.: RR de **0,83 s** → **72 bpm**; RR de 0,5 s → 120 bpm. Com papel a 25 mm/s, também se pode usar **1.500 ÷ número de quadradinhos** entre dois R. As **derivações bipolares dos membros** formam o **triângulo de Einthoven**: **DI** (braço direito negativo, braço esquerdo positivo), **DII** (braço direito negativo, perna esquerda positiva) e **DIII** (braço esquerdo negativo, perna esquerda positiva). Pela **lei de Einthoven**, em qualquer instante **DII = DI + DIII**; sabendo duas, calcula-se a terceira. Como o eixo de despolarização ventricular normal aponta para baixo e para a esquerda, a onda R costuma ser **maior em DII**. Completam o ECG de 12 derivações as **aumentadas** (aVR, aVL, aVF) e as **precordiais** (V1–V6), que olham o coração no plano horizontal."
+      },
+      {
+       "img": "img/f16-3.svg",
+       "title": "Alterações clássicas: eletrólitos, bloqueios e fibrilação",
+       "texto": "O ECG traduz a fisiologia iônica. **Hipercalemia**: membrana menos negativa (slides); no ECG, **T alta e apiculada**, depois **QRS alargado** e perda da onda P; em níveis muito altos, assistolia ou fibrilação. **Hipocalemia**: altera a **repolarização** (slides): **T achatada**, **onda U** e QT (QU) prolongado, com risco de arritmias. **Hipocalcemia**: o platô se alonga e o **QT prolonga**; também reduz a força de contração (menos Ca²⁺ para o mecanismo contrátil). **Hipercalcemia**: **QT encurtado**, maior contratilidade e, em casos graves, arritmias (os slides trazem esse slide com o título repetido “hipocalcemia”, mas o conteúdo descreve a **hipercalcemia**). **Bloqueio AV de 1º grau**: **PR > 0,20 s** (condução AV lenta); no 2º grau algumas P não são seguidas de QRS; no 3º grau (total) P e QRS são independentes. **Fibrilação atrial**: **ausência de onda P** e **RR irregular**; os átrios não contraem e o sangue estagna, formando coágulos (risco de **AVE**, slides). **Fibrilação ventricular**: traçado **caótico, sem QRS**, sem débito; tratamento imediato: **desfibrilação**."
+      }
+     ],
+     "tips": [
+      "**P** = átrios despolarizam; **QRS** = ventrículos despolarizam; **T** = ventrículos repolarizam.",
+      "PR ~**0,16 s** (até 0,20); QT ~**0,35 s**; FC = **60 ÷ RR**.",
+      "Einthoven: **DII = DI + DIII**.",
+      "K⁺ alto: **T apiculada**; K⁺ baixo: **onda U**; Ca²⁺ baixo: **QT longo**; Ca²⁺ alto: **QT curto**."
+     ],
+     "questions": [
+      {
+       "q": "Em um ECG registrado a 25 mm/s, o intervalo entre duas ondas R é de 0,75 s. A frequência cardíaca é:",
+       "opts": [
+        "60 bpm",
+        "70 bpm",
+        "80 bpm",
+        "90 bpm",
+        "100 bpm"
+       ],
+       "a": 2,
+       "why": "FC = 60 ÷ 0,75 = 80 bpm."
+      },
+      {
+       "q": "O intervalo PR prolongado (> 0,20 s) indica principalmente:",
+       "opts": [
+        "Atraso anormal da condução no nó AV (bloqueio AV de 1º grau)",
+        "Hipercalemia grave",
+        "Infarto do miocárdio com supradesnivelamento de ST",
+        "Fibrilação ventricular",
+        "Aumento da frequência sinusal"
+       ],
+       "a": 0,
+       "why": "o PR inclui o retardo do nó AV; acima de 0,20 s caracteriza bloqueio AV de 1º grau."
+      },
+      {
+       "q": "Em uma derivação, DI mede +0,5 mV e DIII mede +0,7 mV no mesmo instante. Pela lei de Einthoven, DII mede:",
+       "opts": [
+        "+0,2 mV",
+        "+0,35 mV",
+        "−0,2 mV",
+        "+1,2 mV",
+        "+0,7 mV"
+       ],
+       "a": 3,
+       "why": "DII = DI + DIII = 0,5 + 0,7 = 1,2 mV."
+      },
+      {
+       "q": "A repolarização dos átrios normalmente não aparece como onda separada no ECG porque:",
+       "opts": [
+        "Os átrios não repolarizam",
+        "Ocorre ao mesmo tempo que o complexo QRS e fica mascarada por ele",
+        "Ocorre durante a onda T",
+        "É bloqueada pelo nó AV",
+        "Só aparece nas derivações precordiais"
+       ],
+       "a": 1,
+       "why": "a onda de repolarização atrial (Ta) coincide com a despolarização ventricular, muito maior."
+      },
+      {
+       "q": "Um paciente com insuficiência renal apresenta ondas T altas e apiculadas e QRS alargado no ECG. A alteração eletrolítica mais provável é:",
+       "opts": [
+        "Hipocalemia",
+        "Hipercalcemia",
+        "Hipernatremia",
+        "Hipocalcemia",
+        "Hipercalemia"
+       ],
+       "a": 4,
+       "why": "K⁺ alto despolariza a membrana: T apiculada, QRS largo e risco de parada."
+      },
+      {
+       "q": "Um ECG mostra ausência de ondas P e intervalos RR irregularmente irregulares. O diagnóstico mais provável e sua principal complicação são:",
+       "opts": [
+        "Fibrilação atrial, com risco de formação de trombos e AVE",
+        "Fibrilação ventricular, com parada cardíaca imediata",
+        "Bloqueio AV total, com síncope",
+        "Hipercalcemia, com QT curto",
+        "Taquicardia sinusal, sem complicações"
+       ],
+       "a": 0,
+       "why": "na FA os átrios não contraem de forma organizada; o sangue estagna e forma coágulos que podem embolizar para o cérebro."
+      },
+      {
+       "q": "O intervalo QT do ECG corresponde aproximadamente a:",
+       "opts": [
+        "Tempo de condução no nó AV",
+        "Despolarização atrial",
+        "Duração da despolarização e repolarização ventriculares (sístole elétrica ventricular)",
+        "Tempo de enchimento ventricular",
+        "Repolarização atrial"
+       ],
+       "a": 2,
+       "why": "o QT vai do início do QRS ao fim da onda T; reflete a duração do potencial de ação ventricular."
+      }
+     ]
+    },
+    {
+     "id": "f17",
+     "title": "Ciclo cardíaco: fases, pressões, volumes e alça pressão-volume",
+     "blocks": [
+      {
+       "img": "img/f17-1.svg",
+       "title": "As fases do ciclo e o diagrama de Wiggers",
+       "texto": "Os slides definem **sístole** (contração, esvaziamento) e **diástole** (relaxamento, enchimento), com o sangue indo da **maior para a menor pressão**. O Guyton divide o ciclo em fases. **Contração isovolumétrica** (~0,02–0,03 s): o ventrículo começa a contrair, a pressão sobe e fecha as valvas AV (**B1**), mas ainda não abre as semilunares: **volume constante**. Quando a pressão do VE passa de cerca de **80 mmHg** (diastólica da aorta), a valva aórtica abre: **ejeção** (cerca de **70%** do volume sai no primeiro terço). **Relaxamento isovolumétrico**: a pressão cai, a aórtica fecha (**B2**, e a **incisura** na curva aórtica), todas as valvas fechadas. Quando a pressão ventricular fica abaixo da atrial, as valvas AV abrem: **enchimento rápido** (primeiro terço da diástole), **diástase** e, por fim, a **sístole atrial**, que acrescenta cerca de **20%** do enchimento (o resto entra passivamente). Ondas da pressão atrial: **a** (contração atrial), **c** (abaulamento da valva AV no início da sístole ventricular), **v** (enchimento atrial com as valvas AV fechadas)."
+      },
+      {
+       "img": "img/f17-2.svg",
+       "title": "Volumes e pressões de referência",
+       "texto": "Valores do Guyton para o ventrículo esquerdo em repouso: **volume diastólico final (VDF) ≈ 110–120 mL**, **volume sistólico (VS) ≈ 70 mL**, **volume sistólico final (VSF) ≈ 40–50 mL**. A **fração de ejeção** (VS ÷ VDF) fica em torno de **60%**; valores bem menores indicam disfunção sistólica (insuficiência cardíaca). Pressões típicas: **aorta 120/80 mmHg**, VE de cerca de 120 na sístole a perto de 0 na diástole; **artéria pulmonar ~25/8 mmHg**, VD ~25 mmHg na sístole: o lado direito ejeta **o mesmo volume** com cerca de um quinto da pressão. As **bulhas** vêm do **fechamento** das valvas e da vibração do sangue e das paredes: **B1** (fechamento das AV, início da sístole), **B2** (fechamento das semilunares, início da diástole). **B3** (enchimento rápido) e **B4** (contração atrial contra ventrículo rígido) são fracas e, em adultos, costumam indicar alteração. Com frequência alta a diástole encurta muito mais que a sístole: a 72 bpm a sístole ocupa cerca de 40% do ciclo; ao triplicar a frequência, cerca de 65%."
+      },
+      {
+       "img": "img/f17-3.svg",
+       "title": "Alça pressão-volume e trabalho sistólico",
+       "texto": "A **alça pressão-volume** resume o ciclo do VE num único gráfico. **Fase I (enchimento)**: o volume sobe de ~50 para ~120 mL com pressão baixa. **Fase II (contração isovolumétrica)**: a pressão sobe até ~80 mmHg sem mudança de volume. **Fase III (ejeção)**: o volume cai de ~120 para ~50 mL enquanto a pressão chega a ~120 mmHg. **Fase IV (relaxamento isovolumétrico)**: a pressão volta a quase zero com volume constante. A **largura** da alça é o **volume sistólico**, e a **área** dentro dela é o **trabalho sistólico externo**, a energia que o coração converte em trabalho a cada batimento (slides). Segundo os slides, o coração converte “energia elétrica” em trabalho; no Guyton, a fonte é a **energia química** (ATP, sobretudo do metabolismo oxidativo), e a atividade elétrica apenas dispara a contração; a eficiência é de cerca de **20–25%**. Dois conceitos clínicos: **pré-carga** = grau de estiramento no fim da diástole (VDF/pressão diastólica final); **pós-carga** = pressão contra a qual o ventrículo ejeta (pressão arterial). Hipertensão aumenta a pós-carga e o trabalho cardíaco."
+      }
+     ],
+     "tips": [
+      "Ordem: **contração isovolumétrica → ejeção → relaxamento isovolumétrico → enchimento**.",
+      "**VDF 120 − VSF 50 = VS 70 mL**; FE ≈ **60%**.",
+      "Valva aórtica abre quando o VE passa de **~80 mmHg**.",
+      "Alça P-V: **largura = VS**, **área = trabalho sistólico**."
+     ],
+     "questions": [
+      {
+       "q": "Durante a contração isovolumétrica do ventrículo esquerdo:",
+       "opts": [
+        "A valva mitral está aberta e a aórtica fechada",
+        "As duas valvas estão abertas",
+        "A pressão ventricular sobe com todas as valvas fechadas e o volume constante",
+        "O volume ventricular cai rapidamente",
+        "Ocorre a segunda bulha"
+       ],
+       "a": 2,
+       "why": "o ventrículo contrai, fecha a mitral (B1), mas a pressão ainda não supera a aórtica: volume constante."
+      },
+      {
+       "q": "Um paciente tem volume diastólico final de 150 mL e volume sistólico final de 105 mL. Sua fração de ejeção é de aproximadamente:",
+       "opts": [
+        "70%",
+        "60%",
+        "45%",
+        "30%",
+        "15%"
+       ],
+       "a": 3,
+       "why": "VS = 150 − 105 = 45 mL; FE = 45 ÷ 150 = 30%, bem abaixo do normal (~60%), sugerindo disfunção sistólica."
+      },
+      {
+       "q": "A valva aórtica se abre quando:",
+       "opts": [
+        "A pressão no ventrículo esquerdo supera a pressão na aorta (~80 mmHg)",
+        "O átrio esquerdo contrai",
+        "A onda P aparece no ECG",
+        "A pressão ventricular cai abaixo da atrial",
+        "Começa a diástase"
+       ],
+       "a": 0,
+       "why": "o sangue flui da maior para a menor pressão; o VE precisa superar a pressão diastólica aórtica."
+      },
+      {
+       "q": "Na alça pressão-volume do ventrículo esquerdo, a área interna representa:",
+       "opts": [
+        "A fração de ejeção",
+        "O volume diastólico final",
+        "A frequência cardíaca",
+        "A pré-carga",
+        "O trabalho sistólico externo realizado em cada batimento"
+       ],
+       "a": 4,
+       "why": "a área da alça é o trabalho de ejeção (pressão × volume); a largura é o volume sistólico."
+      },
+      {
+       "q": "A sístole atrial contribui para o enchimento ventricular com cerca de:",
+       "opts": [
+        "100% do volume",
+        "20% do volume; a maior parte entra passivamente antes dela",
+        "50% do volume",
+        "0%, pois ocorre durante a ejeção",
+        "80% do volume"
+       ],
+       "a": 1,
+       "why": "cerca de 80% do enchimento é passivo; a contração atrial completa os ~20% finais (por isso a FA é bem tolerada em repouso)."
+      },
+      {
+       "q": "Ao auscultar um paciente, ouve-se a segunda bulha (B2). Ela corresponde a qual evento?",
+       "opts": [
+        "Fechamento das valvas aórtica e pulmonar, no início da diástole",
+        "Abertura das valvas AV",
+        "Contração atrial",
+        "Fechamento das valvas mitral e tricúspide",
+        "Abertura da valva aórtica"
+       ],
+       "a": 0,
+       "why": "B2 marca o fechamento das semilunares e o início do relaxamento isovolumétrico."
+      }
+     ]
+    },
+    {
+     "id": "f18",
+     "title": "Débito cardíaco, Frank-Starling e regulação",
+     "blocks": [
+      {
+       "img": "img/f18-1.svg",
+       "title": "Débito cardíaco = FC x VS",
+       "texto": "O **débito cardíaco (DC)** é o volume bombeado por cada ventrículo por minuto: **DC = FC × VS**. Em repouso, **72 bpm × 70 mL ≈ 5 L/min**; no exercício intenso pode subir **4 a 7 vezes**. O VS depende da **pré-carga** (quanto o ventrículo se enche, que depende do **retorno venoso**), da **contratilidade** (força intrínseca para um mesmo enchimento, aumentada pelo simpático, Ca²⁺ e digoxina) e da **pós-carga** (pressão arterial contra a qual ejeta; pós-carga alta reduz o VS). O Guyton insiste: em condições normais, quem determina o DC é o **retorno venoso**, soma dos fluxos de todos os tecidos; o coração bombeia o que recebe. Aumentar só a FC não aumenta o DC indefinidamente: acima de cerca de 170–180 bpm a diástole fica curta demais, o enchimento cai e o VS diminui."
+      },
+      {
+       "img": "img/f18-2.svg",
+       "title": "Mecanismo de Frank-Starling",
+       "texto": "A **lei de Frank-Starling** diz que, **quanto mais o músculo cardíaco é estirado durante o enchimento, maior a força de contração** e maior o volume ejetado. Assim, dentro de limites fisiológicos, o coração **bombeia todo o sangue que retorna** a ele, sem precisar de nervos. Mecanismo: o estiramento aproxima o sarcômero cardíaco do **comprimento ótimo de sobreposição** actina-miosina (a relação comprimento-tensão da aula 03) e aumenta a sensibilidade das miofibrilas ao Ca²⁺. Além disso, o estiramento da parede do **átrio direito** aumenta diretamente a frequência do nó SA em **10–20%**. Na prática: se o retorno venoso aumenta (exercício, infusão de soro), o VS aumenta; o mecanismo também **iguala** o débito dos dois ventrículos batimento a batimento. As curvas de função ventricular deslocam-se para cima com aumento da **contratilidade** e para baixo na **insuficiência cardíaca**, em que o coração precisa de pressões de enchimento maiores para ejetar o mesmo volume (congestão)."
+      },
+      {
+       "img": "img/f18-3.svg",
+       "title": "Regulação autonômica, íons e temperatura",
+       "texto": "O **sistema nervoso autônomo** ajusta a bomba. A **estimulação simpática** forte pode elevar a FC de 70 para **180–200 bpm** e aumentar muito a **contratilidade**, chegando a dobrar ou triplicar o DC; a inibição simpática reduz o bombeamento cerca de 30% abaixo do normal. A **estimulação vagal** forte pode **parar o coração por alguns segundos** (depois surge escape a 20–40 bpm) e reduz a força em **20–30%**; o efeito na força é pequeno porque as fibras vagais vão sobretudo para os **átrios**. **Íons**: **excesso de K⁺** no LEC deixa o coração **dilatado e flácido**, com FC lenta; K⁺ de **8–12 mEq/L** (2 a 3 vezes o normal) pode causar fraqueza grave, bloqueio AV e morte. **Excesso de Ca²⁺** tende a contração **espástica**; **falta de Ca²⁺**, a **flacidez** (slides: hipocalcemia reduz a força de contração). **Temperatura**: a **febre** aumenta a FC (pode dobrar), porque acelera a permeabilidade iônica do nó SA; a **hipotermia** a reduz. Na enfermagem (slides), é isso que se monitora: FC, ritmo, monitor e ECG."
+      }
+     ],
+     "tips": [
+      "**DC = FC × VS** ≈ 72 × 70 ≈ **5 L/min**.",
+      "**Frank-Starling**: mais enchimento → mais estiramento → **mais força** (o coração bombeia o que recebe).",
+      "Pré-carga = **enchimento**; pós-carga = **pressão arterial**; contratilidade = **força para o mesmo enchimento**.",
+      "K⁺ alto: **coração flácido e lento**; Ca²⁺ alto: **espástico**."
+     ],
+     "questions": [
+      {
+       "q": "Durante uma infusão rápida de soro fisiológico, o retorno venoso aumenta e o volume sistólico também aumenta, mesmo sem alteração da inervação cardíaca. Esse fenômeno é explicado:",
+       "opts": [
+        "Pela estimulação vagal",
+        "Pela hipercalemia",
+        "Pelo aumento da pós-carga",
+        "Pelo mecanismo de Frank-Starling",
+        "Pelo bloqueio do nó AV"
+       ],
+       "a": 3,
+       "why": "maior enchimento estira as fibras e aproxima os sarcômeros da sobreposição ótima, aumentando a força."
+      },
+      {
+       "q": "Uma pessoa tem frequência cardíaca de 80 bpm e volume sistólico de 60 mL. Seu débito cardíaco é de aproximadamente:",
+       "opts": [
+        "4,8 L/min",
+        "1,3 L/min",
+        "5,8 L/min",
+        "14 L/min",
+        "48 L/min"
+       ],
+       "a": 0,
+       "why": "DC = 80 × 60 mL = 4.800 mL/min ≈ 4,8 L/min."
+      },
+      {
+       "q": "Por que uma frequência cardíaca muito alta (por exemplo, 220 bpm) pode reduzir o débito cardíaco?",
+       "opts": [
+        "Porque reduz a contratilidade",
+        "Porque bloqueia o nó SA",
+        "Porque a diástole fica muito curta, o enchimento ventricular cai e o volume sistólico diminui",
+        "Porque aumenta o tempo de enchimento",
+        "Porque eleva o volume diastólico final"
+       ],
+       "a": 2,
+       "why": "com frequência muito alta, a diástole encurta mais que a sístole e não há tempo para encher os ventrículos."
+      },
+      {
+       "q": "Um coração perfundido com solução com K⁺ muito elevado (cerca de 3 vezes o normal) tende a ficar:",
+       "opts": [
+        "Espástico, com contração mantida",
+        "Taquicárdico e hipercontrátil",
+        "Sem alteração",
+        "Com repolarização acelerada e QT curto apenas",
+        "Dilatado, flácido e com frequência lenta, podendo haver bloqueio e parada"
+       ],
+       "a": 4,
+       "why": "K⁺ alto despolariza a membrana, inativa canais de Na⁺ e enfraquece a contração e a condução."
+      },
+      {
+       "q": "A pós-carga do ventrículo esquerdo corresponde principalmente:",
+       "opts": [
+        "À pressão arterial contra a qual o ventrículo ejeta o sangue",
+        "Ao volume diastólico final",
+        "À frequência do nó SA",
+        "Ao retorno venoso",
+        "Ao tempo de enchimento"
+       ],
+       "a": 0,
+       "why": "pós-carga é a carga contra a qual o músculo se contrai; na prática, a pressão aórtica."
+      },
+      {
+       "q": "A estimulação vagal intensa tem efeito maior sobre a frequência do que sobre a força de contração ventricular porque:",
+       "opts": [
+        "O vago libera norepinefrina",
+        "As fibras vagais se distribuem principalmente para os átrios e nós, com poucas fibras nos ventrículos",
+        "O vago não atua no nó SA",
+        "Os ventrículos não têm receptores",
+        "A acetilcolina aumenta a força"
+       ],
+       "a": 1,
+       "why": "o vago inerva sobretudo nó SA, nó AV e átrios; por isso reduz muito a FC e só 20–30% a força."
+      },
+      {
+       "q": "Um paciente com febre de 40 °C apresenta taquicardia. A explicação fisiológica é:",
+       "opts": [
+        "A febre bloqueia o vago",
+        "A febre reduz o retorno venoso a zero",
+        "A febre causa hipercalemia",
+        "O aumento da temperatura aumenta a permeabilidade iônica das células do nó SA, acelerando o disparo",
+        "A febre inibe a bomba Na⁺/K⁺ do miocárdio"
+       ],
+       "a": 3,
+       "why": "o calor acelera os processos iônicos do marca-passo; a FC pode chegar a dobrar."
+      }
+     ]
+    }
+   ]
   }
  ]
 }

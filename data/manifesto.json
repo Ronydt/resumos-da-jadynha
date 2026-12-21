@@ -1925,6 +1925,412 @@
     }
    ],
    "secao": "citologia"
+  },
+  {
+   "slug": "ff01",
+   "title": "Aula 01 · Homeostase, membrana e bioeletricidade",
+   "topics": [
+    {
+     "id": "f01",
+     "title": "Meio interno, compartimentos e controle por feedback",
+     "images": [
+      {
+       "img": "img/f01-1.svg",
+       "title": "Compartimentos líquidos em números",
+       "conteudo": "Diagrama de barras empilhadas à esquerda e tabela à direita. Título no topo 'ÁGUA CORPORAL ≈ 60% DO PESO (≈ 42 L em 70 kg)'. Barra vertical dividida em três blocos de cima para baixo: grande azul-escuro 'LIC ≈ 28 L (40% do peso)', médio azul-claro 'INTERSTICIAL ≈ 11 L', pequeno vermelho 'PLASMA ≈ 3 L'; chave unindo os dois últimos: 'LEC ≈ 14 L (20%)'. Pequena caixa tracejada ao lado: 'transcelular 1–2 L (LCR, sinovial, pleural, peritoneal, intraocular)'. Tabela à direita com colunas 'LEC' e 'LIC' (mEq/L): 'Na⁺ 142 | 10', 'K⁺ 4 | 140', 'Cl⁻ 103 | 4', 'HCO₃⁻ 28 | 10', 'Ca²⁺ 2,4 | ~0,0001', 'fosfatos 4 | 75', 'proteínas 5 | 40'. Rodapé: 'diferenças mantidas por transportadores da membrana'."
+      },
+      {
+       "img": "img/f01-2.svg",
+       "title": "Feedback negativo e ganho do sistema",
+       "conteudo": "Fluxograma circular de feedback negativo. Caixas em anel com setas no sentido horário: 'ESTÍMULO: PA sobe' → 'SENSOR: barorreceptores (carótida e aorta)' → 'CENTRO DE CONTROLE: bulbo (centro vasomotor)' → 'EFETORES: coração e vasos' → 'RESPOSTA: FC cai, vasos dilatam' → seta de volta com sinal '−' para 'PA volta ao valor de referência'. À direita, quadro com a conta: 'Sem controle: PA 100 → 175 mmHg', 'Com barorreceptores: 100 → 125 mmHg', 'Correção = −50 | Erro = +25', 'GANHO = correção ÷ erro = −2'. Embaixo: 'temperatura corporal: ganho ≈ −33'."
+      },
+      {
+       "img": "img/f01-3.svg",
+       "title": "Feedback positivo: útil ou ciclo vicioso",
+       "conteudo": "Painel dividido ao meio. Esquerda, título 'CICLO VICIOSO' em vermelho: espiral descendente com caixas 'hemorragia grave (perda de 2 L)' → 'PA cai' → 'fluxo coronariano cai' → 'coração enfraquece' → 'PA cai mais' → 'morte'; nota pequena 'perda de 1 L: o feedback negativo vence e a pessoa se recupera'. Direita, título 'FEEDBACK POSITIVO ÚTIL' em verde, três mini-caixas: 'Parto: estiramento do colo → ocitocina → contração mais forte', 'Coagulação: trombina ativa mais trombina', 'Potencial de ação: Na⁺ entra → despolariza → abre mais canais de Na⁺'. Rodapé: 'útil quando faz parte de um feedback negativo maior e tem um fim definido'."
+      }
+     ]
+    },
+    {
+     "id": "f02",
+     "title": "Difusão, canais e osmose em profundidade",
+     "images": [
+      {
+       "img": "img/f02-1.svg",
+       "title": "O que acelera ou freia a difusão",
+       "conteudo": "Membrana horizontal no centro com lado 'EXTRACELULAR' em cima e 'INTRACELULAR' embaixo. Da esquerda para a direita: moléculas 'O₂, CO₂, álcool, esteroides' atravessando direto a bicamada; um 'canal de K⁺ (vazamento)' aberto; um 'canal com comporta de voltagem' com portão fechado e rótulo 'abre com despolarização'; um 'canal com comporta de ligante' com molécula 'ACh' encaixada. À direita, caixa 'VELOCIDADE DA DIFUSÃO AUMENTA COM:' listando '↑ diferença de concentração (ou de pressão / elétrica)', '↑ lipossolubilidade', '↑ área e nº de canais', '↑ temperatura'; e 'DIMINUI COM:' '↑ espessura da membrana', '↑ tamanho da molécula'."
+      },
+      {
+       "img": "img/f02-2.svg",
+       "title": "Difusão facilitada tem limite (saturação)",
+       "conteudo": "Gráfico cartesiano. Eixo x 'concentração da substância (gradiente)', eixo y 'velocidade de difusão'. Linha reta verde subindo sem parar rotulada 'DIFUSÃO SIMPLES (proporcional)'. Curva azul subindo e achatando em platô rotulada 'DIFUSÃO FACILITADA'; linha tracejada horizontal no platô 'Vmáx (todos os transportadores ocupados)'. Encarte à direita: proteína transportadora em duas posições, 'glicose liga-se ao sítio' → 'mudança de forma' → 'libera do outro lado', rótulo 'GLUT'."
+      },
+      {
+       "img": "img/f02-3.svg",
+       "title": "Osmose, osmolaridade e tonicidade",
+       "conteudo": "Três hemácias lado a lado em béqueres. Esquerda 'HIPOTÔNICA (< 282 mOsm/L)' com hemácia inchada e setas de água entrando, legenda 'incha → hemólise'. Centro 'ISOTÔNICA (≈ 282 mOsm/L; NaCl 0,9% ou glicose 5%)' hemácia bicôncava normal, setas iguais nos dois sentidos. Direita 'HIPERTÔNICA (> 282 mOsm/L)' hemácia murcha crenada, setas de água saindo, legenda 'murcha'. Embaixo, tubo em U com membrana semipermeável: 'água pura' x 'solução', coluna subindo do lado da solução e rótulo 'pressão osmótica: 1 mOsm/L ≈ 19,3 mmHg'."
+      }
+     ]
+    },
+    {
+     "id": "f03",
+     "title": "Transporte ativo: bomba Na⁺/K⁺ e cotransportes",
+     "images": [
+      {
+       "img": "img/f03-1.svg",
+       "title": "A bomba Na⁺/K⁺-ATPase por dentro",
+       "conteudo": "Corte da membrana com a proteína bomba no centro, formada por duas subunidades: grande 'subunidade α (ATPase)' e pequena 'subunidade β'. Lado interno (embaixo): '3 sítios para Na⁺', 'sítio para ATP → ADP + Pi'. Lado externo (em cima): '2 sítios para K⁺'. Setas: '3 Na⁺ saem' para cima e '2 K⁺ entram' para baixo. Três selos à direita: 'mantém os gradientes (Na⁺ 142/10; K⁺ 4/140)', 'ELETROGÊNICA: sai 1 carga + a mais por ciclo', 'controla o VOLUME celular'. Pequeno ícone de célula inchando com rótulo 'bomba parada → célula incha'."
+      },
+      {
+       "img": "img/f03-2.svg",
+       "title": "Outras bombas primárias",
+       "conteudo": "Três mini-painéis lado a lado, cada um com uma membrana e uma bomba rotulada com 'ATP → ADP'. 1 'Ca²⁺-ATPase': Ca²⁺ saindo da célula e entrando no 'retículo sarcoplasmático'; legenda 'mantém Ca²⁺ do citosol ~10.000x menor'. 2 'H⁺/K⁺-ATPase (célula parietal)': H⁺ para a luz do estômago, K⁺ para dentro; legenda 'H⁺ concentrado ~1 milhão de vezes'. 3 'H⁺-ATPase (túbulo renal)': H⁺ para a urina; legenda 'secreção ácida renal'. Faixa embaixo: 'PRIMÁRIO = energia direta do ATP'."
+      },
+      {
+       "img": "img/f03-3.svg",
+       "title": "Transporte ativo secundário: cotransporte e contratransporte",
+       "conteudo": "Célula epitelial em duas partes. Esquerda 'COTRANSPORTE (mesmo sentido)': proteína 'SGLT' na membrana voltada para a luz intestinal, setas paralelas para dentro '2 Na⁺' e '1 glicose' (glicose contra o gradiente); na membrana oposta 'bomba Na⁺/K⁺' expulsando Na⁺ e 'GLUT2' liberando glicose para o sangue. Direita 'CONTRATRANSPORTE (sentidos opostos)': proteína 'trocador Na⁺/Ca²⁺ (NCX)' com '3 Na⁺ entram' e '1 Ca²⁺ sai'; e 'trocador Na⁺/H⁺' com 'Na⁺ entra' e 'H⁺ sai'. Selo central: 'a energia vem do gradiente de Na⁺ criado pela bomba'."
+      }
+     ]
+    },
+    {
+     "id": "f04",
+     "title": "Potencial de repouso: Nernst e Goldman",
+     "images": [
+      {
+       "img": "img/f04-1.svg",
+       "title": "Equação de Nernst: o potencial de equilíbrio",
+       "conteudo": "Duas células lado a lado com o interior em amarelo. Esquerda 'K⁺': '140 mEq/L dentro' e '4 fora', setas de K⁺ saindo, cargas '−' acumuladas na face interna e '+' na externa, rótulo 'E_K = −94 mV'. Direita 'Na⁺': '14 dentro' e '142 fora', setas de Na⁺ entrando, '+' na face interna, rótulo 'E_Na = +61 mV'. Faixa central com a fórmula grande: 'FEM (mV) = ± 61 × log (C dentro / C fora)'. Legenda: 'equilíbrio: força química = força elétrica'."
+      },
+      {
+       "img": "img/f04-2.svg",
+       "title": "Goldman: vários íons, pesos diferentes",
+       "conteudo": "Escala vertical de potencial de membrana de +70 a −100 mV no centro. Marcas com setas: '+61 E_Na' no alto, '−70 neurônio (soma)' no meio, '−86 difusão de K⁺ + Na⁺ (Goldman)', '−90 fibra nervosa grande / músculo esquelético' e '−94 E_K' embaixo. Do lado direito, balança com dois pratos: prato pesado 'permeabilidade ao K⁺ (canais de vazamento)' e prato leve 'permeabilidade ao Na⁺ (≈ 100x menor)'. Caixa com a soma: '−86 mV (difusão) + −4 mV (bomba) = −90 mV'."
+      },
+      {
+       "img": "img/f04-3.svg",
+       "title": "Mexendo nos íons: hipercalemia e hipocalemia",
+       "conteudo": "Gráfico de linhas com eixo y 'potencial de repouso (mV)' de −40 a −100 e eixo x com três colunas. Coluna central 'K⁺ normal 4 mEq/L' com barra em −90. Coluna esquerda 'HIPOCALEMIA (K⁺ fora baixo)': barra mais negativa '−95/−100', etiqueta 'hiperpolariza → mais difícil disparar'. Coluna direita 'HIPERCALEMIA (K⁺ fora alto)': barra menos negativa '−75', etiqueta 'despolariza → canais de Na⁺ inativam → condução prejudicada'. Ícone de coração com ritmo irregular no canto inferior direito: 'risco de arritmias'."
+      }
+     ]
+    },
+    {
+     "id": "f05",
+     "title": "Potencial de ação: canais, refratariedade e condução",
+     "images": [
+      {
+       "img": "img/f05-1.svg",
+       "title": "Canal de Na⁺ com duas comportas",
+       "conteudo": "Três desenhos do canal de Na⁺ em sequência horizontal com a membrana atravessando. 1 'REPOUSO (−90 mV)': comporta de ativação externa fechada, comporta de inativação interna aberta, rótulo 'fechado, pronto'. 2 'ATIVADO (−90 → +35 mV)': as duas abertas, setas de Na⁺ entrando, rótulo 'abre em ~0,1 ms'. 3 'INATIVADO': comporta de ativação aberta, bola de inativação tampando por dentro, rótulo 'só reabre depois que a membrana repolariza'. Abaixo, canal de K⁺ dependente de voltagem: 'fechado no repouso' → 'abre lentamente, quando o Na⁺ já está inativando' com setas de K⁺ saindo."
+      },
+      {
+       "img": "img/f05-2.svg",
+       "title": "Limiar, tudo ou nada e períodos refratários",
+       "conteudo": "Gráfico do potencial de ação: eixo y 'mV' de −100 a +40, eixo x 'tempo (ms)' 0 a 4. Linha tracejada 'limiar −65 mV' e linha 'repouso −90 mV'. Curva subindo rápida até '+35 mV', descendo, passando abaixo do repouso ('hiperpolarização') e voltando. Faixa sombreada vermelha sob a subida e a maior parte da descida: 'PERÍODO REFRATÁRIO ABSOLUTO — nenhum estímulo dispara'. Faixa laranja logo depois: 'PERÍODO REFRATÁRIO RELATIVO — só estímulo mais forte'. Rótulos das fases: 'despolarização (Na⁺ entra)', 'repolarização (K⁺ sai)'."
+      },
+      {
+       "img": "img/f05-3.svg",
+       "title": "Condução saltatória na fibra mielinizada",
+       "conteudo": "Axônio horizontal com segmentos de bainha de mielina (cor clara) separados por pequenos espaços rotulados 'nodo de Ranvier'. Setas curvas saltando de nodo em nodo por cima da mielina: 'corrente salta de nodo a nodo'. Rótulo na bainha 'mielina = isolante (célula de Schwann no SNP / oligodendrócito no SNC)'. Abaixo, axônio sem mielina com onda contínua de despolarização e rótulo 'fibra amielínica: ~0,25 m/s'. Caixa à direita: 'MIELINIZADA: até ~100 m/s', 'vantagens: velocidade 5–50x maior e ~100x menos gasto de energia'. Ícone de seringa com 'anestésico local bloqueia canais de Na⁺'."
+      }
+     ]
+    }
+   ],
+   "secao": "fisiofinal"
+  },
+  {
+   "slug": "ff02",
+   "title": "Aula 02 · Sistema nervoso central",
+   "topics": [
+    {
+     "id": "f06",
+     "title": "Organização do SNC e o neurônio como integrador",
+     "images": [
+      {
+       "img": "img/f06-1.svg",
+       "title": "Sensorial, integrativo e motor em três níveis",
+       "conteudo": "Esquema vertical de três andares do SNC à esquerda: embaixo 'NÍVEL MEDULAR (reflexos: retirada, marcha)', no meio 'NÍVEL SUBCORTICAL (tronco, hipotálamo, cerebelo, núcleos da base: PA, respiração, equilíbrio, emoções)', no topo 'NÍVEL CORTICAL (córtex: memória, pensamento, precisão)'. À direita, fluxo horizontal: 'RECEPTORES (pele, olho, ouvido)' → seta 'aferente' → 'INTEGRAÇÃO (SNC: descarta >99%, compara com memória)' → seta 'eferente' → 'EFETORES: músculo esquelético, músculo liso, glândulas'. Rodapé: 'a sinapse é o ponto onde a informação é direcionada, bloqueada ou amplificada'."
+      },
+      {
+       "img": "img/f06-2.svg",
+       "title": "O neurônio motor anterior: milhares de entradas",
+       "conteudo": "Neurônio grande no centro (corpo celular com muitos dendritos ramificados e um axônio saindo para a direita). Dezenas de pequenos botões sinápticos coloridos encostados: verdes 'excitatórios' e vermelhos 'inibitórios'. Rótulos: '10.000 a 200.000 botões sinápticos', '80–95% nos dendritos', '5–20% no corpo celular'. Seta destacando o início do axônio: 'SEGMENTO INICIAL / cone de implantação: limiar mais baixo (~7x mais canais de Na⁺)'. Selo no corpo: 'repouso do soma ≈ −65 mV'."
+      },
+      {
+       "img": "img/f06-3.svg",
+       "title": "Tipos de conexão entre neurônios",
+       "conteudo": "Três pares de neurônios em colunas, cada um com o terminal axônico (pré, azul) tocando uma parte do neurônio seguinte (pós, cinza). Coluna 1 'AXODENDRÍTICA: axônio → dendrito (a mais comum)'. Coluna 2 'AXOSSOMÁTICA: axônio → corpo celular'. Coluna 3 'AXOAXÔNICA: axônio → terminal de outro axônio', com nota 'base da inibição e da facilitação pré-sinápticas'. Faixa embaixo: 'célula-alvo pode ser outro neurônio, fibra muscular ou glândula'."
+      }
+     ]
+    },
+    {
+     "id": "f07",
+     "title": "Sinapse química passo a passo",
+     "images": [
+      {
+       "img": "img/f07-1.svg",
+       "title": "Do potencial de ação à liberação",
+       "conteudo": "Terminal pré-sináptico grande em cima, fenda no meio, membrana pós-sináptica embaixo. Numeração dos eventos: '1 potencial de ação chega' (seta no axônio); '2 canais de Ca²⁺ voltagem-dependentes abrem (zona ativa)'; '3 Ca²⁺ entra'; '4 vesículas ancoradas se fundem (exocitose)'; '5 neurotransmissor na fenda (200–300 Å)'; '6 liga-se ao receptor pós-sináptico'; '7 fim: difusão, enzima (ex.: acetilcolinesterase) ou recaptação'. Mitocôndria no terminal: 'ATP para sintetizar o transmissor'. Selo lateral: 'retardo sináptico ≥ 0,5 ms'."
+      },
+      {
+       "img": "img/f07-2.svg",
+       "title": "Química x elétrica: comparação completa",
+       "conteudo": "Tabela de duas colunas com cabeçalhos 'SINAPSE QUÍMICA' e 'SINAPSE ELÉTRICA' e ilustração pequena acima de cada (vesículas e fenda; junção gap com conexons). Linhas: 'transmissão: neurotransmissor | íons passam direto pelo conexon'; 'sentido: unidirecional | geralmente bidirecional'; 'velocidade: retardo ≥ 0,5 ms | quase instantânea'; 'ajuste: excita, inibe, modula, amplifica | pouco ajuste'; 'onde: quase todas no SNC | músculo cardíaco, músculo liso visceral, alguns neurônios'."
+      },
+      {
+       "img": "img/f07-3.svg",
+       "title": "Receptores: ionotrópicos e metabotrópicos (proteína G)",
+       "conteudo": "Duas metades. Esquerda 'IONOTRÓPICO': receptor que é também um canal, com 'componente de ligação' fora e 'componente ionóforo = canal' atravessando; dois exemplos 'canal catiônico (Na⁺) → excita' e 'canal aniônico (Cl⁻) → inibe'; selo 'milissegundos'. Direita 'METABOTRÓPICO': receptor de sete passagens ligado a 'proteína G (α, β, γ)'; a subunidade 'α-GTP' se solta e aponta para quatro caixas numeradas: '1 abre/fecha canal iônico', '2 ativa AMPc ou GMPc', '3 ativa enzimas', '4 ativa transcrição gênica'; selo 'segundos a meses'."
+      }
+     ]
+    },
+    {
+     "id": "f08",
+     "title": "PEPS, PIPS, somação e inibição pré-sináptica",
+     "images": [
+      {
+       "img": "img/f08-1.svg",
+       "title": "PEPS e PIPS: deslocando o soma em relação ao limiar",
+       "conteudo": "Gráfico com eixo y 'mV' e três linhas horizontais tracejadas: '−45 mV limiar (segmento inicial)', '−65 mV repouso do soma', '−70 mV E_Cl'. Traço verde subindo de −65 até −45 e disparando um potencial de ação: rótulo 'PEPS (+20 mV) — abre canais de Na⁺'. Traço vermelho descendo de −65 para −70: rótulo 'PIPS (−5 mV) — abre canais de Cl⁻ e/ou K⁺'. À direita, duas listas dos slides: 'EXCITATÓRIOS: abrir canais de Na⁺; fechar canais de Cl⁻ ou K⁺; ↑ receptores excitatórios' e 'INIBITÓRIOS: abrir canais de Cl⁻; abrir canais de K⁺; ↑ receptores inibitórios'."
+      },
+      {
+       "img": "img/f08-2.svg",
+       "title": "Somação espacial e temporal",
+       "conteudo": "Dois painéis lado a lado sobre um mesmo neurônio. Esquerda 'SOMAÇÃO ESPACIAL': vários terminais diferentes (1, 2, 3...) disparando ao mesmo tempo em pontos distintos do neurônio; gráfico pequeno com degraus somados até cruzar a linha '−45 limiar'. Direita 'SOMAÇÃO TEMPORAL': um único terminal disparando em rajada rápida; gráfico com PEPS empilhados (cada um dura ~15 ms) até o limiar. Nota central: 'um só terminal: PEPS < 1 mV' e '40–80 terminais simultâneos para +20 mV'. Rodapé: 'PEPS + PIPS se somam algebricamente; subliminar = neurônio facilitado'."
+      },
+      {
+       "img": "img/f08-3.svg",
+       "title": "Inibição pré-sináptica e fatores que mudam a excitabilidade",
+       "conteudo": "Esquerda: sinapse axoaxônica, terminal inibitório (vermelho, 'GABA') tocando o terminal excitatório (verde) antes do neurônio-alvo; rótulos 'abre canais de Cl⁻ no terminal', '↓ Ca²⁺ que entra', '↓ liberação'. Direita: termômetro vertical de excitabilidade com marcas: no topo vermelho 'ALCALOSE (pH 7,8) → convulsões', 'cafeína, teofilina', 'estricnina (bloqueia glicina) → convulsões'; centro 'pH 7,4 normal'; embaixo azul 'ACIDOSE (pH 7,0) → coma', 'hipóxia (segundos sem O₂ → inconsciência)', 'anestésicos'."
+      }
+     ]
+    },
+    {
+     "id": "f09",
+     "title": "Neurotransmissores: classes, funções e clínica",
+     "images": [
+      {
+       "img": "img/f09-1.svg",
+       "title": "Pequenas moléculas x neuropeptídeos",
+       "conteudo": "Neurônio com corpo à esquerda e terminal à direita, em duas faixas. Faixa de cima 'PEQUENAS MOLÉCULAS (ação rápida)': síntese no 'citosol do terminal', 'vesículas recicladas', seta curta 'ms'; lista 'I acetilcolina', 'II aminas: norepinefrina, epinefrina, dopamina, serotonina, histamina', 'III aminoácidos: GABA, glicina, glutamato, aspartato', 'IV óxido nítrico'. Faixa de baixo 'NEUROPEPTÍDEOS (ação lenta e duradoura)': síntese nos 'ribossomos do corpo celular' → seta longa 'transporte axonal' → terminal; rótulos 'quantidades pequenas', '~1.000x mais potentes', 'efeitos de horas a meses'. Exemplos: 'endorfinas, substância P, ADH, ocitocina'."
+      },
+      {
+       "img": "img/f09-2.svg",
+       "title": "Mapa dos principais transmissores",
+       "conteudo": "Silhueta lateral do encéfalo e medula com cinco origens coloridas e setas de projeção: 'ACETILCOLINA: córtex motor (piramidais), núcleos da base, neurônio motor → músculo, pré-ganglionares do SNA, pós-ganglionares parassimpáticos'; 'NOREPINEFRINA: locus ceruleus (ponte) e hipotálamo, pós-ganglionares simpáticos'; 'DOPAMINA: substância negra → estriado'; 'SEROTONINA: núcleos da rafe → corno dorsal da medula e hipotálamo'; 'GABA: medula, cerebelo, núcleos da base, córtex'. Legenda: 'verde = geralmente excitatório', 'vermelho = geralmente inibitório', 'roxo = depende do receptor'."
+      },
+      {
+       "img": "img/f09-3.svg",
+       "title": "Transmissores na clínica",
+       "conteudo": "Grade de seis cartões com ícone e duas linhas cada: 'PARKINSON: perda de neurônios dopaminérgicos da substância negra → tremor, rigidez; trata com levodopa'; 'DEPRESSÃO: antidepressivos ISRS bloqueiam a recaptação de serotonina'; 'ANSIEDADE / CONVULSÃO: benzodiazepínicos potencializam o receptor GABA-A (canal de Cl⁻)'; 'AVC / EXCITOTOXICIDADE: excesso de glutamato → entrada de Ca²⁺ → morte neuronal'; 'TÉTANO: toxina bloqueia a liberação de glicina e GABA → espasmos'; 'ALZHEIMER: perda colinérgica; inibidores da acetilcolinesterase'."
+      }
+     ]
+    }
+   ],
+   "secao": "fisiofinal"
+  },
+  {
+   "slug": "ff03",
+   "title": "Aula 03 · Contração muscular",
+   "topics": [
+    {
+     "id": "f10",
+     "title": "Junção neuromuscular em detalhe",
+     "images": [
+      {
+       "img": "img/f10-1.svg",
+       "title": "Estrutura da placa motora e o ciclo da acetilcolina",
+       "conteudo": "Corte ampliado da junção. Em cima, 'terminal do neurônio motor' com 'vesículas de ACh (~300.000)', 'mitocôndrias' e 'barras densas com canais de Ca²⁺'. No meio, 'goteira sináptica' e 'fenda (20–30 nm)' com pontinhos 'acetilcolinesterase (presa à lâmina basal)'. Embaixo, 'fibra muscular' com dobras 'fendas subneurais' cheias de 'receptores nicotínicos'. Setas numeradas: '1 PA chega', '2 Ca²⁺ entra', '3 ~125 vesículas liberam ACh', '4 ACh abre receptor', '5 AChE quebra ACh → acetato + colina', '6 colina recaptada → nova ACh (acetil-CoA + colina, colina acetiltransferase)'."
+      },
+      {
+       "img": "img/f10-2.svg",
+       "title": "Receptor nicotínico e potencial de placa",
+       "conteudo": "Esquerda: receptor nicotínico em vista de cima, pentâmero com cinco subunidades rotuladas 'α', 'α', 'β', 'δ', 'ε (adulto) / γ (fetal)'; duas moléculas 'ACh' nos sítios das subunidades α; poro central 'canal 0,65 nm: passa Na⁺ (principalmente), K⁺, Ca²⁺; barra Cl⁻'. Direita: gráfico de potencial na placa com eixo 'mV': traço subindo de '−90' por 50–75 mV, cruzando a linha 'limiar' e disparando 'potencial de ação muscular'; segundo traço menor 'curare: placa não atinge o limiar'. Selo 'fator de segurança ≈ 3x'."
+      },
+      {
+       "img": "img/f10-3.svg",
+       "title": "Fármacos, toxinas e miastenia grave",
+       "conteudo": "Esquema da junção no centro com quatro setas coloridas apontando para alvos diferentes. 1 Terminal: 'TOXINA BOTULÍNICA → impede a liberação de ACh'. 2 Receptor: 'CURARE / rocurônio, vecurônio, atracúrio, cisatracúrio → bloqueio competitivo (não despolarizante)' e 'SUCCINILCOLINA, nicotina, metacolina, carbacol → ativam e não são degradados pela AChE (despolarização mantida)'. 3 Fenda: 'NEOSTIGMINA, fisostigmina → inibem a AChE (reversível)' e 'ORGANOFOSFORADOS / gás de nervos → inibem a AChE por semanas'. 4 Placa: 'MIASTENIA GRAVE: anticorpos contra receptores → potencial de placa fraco'."
+      }
+     ]
+    },
+    {
+     "id": "f11",
+     "title": "Acoplamento excitação-contração e ciclo das pontes cruzadas",
+     "images": [
+      {
+       "img": "img/f11-1.svg",
+       "title": "Túbulos T, tríade e liberação de Ca²⁺",
+       "conteudo": "Corte de uma miofibrila com a membrana da fibra se aprofundando em 'TÚBULO T' na junção das bandas A-I. De cada lado, 'cisterna terminal do retículo sarcoplasmático' formando a 'TRÍADE'. Ampliação em círculo: na parede do túbulo T 'receptor de di-hidropiridina (DHP) = sensor de voltagem (canal de Ca²⁺ tipo L)' ligado por um traço 'acoplamento mecânico' ao 'receptor de rianodina (RyR) = canal de liberação de Ca²⁺' na membrana do retículo. Dentro do retículo 'calsequestrina (armazena Ca²⁺)'. Setas: 'PA desce pelo túbulo T' → 'DHP muda de forma' → 'RyR abre' → 'Ca²⁺ inunda o sarcoplasma (10⁻⁷ → 2×10⁻⁴ M)'. Seta de retorno 'SERCA (bomba de Ca²⁺-ATPase) recolhe o Ca²⁺'."
+      },
+      {
+       "img": "img/f11-2.svg",
+       "title": "Troponina e tropomiosina: o interruptor do Ca²⁺",
+       "conteudo": "Filamento fino desenhado como dupla hélice de esferas 'F-actina' com um cordão 'tropomiosina' sobre os 'sítios ativos'. Em intervalos, complexo de três bolinhas 'troponina: I (inibe, liga actina) / T (liga tropomiosina) / C (liga Ca²⁺)'. Duas versões empilhadas: em cima 'REPOUSO: tropomiosina cobre os sítios ativos'; embaixo 'COM Ca²⁺: Ca²⁺ na troponina C → tropomiosina desliza → sítios expostos', com cabeça de miosina se aproximando. Ao lado, filamento grosso: 'miosina: 2 cadeias pesadas + 4 leves; cabeça com ATPase'."
+      },
+      {
+       "img": "img/f11-3.svg",
+       "title": "O ciclo das pontes cruzadas (teoria da catraca)",
+       "conteudo": "Ciclo circular de quatro etapas com uma cabeça de miosina e o filamento de actina em cada quadro. 1 'ATP liga-se à cabeça → solta da actina'. 2 'ATP → ADP + Pi: cabeça se ENGATILHA (perpendicular), energia armazenada'. 3 'Ca²⁺ expôs o sítio: cabeça liga-se à actina; sai o Pi → GOLPE DE FORÇA (cabeça inclina e puxa a actina ~10 nm)'. 4 'ADP sai: cabeça presa em RIGOR até chegar novo ATP'. Seta voltando de 4 para 1. Nota no centro: 'sem ATP → rigor mortis'. Nota lateral: 'efeito Fenn: mais trabalho, mais ATP gasto'."
+      }
+     ]
+    },
+    {
+     "id": "f12",
+     "title": "Mecânica do músculo esquelético",
+     "images": [
+      {
+       "img": "img/f12-1.svg",
+       "title": "Relação comprimento-tensão do sarcômero",
+       "conteudo": "Gráfico: eixo x 'comprimento do sarcômero (µm)' com marcas 1,6 / 2,0 / 2,2 / 3,65; eixo y 'tensão ativa (%)'. Curva em forma de platô: sobe de 1,6 até 2,0, PLATÔ 100% entre 2,0 e 2,2 rotulado 'sobreposição ótima: todas as pontes cruzadas atuam', desce linearmente até zero em 3,65 rotulado 'sem sobreposição'. Acima da curva, quatro mini-sarcômeros desenhados com actina (fina) e miosina (grossa): A '3,65: filamentos não se tocam', B '2,2: sobreposição total', C '2,0: actinas se encontram no centro', D '1,6: miosina bate nas linhas Z'. Legenda das bandas no sarcômero B: 'banda A (miosina)', 'banda I (só actina)', 'zona H', 'linha M', 'linha Z'."
+      },
+      {
+       "img": "img/f12-2.svg",
+       "title": "Unidades motoras e somação",
+       "conteudo": "Esquerda: medula com dois neurônios motores, um pequeno com poucas fibras ('unidade motora pequena: músculos oculares e laringe, poucas fibras') e um grande com muitas fibras ('unidade grande: glúteo, quadríceps, centenas de fibras'); legenda 'princípio do tamanho: pequenas recrutadas primeiro'. Direita: gráfico 'força x tempo' com abalos isolados em baixa frequência, depois somação com picos crescentes e, por fim, 'TETANIZAÇÃO' em linha lisa no alto. Rótulos 'SOMAÇÃO DE MÚLTIPLAS FIBRAS (recrutamento)' e 'SOMAÇÃO POR FREQUÊNCIA'."
+      },
+      {
+       "img": "img/f12-3.svg",
+       "title": "Tipos de fibra, contração isométrica x isotônica e energia",
+       "conteudo": "Três faixas horizontais. 1 Tabela 'FIBRA LENTA (tipo I, vermelha)' x 'FIBRA RÁPIDA (tipo II, branca)': 'mioglobina e mitocôndrias: muitas | poucas', 'metabolismo: oxidativo | glicolítico', 'fadiga: resiste | cansa rápido', 'exemplo: postura, maratona | salto, sprint'. 2 Dois bonecos: 'ISOMÉTRICA: tensão sem encurtar (segurar peso parado)' e 'ISOTÔNICA: encurta com carga constante (levantar peso)'. 3 Barra de tempo de energia: 'ATP estocado 1–2 s' → 'fosfocreatina 5–8 s' → 'glicólise anaeróbia ~1 min (lactato)' → 'metabolismo oxidativo: horas'. Rodapé 'eficiência < 25%: o resto vira calor'."
+      }
+     ]
+    },
+    {
+     "id": "f13",
+     "title": "Músculo liso: contração sem troponina",
+     "images": [
+      {
+       "img": "img/f13-1.svg",
+       "title": "Multiunitário x unitário (visceral)",
+       "conteudo": "Duas metades. Esquerda 'MULTIUNITÁRIO': fibras separadas, cada uma tocada por uma terminação nervosa própria; exemplos 'músculo ciliar e íris do olho, piloeretores, grandes artérias'; legenda 'controle neural fino, fibra a fibra'. Direita 'UNITÁRIO (VISCERAL / SINCICIAL)': fibras unidas por 'junções gap', onda de despolarização passando de uma para a outra; exemplos 'intestino, ureter, útero, vasos pequenos'; legenda 'contrai como uma unidade; ritmo próprio (ondas lentas)'. Detalhe embaixo: 'varicosidades autonômicas liberam ACh ou norepinefrina numa junção difusa'."
+      },
+      {
+       "img": "img/f13-2.svg",
+       "title": "Calmodulina e quinase da cadeia leve",
+       "conteudo": "Fluxograma vertical com caixas: 'Ca²⁺ entra (canais da membrana) + sai do retículo' → 'Ca²⁺ + CALMODULINA' → 'ativa a QUINASE DA CADEIA LEVE DA MIOSINA (MLCK)' → 'fosforila a cadeia leve reguladora da miosina' → 'cabeça liga-se à actina: pontes cruzadas ciclam' → 'CONTRAÇÃO'. Ramo lateral: 'Ca²⁺ cai → MIOSINA FOSFATASE desfosforila → relaxamento'. Desenho à direita da fibra fusiforme com filamentos de actina presos a 'corpos densos (equivalentes às linhas Z)', encolhendo em formato de saca-rolhas. Selo: 'sem troponina'."
+      },
+      {
+       "img": "img/f13-3.svg",
+       "title": "Lento, econômico e com trava (latch)",
+       "conteudo": "Tabela comparativa com três colunas: 'ESQUELÉTICO' x 'LISO'. Linhas: 'ciclo das pontes cruzadas: rápido | 1/10 a 1/300 mais lento', 'energia para manter a força: alta | 1/10 a 1/300', 'início da contração: ~ms | 50–100 ms; dura 1–3 s', 'força por área: 3–4 kg/cm² | até 4–6 kg/cm²', 'encurtamento: < 30% | até 80%', 'origem do Ca²⁺: retículo | sobretudo LEC'. Ícone de cadeado ao lado: 'MECANISMO DE TRAVA (latch): mantém tônus por horas com pouco ATP'. Rodapé: 'estresse-relaxamento: órgão oco aceita mais volume sem subir a pressão'."
+      }
+     ]
+    }
+   ],
+   "secao": "fisiofinal"
+  },
+  {
+   "slug": "ff04",
+   "title": "Aula 04 · Fisiologia circulatória e cardíaca",
+   "topics": [
+    {
+     "id": "f14",
+     "title": "Músculo cardíaco: potencial de ação em fases e acoplamento",
+     "images": [
+      {
+       "img": "img/f14-1.svg",
+       "title": "As fases 0–4 do potencial de ação ventricular",
+       "conteudo": "Gráfico grande: eixo y 'mV' de −100 a +30, eixo x 'tempo (ms)' 0 a 400. Curva do miócito ventricular com números das fases: '4 repouso −90 mV' à esquerda, '0 despolarização rápida: canais rápidos de Na⁺ (até +20)', '1 repolarização inicial: Na⁺ inativa, K⁺ transitório sai', '2 PLATÔ (~0,2 s): Ca²⁺ entra por canais tipo L + ↓ permeabilidade ao K⁺', '3 repolarização rápida: canais de Ca²⁺ fecham, K⁺ sai', '4 repouso'. Embaixo, curva fina do músculo esquelético com rótulo 'esquelético: 1–5 ms, sem platô' para comparar. Faixa sombreada sobre as fases 0–3: 'refratário ~0,25–0,30 s'."
+      },
+      {
+       "img": "img/f14-2.svg",
+       "title": "Refratariedade longa: o coração não tetaniza",
+       "conteudo": "Dois gráficos empilhados, mesmo eixo de tempo. Em cima: potencial de ação ventricular com faixa vermelha 'REFRATÁRIO ABSOLUTO 0,25–0,30 s' cobrindo quase todo o potencial e faixa laranja curta 'RELATIVO ~0,05 s' no fim da fase 3; seta de um estímulo precoce 'extrassístole só no período relativo'. Embaixo: curva de força de contração que começa logo após a fase 0 e termina perto do fim do potencial, rótulo 'a contração termina antes de nova excitação ser possível → sem tetania'. Caixa ao lado: 'átrio: refratário ~0,15 s → pode bater mais rápido'."
+      },
+      {
+       "img": "img/f14-3.svg",
+       "title": "Acoplamento excitação-contração cardíaco e fármacos",
+       "conteudo": "Corte de um cardiomiócito. Na membrana e no túbulo T largo (rótulo 'túbulo T 5x mais largo, mucopolissacarídeos com Ca²⁺'): 'canal de Ca²⁺ tipo L'. Seta '1 Ca²⁺ entra do LEC' → '2 abre RyR2 do retículo (liberação de Ca²⁺ induzida por Ca²⁺)' → '3 Ca²⁺ → troponina C → contração'. Saídas do Ca²⁺: '4a SERCA (retículo)' e '4b trocador Na⁺/Ca²⁺ (3 Na⁺ entram / 1 Ca²⁺ sai)' ao lado da 'bomba Na⁺/K⁺'. Etiquetas de fármacos: 'DIGOXINA inibe a bomba Na⁺/K⁺ → ↑ Na⁺ dentro → trocador expulsa menos Ca²⁺ → ↑ força' e 'VERAPAMIL / DILTIAZEM bloqueiam canal tipo L → ↓ força e ↓ condução AV'."
+      }
+     ]
+    },
+    {
+     "id": "f15",
+     "title": "Automatismo do nó SA e sistema de condução",
+     "images": [
+      {
+       "img": "img/f15-1.svg",
+       "title": "Por que o nó SA dispara sozinho",
+       "conteudo": "Gráfico do potencial do nó sinoatrial: eixo y 'mV' de −70 a +20; linha tracejada 'limiar −40 mV'. Ciclos repetidos: rampa ascendente lenta rotulada 'FASE 4: pré-potencial (Na⁺ vaza para dentro — corrente funny, canais HCN)', subida lenta e arredondada 'FASE 0: canais de Ca²⁺ (lentos)', descida 'FASE 3: canais de K⁺ abrem'. Mínimo marcado '−55 a −60 mV (não há repouso estável)'. Caixa: 'canais rápidos de Na⁺ ficam INATIVADOS nesse nível de potencial'. Sobreposto em cinza, para comparação: 'ventrículo: repouso estável −90'."
+      },
+      {
+       "img": "img/f15-2.svg",
+       "title": "Caminho e velocidades do impulso",
+       "conteudo": "Coração em corte frontal com o sistema de condução em amarelo e números de tempo em cada ponto: 'nó SA 0,00 s' → 'vias internodais e feixe interatrial (~1 m/s)' → 'chega ao nó AV 0,03 s' → 'NÓ AV: retardo de 0,09 s (0,02–0,05 m/s)' → 'feixe penetrante 0,04 s' → 'feixe de His 0,16 s' → 'ramos direito e esquerdo' → 'fibras de Purkinje 1,5–4 m/s' → 'última fibra ventricular ~0,22 s'. Linha grossa do 'esqueleto fibroso' separando átrios e ventrículos. Legenda: 'músculo atrial e ventricular: 0,3–0,5 m/s'."
+      },
+      {
+       "img": "img/f15-3.svg",
+       "title": "Hierarquia dos marca-passos e controle autonômico",
+       "conteudo": "Esquerda: escada de três degraus com frequências intrínsecas: topo 'NÓ SA 70–80/min (marca-passo normal)', meio 'NÓ AV 40–60/min', base 'PURKINJE 15–40/min'; legenda 'o mais rápido comanda'. Direita: dois gráficos do potencial do nó SA sobrepostos ao normal. Azul 'VAGO (ACh, muscarínico M2): ↑ permeabilidade ao K⁺ → hiperpolariza (−65 a −75) → rampa demora → FC cai'. Vermelho 'SIMPÁTICO (norepinefrina, β1): ↑ permeabilidade ao Na⁺ e Ca²⁺ → rampa mais inclinada → FC sobe; ↑ força'. Pequena nota: 'bloqueio AV total → Purkinje assume a 15–40/min (síndrome de Stokes-Adams)'."
+      }
+     ]
+    },
+    {
+     "id": "f16",
+     "title": "ECG: ondas, intervalos e derivações",
+     "images": [
+      {
+       "img": "img/f16-1.svg",
+       "title": "Ondas e intervalos de um batimento",
+       "conteudo": "Traçado de ECG grande sobre papel quadriculado (quadradinhos de 1 mm). Ondas rotuladas: 'P (despolarização atrial, 0,1–0,3 mV)', 'Q', 'R', 'S' com chave 'QRS (despolarização ventricular, 0,06–0,10 s, ~1 mV)', 'T (repolarização ventricular)'. Colchetes horizontais: 'intervalo PR (PQ) ≈ 0,16 s (normal 0,12–0,20)', 'segmento ST (ventrículo todo despolarizado)', 'intervalo QT ≈ 0,35 s'. Nota pequena 'repolarização atrial: escondida no QRS'. No canto, escala 'velocidade 25 mm/s: 1 mm = 0,04 s; 5 mm = 0,20 s; 10 mm = 1 mV'."
+      },
+      {
+       "img": "img/f16-2.svg",
+       "title": "Frequência cardíaca e derivações de Einthoven",
+       "conteudo": "Esquerda: triângulo de Einthoven com o coração no centro e eletrodos 'braço direito (BD)', 'braço esquerdo (BE)', 'perna esquerda (PE)'. Lados com setas: 'DI: BD (−) → BE (+)', 'DII: BD (−) → PE (+)', 'DIII: BE (−) → PE (+)'. Fórmula em destaque 'LEI DE EINTHOVEN: DII = DI + DIII'. Direita: tira de ECG com dois picos R e colchete 'intervalo RR'; contas: 'FC = 60 ÷ RR (s)', 'RR 0,83 s → 72 bpm', 'ou 1.500 ÷ nº de quadradinhos entre R e R'. Selo: 'precordiais V1–V6 no tórax'."
+      },
+      {
+       "img": "img/f16-3.svg",
+       "title": "Alterações clássicas: eletrólitos, bloqueios e fibrilação",
+       "conteudo": "Grade com seis mini-traçados rotulados. 1 'HIPERCALEMIA: T alta e apiculada; QRS alarga; P some'. 2 'HIPOCALEMIA: T achatada, onda U, QT (QU) longo'. 3 'HIPOCALCEMIA: QT longo'. 4 'HIPERCALCEMIA: QT curto'. 5 'BLOQUEIO AV 1º GRAU: PR > 0,20 s'. 6 'FIBRILAÇÃO ATRIAL: sem P, RR irregular' e ao lado 'FIBRILAÇÃO VENTRICULAR: ondas caóticas, sem QRS'."
+      }
+     ]
+    },
+    {
+     "id": "f17",
+     "title": "Ciclo cardíaco: fases, pressões, volumes e alça pressão-volume",
+     "images": [
+      {
+       "img": "img/f17-1.svg",
+       "title": "As fases do ciclo e o diagrama de Wiggers",
+       "conteudo": "Diagrama de Wiggers simplificado com eixo x 'tempo (0,8 s a 75 bpm)'. Curvas empilhadas: 'pressão aórtica' (80–120 mmHg, com 'incisura' no fechamento da valva aórtica), 'pressão ventricular esquerda' (0 a 120), 'pressão atrial' com ondas 'a, c, v'; abaixo 'volume ventricular' (120 → 50 → 120 mL); abaixo 'ECG' (P, QRS, T) e 'fonocardiograma' (B1, B2). Faixas verticais nomeadas: 'contração isovolumétrica', 'ejeção', 'relaxamento isovolumétrico', 'enchimento rápido', 'diástase', 'sístole atrial'. Marcas: 'mitral fecha (B1)', 'aórtica abre', 'aórtica fecha (B2)', 'mitral abre'."
+      },
+      {
+       "img": "img/f17-2.svg",
+       "title": "Volumes e pressões de referência",
+       "conteudo": "Esquema do ventrículo esquerdo em dois momentos com 'copos medidores'. Esquerda 'FIM DA DIÁSTOLE: VDF ≈ 120 mL'. Direita 'FIM DA SÍSTOLE: VSF ≈ 50 mL'. Seta entre eles 'VOLUME SISTÓLICO = 120 − 50 = 70 mL'. Selo grande: 'FRAÇÃO DE EJEÇÃO = 70 ÷ 120 ≈ 60%'. Embaixo, tabela de pressões (mmHg): 'aorta 120/80', 'VE 120/0–5', 'artéria pulmonar 25/8', 'VD 25/0–4', 'átrios 0–8'. Nota: 'lado direito ejeta o mesmo volume com ~1/5 da pressão'. Ícone de estetoscópio: 'B1 = fecham AV; B2 = fecham semilunares; B3 = enchimento rápido; B4 = sístole atrial'."
+      },
+      {
+       "img": "img/f17-3.svg",
+       "title": "Alça pressão-volume e trabalho sistólico",
+       "conteudo": "Gráfico com eixo x 'volume do VE (mL)' de 0 a 160 e eixo y 'pressão do VE (mmHg)' de 0 a 140. Alça retangular arredondada percorrida no sentido anti-horário com quatro lados numerados: 'I enchimento (50 → 120 mL, pressão baixa)', 'II contração isovolumétrica (sobe a ~80 mmHg, volume 120)', 'III ejeção (120 → 50 mL, pico ~120 mmHg)', 'IV relaxamento isovolumétrico (pressão cai, volume 50)'. Cantos: 'mitral fecha', 'aórtica abre', 'aórtica fecha', 'mitral abre'. Área interna sombreada: 'TRABALHO SISTÓLICO EXTERNO'. Setas externas: 'PRÉ-CARGA = enchimento (VDF)' no canto inferior direito, 'PÓS-CARGA = pressão arterial' no topo."
+      }
+     ]
+    },
+    {
+     "id": "f18",
+     "title": "Débito cardíaco, Frank-Starling e regulação",
+     "images": [
+      {
+       "img": "img/f18-1.svg",
+       "title": "Débito cardíaco = FC x VS",
+       "conteudo": "Fórmula grande no topo: 'DÉBITO CARDÍACO = FREQUÊNCIA CARDÍACA × VOLUME SISTÓLICO'. Exemplo abaixo: '72 bpm × 70 mL ≈ 5 L/min (repouso)'. Três setas que alimentam o VS: 'PRÉ-CARGA (retorno venoso)', 'CONTRATILIDADE (simpático, Ca²⁺)', 'PÓS-CARGA (pressão arterial — reduz o VS)'. Seta que alimenta a FC: 'nó SA (simpático ↑ / vago ↓)'. Faixa no rodapé: 'exercício: DC até 4–7x o repouso'."
+      },
+      {
+       "img": "img/f18-2.svg",
+       "title": "Mecanismo de Frank-Starling",
+       "conteudo": "Gráfico de curvas de função ventricular: eixo x 'pressão atrial / volume diastólico final (pré-carga)', eixo y 'volume sistólico / débito cardíaco'. Três curvas: no meio 'normal'; acima 'simpático, digoxina (↑ contratilidade)'; abaixo 'insuficiência cardíaca, vago (↓)'. Ponto subindo pela curva normal com rótulo 'mais sangue chega → mais estiramento → contração mais forte'. Encarte com dois sarcômeros: 'pouco estirado: sobreposição subótima' e 'estirado ~2,2 µm: sobreposição ótima'. Nota: 'também: estiramento do átrio direito ↑ FC 10–20%'."
+      },
+      {
+       "img": "img/f18-3.svg",
+       "title": "Regulação autonômica, íons e temperatura",
+       "conteudo": "Tabela de quatro linhas com ícones. 'SIMPÁTICO (norepinefrina, β1): FC até 180–200 bpm, ↑ força; DC até ~2x acima do nível de Starling'. 'PARASSIMPÁTICO (vago, ACh): FC pode cair a 20–40 bpm ou parar por segundos; ↓ força 20–30% (fibras sobretudo nos átrios)'. 'K⁺ ALTO (8–12 mEq/L): coração dilatado, flácido, FC lenta, bloqueio → parada'. 'Ca²⁺ ALTO: contração espástica; Ca²⁺ BAIXO: flacidez'. Linha extra com termômetro: 'FEBRE ↑ FC (~2x a 40 °C); HIPOTERMIA ↓ FC'."
+      }
+     ]
+    }
+   ],
+   "secao": "fisiofinal"
   }
  ],
  "secoes": [
@@ -1947,6 +2353,11 @@
    "id": "citologia",
    "title": "Citologia, Embriologia e Histologia",
    "subtitle": "Revisão para a prova teórica"
+  },
+  {
+   "id": "fisiofinal",
+   "title": "Fisiologia · Prova final",
+   "subtitle": "Aprofundamento das aulas 01–04 (nível Guyton)"
   }
  ]
 }

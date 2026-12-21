@@ -15,12 +15,13 @@ Escreve:
 Uso:  python site/build.py   (de qualquer pasta)
 
 Seções: o manifesto tem "secoes" e cada aula tem "secao". Fisiologia,
-bioquímica e citologia usam templates/aula.tpl.html; anatomia usa templates/anatomia.tpl.html.
-Ordem na página inicial: SECTION_ORDER (citologia primeiro: próxima prova).
-Aulas de anatomia, bioquímica ou citologia sem entrada em conteudo.json (ou com
+fisiologia · prova final (fisiofinal), bioquímica e citologia usam templates/aula.tpl.html;
+anatomia usa templates/anatomia.tpl.html.
+Ordem na página inicial: SECTION_ORDER (fisiofinal primeiro: próxima prova).
+Aulas de anatomia, fisiofinal, bioquímica ou citologia sem entrada em conteudo.json (ou com
 tópicos faltando) viram página "em produção" (textos do manifesto), nunca quebram o build.
 Seções tolerantes como bioquímica: TOLERANT (ícone/cor/kicker de reserva em FALLBACK).
-Fisiologia continua exigindo conteudo.json completo.
+Fisiologia (aula01–aula07, rins) continua exigindo conteudo.json completo.
 
 Teste com dados alternativos:  DIVA_DATA=/pasta/com/jsons python build.py
 (arquivos data/*.json presentes nessa pasta têm prioridade sobre site/data/).
@@ -34,8 +35,8 @@ import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE_TITLE = "Revisão para as provas"
-SITE_SUBTITLE = "Citologia, Embriologia e Histologia · Bioquímica · Anatomia Humana · Fisiologia Humana e Biofísica"
-SECTION_ORDER = ["citologia", "bioquimica", "anatomia", "fisiologia"]   # citologia primeiro: próxima prova
+SITE_SUBTITLE = "Fisiologia · Prova final · Citologia, Embriologia e Histologia · Bioquímica · Anatomia Humana · Fisiologia Humana e Biofísica"
+SECTION_ORDER = ["fisiofinal", "citologia", "bioquimica", "anatomia", "fisiologia"]   # fisiofinal primeiro: próxima prova
 
 
 def load(rel, default=None):
@@ -336,10 +337,19 @@ CITO_FALLBACK = {
     "cito06": ("🧱", "#F8D7DE"),   # histologia
 }
 
+# ---------------------------------------------------------------- fisiologia · prova final
+FF_FALLBACK = {
+    "ff01": ("⚡", "#DCE9F8"),   # homeostase, membrana e bioeletricidade
+    "ff02": ("🧠", "#E8DDF6"),   # sistema nervoso central
+    "ff03": ("💪", "#F6DADA"),   # contração muscular
+    "ff04": ("🫀", "#F8D7DE"),   # fisiologia circulatória e cardíaca
+}
+
 # seções com página tolerante (conteúdo pode faltar): id -> (fallback, padrão, kicker)
 TOLERANT = {
     "bioquimica": (BIOQ_FALLBACK, ("🧪", "#E3F0D8"), "Bioquímica"),
     "citologia": (CITO_FALLBACK, ("🔬", "#DCE9F8"), "Citologia"),
+    "fisiofinal": (FF_FALLBACK, ("🫀", "#DCE9F8"), "Fisiologia · Prova final"),
 }
 
 
@@ -377,11 +387,14 @@ SEC_STYLE = {
     "anatomia": ("text-rose-600", "bg-rose-500", "Prova prática · feita"),
     "fisiologia": ("text-blue-600", "bg-blue-500", "Prova teórica"),
     "bioquimica": ("text-emerald-600", "bg-emerald-500", "Prova teórica"),
-    "citologia": ("text-violet-600", "bg-violet-500", "Prova teórica · próxima"),
+    "citologia": ("text-violet-600", "bg-violet-500", "Prova teórica"),
+    "fisiofinal": ("text-sky-600", "bg-sky-500", "Prova final · próxima"),
 }
 SECAO_PADRAO = {"bioquimica": {"id": "bioquimica", "title": "Bioquímica", "subtitle": "Revisão para a prova teórica"},
                 "citologia": {"id": "citologia", "title": "Citologia, Embriologia e Histologia",
-                              "subtitle": "Revisão para a prova teórica"}}
+                              "subtitle": "Revisão para a prova teórica"},
+                "fisiofinal": {"id": "fisiofinal", "title": "Fisiologia · Prova final",
+                               "subtitle": "Aprofundamento das aulas 01–04 (nível Guyton)"}}
 
 SIMULADO = """        <!-- Simulado da prova prática -->
         <div id="simulado" class="sim anim-up mb-8 overflow-hidden rounded-2xl bg-neutral-900 p-5 text-white sm:p-7" style="--d:260ms">
