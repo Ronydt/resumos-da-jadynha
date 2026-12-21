@@ -39,8 +39,9 @@
         <!-- ================= ESQUERDA: vídeo ================= -->
         <section class="anim-up order-1 min-w-0 lg:order-none lg:col-span-3" style="--d:140ms">
           <div class="rounded-2xl bg-neutral-100 p-4 sm:p-6">
-            <div class="mx-auto flex aspect-[9/16] w-full max-w-[45vh] items-center justify-center overflow-hidden rounded-2xl bg-neutral-200">
-              <span class="text-sm font-medium text-neutral-500">Vídeo em produção</span>
+            <div class="skel skel-dark mx-auto aspect-[9/16] w-full max-w-[45vh] overflow-hidden rounded-2xl">
+              <video id="player" class="h-full w-full object-contain" controls preload="none" playsinline
+                poster="img/poster-ff01.jpg" src="videos/ff01.mp4"></video>
             </div>
           </div>
 
@@ -49,50 +50,50 @@
             <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-neutral-400">Capítulos</div>
             <div class="flex h-1.5 gap-1" id="chapter-bar">
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Meio interno, compartimentos e controle por feedback" aria-label="Ir para Meio interno, compartimentos e controle por feedback"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 240.5" data-start="0" title="Meio interno, compartimentos e controle por feedback" aria-label="Ir para Meio interno, compartimentos e controle por feedback"></button>
               <!-- CHAPTER_SEG:END -->
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Difusão, canais e osmose em profundidade" aria-label="Ir para Difusão, canais e osmose em profundidade"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 228.1" data-start="240.5" title="Difusão, canais e osmose em profundidade" aria-label="Ir para Difusão, canais e osmose em profundidade"></button>
               <!-- CHAPTER_SEG:END -->
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Transporte ativo: bomba Na⁺/K⁺ e cotransportes" aria-label="Ir para Transporte ativo: bomba Na⁺/K⁺ e cotransportes"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 217.4" data-start="468.6" title="Transporte ativo: bomba Na⁺/K⁺ e cotransportes" aria-label="Ir para Transporte ativo: bomba Na⁺/K⁺ e cotransportes"></button>
               <!-- CHAPTER_SEG:END -->
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Potencial de repouso: Nernst e Goldman" aria-label="Ir para Potencial de repouso: Nernst e Goldman"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 206.1" data-start="686" title="Potencial de repouso: Nernst e Goldman" aria-label="Ir para Potencial de repouso: Nernst e Goldman"></button>
               <!-- CHAPTER_SEG:END -->
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Potencial de ação: canais, refratariedade e condução" aria-label="Ir para Potencial de ação: canais, refratariedade e condução"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 242" data-start="892.2" title="Potencial de ação: canais, refratariedade e condução" aria-label="Ir para Potencial de ação: canais, refratariedade e condução"></button>
               <!-- CHAPTER_SEG:END -->
             </div>
 
             <ul class="mt-3 divide-y divide-neutral-100 text-sm" id="chapter-list">
               <!-- CHAPTER:START -->
               <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
                 <span class="chapter-title text-neutral-700">Meio interno, compartimentos e controle por feedback</span>
               </button></li>
               <!-- CHAPTER:END -->
               <!-- CHAPTER:START -->
-              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="240.5">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">04:01</span>
                 <span class="chapter-title text-neutral-700">Difusão, canais e osmose em profundidade</span>
               </button></li>
               <!-- CHAPTER:END -->
               <!-- CHAPTER:START -->
-              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="468.6">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">07:49</span>
                 <span class="chapter-title text-neutral-700">Transporte ativo: bomba Na⁺/K⁺ e cotransportes</span>
               </button></li>
               <!-- CHAPTER:END -->
               <!-- CHAPTER:START -->
-              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="686">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">11:26</span>
                 <span class="chapter-title text-neutral-700">Potencial de repouso: Nernst e Goldman</span>
               </button></li>
               <!-- CHAPTER:END -->
               <!-- CHAPTER:START -->
-              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="892.2">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">14:52</span>
                 <span class="chapter-title text-neutral-700">Potencial de ação: canais, refratariedade e condução</span>
               </button></li>
               <!-- CHAPTER:END -->
@@ -100,7 +101,7 @@
           </div>
 
           <div class="reveal mt-8 border-t border-neutral-200 pt-8">
-            <p class="text-xs text-neutral-400">Fisiologia · Prova final · Aula 01 · 5 tópicos · vídeo em breve</p>
+            <p class="text-xs text-neutral-400">Fisiologia · Prova final · Aula 01 · 5 tópicos · 19 min</p>
             <h1 class="mt-1 text-3xl font-normal leading-tight tracking-tight sm:text-4xl">Homeostase, membrana e bioeletricidade</h1>
             <p class="mt-4 max-w-prose text-sm leading-relaxed text-neutral-600">Compartimentos líquidos em números, feedback e ganho, leis da difusão e da osmose, bomba Na⁺/K⁺ e cotransportes, equações de Nernst e Goldman, canais de Na⁺ com duas comportas, períodos refratários e condução saltatória.</p>
           </div>
