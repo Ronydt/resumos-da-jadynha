@@ -8031,6 +8031,18 @@
        ],
        "a": 4,
        "why": "a água vai para onde há mais soluto (menos água); cada mOsm/L de diferença equivale a ~19,3 mmHg, por isso pequenas diferenças movem muita água."
+      },
+      {
+       "q": "Segundo os slides (e o Guyton), a composição aproximada da membrana plasmática é:",
+       "opts": [
+        "Lipídios 90% e proteínas 10%",
+        "Apenas fosfolipídios e água",
+        "Carboidratos 55%, proteínas 25% e lipídios 20%",
+        "Proteínas 55%, fosfolipídios 25%, colesterol 13% e outros lipídios 4%",
+        "Colesterol 55% e fosfolipídios 45%"
+       ],
+       "a": 3,
+       "why": "as proteínas são o maior componente em massa; a bicamada de fosfolipídios (com colesterol) forma a barreira às substâncias hidrossolúveis."
       }
      ]
     },
@@ -8132,6 +8144,18 @@
        ],
        "a": 3,
        "why": "a H⁺/K⁺-ATPase da célula parietal é um transporte primário que gera gradientes enormes; bombas também saturam."
+      },
+      {
+       "q": "A liberação de insulina pelas células β do pâncreas e a captação de LDL por receptores específicos são exemplos, respectivamente, de:",
+       "opts": [
+        "Difusão facilitada e osmose",
+        "Transporte ativo primário e difusão simples",
+        "Pinocitose e fagocitose",
+        "Cotransporte e contratransporte",
+        "Exocitose e endocitose mediada por receptor"
+       ],
+       "a": 4,
+       "why": "transporte em grande escala (slides): na exocitose vesículas se fundem à membrana e liberam o conteúdo; na endocitose mediada por receptor a célula interioriza moléculas específicas, como o LDL."
       }
      ]
     },
@@ -8276,7 +8300,7 @@
        "why": "a comporta de inativação só reabre quando a membrana volta perto do repouso; até lá nenhum estímulo dispara."
       },
       {
-       "q": "Um estímulo aplicado logo após o pico do potencial de ação só consegue disparar novo potencial se for mais forte que o normal. Esse momento corresponde ao:",
+       "q": "Um estímulo aplicado no fim da repolarização, quando parte dos canais de Na⁺ já se recuperou, só consegue disparar novo potencial se for mais forte que o normal. Esse momento corresponde ao:",
        "opts": [
         "Potencial de repouso",
         "Período de despolarização",
@@ -8424,7 +8448,7 @@
        "why": "a sinapse axoaxônica é a base da inibição e da facilitação pré-sinápticas."
       },
       {
-       "q": "Você deixa de perceber a pressão do relógio no pulso poucos minutos depois de colocá-lo. Esse fato ilustra qual característica do SNC?",
+       "q": "Enquanto lê, você não presta atenção à pressão da cadeira e da roupa sobre a pele, embora esses estímulos continuem chegando ao SNC. Esse fato ilustra qual característica do SNC?",
        "opts": [
         "A função integrativa, que descarta a maior parte da informação sensorial irrelevante",
         "A função efetora sobre o músculo liso",
@@ -8709,7 +8733,7 @@
      ],
      "tips": [
       "Pequenas moléculas: **rápidas**, feitas no **terminal**. Neuropeptídeos: **lentos**, feitos no **corpo celular**, ~1.000x mais potentes.",
-      "**GABA** inibe no encéfalo, **glicina** inibe na medula, **glutamato** sempre excita.",
+      "**GABA** inibe (encéfalo e medula), **glicina** é o inibitório típico da medula, **glutamato** sempre excita.",
       "Dopamina: **substância negra → estriado**; falta = **Parkinson**.",
       "Serotonina: **rafe**; inibe dor, regula humor e sono (alvo dos ISRS)."
      ],
@@ -9267,7 +9291,7 @@
       {
        "img": "img/f14-3.svg",
        "title": "Acoplamento excitação-contração cardíaco e fármacos",
-       "texto": "No coração (slides, etapas 2–5): durante o platô, o Ca²⁺ entra pelos **canais tipo L** e **estimula o retículo sarcoplasmático a liberar mais Ca²⁺** (**liberação de Ca²⁺ induzida por Ca²⁺**, pelos receptores de rianodina cardíacos). Diferente do esquelético, onde o DHP abre o RyR mecanicamente, no coração o **Ca²⁺ do LEC** é indispensável. Os **túbulos T cardíacos** são cerca de **5 vezes mais largos** e contêm mucopolissacarídeos que guardam Ca²⁺; por isso a **força de contração depende muito do Ca²⁺ extracelular** (um coração isolado em solução sem Ca²⁺ para de contrair em cerca de 1 minuto). No relaxamento, o Ca²⁺ volta ao retículo pela **SERCA** e sai da célula pelo **trocador Na⁺/Ca²⁺**, que depende do gradiente de Na⁺ mantido pela bomba Na⁺/K⁺. Fármacos dos slides: a **digoxina** inibe a bomba Na⁺/K⁺; o Na⁺ intracelular sobe, o trocador expulsa menos Ca²⁺, mais Ca²⁺ é guardado no retículo e a **força aumenta** (inotrópico positivo). Os **bloqueadores de canais de Ca²⁺** (verapamil, diltiazem) reduzem a entrada de Ca²⁺: **menos força** e **condução mais lenta no nó AV**."
+       "texto": "No coração (slides, etapas 2–5): durante o platô, o Ca²⁺ entra pelos **canais tipo L** e **estimula o retículo sarcoplasmático a liberar mais Ca²⁺** (**liberação de Ca²⁺ induzida por Ca²⁺**, pelos receptores de rianodina cardíacos). Diferente do esquelético, onde o DHP abre o RyR mecanicamente, no coração o **Ca²⁺ do LEC** é indispensável. Os **túbulos T cardíacos** são cerca de **5 vezes mais largos** e contêm mucopolissacarídeos que guardam Ca²⁺; por isso a **força de contração depende muito do Ca²⁺ extracelular** (um coração colocado em solução sem Ca²⁺ para de bater rapidamente, enquanto a força do esquelético quase não muda com o Ca²⁺ do LEC). No relaxamento, o Ca²⁺ volta ao retículo pela **SERCA** e sai da célula pelo **trocador Na⁺/Ca²⁺**, que depende do gradiente de Na⁺ mantido pela bomba Na⁺/K⁺. Fármacos dos slides: a **digoxina** inibe a bomba Na⁺/K⁺; o Na⁺ intracelular sobe, o trocador expulsa menos Ca²⁺, mais Ca²⁺ é guardado no retículo e a **força aumenta** (inotrópico positivo). Os **bloqueadores de canais de Ca²⁺** (verapamil, diltiazem) reduzem a entrada de Ca²⁺: **menos força** e **condução mais lenta no nó AV**."
       }
      ],
      "tips": [
@@ -9695,7 +9719,7 @@
       {
        "img": "img/f18-3.svg",
        "title": "Regulação autonômica, íons e temperatura",
-       "texto": "O **sistema nervoso autônomo** ajusta a bomba. A **estimulação simpática** forte pode elevar a FC de 70 para **180–200 bpm** e aumentar muito a **contratilidade**, chegando a dobrar ou triplicar o DC; a inibição simpática reduz o bombeamento cerca de 30% abaixo do normal. A **estimulação vagal** forte pode **parar o coração por alguns segundos** (depois surge escape a 20–40 bpm) e reduz a força em **20–30%**; o efeito na força é pequeno porque as fibras vagais vão sobretudo para os **átrios**. **Íons**: **excesso de K⁺** no LEC deixa o coração **dilatado e flácido**, com FC lenta; K⁺ de **8–12 mEq/L** (2 a 3 vezes o normal) pode causar fraqueza grave, bloqueio AV e morte. **Excesso de Ca²⁺** tende a contração **espástica**; **falta de Ca²⁺**, a **flacidez** (slides: hipocalcemia reduz a força de contração). **Temperatura**: a **febre** aumenta a FC (pode dobrar), porque acelera a permeabilidade iônica do nó SA; a **hipotermia** a reduz. Na enfermagem (slides), é isso que se monitora: FC, ritmo, monitor e ECG."
+       "texto": "O **sistema nervoso autônomo** ajusta a bomba. A **estimulação simpática** forte pode elevar a FC de 70 para **180–200 bpm** e aumentar muito a **contratilidade**, chegando a dobrar ou triplicar o DC, além do que o mecanismo de Frank-Starling já faz; a inibição simpática reduz o bombeamento cerca de 30% abaixo do normal. A **estimulação vagal** forte pode **parar o coração por alguns segundos** (depois surge escape a 20–40 bpm) e reduz a força em **20–30%**; o efeito na força é pequeno porque as fibras vagais vão sobretudo para os **átrios**. **Íons**: **excesso de K⁺** no LEC deixa o coração **dilatado e flácido**, com FC lenta; K⁺ de **8–12 mEq/L** (2 a 3 vezes o normal) pode causar fraqueza grave, bloqueio AV e morte. **Excesso de Ca²⁺** tende a contração **espástica**; **falta de Ca²⁺**, a **flacidez** (slides: hipocalcemia reduz a força de contração). **Temperatura**: a **febre** aumenta a FC (pode dobrar), porque acelera a permeabilidade iônica do nó SA; a **hipotermia** a reduz. Na enfermagem (slides), é isso que se monitora: FC, ritmo, monitor e ECG."
       }
      ],
      "tips": [
