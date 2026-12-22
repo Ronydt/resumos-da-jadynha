@@ -39,8 +39,9 @@
         <!-- ================= ESQUERDA: vídeo ================= -->
         <section class="anim-up order-1 min-w-0 lg:order-none lg:col-span-3" style="--d:140ms">
           <div class="rounded-2xl bg-neutral-100 p-4 sm:p-6">
-            <div class="mx-auto flex aspect-[9/16] w-full max-w-[45vh] items-center justify-center overflow-hidden rounded-2xl bg-neutral-200">
-              <span class="text-sm font-medium text-neutral-500">Vídeo em produção</span>
+            <div class="skel skel-dark mx-auto aspect-[9/16] w-full max-w-[45vh] overflow-hidden rounded-2xl">
+              <video id="player" class="h-full w-full object-contain" controls preload="none" playsinline
+                poster="img/poster-ff02.jpg" src="videos/ff02.mp4"></video>
             </div>
           </div>
 
@@ -49,41 +50,41 @@
             <div class="mb-2 text-[11px] font-medium uppercase tracking-wider text-neutral-400">Capítulos</div>
             <div class="flex h-1.5 gap-1" id="chapter-bar">
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Organização do SNC e o neurônio como integrador" aria-label="Ir para Organização do SNC e o neurônio como integrador"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 242.3" data-start="0" title="Organização do SNC e o neurônio como integrador" aria-label="Ir para Organização do SNC e o neurônio como integrador"></button>
               <!-- CHAPTER_SEG:END -->
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Sinapse química passo a passo" aria-label="Ir para Sinapse química passo a passo"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 258.5" data-start="242.3" title="Sinapse química passo a passo" aria-label="Ir para Sinapse química passo a passo"></button>
               <!-- CHAPTER_SEG:END -->
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="PEPS, PIPS, somação e inibição pré-sináptica" aria-label="Ir para PEPS, PIPS, somação e inibição pré-sináptica"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 232" data-start="500.8" title="PEPS, PIPS, somação e inibição pré-sináptica" aria-label="Ir para PEPS, PIPS, somação e inibição pré-sináptica"></button>
               <!-- CHAPTER_SEG:END -->
               <!-- CHAPTER_SEG:START -->
-              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 1" data-start="0" title="Neurotransmissores: classes, funções e clínica" aria-label="Ir para Neurotransmissores: classes, funções e clínica"></button>
+              <button type="button" class="chapter-seg h-full rounded-full" style="flex: 239.5" data-start="732.8" title="Neurotransmissores: classes, funções e clínica" aria-label="Ir para Neurotransmissores: classes, funções e clínica"></button>
               <!-- CHAPTER_SEG:END -->
             </div>
 
             <ul class="mt-3 divide-y divide-neutral-100 text-sm" id="chapter-list">
               <!-- CHAPTER:START -->
               <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
                 <span class="chapter-title text-neutral-700">Organização do SNC e o neurônio como integrador</span>
               </button></li>
               <!-- CHAPTER:END -->
               <!-- CHAPTER:START -->
-              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="242.3">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">04:02</span>
                 <span class="chapter-title text-neutral-700">Sinapse química passo a passo</span>
               </button></li>
               <!-- CHAPTER:END -->
               <!-- CHAPTER:START -->
-              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="500.8">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">08:21</span>
                 <span class="chapter-title text-neutral-700">PEPS, PIPS, somação e inibição pré-sináptica</span>
               </button></li>
               <!-- CHAPTER:END -->
               <!-- CHAPTER:START -->
-              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="0">
-                <span class="hidden w-12 shrink-0 font-mono text-xs text-blue-600">00:00</span>
+              <li><button type="button" class="chapter-item flex w-full items-center gap-4 rounded-lg px-2 py-2 text-left hover:bg-neutral-50" data-start="732.8">
+                <span class="w-12 shrink-0 font-mono text-xs text-blue-600">12:13</span>
                 <span class="chapter-title text-neutral-700">Neurotransmissores: classes, funções e clínica</span>
               </button></li>
               <!-- CHAPTER:END -->
@@ -91,7 +92,7 @@
           </div>
 
           <div class="reveal mt-8 border-t border-neutral-200 pt-8">
-            <p class="text-xs text-neutral-400">Fisiologia · Prova final · Aula 02 · 4 tópicos · vídeo em breve</p>
+            <p class="text-xs text-neutral-400">Fisiologia · Prova final · Aula 02 · 4 tópicos · 17 min</p>
             <h1 class="mt-1 text-3xl font-normal leading-tight tracking-tight sm:text-4xl">Sistema nervoso central</h1>
             <p class="mt-4 max-w-prose text-sm leading-relaxed text-neutral-600">Níveis de organização do SNC e o neurônio motor como integrador, a sinapse química passo a passo (retardo, liberação, receptores e proteína G), PEPS, PIPS, somação e inibição pré-sináptica, e as classes de neurotransmissores com suas aplicações clínicas.</p>
           </div>
